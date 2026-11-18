@@ -1,0 +1,21 @@
+[log]
+level = "info"
+
+[[projects]]
+name = "azure-support"
+
+[projects.agent]
+type = "claudecode"
+
+[projects.agent.options]
+work_dir = "/workspace"
+mode = "default"
+
+[[projects.platforms]]
+type = "feishu"
+
+[projects.platforms.options]
+app_id = "${FEISHU_APP_ID}"
+app_secret = "${FEISHU_APP_SECRET}"
+allow_from = "REPLACE_WITH_APPROVED_FEISHU_OPEN_ID"
+enable_feishu_card = false

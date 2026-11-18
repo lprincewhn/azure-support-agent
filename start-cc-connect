@@ -1,0 +1,25 @@
+#!/bin/sh
+set -eu
+
+if [ -z "${AZURE_CLIENT_ID:-}" ]; then
+    echo "AZURE_CLIENT_ID is required for the assigned container identity." >&2
+    exit 1
+fi
+
+az login --identity --client-id "$AZURE_CLIENT_ID" --allow-no-subscriptions --output none
+
+if [ "${CC_CONNECT_ENABLED:-0}" != "1" ]; then
+    echo "cc-connect is disabled until explicitly enabled."
+    exec sleep infinity
+fi
+
+config=/etc/cc-connect/config.toml
+if [ ! -s "$config" ]; then
+    echo "cc-connect is enabled but its config file is missing." >&2
+    exit 1
+fi
+
+mkdir -p "$HOME/.cc-connect"
+cp "$config" "$HOME/.cc-connect/config.toml"
+chmod 600 "$HOME/.cc-connect/config.toml"
+exec cc-connect -config "$HOME/.cc-connect/config.toml"

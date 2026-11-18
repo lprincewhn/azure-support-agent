@@ -1,0 +1,15 @@
+# 运行与指标
+
+此文档只描述可复用的配置和操作方式；**具体订阅、资源组、VNet、应用、监控实例与部署 URL 只保存在 Multica 项目描述**，不在仓库中复制。
+
+1. 在订阅中创建内部 Container Apps 环境、应用、私有 DNS 与同 VNet 的指标抓取通道；分配用户托管身份，把该身份的 client ID 设置为 `AZURE_CLIENT_ID`。主容器的启动脚本会执行 `az login --identity --client-id ... --allow-no-subscriptions`，失败则退出；支持工单等 Azure 资源操作仍需要对该身份授予相应 RBAC 角色。
+2. 使用 `Dockerfile` 构建并部署主容器；把 `config/otel-collector.yaml` 作为侧车的 Collector 配置，使用 `--config=env:OTEL_CONFIG`（或等价的只读挂载）。共享容器组的 `localhost:4318` 供 Claude Code 发送 OTLP。将私有 HTTPS 入口路由到侧车的 Prometheus `9464` 端口，而不是将端口公开到互联网。
+3. 把 `config/cc-connect.example.toml` 复制为**仓库外**的私有配置，并把非空 `allow_from` 占位值替换成确认为允许的飞书用户 `open_id`。仅把配置作为 Container App Secret 文件卷挂载到 `/etc/cc-connect/config.toml`；启动脚本会复制到 `$HOME/.cc-connect/config.toml` 的可写目录，以免 cc-connect 在只读 Secret 卷旁创建锁文件失败。飞书 App ID / Secret 分别存放在应用 Secrets，映射到 `FEISHU_APP_ID` 和 `FEISHU_APP_SECRET`。确认飞书应用发布与白名单后才设置 `CC_CONNECT_ENABLED=1`。
+4. 第三方模型的 `ANTHROPIC_BASE_URL`、`ANTHROPIC_AUTH_TOKEN` 用应用 Secrets 引用，不写入镜像、代码或日志。配置 `ANTHROPIC_MODEL` 与所需的 `ANTHROPIC_DEFAULT_OPUS_MODEL` / `ANTHROPIC_DEFAULT_SONNET_MODEL` / `ANTHROPIC_DEFAULT_HAIKU_MODEL`；可结合自身模型服务的具体配置覆盖镜像中的遥测环境变量。避免未经授权的付费模型调用。
+5. 让同私有网络内的 Prometheus 抓取应用的 `/metrics`，使用独立 job 区分来源；在 Grafana 导入模板前替换 `__PROMETHEUS_JOB__` 和 `__PROMETHEUS_DATASOURCE_UID__`。原有 Grafana 仪表盘和数据源无需更改。
+
+## 验证
+
+确认应用和 Collector 容器就绪、飞书连接启动，并从 Prometheus 主机访问私网 `/metrics`。Prometheus 中先检查 `up{job="<job>"}` 是否为 `1`；有实际 Claude Code 会话后，再查询 `claude_code_session_count_total{job="<job>"}` 和 `claude_code_token_usage_tokens_total{job="<job>"}`。无会话时没有业务序列不代表抓取失败；不要用模拟指标冒充真实用量。确认 Grafana 从同一 job 获得非空序列并显示按 `type` 聚合的 Token 趋势。累积计数器可能在 exporter 重启时归零，用 `increase(...[1h])` 分析重启后的每小时用量。
+
+Collector 启用了资源标签转换，因此原始指标可能带有用户标识、会话标识或模型服务信息：只允许受信任的 Prometheus/Grafana 访问指标，并在向更广泛读者开放仪表盘前核对标签与权限。Grafana 模板只显示汇总，不列出这些标识。将 ACR 管理员凭据改为专用 `AcrPull` 托管身份后，应先确认新身份可拉取镜像，再停用旧凭据。

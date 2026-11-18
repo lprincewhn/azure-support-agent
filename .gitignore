@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.pem
+*.key
+*.pfx
+settings.json
+config.toml
+feishu-onboarding.toml
+.azure/
+.claude/
+__pycache__/
+.DS_Store

@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env*
+*.tfvars
+*.tfstate*
+*.pem
+*.key
+*.pfx
+settings.json
+config.toml
+feishu-onboarding.toml
+config/
+docs/
+README.md
