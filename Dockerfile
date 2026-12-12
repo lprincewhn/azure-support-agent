@@ -14,6 +14,7 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --chown=node:node start-cc-connect /usr/local/bin/start-cc-connect
+COPY claude-policy.md /etc/claude-code/CLAUDE.md
 RUN chmod 755 /usr/local/bin/start-cc-connect \
     && mkdir -p /workspace \
     && chown node:node /workspace

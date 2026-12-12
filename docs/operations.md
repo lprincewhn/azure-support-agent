@@ -8,6 +8,8 @@
 4. 第三方模型的 `ANTHROPIC_BASE_URL`、`ANTHROPIC_AUTH_TOKEN` 用应用 Secrets 引用，不写入镜像、代码或日志。配置 `ANTHROPIC_MODEL` 与所需的 `ANTHROPIC_DEFAULT_OPUS_MODEL` / `ANTHROPIC_DEFAULT_SONNET_MODEL` / `ANTHROPIC_DEFAULT_HAIKU_MODEL`；可结合自身模型服务的具体配置覆盖镜像中的遥测环境变量。避免未经授权的付费模型调用。
 5. 让同私有网络内的 Prometheus 抓取应用的 `/metrics`，使用独立 job 区分来源；在 Grafana 导入模板前替换 `__PROMETHEUS_JOB__` 和 `__PROMETHEUS_DATASOURCE_UID__`。原有 Grafana 仪表盘和数据源无需更改。
 
+镜像将 `claude-policy.md` 安装为 `/etc/claude-code/CLAUDE.md`，使 cc-connect 启动的 Claude Code 会话读取 Azure 专项指令。部署新镜像后，分别用 Azure 咨询、Azure 排障、Azure 支持工单跟进以及无关请求验证行为；这需要实际模型调用。`CLAUDE.md` 是提示词指引而非强制访问控制，不能保证恶意输入一定被拒绝；如需强制拒绝，须在消息进入模型前增加独立的请求分类与拦截。
+
 ## 验证
 
 确认应用和 Collector 容器就绪、飞书连接启动，并从 Prometheus 主机访问私网 `/metrics`。Prometheus 中先检查 `up{job="<job>"}` 是否为 `1`；有实际 Claude Code 会话后，再查询 `claude_code_session_count_total{job="<job>"}` 和 `claude_code_token_usage_tokens_total{job="<job>"}`。无会话时没有业务序列不代表抓取失败；不要用模拟指标冒充真实用量。确认 Grafana 从同一 job 获得非空序列并显示按 `type` 聚合的 Token 趋势。累积计数器可能在 exporter 重启时归零，用 `increase(...[1h])` 分析重启后的每小时用量。
