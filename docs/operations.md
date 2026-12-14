@@ -238,15 +238,62 @@ curl --fail --show-error "https://$APP_FQDN/metrics"
 
 修改 Prometheus 配置前备份原件，先运行 `promtool check config <prometheus.yml>`，再按现有的 systemd / Docker Compose 部署方式**仅重载或重启 Prometheus**。在 Prometheus 查询 `up{job="claude-code-support"}` 应为 `1`。授权真实会话后再检查 `claude_code_session_count_total` 和 `claude_code_token_usage_tokens_total`，无真实会话时没有业务序列不代表抓取失败；不要伪造指标。
 
-已有 Grafana 仪表盘用以下脚本更新顶部两张月度统计卡片及下面三个趋势面板，保留抓取状态；执行前确认目标实例及 UID。价格单位均为 **USD / 百万 tokens**，必须在运行时通过环境变量提供，不写入镜像。以下价格仅是 [Claude Opus 5.5 官方标准价格](https://platform.claude.com/docs/en/models/opus-5-5/overview) 的示例：input $4、output $20、cache read $0.20、**5 分钟** cache write $5；若启用了 1 小时缓存写入，须将其价格设为 $8，但遥测的 `cacheCreation` 类型无法区分两种缓存期限，因此混用时该面板只是估算。第三方服务、其他模型、折扣及非 Token 费用也须另行核对。
+在仓库根目录运行以下命令部署 Grafana **仪表盘**（不是新建 Grafana 服务或 Prometheus 数据源）。先确认已有 Grafana 实例、私网 Prometheus 数据源及目标仪表盘 UID；命令使用当前 Azure CLI 登录身份，不需要导出 API Key。价格单位均为 **USD / 百万 tokens**，必须在运行时通过环境变量提供，不写入镜像。以下价格仅是 [Claude Opus 5.5 官方标准价格](https://platform.claude.com/docs/en/models/opus-5-5/overview) 的示例：input $4、output $20、cache read $0.20、**5 分钟** cache write $5；若启用了 1 小时缓存写入，须将其价格设为 $8，但遥测的 `cacheCreation` 类型无法区分两种缓存期限，因此混用时该面板只是估算。第三方服务、其他模型、折扣及非 Token 费用也须另行核对。
 
 ```bash
 export GRAFANA_RESOURCE_GROUP="<Grafana 资源组>" GRAFANA_NAME="<Grafana 实例名>"
-export GRAFANA_DASHBOARD_UID="<已有仪表盘 UID>"
+export GRAFANA_DASHBOARD_UID="<目标仪表盘 UID>"
 export PROMETHEUS_JOB="claude-code-support" PROMETHEUS_DATASOURCE_UID="<私网 Prometheus 数据源 UID>"
 export TOKEN_PRICE_INPUT_USD_PER_MTOK=4 TOKEN_PRICE_OUTPUT_USD_PER_MTOK=20
 export TOKEN_PRICE_CACHE_READ_USD_PER_MTOK=0.20 TOKEN_PRICE_CACHE_CREATION_USD_PER_MTOK=5
+az grafana data-source show -g "$GRAFANA_RESOURCE_GROUP" -n "$GRAFANA_NAME" \
+  --data-source "$PROMETHEUS_DATASOURCE_UID" --query '{uid:uid,type:type}' -o json
+```
+
+**已有仪表盘：**先回读确认 UID，再执行更新脚本。脚本只替换 ID 2–6 的面板，保留抓取状态及仪表盘其他属性；已存在的仪表盘不要用 `dashboard import --overwrite true` 覆盖。
+
+```bash
+az grafana dashboard show -g "$GRAFANA_RESOURCE_GROUP" -n "$GRAFANA_NAME" \
+  --dashboard "$GRAFANA_DASHBOARD_UID" --query '{uid:dashboard.uid,version:dashboard.version,title:dashboard.title}' -o json
 python3 grafana/deploy_dashboard.py
+az grafana dashboard show -g "$GRAFANA_RESOURCE_GROUP" -n "$GRAFANA_NAME" \
+  --dashboard "$GRAFANA_DASHBOARD_UID" \
+  --query '{version:dashboard.version,panels:dashboard.panels[].{id:id,title:title,maxDataPoints:maxDataPoints}}' -o json
+```
+
+**首次创建仪表盘：**确认指定 UID 尚不存在后，渲染模板的 job、数据源和单价占位符，再导入；`--overwrite false` 防止覆盖已有仪表盘。此步骤不调用仅能更新已有仪表盘的 `deploy_dashboard.py`。
+
+```bash
+(
+DASHBOARD_FILE="$(mktemp --suffix=.json)"
+trap 'rm -f "$DASHBOARD_FILE"' EXIT
+python3 - "$DASHBOARD_FILE" <<'PY'
+import json
+import sys
+from pathlib import Path
+from grafana.deploy_dashboard import PRICES, parse_price, render, required
+
+prices = {
+    placeholder: parse_price(required(variable), variable)
+    for placeholder, variable in PRICES.items()
+}
+template = json.loads(Path("grafana/dashboard.template.json").read_text())
+definition = render(
+    template, required("PROMETHEUS_JOB"),
+    required("PROMETHEUS_DATASOURCE_UID"), prices,
+)
+definition["dashboard"]["uid"] = required("GRAFANA_DASHBOARD_UID")
+Path(sys.argv[1]).write_text(json.dumps(definition))
+PY
+test -s "$DASHBOARD_FILE" &&
+  az grafana dashboard import -g "$GRAFANA_RESOURCE_GROUP" -n "$GRAFANA_NAME" \
+    --definition "@$DASHBOARD_FILE" --overwrite false \
+    --query '{uid:uid,version:version,status:status}' -o json &&
+  az grafana dashboard show -g "$GRAFANA_RESOURCE_GROUP" -n "$GRAFANA_NAME" \
+    --dashboard "$GRAFANA_DASHBOARD_UID" \
+    --query '{uid:dashboard.uid,version:dashboard.version,panels:dashboard.panels[].{id:id,title:title}}' -o json &&
+  rm "$DASHBOARD_FILE"
+)
 ```
 
 Token 与成本趋势均用 Grafana 的 `$__rate_interval` 随选择的时间范围、图表宽度及抓取间隔自动调整查询窗口；两个固定分钟/小时的图已合并为一个自适应 Token 图。该窗口为了避免漏掉抓取点可能略大于图表步长，邻近柱可能重叠统计，不能把各柱相加当作整个时段的精确总量。累计计数器可能在 exporter 重启时归零；成本为按所填单价估算的 USD，不是供应商账单。模板中的价格占位符必须通过上述脚本替换后才能部署。
