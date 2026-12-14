@@ -3,6 +3,7 @@ level = "info"
 
 [[projects]]
 name = "azure-support"
+reply_footer = false
 disabled_commands = [
   "list", "switch", "name", "current", "status", "usage", "history",
   "allow", "model", "reasoning", "mode", "lang", "quiet", "provider",
