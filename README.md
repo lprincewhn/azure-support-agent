@@ -6,7 +6,7 @@
 
 - `Dockerfile`、`start-cc-connect`：已部署镜像的构建材料和启动逻辑。镜像固定 Claude Code 2.1.326 与 cc-connect 1.5.2；首次创建或更新镜像需要重新构建、验证后推送。
 - `claude-policy.md`：镜像内的 Claude Code 受管指令，限定 Azure 咨询、排障与支持工单跟进；这是模型行为指引，不是无法绕过的请求过滤器，更新后需要重新构建并部署镜像。
-- `config/cc-connect.example.toml`：当前线上策略的脱敏示例：所有群、所有发送者均可在明确 @机器人后触发；私聊关闭，Claude Code 使用无审批的 `bypassPermissions` 模式；飞书不展示工具执行进度及思考消息。此策略会开放容器内命令执行能力，部署前须评估群成员范围、托管身份权限与模型费用；需要收紧时设置具体的 `allow_chat` 和 `allow_from`，并改回 `mode = "default"`。
+- `config/cc-connect.example.toml`：当前线上策略的脱敏示例：所有群、所有发送者均可在明确 @机器人后触发；私聊关闭，Claude Code 使用无审批的 `bypassPermissions` 模式；飞书不展示工具执行进度及思考消息；除 `/new` 外禁用 cc-connect 1.5.2 的内置斜杠指令。此策略会开放容器内命令执行能力，部署前须评估群成员范围、托管身份权限与模型费用；需要收紧时设置具体的 `allow_chat` 和 `allow_from`，并改回 `mode = "default"`。
 - `config/otel-collector.yaml`：同一 Container App 的 `otel/opentelemetry-collector-contrib:0.137.0` 侧车配置，在本机 `4318` 接收 OTLP，通过 `9464` 提供 Prometheus 指标。入口应仅在私有网络开放。
 - `docs/operations.md`：安全配置、接线、指标及验证步骤。
 - `grafana/dashboard.template.json`：六个面板的通用 Grafana 仪表盘模板。

@@ -3,6 +3,14 @@ level = "info"
 
 [[projects]]
 name = "azure-support"
+disabled_commands = [
+  "list", "switch", "name", "current", "status", "usage", "history",
+  "allow", "model", "reasoning", "mode", "lang", "quiet", "provider",
+  "memory", "cron", "timer", "heartbeat", "compress", "stop", "cancel",
+  "help", "version", "commands", "skills", "config", "doctor",
+  "upgrade", "restart", "alias", "delete", "bind", "search", "shell",
+  "show", "dir", "tts", "workspace", "whoami", "web", "diff", "ps",
+]
 
 [projects.display]
 tool_messages = false
