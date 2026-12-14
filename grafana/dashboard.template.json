@@ -54,25 +54,29 @@
       {
         "id": 5,
         "type": "timeseries",
-        "title": "Tokens per minute by type",
-        "description": "Tokens used in each one-minute window; drops to zero after a minute without requests.",
+        "title": "Tokens by type (adaptive interval)",
+        "description": "Tokens used per automatically sized time bucket. The bucket follows the selected time range and panel width; counter increases may overlap slightly to account for the scrape interval.",
         "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"},
         "gridPos": {"h": 9, "w": 12, "x": 12, "y": 5},
-        "maxDataPoints": 1500,
         "fieldConfig": {"defaults": {"unit": "short", "decimals": 0, "custom": {"drawStyle": "bars", "fillOpacity": 80, "lineWidth": 0, "stacking": {"mode": "normal", "group": "A"}}}, "overrides": []},
         "options": {"legend": {"displayMode": "list", "placement": "bottom"}, "tooltip": {"mode": "multi"}},
-        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum by (type) (increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\"}[1m]))", "legendFormat": "{{type}}", "interval": "1m", "instant": false, "range": true}]
+        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum by (type) (increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\"}[$__rate_interval]))", "legendFormat": "{{type}}", "instant": false, "range": true}]
       },
       {
         "id": 6,
         "type": "timeseries",
-        "title": "Tokens per hour by type",
-        "description": "Tokens used in each one-hour window; drops to zero after an hour without requests, unlike the cumulative total.",
+        "title": "Estimated cost by token type (USD)",
+        "description": "Estimated USD per adaptive time bucket using deployment-time prices per million tokens. Cache creation uses the configured cache-write price; excludes non-token charges and provider discounts.",
         "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"},
         "gridPos": {"h": 9, "w": 24, "x": 0, "y": 14},
-        "fieldConfig": {"defaults": {"unit": "short", "decimals": 0, "custom": {"drawStyle": "bars", "fillOpacity": 80, "lineWidth": 0, "stacking": {"mode": "normal", "group": "A"}}}, "overrides": []},
+        "fieldConfig": {"defaults": {"unit": "currencyUSD", "decimals": 4, "custom": {"drawStyle": "bars", "fillOpacity": 80, "lineWidth": 0, "stacking": {"mode": "normal", "group": "A"}}}, "overrides": []},
         "options": {"legend": {"displayMode": "list", "placement": "bottom"}, "tooltip": {"mode": "multi"}},
-        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum by (type) (increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\"}[1h]))", "legendFormat": "{{type}}", "interval": "1h", "instant": false, "range": true}]
+        "targets": [
+          {"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"input\"}[$__rate_interval])) * __PRICE_INPUT__ / 1000000", "legendFormat": "input", "instant": false, "range": true},
+          {"refId": "B", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"output\"}[$__rate_interval])) * __PRICE_OUTPUT__ / 1000000", "legendFormat": "output", "instant": false, "range": true},
+          {"refId": "C", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"cacheRead\"}[$__rate_interval])) * __PRICE_CACHE_READ__ / 1000000", "legendFormat": "cacheRead", "instant": false, "range": true},
+          {"refId": "D", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"cacheCreation\"}[$__rate_interval])) * __PRICE_CACHE_CREATION__ / 1000000", "legendFormat": "cacheCreation", "instant": false, "range": true}
+        ]
       }
     ]
   },

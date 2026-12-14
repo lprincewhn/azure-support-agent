@@ -236,7 +236,20 @@ getent hosts "$APP_FQDN"
 curl --fail --show-error "https://$APP_FQDN/metrics"
 ```
 
-修改 Prometheus 配置前备份原件，先运行 `promtool check config <prometheus.yml>`，再按现有的 systemd / Docker Compose 部署方式**仅重载或重启 Prometheus**。在 Prometheus 查询 `up{job="claude-code-support"}` 应为 `1`。授权真实会话后再检查 `claude_code_session_count_total` 和 `claude_code_token_usage_tokens_total`，无真实会话时没有业务序列不代表抓取失败；不要伪造指标。Grafana 导入 `grafana/dashboard.template.json` 前替换 `__PROMETHEUS_JOB__` 和 `__PROMETHEUS_DATASOURCE_UID__`，复用私网数据源。累计计数器可能在 exporter 重启时归零，用 `increase(...[1h])` 分析每小时增量。
+修改 Prometheus 配置前备份原件，先运行 `promtool check config <prometheus.yml>`，再按现有的 systemd / Docker Compose 部署方式**仅重载或重启 Prometheus**。在 Prometheus 查询 `up{job="claude-code-support"}` 应为 `1`。授权真实会话后再检查 `claude_code_session_count_total` 和 `claude_code_token_usage_tokens_total`，无真实会话时没有业务序列不代表抓取失败；不要伪造指标。
+
+已有 Grafana 仪表盘用以下脚本只更新 Token 趋势与成本两个面板，保留其余面板；执行前确认目标实例及 UID。价格单位均为 **USD / 百万 tokens**，必须在运行时通过环境变量提供，不写入镜像。以下价格仅是 [Claude Opus 5.5 官方标准价格](https://platform.claude.com/docs/en/models/opus-5-5/overview) 的示例：input $4、output $20、cache read $0.20、**5 分钟** cache write $5；若启用了 1 小时缓存写入，须将其价格设为 $8，但遥测的 `cacheCreation` 类型无法区分两种缓存期限，因此混用时该面板只是估算。第三方服务、其他模型、折扣及非 Token 费用也须另行核对。
+
+```bash
+export GRAFANA_RESOURCE_GROUP="<Grafana 资源组>" GRAFANA_NAME="<Grafana 实例名>"
+export GRAFANA_DASHBOARD_UID="<已有仪表盘 UID>"
+export PROMETHEUS_JOB="claude-code-support" PROMETHEUS_DATASOURCE_UID="<私网 Prometheus 数据源 UID>"
+export TOKEN_PRICE_INPUT_USD_PER_MTOK=4 TOKEN_PRICE_OUTPUT_USD_PER_MTOK=20
+export TOKEN_PRICE_CACHE_READ_USD_PER_MTOK=0.20 TOKEN_PRICE_CACHE_CREATION_USD_PER_MTOK=5
+python3 grafana/deploy_dashboard.py
+```
+
+Token 与成本趋势均用 Grafana 的 `$__rate_interval` 随选择的时间范围、图表宽度及抓取间隔自动调整查询窗口；两个固定分钟/小时的图已合并为一个自适应 Token 图。该窗口为了避免漏掉抓取点可能略大于图表步长，邻近柱可能重叠统计，不能把各柱相加当作整个时段的精确总量。累计计数器可能在 exporter 重启时归零；成本为按所填单价估算的 USD，不是供应商账单。模板中的价格占位符必须通过上述脚本替换后才能部署。
 
 ## 6. 运行检查与更新
 
