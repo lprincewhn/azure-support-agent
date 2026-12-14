@@ -43,12 +43,26 @@ class DashboardDeploymentTests(unittest.TestCase):
         self.assertTrue(all(
             target["datasource"]["uid"] == "private-prom" for target in cost["targets"]
         ))
+        month_tokens, month_cost = (next(panel for panel in panels if panel["id"] == panel_id)
+                                    for panel_id in (2, 3))
+        for panel in (month_tokens, month_cost):
+            self.assertEqual(panel["timeFrom"], "now/M")
+            self.assertTrue(panel["targets"][0]["instant"])
+            self.assertIn("[$__range]", panel["targets"][0]["expr"])
+        self.assertIn("sum(increase(", month_tokens["targets"][0]["expr"])
+        self.assertEqual(month_cost["fieldConfig"]["defaults"]["unit"], "currencyUSD")
+        for price in ("4", "20", "0.2", "5"):
+            self.assertIn(f"* {price} / 1000000", month_cost["targets"][0]["expr"])
+        self.assertIn("or vector(0)", month_cost["targets"][0]["expr"])
 
     def test_update_preserves_unrelated_panels(self):
         current = {
             "dashboard": {
                 "uid": "existing", "version": 4,
-                "panels": [{"id": 1, "title": "keep"}, {"id": 5}, {"id": 6}],
+                "panels": [
+                    {"id": 1, "title": "keep"}, {"id": 2}, {"id": 3},
+                    {"id": 4, "title": "also keep"}, {"id": 5}, {"id": 6},
+                ],
             }
         }
         env = {
@@ -76,8 +90,16 @@ class DashboardDeploymentTests(unittest.TestCase):
 
         self.assertEqual(deployed[0]["dashboard"]["version"], 5)
         self.assertEqual(deployed[0]["dashboard"]["panels"][0], current["dashboard"]["panels"][0])
-        self.assertEqual(deployed[0]["dashboard"]["panels"][1]["id"], 5)
-        self.assertEqual(deployed[0]["dashboard"]["panels"][2]["id"], 6)
+        self.assertEqual(deployed[0]["dashboard"]["panels"][3], current["dashboard"]["panels"][3])
+        self.assertEqual(
+            [panel["id"] for panel in deployed[0]["dashboard"]["panels"]],
+            [1, 2, 3, 4, 5, 6],
+        )
+        self.assertEqual(deployed[0]["dashboard"]["panels"][1]["title"], "Tokens this month")
+        self.assertEqual(
+            deployed[0]["dashboard"]["panels"][2]["title"],
+            "Estimated cost this month (USD)",
+        )
 
 
 if __name__ == "__main__":

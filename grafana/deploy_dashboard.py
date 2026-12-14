@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update the existing Grafana dashboard's token and cost panels."""
+"""Update the existing Grafana dashboard's monthly and trend panels."""
 
 import json
 import os
@@ -16,6 +16,7 @@ PRICES = {
     "__PRICE_CACHE_READ__": "TOKEN_PRICE_CACHE_READ_USD_PER_MTOK",
     "__PRICE_CACHE_CREATION__": "TOKEN_PRICE_CACHE_CREATION_USD_PER_MTOK",
 }
+UPDATED_PANEL_IDS = {2, 3, 5, 6}
 
 
 def parse_price(raw, variable):
@@ -75,9 +76,9 @@ def main():
     if dashboard["uid"] != uid:
         raise ValueError("Grafana returned a different dashboard UID")
     existing = {panel["id"] for panel in dashboard["panels"]}
-    if not {5, 6} <= existing:
-        raise ValueError("Existing dashboard is missing token panels 5 and 6")
-    updates = {panel["id"]: panel for panel in panels if panel["id"] in (5, 6)}
+    if not UPDATED_PANEL_IDS <= existing:
+        raise ValueError("Existing dashboard is missing monthly or trend panels")
+    updates = {panel["id"]: panel for panel in panels if panel["id"] in UPDATED_PANEL_IDS}
     dashboard["panels"] = [
         updates.get(panel["id"], panel) for panel in dashboard["panels"]
     ]
