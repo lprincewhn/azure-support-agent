@@ -70,8 +70,8 @@ If the issue is tied to a specific Azure resource and the user provided a resour
 
 ### Step 3: Resolve service and problem classification IDs
 
-1. Read `skills/azure-support-ticket/catalog/services.json` first to find the best matching Azure service.
-2. Read `skills/azure-support-ticket/catalog/problem-classifications/<service-id>.json` to resolve valid categories for that service.
+1. Read `catalog/services.json` in this skill directory first to find the best matching Azure service.
+2. Read `catalog/problem-classifications/<service-id>.json` in this skill directory to resolve valid categories for that service.
 3. If either cache file is missing or does not contain the needed match, run the matching `az support services ...` command, then update the cache files before continuing.
 4. Never invent IDs or hardcode them unless the user explicitly provided them.
 5. If multiple categories are plausible, pick the closest match. If the choice materially changes the ticket routing, ask the user to choose.
