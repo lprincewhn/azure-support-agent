@@ -1,0 +1,260 @@
+[
+  {
+    "displayName": "Advisory / How‑To / Cost optimization",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/1dce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "1dce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advisory / How‑To / Getting started ",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/19ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "19ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agents / Agent execution failures",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/20ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "20ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agents / Tool loading & dependency errors",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/23ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "23ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing & Quotas / GPU quota & capacity requests",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/29ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "29ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing & Quotas / Unexpected charges ",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/26ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "26ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bookshelf / Graph RAG",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/2fce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "2fce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bookshelf / Indexing",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/2cce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "2cce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration & Setup / Configuration schema/validation issues",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/32ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "32ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data & Storage / Dataset onboarding/ingestion failures",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/35ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "35ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issues / Agents",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/c7843314-7d12-f111-8406-000d3a54b243",
+    "name": "c7843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issues / Storages",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/d0843314-7d12-f111-8406-000d3a54b243",
+    "name": "d0843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issues / Supercomputers",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/cd843314-7d12-f111-8406-000d3a54b243",
+    "name": "cd843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issues / Tools & Models",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/c4843314-7d12-f111-8406-000d3a54b243",
+    "name": "c4843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issues / Workspaces",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/ca843314-7d12-f111-8406-000d3a54b243",
+    "name": "ca843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery Engine / Cognition service",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/f3843314-7d12-f111-8406-000d3a54b243",
+    "name": "f3843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery Engine / Discover mode ",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/ea843314-7d12-f111-8406-000d3a54b243",
+    "name": "ea843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery Engine / Logging (Container app, Foundry, CosmosDB)",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/01853314-7d12-f111-8406-000d3a54b243",
+    "name": "01853314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery Engine / Task Management",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/fb843314-7d12-f111-8406-000d3a54b243",
+    "name": "fb843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery Engine / Workflow/agent execution (using tasks)",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/ee843314-7d12-f111-8406-000d3a54b243",
+    "name": "ee843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Activity logs",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/e7843314-7d12-f111-8406-000d3a54b243",
+    "name": "e7843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Enable logging",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/e3843314-7d12-f111-8406-000d3a54b243",
+    "name": "e3843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations & Service Health / Emergency controls & rollback",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/3bce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "3bce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations & Service Health / Incident awareness & status",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/38ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "38ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance & Reliability / Performance degradation / throttling",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/3ece3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "3ece3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance & Reliability / Queueing/timeouts & stuck jobs",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/41ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "41ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Project & Investigation / Investigation create/update errors",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/44ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "44ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Project & Investigation / RBAC/permissions issues",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/47ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "47ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning & Deployment / Managed identity or role assignment failures",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/4dce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "4dce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning & Deployment / Private Link / network configuration errors",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/50ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "50ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning & Deployment / Project provisioning failures (ARM/Bicep)",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/4ace3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "4ace3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning & Deployment / vNet delegation/subnet configuration",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/53ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "53ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime issues / Agents",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/d6843314-7d12-f111-8406-000d3a54b243",
+    "name": "d6843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime issues / Storages",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/e0843314-7d12-f111-8406-000d3a54b243",
+    "name": "e0843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime issues / Supercomputers",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/dc843314-7d12-f111-8406-000d3a54b243",
+    "name": "dc843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime issues / Tools & Models",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/d3843314-7d12-f111-8406-000d3a54b243",
+    "name": "d3843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime issues / Workspaces",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/d9843314-7d12-f111-8406-000d3a54b243",
+    "name": "d9843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK, CLI & API / Authentication/Authorization & rate limits",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/57ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "57ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK, CLI & API / SDK install/import/runtime issues",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/5ace3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "5ace3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security & Compliance / Customer‑managed keys",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/62ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "62ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security & Compliance / Privacy documentation & reviews",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/5fce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "5fce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Studio & Portal / Save/publish & UX errors",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/65ce3a0e-7d12-f111-8406-000d3a54b243",
+    "name": "65ce3a0e-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tools & Models / Tool execution issue",
+    "id": "/providers/Microsoft.Support/services/1d74de49-8144-1031-c258-5cc751620300/problemClassifications/c1843314-7d12-f111-8406-000d3a54b243",
+    "name": "c1843314-7d12-f111-8406-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

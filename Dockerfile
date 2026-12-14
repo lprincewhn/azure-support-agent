@@ -15,6 +15,7 @@ RUN apt-get update \
 
 COPY --chown=node:node start-cc-connect /usr/local/bin/start-cc-connect
 COPY claude-policy.md /etc/claude-code/CLAUDE.md
+COPY --chown=node:node skills/azure-support-ticket /home/node/.claude/skills/azure-support-ticket
 RUN chmod 755 /usr/local/bin/start-cc-connect \
     && mkdir -p /workspace \
     && chown node:node /workspace
@@ -31,5 +32,6 @@ ENV HOME=/home/node \
     OTEL_METRICS_INCLUDE_ACCOUNT_UUID=false
 
 USER node
+RUN az extension add --name support --only-show-errors
 WORKDIR /workspace
 CMD ["/usr/local/bin/start-cc-connect"]

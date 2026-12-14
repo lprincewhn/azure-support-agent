@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Agent Collections",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/9981dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "name": "9981dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agent Id Overview",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/a3f056c0-2d2d-f111-88b4-000d3a14159b",
+    "name": "a3f056c0-2d2d-f111-88b4-000d3a14159b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agent Registry",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/96f056c0-2d2d-f111-88b4-000d3a14159b",
+    "name": "96f056c0-2d2d-f111-88b4-000d3a14159b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agent Without Identities ",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/9681dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "name": "9681dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "All Agent Identities",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/9381dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "name": "9381dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access for Agent Identities",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/a081dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "name": "a081dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Entitlement Management for Agent Identities",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/a681dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "name": "a681dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ID Protection of Agent Identities ",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/a981dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "name": "a981dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lifecycle Workflows for Agent Identities",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/a381dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "name": "a381dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MyAgents (Portal)",
+    "id": "/providers/Microsoft.Support/services/e44cd2fd-ceb4-f011-bbd3-6045bddabcb3/problemClassifications/9c81dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "name": "9c81dd9b-6dbe-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "displayName": "Analysis results",
+    "id": "/providers/Microsoft.Support/services/18db7a4a-de20-4ae2-0e5c-5efb0698c42c/problemClassifications/348bbc60-c4a6-6c5b-25cd-9b67027ff20f",
+    "name": "348bbc60-c4a6-6c5b-25cd-9b67027ff20f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes",
+    "id": "/providers/Microsoft.Support/services/18db7a4a-de20-4ae2-0e5c-5efb0698c42c/problemClassifications/abf3541a-c71a-be03-7ac3-be0757cb8fbe",
+    "name": "abf3541a-c71a-be03-7ac3-be0757cb8fbe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firmware scan gets stuck",
+    "id": "/providers/Microsoft.Support/services/18db7a4a-de20-4ae2-0e5c-5efb0698c42c/problemClassifications/4a717426-1f4c-96d6-20b9-e910f446d2a5",
+    "name": "4a717426-1f4c-96d6-20b9-e910f446d2a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Onboarding and permissions",
+    "id": "/providers/Microsoft.Support/services/18db7a4a-de20-4ae2-0e5c-5efb0698c42c/problemClassifications/ed938a9f-c2bf-4762-bc55-60496968ef83",
+    "name": "ed938a9f-c2bf-4762-bc55-60496968ef83",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

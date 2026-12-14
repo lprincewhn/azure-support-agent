@@ -1,0 +1,398 @@
+[
+  {
+    "displayName": "Assets / Assets missing or not found",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/d0142bb5-88c0-ac7f-49ea-1b3cbf0ba2cc",
+    "name": "d0142bb5-88c0-ac7f-49ea-1b3cbf0ba2cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assets / Creating or updating assets via API and SDK",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/b631f1d7-7dc1-55f0-8cb5-e5ee5791d71d",
+    "name": "b631f1d7-7dc1-55f0-8cb5-e5ee5791d71d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assets / Deleted Asset not going away",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/9f3e8627-0dd8-8c84-b1f3-1be7f9c679b0",
+    "name": "9f3e8627-0dd8-8c84-b1f3-1be7f9c679b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assets / Duplicate Assets in the Catalog",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/2bd35491-fd8f-3607-70dc-795b2ec8f262",
+    "name": "2bd35491-fd8f-3607-70dc-795b2ec8f262",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assets / Editing and Updating Assets",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/3a5f9e63-7576-e147-4ab7-c0fd000d6195",
+    "name": "3a5f9e63-7576-e147-4ab7-c0fd000d6195",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assets / Resource Sets grouping is incorrect",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/6ad9e50c-2497-3507-3a14-e4378c71b60e",
+    "name": "6ad9e50c-2497-3507-3a14-e4378c71b60e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assets / Wrong Asset schema",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/a926b55a-9fbf-d178-d75d-c85241654e58",
+    "name": "a926b55a-9fbf-d178-d75d-c85241654e58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Auditing / Auditing and Diagnostics issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/8b8d8aa2-2e22-6809-0028-f094b4b010f1",
+    "name": "8b8d8aa2-2e22-6809-0028-f094b4b010f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Auditing / Eventhub configuration",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/21eee5eb-4987-d4a9-92aa-a2ced1eacc5f",
+    "name": "21eee5eb-4987-d4a9-92aa-a2ced1eacc5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing & pricing",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/b1dae658-9dba-0539-cbda-a1592fd47eaa",
+    "name": "b1dae658-9dba-0539-cbda-a1592fd47eaa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Catalog Management / Classic Types",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/4488d856-3156-6733-8754-2a1de8ad426e",
+    "name": "4488d856-3156-6733-8754-2a1de8ad426e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Catalog Management / Data products catalog",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/4393c60c-799c-90b3-bb31-18be325bef3a",
+    "name": "4393c60c-799c-90b3-bb31-18be325bef3a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Catalog Management / Governance domains",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/7dc9494c-e70c-43cb-6b03-61e47c21a5ed",
+    "name": "7dc9494c-e70c-43cb-6b03-61e47c21a5ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Catalog Management / Other",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/3a6011dc-d999-6cdf-eb56-120c6ab51435",
+    "name": "3a6011dc-d999-6cdf-eb56-120c6ab51435",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Catalog Management / Requests",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/94defa10-0233-04dd-688b-7ea550dd4e78",
+    "name": "94defa10-0233-04dd-688b-7ea550dd4e78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classification and Labeling / Creating or updating classifications via API or SDK",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/f1643b3b-0dae-43bc-d604-6e7b4e34b4fb",
+    "name": "f1643b3b-0dae-43bc-d604-6e7b4e34b4fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classification and Labeling / Deleting or removing a classification",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/c667cd05-f694-c175-e9ce-708b3a592352",
+    "name": "c667cd05-f694-c175-e9ce-708b3a592352",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classification and Labeling / Missing or incorrectly classified assets",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/453aed16-e2f2-d1aa-b4f2-fef147b73f0b",
+    "name": "453aed16-e2f2-d1aa-b4f2-fef147b73f0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classification and Labeling / Missing or incorrectly labeled assets",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/d369dcc2-a55e-b897-4223-b1ca9163b775",
+    "name": "d369dcc2-a55e-b897-4223-b1ca9163b775",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Data Assets Search",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/b8eb93d4-d0ad-a720-4337-06061a489bf4",
+    "name": "b8eb93d4-d0ad-a720-4337-06061a489bf4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Data Products Search",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/fa25f86a-f782-e155-468e-097806342d6b",
+    "name": "fa25f86a-f782-e155-468e-097806342d6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Enterprise Glossary",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/b3ab0917-c683-addc-d05e-7e50a71aa4bc",
+    "name": "b3ab0917-c683-addc-d05e-7e50a71aa4bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Other",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/78f2c69f-e0f9-912b-11fc-1ab98e25cbc3",
+    "name": "78f2c69f-e0f9-912b-11fc-1ab98e25cbc3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health management / Actions",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/f4e780b0-4722-2069-59a6-bdbb3799f3ba",
+    "name": "f4e780b0-4722-2069-59a6-bdbb3799f3ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health management / Controls",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/83422c29-0bfa-c6c5-2378-835c19d47ac8",
+    "name": "83422c29-0bfa-c6c5-2378-835c19d47ac8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health management / Data Quality",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/be475d7f-631f-c57f-b892-592e633221e8",
+    "name": "be475d7f-631f-c57f-b892-592e633221e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health management / Other",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/62089003-573c-59ef-15c7-c62c038260db",
+    "name": "62089003-573c-59ef-15c7-c62c038260db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health management / Reports",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/6f76ecf6-2840-6076-b32b-544ddc1ce17b",
+    "name": "6f76ecf6-2840-6076-b32b-544ddc1ce17b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Insights & Reports / Assets insights report issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/8d870ab4-5e06-9d97-d78b-57ad830dd0fe",
+    "name": "8d870ab4-5e06-9d97-d78b-57ad830dd0fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Insights & Reports / Classifications insights report issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/50540433-91ab-715a-375e-901b5705d8ce",
+    "name": "50540433-91ab-715a-375e-901b5705d8ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Insights & Reports / Glossary insights report issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/f24c5619-69d8-63f8-7a7d-d9c46e07aed9",
+    "name": "f24c5619-69d8-63f8-7a7d-d9c46e07aed9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration Runtime / Kubernets Self-Hosted Integration Runtime issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/c80c3c03-d1e8-f493-1286-7aae94adfb01",
+    "name": "c80c3c03-d1e8-f493-1286-7aae94adfb01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration Runtime / Unable to use AWS IR",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/f6cf1480-64c3-86d9-69f5-1c746d27f526",
+    "name": "f6cf1480-64c3-86d9-69f5-1c746d27f526",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration Runtime / Unable to use Managed VNET IR",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/3f383eb2-e4bf-a252-26b9-21133b6cc688",
+    "name": "3f383eb2-e4bf-a252-26b9-21133b6cc688",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration Runtime / Windows Self-Hosted Integration Runtime issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/b80f109b-abd4-3153-6113-7c6b93b0f8f5",
+    "name": "b80f109b-abd4-3153-6113-7c6b93b0f8f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lineage / ADF, Synapse and AML pipelines lineage issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/78d47c7d-78a4-5c92-2782-e2218fa1efb9",
+    "name": "78d47c7d-78a4-5c92-2782-e2218fa1efb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lineage / Asset lineage is incorrect",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/2715794f-0892-7267-1947-21db8ac7a29f",
+    "name": "2715794f-0892-7267-1947-21db8ac7a29f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lineage / Assets do not have lineage",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/90201457-632e-74f8-1314-bf2b31b844b2",
+    "name": "90201457-632e-74f8-1314-bf2b31b844b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lineage / Connecting to lineage sources",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/c9f97f6a-9c19-f0e1-1a3c-5bc9392a1038",
+    "name": "c9f97f6a-9c19-f0e1-1a3c-5bc9392a1038",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lineage / Custom lineage via API and SDK",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/126fdc3c-d087-dc48-bcfd-c63a73ad5a63",
+    "name": "126fdc3c-d087-dc48-bcfd-c63a73ad5a63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lineage / Scan lineage missing or incorrect",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/da96a5e7-a9e8-7878-f554-a246d2762f85",
+    "name": "da96a5e7-a9e8-7878-f554-a246d2762f85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Purview Compliance",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/8af15f53-e8dc-ac45-9089-f4abd5c0f3ed",
+    "name": "8af15f53-e8dc-ac45-9089-f4abd5c0f3ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/c87bcb9c-e258-2a71-3189-cdeb212db9ee",
+    "name": "c87bcb9c-e258-2a71-3189-cdeb212db9ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purview Administration / Access Control",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/41420731-9e0e-bee5-ac23-717101b73421",
+    "name": "41420731-9e0e-bee5-ac23-717101b73421",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purview Administration / Account and Portal Private Endpoint",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/78be4d98-348f-7d61-cebb-395779de4d0b",
+    "name": "78be4d98-348f-7d61-cebb-395779de4d0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purview Administration / Account Provision and Deletion",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/2f759b77-bc83-af4f-c78c-91e519affb6a",
+    "name": "2f759b77-bc83-af4f-c78c-91e519affb6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purview Administration / Collections Issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/7a37486b-f4cb-63c1-4eaf-b903fe62d960",
+    "name": "7a37486b-f4cb-63c1-4eaf-b903fe62d960",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purview Administration / SDK or API for Account Management",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/9d5b5e6d-00df-56b6-1f1a-e7f6ac2035d2",
+    "name": "9d5b5e6d-00df-56b6-1f1a-e7f6ac2035d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Data Source Registration Issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/e97d926e-701c-19dd-7db5-f099ae530078",
+    "name": "e97d926e-701c-19dd-7db5-f099ae530078",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Incorrect scan insights report",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/cd336129-f762-77c0-e9d5-05f94f8b392f",
+    "name": "cd336129-f762-77c0-e9d5-05f94f8b392f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Rulesets grouping not working",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/4e605890-c424-2a5d-d5d0-02dbaa0b92f4",
+    "name": "4e605890-c424-2a5d-d5d0-02dbaa0b92f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Scan configuration and setup",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/0a012d6b-b200-6358-bd95-b459b7d2a795",
+    "name": "0a012d6b-b200-6358-bd95-b459b7d2a795",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Scan did not discover assets",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/61519ac6-015d-a195-f23f-4d5296d43625",
+    "name": "61519ac6-015d-a195-f23f-4d5296d43625",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Scan did not discover classifications",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/5d2ee2b2-27e9-4f77-e9d8-eae7fd9b09fa",
+    "name": "5d2ee2b2-27e9-4f77-e9d8-eae7fd9b09fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Scan did not run when I expected it to",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/3b1a454f-83f9-7b3a-b5dc-44895d3ed3ab",
+    "name": "3b1a454f-83f9-7b3a-b5dc-44895d3ed3ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Scan failing with error",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/05065009-3c52-9072-8905-ef2bc21df897",
+    "name": "05065009-3c52-9072-8905-ef2bc21df897",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Scan Performance and Scaling",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/978aefb4-8e54-b459-1059-11b9e33bc9c0",
+    "name": "978aefb4-8e54-b459-1059-11b9e33bc9c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Unable to create or start scan with SDK or API",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/1618930c-6547-2240-2297-bb70fe230f7a",
+    "name": "1618930c-6547-2240-2297-bb70fe230f7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scan / Unable to scan AWS S3 or VPC",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/abc46a85-663d-8dda-1e44-5220f42e909a",
+    "name": "abc46a85-663d-8dda-1e44-5220f42e909a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "UX / Data Catalog UX Issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/0c71f19f-6723-74ac-17b5-e71b3ce7e4b5",
+    "name": "0c71f19f-6723-74ac-17b5-e71b3ce7e4b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "UX / General UX Issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/738280d1-2db8-b87e-5234-58538b475e84",
+    "name": "738280d1-2db8-b87e-5234-58538b475e84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workflow / Approval & Task",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/e7a69614-332a-a708-d241-71413d707230",
+    "name": "e7a69614-332a-a708-d241-71413d707230",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workflow / SDK or API for Workflows",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/bb64faaf-ee8d-86a0-b99b-5bfccc54bf87",
+    "name": "bb64faaf-ee8d-86a0-b99b-5bfccc54bf87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workflow / Workflow Authoring issues",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/4fe1453d-f360-9d28-9419-cb84c8f358ce",
+    "name": "4fe1453d-f360-9d28-9419-cb84c8f358ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workflow / Workflow not running",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/a9805dab-3986-a1c4-c03d-402e2b069dd1",
+    "name": "a9805dab-3986-a1c4-c03d-402e2b069dd1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workflow / Workflow UI not working",
+    "id": "/providers/Microsoft.Support/services/a674bd96-b6a2-0636-3fb9-c665e6497b88/problemClassifications/87cc8d11-c22d-c5ff-8737-5458a645b7f5",
+    "name": "87cc8d11-c22d-c5ff-8737-5458a645b7f5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

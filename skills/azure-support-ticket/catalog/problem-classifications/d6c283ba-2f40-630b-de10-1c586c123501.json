@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "I need help optimizing carbon footprint",
+    "id": "/providers/Microsoft.Support/services/d6c283ba-2f40-630b-de10-1c586c123501/problemClassifications/ab84095f-ec8a-1f8e-5539-5b62e37acbe0",
+    "name": "ab84095f-ec8a-1f8e-5539-5b62e37acbe0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding carbon footprint calculations",
+    "id": "/providers/Microsoft.Support/services/d6c283ba-2f40-630b-de10-1c586c123501/problemClassifications/63e48eb6-33d3-1c53-3190-e0768dd82cc1",
+    "name": "63e48eb6-33d3-1c53-3190-e0768dd82cc1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding or interpreting carbon optimization recommendations",
+    "id": "/providers/Microsoft.Support/services/d6c283ba-2f40-630b-de10-1c586c123501/problemClassifications/8dd9fbba-3349-461e-82ee-00aa85f7cfc5",
+    "name": "8dd9fbba-3349-461e-82ee-00aa85f7cfc5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues exporting or downloading data",
+    "id": "/providers/Microsoft.Support/services/d6c283ba-2f40-630b-de10-1c586c123501/problemClassifications/e28e3150-a057-e6a2-278a-0ecb7b18b154",
+    "name": "e28e3150-a057-e6a2-278a-0ecb7b18b154",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues querying or viewing carbon optimization data",
+    "id": "/providers/Microsoft.Support/services/d6c283ba-2f40-630b-de10-1c586c123501/problemClassifications/04891cbe-f5d7-eece-0ebb-bfcfa094279c",
+    "name": "04891cbe-f5d7-eece-0ebb-bfcfa094279c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to inaccurate or incomplete emissions data",
+    "id": "/providers/Microsoft.Support/services/d6c283ba-2f40-630b-de10-1c586c123501/problemClassifications/5cd2b6ba-aea2-5d7f-0152-54fb5b026a66",
+    "name": "5cd2b6ba-aea2-5d7f-0152-54fb5b026a66",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

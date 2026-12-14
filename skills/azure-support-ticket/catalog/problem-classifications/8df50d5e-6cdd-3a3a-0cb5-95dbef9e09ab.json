@@ -1,0 +1,44 @@
+[
+  {
+    "displayName": "Auto Image Creation",
+    "id": "/providers/Microsoft.Support/services/8df50d5e-6cdd-3a3a-0cb5-95dbef9e09ab/problemClassifications/70a32306-e659-7c5b-1e05-cd3c04dfb215",
+    "name": "70a32306-e659-7c5b-1e05-cd3c04dfb215",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Build failure",
+    "id": "/providers/Microsoft.Support/services/8df50d5e-6cdd-3a3a-0cb5-95dbef9e09ab/problemClassifications/9763b01d-51e3-8ab8-ee96-b050ddf830bd",
+    "name": "9763b01d-51e3-8ab8-ee96-b050ddf830bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Template Submission failure",
+    "id": "/providers/Microsoft.Support/services/8df50d5e-6cdd-3a3a-0cb5-95dbef9e09ab/problemClassifications/af844f83-0f80-e26b-0ac2-abac2f9dc696",
+    "name": "af844f83-0f80-e26b-0ac2-abac2f9dc696",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My issue is not Listed Here",
+    "id": "/providers/Microsoft.Support/services/8df50d5e-6cdd-3a3a-0cb5-95dbef9e09ab/problemClassifications/9cf06ca5-466e-042f-7441-19916f8f55e4",
+    "name": "9cf06ca5-466e-042f-7441-19916f8f55e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Permissions issue",
+    "id": "/providers/Microsoft.Support/services/8df50d5e-6cdd-3a3a-0cb5-95dbef9e09ab/problemClassifications/b59b843f-37c6-ab26-edef-511ee1f23342",
+    "name": "b59b843f-37c6-ab26-edef-511ee1f23342",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PowerShell or Shell Customizer Issue",
+    "id": "/providers/Microsoft.Support/services/8df50d5e-6cdd-3a3a-0cb5-95dbef9e09ab/problemClassifications/1ec16086-64b3-45d2-ea36-11004cd0f46a",
+    "name": "1ec16086-64b3-45d2-ea36-11004cd0f46a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Sysprep issue",
+    "id": "/providers/Microsoft.Support/services/8df50d5e-6cdd-3a3a-0cb5-95dbef9e09ab/problemClassifications/c5c1a5cf-01be-1171-df8d-83b65e841dcb",
+    "name": "c5c1a5cf-01be-1171-df8d-83b65e841dcb",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,308 @@
+[
+  {
+    "displayName": "AI / Agents discovery",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/c950e346-03c7-f011-bbd3-6045bdd8afef",
+    "name": "c950e346-03c7-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI / Real time protection",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/dd50e346-03c7-f011-bbd3-6045bdd8afef",
+    "name": "dd50e346-03c7-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts / Alert configuration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/f32d848e-7357-0e72-28b8-da069284eeb9",
+    "name": "f32d848e-7357-0e72-28b8-da069284eeb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts / Alert Investigation",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/4f61fee1-c8cd-cdcc-875c-088d0551ca7c",
+    "name": "4f61fee1-c8cd-cdcc-875c-088d0551ca7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts / Delayed alerts",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/91bc8e9a-f491-efce-7881-d86479a73e2c",
+    "name": "91bc8e9a-f491-efce-7881-d86479a73e2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts / Missing Alerts",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/6f4e6444-5a20-6664-0667-55c23aeebe78",
+    "name": "6f4e6444-5a20-6664-0667-55c23aeebe78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts / SIEM integration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/8eb3cfcf-d766-2da8-6801-cf0dbc2780a2",
+    "name": "8eb3cfcf-d766-2da8-6801-cf0dbc2780a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Connector / Activity Enrichment",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/0deef905-9c3e-2ac2-3aaf-26b26a992890",
+    "name": "0deef905-9c3e-2ac2-3aaf-26b26a992890",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Connector / App Connector configuration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/f6966405-65a9-caef-661f-5ce64b687850",
+    "name": "f6966405-65a9-caef-661f-5ce64b687850",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Connector / Delayed activities",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/5b810e89-dd16-6704-d25d-6b24be7ba74c",
+    "name": "5b810e89-dd16-6704-d25d-6b24be7ba74c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Connector / Missing activities",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/7f58e421-4934-ee3e-64bc-3b2d1fe1db87",
+    "name": "7f58e421-4934-ee3e-64bc-3b2d1fe1db87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Connector / User and groups ingestion",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/1160bce7-2ec5-24dc-d86b-b717692296f3",
+    "name": "1160bce7-2ec5-24dc-d86b-b717692296f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Governance / App Governance General Guidance",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/48fd4bb9-d370-ade8-e56d-07015f469bc0",
+    "name": "48fd4bb9-d370-ade8-e56d-07015f469bc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Governance / App Governance Policy Configuration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/0b6a2f48-0951-b44b-a223-abcd1f32d09f",
+    "name": "0b6a2f48-0951-b44b-a223-abcd1f32d09f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Governance / Investigating App Governance Alerts",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/99356efa-6dab-e4a0-8c58-5d7ccac1d3fa",
+    "name": "99356efa-6dab-e4a0-8c58-5d7ccac1d3fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Governance / Missing or incorrect data in App Governance",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/f5c6dfad-ed42-6a6d-3d8f-f63f041beae8",
+    "name": "f5c6dfad-ed42-6a6d-3d8f-f63f041beae8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Governance / Non-Human Identities - Defender Risk Score",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/f855f99d-2b2d-f111-88b4-000d3a14ba1e",
+    "name": "f855f99d-2b2d-f111-88b4-000d3a14ba1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access App Control / Access and Session Policy Configuration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/eb3fe1cd-2ca5-8750-b163-1447ba348416",
+    "name": "eb3fe1cd-2ca5-8750-b163-1447ba348416",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access App Control / Access policy not working as expected",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/74667748-2cba-160e-5831-e28afb0c8946",
+    "name": "74667748-2cba-160e-5831-e28afb0c8946",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access App Control / Continuous Access Evaluation (CAE)",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/27a521b1-1d1d-9386-95f2-c54832bebcef",
+    "name": "27a521b1-1d1d-9386-95f2-c54832bebcef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access App Control / Edge Inbrowser protection",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/9bfed053-08cc-7e4d-4c2c-9dc78ad0efdf",
+    "name": "9bfed053-08cc-7e4d-4c2c-9dc78ad0efdf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access App Control / General Guidance",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/a12fe1ae-0024-30f9-540e-48dab0893821",
+    "name": "a12fe1ae-0024-30f9-540e-48dab0893821",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access App Control / Latency when accessing protected app",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/2f7b9a53-cdaa-50fa-e2c2-70fea3e6b28b",
+    "name": "2f7b9a53-cdaa-50fa-e2c2-70fea3e6b28b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access App Control / Onboarding apps",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/1db0f793-487c-44a0-80f3-5ade9d5faccb",
+    "name": "1db0f793-487c-44a0-80f3-5ade9d5faccb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access App Control / Protected app behavior broken",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/63e49037-8bd3-d3d1-4286-85ed2db8d9eb",
+    "name": "63e49037-8bd3-d3d1-4286-85ed2db8d9eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access App Control / Session policy not working as expected",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/f4cd769c-4ac0-0820-cf1e-fdaa2459f99d",
+    "name": "f4cd769c-4ac0-0820-cf1e-fdaa2459f99d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Protection / File policy Configuration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/6d8bb7ff-5c2c-8a7a-2dc2-8a867a8adc57",
+    "name": "6d8bb7ff-5c2c-8a7a-2dc2-8a867a8adc57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Protection / File Policy Governance Tasks",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/4a1b8eb5-238c-e517-e09e-e1f878c68ca6",
+    "name": "4a1b8eb5-238c-e517-e09e-e1f878c68ca6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Protection / Purview integration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/aa012f4a-0697-b03d-6113-33ef93d9d6f4",
+    "name": "aa012f4a-0697-b03d-6113-33ef93d9d6f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / App Discovery Policy",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/cbc4a9f1-4949-c3d0-ac8d-8de489cf18dc",
+    "name": "cbc4a9f1-4949-c3d0-ac8d-8de489cf18dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Cloud App Catalog",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/68c7bd77-d386-bcbd-e178-501a551708fc",
+    "name": "68c7bd77-d386-bcbd-e178-501a551708fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / IBoss integration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/4d30f775-4a91-cdfd-55e5-51374a029a9d",
+    "name": "4d30f775-4a91-cdfd-55e5-51374a029a9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Log collector integration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/c97cc7eb-9aa0-6dec-9d0b-527b257ee1b7",
+    "name": "c97cc7eb-9aa0-6dec-9d0b-527b257ee1b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / MDE integration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/c74a635c-f17c-52a6-4074-14e849ba18c6",
+    "name": "c74a635c-f17c-52a6-4074-14e849ba18c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Snapshot reports",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/bb138164-4f44-37ca-cdca-9612b04defa7",
+    "name": "bb138164-4f44-37ca-cdca-9612b04defa7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Zscalar integration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/69c02f52-4cc4-ca3f-bb66-8ac203e7a176",
+    "name": "69c02f52-4cc4-ca3f-bb66-8ac203e7a176",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Exposure Management Integration / Attack path",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/97eca528-24a3-be2c-37cc-31597a84dac1",
+    "name": "97eca528-24a3-be2c-37cc-31597a84dac1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Exposure Management Integration / SaaS Security initiatives",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/3aae61be-4992-cb2a-8dff-4ad0e9956def",
+    "name": "3aae61be-4992-cb2a-8dff-4ad0e9956def",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Exposure Management Integration / Secure Score general guidance",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/d0b9ab8f-ea6a-b49b-540f-d0204976a24c",
+    "name": "d0b9ab8f-ea6a-b49b-540f-d0204976a24c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Exposure Management Integration / Secure Score showing incorrect data",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/8a95d609-11bb-18dc-77ae-97d3604b4af1",
+    "name": "8a95d609-11bb-18dc-77ae-97d3604b4af1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Licensing",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/68ead9e7-12bc-3174-8b7e-ee5916b0dea3",
+    "name": "68ead9e7-12bc-3174-8b7e-ee5916b0dea3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Portal Usage and Configuration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/488c93fb-ff4c-19c0-cd14-65785994a37a",
+    "name": "488c93fb-ff4c-19c0-cd14-65785994a37a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / REST API",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/85bfc24d-d75e-646d-f4a9-bf0962e9672c",
+    "name": "85bfc24d-d75e-646d-f4a9-bf0962e9672c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Roles and permissions",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/897a022b-3e26-613c-8fb9-32ea97d842a9",
+    "name": "897a022b-3e26-613c-8fb9-32ea97d842a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Tenant Migration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/0779f26e-821d-1cd2-e8e3-f845cc4e677c",
+    "name": "0779f26e-821d-1cd2-e8e3-f845cc4e677c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Unified Role Based Access Control (URBAC)",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/1af268a1-586f-4c2c-8f38-08ef2a7ff4e5",
+    "name": "1af268a1-586f-4c2c-8f38-08ef2a7ff4e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Threat Detection / Activity Policy Configuration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/da8a8d5b-e61f-986b-f1df-57759e0dd2a8",
+    "name": "da8a8d5b-e61f-986b-f1df-57759e0dd2a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Threat Detection / Activity Policy Governance Tasks",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/41d88e55-0eee-a3e1-286d-724b31b2e81d",
+    "name": "41d88e55-0eee-a3e1-286d-724b31b2e81d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Threat Detection / Advanced Hunting",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/f6759027-4bcb-ec06-95c6-b004c5e08cdb",
+    "name": "f6759027-4bcb-ec06-95c6-b004c5e08cdb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Threat Detection / Anomaly Detection Policy Configuration",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/ae68111b-883a-1b66-a4ac-30cb8e1ffb17",
+    "name": "ae68111b-883a-1b66-a4ac-30cb8e1ffb17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Threat Detection / Behaviors",
+    "id": "/providers/Microsoft.Support/services/7dc03991-4dcf-cf5a-904f-35a243ca5551/problemClassifications/e204dae2-1b94-e925-a290-9c7a42841637",
+    "name": "e204dae2-1b94-e925-a290-9c7a42841637",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

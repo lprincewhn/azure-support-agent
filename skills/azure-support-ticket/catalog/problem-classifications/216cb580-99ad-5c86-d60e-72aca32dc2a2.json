@@ -1,0 +1,26 @@
+[
+  {
+    "displayName": "Resource Bridge Agent issue",
+    "id": "/providers/Microsoft.Support/services/216cb580-99ad-5c86-d60e-72aca32dc2a2/problemClassifications/d467958d-32f9-46c2-3b79-0b84e4f41f66",
+    "name": "d467958d-32f9-46c2-3b79-0b84e4f41f66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Bridge Networking issue",
+    "id": "/providers/Microsoft.Support/services/216cb580-99ad-5c86-d60e-72aca32dc2a2/problemClassifications/22dcbdb1-d90d-1a3e-a98a-b8b43855651f",
+    "name": "22dcbdb1-d90d-1a3e-a98a-b8b43855651f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and configuration issue / Deploying appliance",
+    "id": "/providers/Microsoft.Support/services/216cb580-99ad-5c86-d60e-72aca32dc2a2/problemClassifications/a39d87cd-d995-50d4-a6e9-3c0963f1b4b7",
+    "name": "a39d87cd-d995-50d4-a6e9-3c0963f1b4b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and configure Azure VM",
+    "id": "/providers/Microsoft.Support/services/216cb580-99ad-5c86-d60e-72aca32dc2a2/problemClassifications/26ac62a3-22c4-d862-06c3-e3f5b9852d88",
+    "name": "26ac62a3-22c4-d862-06c3-e3f5b9852d88",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

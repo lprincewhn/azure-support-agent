@@ -1,0 +1,74 @@
+[
+  {
+    "displayName": "Job Execution and Performance / Capacity errors (Workspace or Compute)",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/0e0f43d6-64cb-9c19-0b0e-1ca1ed1c1e7b",
+    "name": "0e0f43d6-64cb-9c19-0b0e-1ca1ed1c1e7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Cluster creation failure",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/8a39e846-c668-9e6b-682c-1f7c5136abe6",
+    "name": "8a39e846-c668-9e6b-682c-1f7c5136abe6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Delta Lake",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/c07387b4-a0f0-ea4d-0254-94afcdbf8c97",
+    "name": "c07387b4-a0f0-ea4d-0254-94afcdbf8c97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Libraries and packages",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/269f2453-b503-7ce3-88e0-2a0b5763e0d9",
+    "name": "269f2453-b503-7ce3-88e0-2a0b5763e0d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Livy error",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/d7aa1bcb-decb-6211-655f-59c26bedb190",
+    "name": "d7aa1bcb-decb-6211-655f-59c26bedb190",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Reading or writing to external data sources",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/77a56b07-7980-0991-0e94-3d6fd2e49dfc",
+    "name": "77a56b07-7980-0991-0e94-3d6fd2e49dfc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Spark Job failure",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/1f5296c6-ff61-f02d-e37c-e5bceca830b7",
+    "name": "1f5296c6-ff61-f02d-e37c-e5bceca830b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Spark job in queued state",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/65a0431b-8d20-87b8-ded8-1b5384ffe731",
+    "name": "65a0431b-8d20-87b8-ded8-1b5384ffe731",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Spark Job performance issues",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/1a62e84a-e05b-a76c-0491-91ccb5a1072e",
+    "name": "1a62e84a-e05b-a76c-0491-91ccb5a1072e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Storage access issues",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/6043981a-c679-39cc-1ca8-ed9b94a73c0e",
+    "name": "6043981a-c679-39cc-1ca8-ed9b94a73c0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Execution and Performance / Unexpected result",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/ed64d62b-e4a9-9124-190d-b63f26f7f030",
+    "name": "ed64d62b-e4a9-9124-190d-b63f26f7f030",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Spark Pool Deployments / Create or delete Spark pool",
+    "id": "/providers/Microsoft.Support/services/9f858284-99ed-c476-0dc6-75be58efedfb/problemClassifications/3e1e2f41-cba0-31e8-89cc-f52b5e9c48f2",
+    "name": "3e1e2f41-cba0-31e8-89cc-f52b5e9c48f2",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

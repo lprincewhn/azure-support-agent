@@ -1,0 +1,68 @@
+[
+  {
+    "displayName": "Health state changed when it shouldn't have",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/60eb9a3f-7143-2b46-3f20-4a55cbe3d4bd",
+    "name": "60eb9a3f-7143-2b46-3f20-4a55cbe3d4bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health state didn't change when it should have",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/8b2fcfa6-9a7a-f0b1-9b5f-4c457022c042",
+    "name": "8b2fcfa6-9a7a-f0b1-9b5f-4c457022c042",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue accessing health models",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/ae9feb0f-94b7-89c3-8345-8ee9effa71d8",
+    "name": "ae9feb0f-94b7-89c3-8345-8ee9effa71d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue configuring alerts for health state changes in the portal",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/004ccd6f-9e47-492e-d611-ab95f878d9c3",
+    "name": "004ccd6f-9e47-492e-d611-ab95f878d9c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue configuring health signals in the portal",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/023b3387-c896-24db-338c-ebb1a4f10a02",
+    "name": "023b3387-c896-24db-338c-ebb1a4f10a02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue configuring health state propagation rules in the portal",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/23e3e284-10cf-0a4d-3f23-8d389764c184",
+    "name": "23e3e284-10cf-0a4d-3f23-8d389764c184",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue configuring managed identity for health",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/0b1c8b95-d8c9-4ab8-4697-38792194b462",
+    "name": "0b1c8b95-d8c9-4ab8-4697-38792194b462",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue creating, updating or deleting health model resources",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/f04a4858-e6ff-a058-da74-8a4040ebe510",
+    "name": "f04a4858-e6ff-a058-da74-8a4040ebe510",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with ARM templates, REST API, or CLI",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/52985b1a-beab-fefc-4e29-fd62eda8d31c",
+    "name": "52985b1a-beab-fefc-4e29-fd62eda8d31c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with health staying in sync with a Service Group",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/de698f15-a8f9-a322-e076-f2ce80a82dac",
+    "name": "de698f15-a8f9-a322-e076-f2ce80a82dac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with using the health query endpoint",
+    "id": "/providers/Microsoft.Support/services/41fbccfa-2dd8-e0c3-1d13-980933020bde/problemClassifications/d8ad2aef-0c86-aec3-19ca-2908269e5662",
+    "name": "d8ad2aef-0c86-aec3-19ca-2908269e5662",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

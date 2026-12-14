@@ -1,0 +1,68 @@
+[
+  {
+    "displayName": "Cannot create a new VM Scale Set under Dedicated Host",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/899ff1e8-07a8-a1c2-0800-146f9a1a6816",
+    "name": "899ff1e8-07a8-a1c2-0800-146f9a1a6816",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a new VM under Dedicated Host",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/82b9300f-a6ed-07f5-2af3-5e9cb9c9ce1e",
+    "name": "82b9300f-a6ed-07f5-2af3-5e9cb9c9ce1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration Issues on Dedicated Host / Host Alerts",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/c4cc1002-a9e4-0a57-88a4-db53f4c8b180",
+    "name": "c4cc1002-a9e4-0a57-88a4-db53f4c8b180",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration Issues on Dedicated Host / Host Groups issues",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/23262f0e-c5dc-a329-4562-e741fc36e7e0",
+    "name": "23262f0e-c5dc-a329-4562-e741fc36e7e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration Issues on Dedicated Host / Host issues",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/5c268185-bac1-02f2-5990-e1c64b414607",
+    "name": "5c268185-bac1-02f2-5990-e1c64b414607",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Host Failures",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/c4b969eb-7a68-d859-bca3-6454257e349a",
+    "name": "c4b969eb-7a68-d859-bca3-6454257e349a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance for resources under Dedicated Host / Maintenance schedule not visible",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/ccd60964-ee47-a01a-c7a2-d98f996e1a51",
+    "name": "ccd60964-ee47-a01a-c7a2-d98f996e1a51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance for resources under Dedicated Host / Schedule Maintenance didn't work",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/9397fa5e-54f6-6446-0213-f0efc752d966",
+    "name": "9397fa5e-54f6-6446-0213-f0efc752d966",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance for resources under Dedicated Host / Unable to schedule Maintenance",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/bc8f8c76-8b95-afb9-1cf0-94136b0e87e7",
+    "name": "bc8f8c76-8b95-afb9-1cf0-94136b0e87e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal doesn't show all resources under Dedicated Host",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/f4ac5324-3c81-1c66-63f9-4d5507d07fe8",
+    "name": "f4ac5324-3c81-1c66-63f9-4d5507d07fe8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Select Dedicated Host SKU Retirements",
+    "id": "/providers/Microsoft.Support/services/b9c52334-7da1-7360-b396-0406b0c9d3b7/problemClassifications/b78625d5-bbef-d1ee-afb4-9508707c41ca",
+    "name": "b78625d5-bbef-d1ee-afb4-9508707c41ca",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

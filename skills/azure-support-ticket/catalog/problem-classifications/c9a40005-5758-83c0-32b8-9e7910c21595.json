@@ -1,0 +1,20 @@
+[
+  {
+    "displayName": "Education API's",
+    "id": "/providers/Microsoft.Support/services/c9a40005-5758-83c0-32b8-9e7910c21595/problemClassifications/08ecec1e-45e4-6858-0627-0190dc0e0cc6",
+    "name": "08ecec1e-45e4-6858-0627-0190dc0e0cc6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Universal Print APIs",
+    "id": "/providers/Microsoft.Support/services/c9a40005-5758-83c0-32b8-9e7910c21595/problemClassifications/49db2052-c549-f7b2-50e3-9beb88c8c64d",
+    "name": "49db2052-c549-f7b2-50e3-9beb88c8c64d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update for Business deployment service Graph APIs",
+    "id": "/providers/Microsoft.Support/services/c9a40005-5758-83c0-32b8-9e7910c21595/problemClassifications/ad266928-9f6d-a768-7a06-6915734b3bac",
+    "name": "ad266928-9f6d-a768-7a06-6915734b3bac",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

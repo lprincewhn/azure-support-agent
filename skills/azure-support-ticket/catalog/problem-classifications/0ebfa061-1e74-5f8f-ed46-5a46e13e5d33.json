@@ -1,0 +1,344 @@
+[
+  {
+    "displayName": "Cannot install or upgrade successfully / For Linux Devices",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/e01b2d2d-0db9-4c8b-2816-5a7b8b4c5b9a",
+    "name": "e01b2d2d-0db9-4c8b-2816-5a7b8b4c5b9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot install or upgrade successfully / For Windows Devices",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/158667fc-a2c7-dbb3-3ec4-4c452c62add7",
+    "name": "158667fc-a2c7-dbb3-3ec4-4c452c62add7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I / Develop an IoT Edge module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/4b68e092-28cc-9804-e81c-5e0913820ae0",
+    "name": "4b68e092-28cc-9804-e81c-5e0913820ae0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I / Get information about certificates",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/e999a7fa-f229-f613-86e9-26485c138d8c",
+    "name": "e999a7fa-f229-f613-86e9-26485c138d8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I / Get information about IoT Edge Runtime",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/09f3a0d8-09ba-9693-2e8b-fca6ab829e5d",
+    "name": "09f3a0d8-09ba-9693-2e8b-fca6ab829e5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I / Get logs for edge devices",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/771bc125-e403-cb79-da19-a4a6b49c317c",
+    "name": "771bc125-e403-cb79-da19-a4a6b49c317c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I / maintain the host software on edge device",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/85eea876-04f5-4674-2f4d-5fa5d1a383d7",
+    "name": "85eea876-04f5-4674-2f4d-5fa5d1a383d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I / Monitor devices",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/2b25f838-e910-2445-618a-6a2937e4850e",
+    "name": "2b25f838-e910-2445-618a-6a2937e4850e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I / Use Azure marketplace modules",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/c6f4f409-d649-2338-176b-e24f2c4a11a2",
+    "name": "c6f4f409-d649-2338-176b-e24f2c4a11a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm having Azure Portal or CLI issues / Azure CLI (az iot edge commands)",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/d9f56ede-3201-afd8-a5b5-8f959a104240",
+    "name": "d9f56ede-3201-afd8-a5b5-8f959a104240",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm having Azure Portal or CLI issues / Azure Monitor Workbook problem or bug",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/72644b61-0417-f163-cc96-2f3445a9103a",
+    "name": "72644b61-0417-f163-cc96-2f3445a9103a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm having Azure Portal or CLI issues / Azure portal",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/59780f75-5af2-f9be-9390-7386de9d4e9d",
+    "name": "59780f75-5af2-f9be-9390-7386de9d4e9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm hitting quota limits / Deployments",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/f1553bd0-9d1f-e044-60c5-c7baa34242fc",
+    "name": "f1553bd0-9d1f-e044-60c5-c7baa34242fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm hitting quota limits / Message",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/3a2248a0-0437-a086-2eaa-67704fa974b7",
+    "name": "3a2248a0-0437-a086-2eaa-67704fa974b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm hitting quota limits / Module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/d82fcba6-3ed9-5121-b0a0-43e77c666517",
+    "name": "d82fcba6-3ed9-5121-b0a0-43e77c666517",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm hitting quota limits / Twin size",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/5cb1d1ee-95c6-fdf9-5708-1a1402ded816",
+    "name": "5cb1d1ee-95c6-fdf9-5708-1a1402ded816",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Edge for Linux on Windows / Cannot install or upgrade successfully",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/585bb51b-8bb5-61d0-109f-8ffd1038779b",
+    "name": "585bb51b-8bb5-61d0-109f-8ffd1038779b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Edge for Linux on Windows / I’m having problems with the VM",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/a2dcbe9b-06aa-0bfe-90e1-80421c88afcc",
+    "name": "a2dcbe9b-06aa-0bfe-90e1-80421c88afcc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Edge for Linux on Windows / I’m having problems with VM passthroughs",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/c431ae18-b3d5-790a-aa95-8460fea06a21",
+    "name": "c431ae18-b3d5-790a-aa95-8460fea06a21",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Edge for Linux on Windows / I’m having trouble with provisioning",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/74ba57f9-e074-201d-b06b-9a63c7d73484",
+    "name": "74ba57f9-e074-201d-b06b-9a63c7d73484",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My device is having trouble when offline / Lost messages after going offline",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/890aff26-9caf-5652-0aa1-5285ec9b4889",
+    "name": "890aff26-9caf-5652-0aa1-5285ec9b4889",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My device is having trouble when offline / Not reconnecting to IoT Hub after coming back online",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/80cd6a87-8ae1-f16c-a80e-64a739139b27",
+    "name": "80cd6a87-8ae1-f16c-a80e-64a739139b27",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My device is having trouble when offline / Running out of resources when operating offline for a long time",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/65edd5f7-90bf-1f99-1b95-b4b371832a82",
+    "name": "65edd5f7-90bf-1f99-1b95-b4b371832a82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My device is having trouble when offline / Unable to connect downstream device after going offline",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/bfc65162-1c30-d704-88c0-ab864a950fe8",
+    "name": "bfc65162-1c30-d704-88c0-ab864a950fe8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't connect to IoT Hub / Connection through a proxy",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/798f9ea1-0027-dd0e-352e-05b35088fdd3",
+    "name": "798f9ea1-0027-dd0e-352e-05b35088fdd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't connect to IoT Hub / Connection to IoT Hub times out",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/4ca9d4eb-0f72-0ab3-a449-dfe05c2b8909",
+    "name": "4ca9d4eb-0f72-0ab3-a449-dfe05c2b8909",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't connect to IoT Hub / Deployment not getting applied to edge device",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/ec488751-ea73-8140-cc16-1c0394702ebe",
+    "name": "ec488751-ea73-8140-cc16-1c0394702ebe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't connect to IoT Hub / Direct method execution fails",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/9cb0fa20-ae5d-babf-57cb-28662715a3cc",
+    "name": "9cb0fa20-ae5d-babf-57cb-28662715a3cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't connect to IoT Hub / Firewall blocking",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/5fdf565a-cf4a-76c8-3515-e7dff567801b",
+    "name": "5fdf565a-cf4a-76c8-3515-e7dff567801b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't connect to IoT Hub / Loses connection to IoT Hub over time",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/a394d04f-6cb6-b7a6-75cd-fdaa2401523b",
+    "name": "a394d04f-6cb6-b7a6-75cd-fdaa2401523b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't connect to IoT Hub / Messages are not received by IoT Hub",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/ffc51f9a-e09b-37a7-cad2-5e2679c80c7b",
+    "name": "ffc51f9a-e09b-37a7-cad2-5e2679c80c7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't connect to IoT Hub / Modules not reported as running in IoT Hub portal",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/85d51c23-c0c5-713b-f539-fb8e8983bc5c",
+    "name": "85d51c23-c0c5-713b-f539-fb8e8983bc5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't start / 'iotedge list' is not listing modules or listing as failed",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/99ec9d75-59a7-8c3f-750d-d5c9d959fc5d",
+    "name": "99ec9d75-59a7-8c3f-750d-d5c9d959fc5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't start / 'iotedge list' is not showing the IoT Edge Agent",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/156b5eb1-a7ad-cdd1-f1b5-917e1cabd3e7",
+    "name": "156b5eb1-a7ad-cdd1-f1b5-917e1cabd3e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My IoT Edge Runtime doesn't start / Iotedged service is in failed state",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/afd52cdd-aeed-0428-48db-ef81d6dbb4ce",
+    "name": "afd52cdd-aeed-0428-48db-ef81d6dbb4ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My module or downstream device or downstream edge device doesn't connect / Certificate validation errors",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/c654529c-e0a5-4b6f-556a-1eb32fb6c950",
+    "name": "c654529c-e0a5-4b6f-556a-1eb32fb6c950",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My module or downstream device or downstream edge device doesn't connect / Loses connection",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/8e9bc7bd-122f-a3b2-9a33-6f2a485b5c6e",
+    "name": "8e9bc7bd-122f-a3b2-9a33-6f2a485b5c6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My module or downstream device or downstream edge device doesn't connect / Never connecting",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/79a6fc0d-5751-fac5-5c35-0399ce4460fa",
+    "name": "79a6fc0d-5751-fac5-5c35-0399ce4460fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My module or downstream device or downstream edge device doesn't connect / No messages being delivered",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/bfc47050-b150-1dda-59a9-62366de77361",
+    "name": "bfc47050-b150-1dda-59a9-62366de77361",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My module or downstream device or downstream edge device doesn't connect / Not getting Twin data",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/7d5b50a8-96f8-2f1a-c05e-7a765b2c4332",
+    "name": "7d5b50a8-96f8-2f1a-c05e-7a765b2c4332",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My module or downstream device or downstream edge device doesn't connect / Not receiving methods",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/eb1ea601-c4eb-6578-5451-394bab18ca89",
+    "name": "eb1ea601-c4eb-6578-5451-394bab18ca89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My modules don’t communicate with each other / Module not getting direct methods",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/2e1d7ebc-620f-d04a-f645-805d8b446fe8",
+    "name": "2e1d7ebc-620f-d04a-f645-805d8b446fe8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My modules don’t communicate with each other / Module not seeing messages",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/67630e2d-4757-d1a5-7bcc-31c25abbd859",
+    "name": "67630e2d-4757-d1a5-7bcc-31c25abbd859",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My modules don’t communicate with each other / Module routing problems",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/1e357a8e-b23e-5403-8b6e-242a9ec28a02",
+    "name": "1e357a8e-b23e-5403-8b6e-242a9ec28a02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / 3rd party module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/03a4193c-6611-1070-86a0-f0847bd263f7",
+    "name": "03a4193c-6611-1070-86a0-f0847bd263f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / ASA module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/ea9dfa07-86cb-6980-60f6-e9963a88bbe7",
+    "name": "ea9dfa07-86cb-6980-60f6-e9963a88bbe7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Azure Sample modules",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/d81462a3-a334-40f1-98a3-bd778503f746",
+    "name": "d81462a3-a334-40f1-98a3-bd778503f746",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Azure SQL Edge (ASE)",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/c6372bf8-8890-e51c-74a9-01d131aca83a",
+    "name": "c6372bf8-8890-e51c-74a9-01d131aca83a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Blob storage module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/cd2acbfc-9a87-ddcd-dfb6-85ea9db95c04",
+    "name": "cd2acbfc-9a87-ddcd-dfb6-85ea9db95c04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Cognitive Services module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/84f140df-a1a5-7072-b3b6-5551d56b00d0",
+    "name": "84f140df-a1a5-7072-b3b6-5551d56b00d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Custom module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/5104153a-2dba-698a-911e-683935724065",
+    "name": "5104153a-2dba-698a-911e-683935724065",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Custom Vision module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/6fce250a-33d5-f577-db49-61f89f655f64",
+    "name": "6fce250a-33d5-f577-db49-61f89f655f64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Functions module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/7140baf0-0c16-f88a-fcdc-de65f9c7c98f",
+    "name": "7140baf0-0c16-f88a-fcdc-de65f9c7c98f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Machine Learning module.",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/7c6f7ea6-370e-a136-5be7-ebcbe4daf599",
+    "name": "7c6f7ea6-370e-a136-5be7-ebcbe4daf599",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Metrics collector module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/543c3105-e9cb-e13e-6fec-918e603ae7a9",
+    "name": "543c3105-e9cb-e13e-6fec-918e603ae7a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / Modbus module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/fe993ff2-fbc7-66ad-9e5e-dddcdbe4b1e4",
+    "name": "fe993ff2-fbc7-66ad-9e5e-dddcdbe4b1e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem relates to an IoT Edge module (ASA, OPC UA, Functions, ASE etc.) / OPC UA module",
+    "id": "/providers/Microsoft.Support/services/0ebfa061-1e74-5f8f-ed46-5a46e13e5d33/problemClassifications/380fb3be-45c5-74ec-4f90-fa627a60abaa",
+    "name": "380fb3be-45c5-74ec-4f90-fa627a60abaa",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

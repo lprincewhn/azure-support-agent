@@ -1,17 +1,256 @@
-# 运行与指标
+# 部署与运维
 
-此文档只描述可复用的配置和操作方式；**具体订阅、资源组、VNet、应用、监控实例与部署 URL 只保存在 Multica 项目描述**，不在仓库中复制。
+以下是**新环境**的可复用部署示例，使用 Bash、Azure CLI（含 `containerapp` 扩展）和 Python 3，从仓库根目录执行。所有资源名、CIDR、订阅及访问地址均由部署者选择；现有环境的具体标识只保存在 Multica 项目描述中，不复制到仓库。执行前确认配额、网络地址、费用、角色分配权限及飞书应用授权。已有资源请先查询并复用，**不要在现有应用上直接运行新建步骤**。
 
-1. 在订阅中创建内部 Container Apps 环境、应用、私有 DNS 与同 VNet 的指标抓取通道；分配用户托管身份，把该身份的 client ID 设置为 `AZURE_CLIENT_ID`。主容器的启动脚本会执行 `az login --identity --client-id ... --allow-no-subscriptions`，失败则退出；支持工单等 Azure 资源操作仍需要对该身份授予相应 RBAC 角色。
-2. 使用 `Dockerfile` 构建并部署主容器；把 `config/otel-collector.yaml` 作为侧车的 Collector 配置，使用 `--config=env:OTEL_CONFIG`（或等价的只读挂载）。共享容器组的 `localhost:4318` 供 Claude Code 发送 OTLP。将私有 HTTPS 入口路由到侧车的 Prometheus `9464` 端口，而不是将端口公开到互联网。
-3. 把 `config/cc-connect.example.toml` 复制为**仓库外**的私有配置，并把非空 `allow_from` 占位值替换成确认为允许的飞书用户 `open_id`。仅把配置作为 Container App Secret 文件卷挂载到 `/etc/cc-connect/config.toml`；启动脚本会复制到 `$HOME/.cc-connect/config.toml` 的可写目录，以免 cc-connect 在只读 Secret 卷旁创建锁文件失败。飞书 App ID / Secret 分别存放在应用 Secrets，映射到 `FEISHU_APP_ID` 和 `FEISHU_APP_SECRET`。确认飞书应用发布与白名单后才设置 `CC_CONNECT_ENABLED=1`。
-4. 第三方模型的 `ANTHROPIC_BASE_URL`、`ANTHROPIC_AUTH_TOKEN` 用应用 Secrets 引用，不写入镜像、代码或日志。配置 `ANTHROPIC_MODEL` 与所需的 `ANTHROPIC_DEFAULT_OPUS_MODEL` / `ANTHROPIC_DEFAULT_SONNET_MODEL` / `ANTHROPIC_DEFAULT_HAIKU_MODEL`；可结合自身模型服务的具体配置覆盖镜像中的遥测环境变量。避免未经授权的付费模型调用。
-5. 让同私有网络内的 Prometheus 抓取应用的 `/metrics`，使用独立 job 区分来源；在 Grafana 导入模板前替换 `__PROMETHEUS_JOB__` 和 `__PROMETHEUS_DATASOURCE_UID__`。原有 Grafana 仪表盘和数据源无需更改。
+## 1. 选择订阅、创建网络和托管身份
 
-镜像将 `claude-policy.md` 安装为 `/etc/claude-code/CLAUDE.md`，使 cc-connect 启动的 Claude Code 会话读取 Azure 专项指令。部署新镜像后，分别用 Azure 咨询、Azure 排障、Azure 支持工单跟进以及无关请求验证行为；这需要实际模型调用。`CLAUDE.md` 是提示词指引而非强制访问控制，不能保证恶意输入一定被拒绝；如需强制拒绝，须在消息进入模型前增加独立的请求分类与拦截。
+填写下面变量（示例网段仅供说明，须与现有网络不重叠）。抓取 Prometheus 必须位于此 VNet 或有到该 VNet 的私网连通性；生产环境可复用已有 VNet，届时设置 `VNET_RG` 为它所属的资源组，跳过 `vnet create`。
 
-## 验证
+```bash
+export SUBSCRIPTION_ID="<订阅 ID>" REGION="southeastasia"
+export RG="<应用资源组>" VNET="<VNet 名称>"
+export VNET_RG="$RG"
+export VNET_CIDR="10.42.0.0/16" ACA_SUBNET="aca-subnet" ACA_CIDR="10.42.1.0/27"
+export ENV_NAME="<Container Apps 环境名>" APP_NAME="<Container App 名称>"
+export IDENTITY_NAME="<用户分配托管身份名>" ACR="<全球唯一小写 ACR 名称>"
+export IMAGE_TAG="<不可重复的镜像版本>" PROM_JOB="claude-code-support"
+: "${SUBSCRIPTION_ID:?}" "${RG:?}" "${VNET:?}" "${ENV_NAME:?}" "${APP_NAME:?}" "${ACR:?}" "${IMAGE_TAG:?}"
+az account set --subscription "$SUBSCRIPTION_ID"
+az account show --query '{name:name,id:id}' -o json
+az provider register -n Microsoft.App
+az provider register -n Microsoft.ContainerRegistry
+az provider register -n Microsoft.ManagedIdentity
+az group create -n "$RG" -l "$REGION" -o none
+az network vnet create -g "$VNET_RG" -n "$VNET" -l "$REGION" \
+  --address-prefixes "$VNET_CIDR" -o none
+az network vnet subnet create -g "$VNET_RG" --vnet-name "$VNET" \
+  -n "$ACA_SUBNET" --address-prefixes "$ACA_CIDR" \
+  --delegations Microsoft.App/environments -o none
+export SUBNET_ID="$(az network vnet subnet show -g "$VNET_RG" \
+  --vnet-name "$VNET" -n "$ACA_SUBNET" --query id -o tsv)"
+export VNET_ID="$(az network vnet show -g "$VNET_RG" -n "$VNET" --query id -o tsv)"
+az identity create -g "$RG" -n "$IDENTITY_NAME" -l "$REGION" -o none
+export IDENTITY_ID="$(az identity show -g "$RG" -n "$IDENTITY_NAME" --query id -o tsv)"
+export CLIENT_ID="$(az identity show -g "$RG" -n "$IDENTITY_NAME" --query clientId -o tsv)"
+export PRINCIPAL_ID="$(az identity show -g "$RG" -n "$IDENTITY_NAME" --query principalId -o tsv)"
+```
 
-确认应用和 Collector 容器就绪、飞书连接启动，并从 Prometheus 主机访问私网 `/metrics`。Prometheus 中先检查 `up{job="<job>"}` 是否为 `1`；有实际 Claude Code 会话后，再查询 `claude_code_session_count_total{job="<job>"}` 和 `claude_code_token_usage_tokens_total{job="<job>"}`。无会话时没有业务序列不代表抓取失败；不要用模拟指标冒充真实用量。确认 Grafana 从同一 job 获得非空序列并显示按 `type` 聚合的 Token 趋势。累积计数器可能在 exporter 重启时归零，用 `increase(...[1h])` 分析重启后的每小时用量。
+应用启动脚本会以 `AZURE_CLIENT_ID` 指定的身份运行 `az login --identity --allow-no-subscriptions`。若要让它查询资源或创建 Azure 支持工单，需要**由有授权权限的管理员**按最小权限授予 `Reader` 和 `Support Request Contributor`（按实际工作范围缩小 scope）；未获授权不要宣称工单功能可用：
 
-Collector 启用了资源标签转换，因此原始指标可能带有用户标识、会话标识或模型服务信息：只允许受信任的 Prometheus/Grafana 访问指标，并在向更广泛读者开放仪表盘前核对标签与权限。Grafana 模板只显示汇总，不列出这些标识。将 ACR 管理员凭据改为专用 `AcrPull` 托管身份后，应先确认新身份可拉取镜像，再停用旧凭据。
+```bash
+export SUPPORT_SCOPE="/subscriptions/$SUBSCRIPTION_ID"
+az role assignment create --assignee-object-id "$PRINCIPAL_ID" \
+  --assignee-principal-type ServicePrincipal --role Reader --scope "$SUPPORT_SCOPE"
+az role assignment create --assignee-object-id "$PRINCIPAL_ID" \
+  --assignee-principal-type ServicePrincipal --role "Support Request Contributor" \
+  --scope "$SUPPORT_SCOPE"
+az role assignment list --assignee "$PRINCIPAL_ID" --scope "$SUPPORT_SCOPE" \
+  --query '[].{role:roleDefinitionName,scope:scope}' -o table
+```
+
+## 2. 创建私有 Container Apps 环境与私有 DNS
+
+使用 Consumption 环境、专用 `/27` 子网和内部负载均衡器。`external` 应用入口指的是**环境内可达**，在 `--internal-only true` 的环境中不暴露公网。创建时 Azure CLI 可自动创建 Log Analytics 工作区；如有合规要求，先建立工作区并以 `--logs-workspace-id`、`--logs-workspace-key` 明确指定，密钥不得写入仓库。
+
+```bash
+az containerapp env create -g "$RG" -n "$ENV_NAME" -l "$REGION" \
+  --infrastructure-subnet-resource-id "$SUBNET_ID" \
+  --internal-only true --enable-workload-profiles false \
+  --logs-destination log-analytics -o none
+export ENV_ID="$(az containerapp env show -g "$RG" -n "$ENV_NAME" --query id -o tsv)"
+export ENV_DOMAIN="$(az containerapp env show -g "$RG" -n "$ENV_NAME" \
+  --query properties.defaultDomain -o tsv)"
+export ENV_IP="$(az containerapp env show -g "$RG" -n "$ENV_NAME" \
+  --query properties.staticIp -o tsv)"
+test -n "$ENV_DOMAIN" && test -n "$ENV_IP"
+az network private-dns zone create -g "$RG" -n "$ENV_DOMAIN" -o none
+az network private-dns record-set a create -g "$RG" -z "$ENV_DOMAIN" -n '*' -o none
+az network private-dns record-set a add-record -g "$RG" -z "$ENV_DOMAIN" \
+  -n '*' -a "$ENV_IP" -o none
+az network private-dns link vnet create -g "$RG" -z "$ENV_DOMAIN" \
+  -n "${ENV_NAME}-vnet" -v "$VNET_ID" -e false -o none
+```
+
+若抓取器在另一个 VNet，需为该 VNet 建立可路由的私网连接及 DNS 区域链接；不要将 Collector 的 `9464` 端口映射到公网。检查 VNet 网络策略及抓取主机的 DNS、出站 HTTPS 连通性。
+
+## 3. 构建镜像并授权拉取
+
+使用专用 ACR 和用户身份的 `AcrPull`；不启用 ACR 管理员账户。执行者须具备 ACR 构建/推送权限与角色分配权限。若当前调用者无法授权 `AcrPull`，请管理员完成角色分配，**不要把管理员密码复制到配置或仓库中**。
+
+```bash
+az acr create -g "$RG" -n "$ACR" -l "$REGION" --sku Basic \
+  --admin-enabled false -o none
+export ACR_ID="$(az acr show -g "$RG" -n "$ACR" --query id -o tsv)"
+export ACR_SERVER="$(az acr show -g "$RG" -n "$ACR" --query loginServer -o tsv)"
+az role assignment create --assignee-object-id "$PRINCIPAL_ID" \
+  --assignee-principal-type ServicePrincipal --role AcrPull --scope "$ACR_ID"
+az acr build -r "$ACR" -t "claude-connect:$IMAGE_TAG" .
+az acr repository show-tags -n "$ACR" --repository claude-connect -o table
+```
+
+`Dockerfile` 固定 Claude Code 2.1.326、cc-connect 1.5.2，安装 Azure CLI support 扩展，并将中文 `claude-policy.md` 放到 `/etc/claude-code/CLAUDE.md`，把工单技能装到 `/home/node/.claude/skills/azure-support-ticket/`。构建/部署新镜像后才会生效；工作目录为 `/workspace`。
+
+## 4. 安全准备应用配置及凭据
+
+先确认飞书应用已发布，具备群内 @机器人的消息权限，且群成员范围、托管身份权限和模型调用费用的风险已获授权。`config/cc-connect.example.toml` 默认 `allow_from = "*"`、`allow_chat = "*"`，仅在群内明确 @ 时响应，私聊关闭，Claude 以 `bypassPermissions` **无审批**运行工具；部署前可将 `allow_chat`/`allow_from` 收紧为指定 ID，并把 `mode` 改回 `default`。`reply_footer = false` 隐藏模型/Token/上下文与工作目录的回复尾注；`tool_messages = false` 和 `thinking_messages = false` 隐藏中间消息，但不会删除日志、阻止工具调用或停用指标。cc-connect 1.5.2 的 `/new` 保留，其余内置指令按 `disabled_commands` 禁用；升级后必须重审列表。Claude 的 `--disable-slash-commands` 同时禁用其指令和技能调用，技能文件仅作按路径读取的参考资料。
+
+在私有目录准备配置，保留文件中的 `${FEISHU_APP_ID}`、`${FEISHU_APP_SECRET}` 占位符供 cc-connect 在运行时解析。以下交互输入不进入 shell 历史；真实值仍会短暂存放于当前进程环境和权限为 600 的临时应用定义文件中。不要开启 shell 跟踪（`set -x`），不要打印 JSON、提交临时文件或在共享终端操作。完成后移除文件并清除环境变量。
+
+```bash
+umask 077
+export PRIVATE_DIR="$(mktemp -d)"
+cp config/cc-connect.example.toml "$PRIVATE_DIR/cc-connect.toml"
+# 在仓库外审阅/修改 "$PRIVATE_DIR/cc-connect.toml"，然后用提示输入真实值
+read -rs -p '飞书 App ID: ' FEISHU_APP_ID; echo
+read -rs -p '飞书 App Secret: ' FEISHU_APP_SECRET; echo
+read -rs -p '模型服务 URL: ' ANTHROPIC_BASE_URL; echo
+read -rs -p '模型认证令牌: ' ANTHROPIC_AUTH_TOKEN; echo
+read -rs -p '支持工单联系人邮箱: ' AZURE_SUPPORT_CONTACT_EMAIL; echo
+read -rs -p '联系人名: ' AZURE_SUPPORT_CONTACT_FIRST_NAME; echo
+read -rs -p '联系人姓: ' AZURE_SUPPORT_CONTACT_LAST_NAME; echo
+export FEISHU_APP_ID FEISHU_APP_SECRET ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN
+export AZURE_SUPPORT_CONTACT_EMAIL AZURE_SUPPORT_CONTACT_FIRST_NAME AZURE_SUPPORT_CONTACT_LAST_NAME
+export ANTHROPIC_MODEL="<经验证可调用的模型名>"
+: "${FEISHU_APP_ID:?}" "${FEISHU_APP_SECRET:?}" "${ANTHROPIC_AUTH_TOKEN:?}"
+: "${ANTHROPIC_BASE_URL:?}" "${ANTHROPIC_MODEL:?}"
+: "${AZURE_SUPPORT_CONTACT_EMAIL:?}" "${AZURE_SUPPORT_CONTACT_FIRST_NAME:?}"
+: "${AZURE_SUPPORT_CONTACT_LAST_NAME:?}"
+```
+
+以下命令使用 Python 标准库生成 **JSON（也是有效 YAML）** 作为 `az containerapp create --yaml` 输入；避免将 Secrets 放进 shell 命令参数、输出或 Git。模型别名须按实际服务提供商设置（不匹配时会话可能失败）；三项联系人变量不可以是占位值。暂以 `CC_CONNECT_ENABLED=0` 创建应用，验证私网/配置后再启用。
+
+```bash
+python3 - <<'PY'
+import json
+import os
+from pathlib import Path
+
+def env(name):
+    value = os.environ.get(name)
+    if not value or value.startswith("<"):
+        raise ValueError(f"{name} must be configured")
+    return value
+
+secret_names = {
+    "FEISHU_APP_ID": "feishu-app-id",
+    "FEISHU_APP_SECRET": "feishu-app-secret",
+    "ANTHROPIC_AUTH_TOKEN": "anthropic-auth-token",
+    "ANTHROPIC_BASE_URL": "anthropic-base-url",
+    "AZURE_SUPPORT_CONTACT_EMAIL": "ticket-email",
+    "AZURE_SUPPORT_CONTACT_FIRST_NAME": "ticket-first-name",
+    "AZURE_SUPPORT_CONTACT_LAST_NAME": "ticket-last-name",
+}
+secrets = [{"name": value, "value": env(key)} for key, value in secret_names.items()]
+secrets.append({
+    "name": "cc-connect-config",
+    "value": (Path(env("PRIVATE_DIR")) / "cc-connect.toml").read_text(),
+})
+app_env = [{"name": key, "secretRef": value} for key, value in secret_names.items()]
+app_env += [
+    {"name": "AZURE_CLIENT_ID", "value": env("CLIENT_ID")},
+    {"name": "CC_CONNECT_ENABLED", "value": "0"},
+    {"name": "ANTHROPIC_MODEL", "value": env("ANTHROPIC_MODEL")},
+]
+app = {
+    "location": env("REGION"),
+    "identity": {
+        "type": "UserAssigned",
+        "userAssignedIdentities": {env("IDENTITY_ID"): {}},
+    },
+    "properties": {
+        "environmentId": env("ENV_ID"),
+        "configuration": {
+            "activeRevisionsMode": "Single",
+            "secrets": secrets,
+            "registries": [{"server": env("ACR_SERVER"), "identity": env("IDENTITY_ID")}],
+            "ingress": {"external": True, "targetPort": 9464, "allowInsecure": False},
+        },
+        "template": {
+            "scale": {"minReplicas": 1, "maxReplicas": 1},
+            "volumes": [{"name": "cc-config", "storageType": "Secret",
+                         "secrets": [{"secretRef": "cc-connect-config", "path": "config.toml"}]}],
+            "containers": [
+                {
+                    "name": env("APP_NAME"),
+                    "image": f"{env('ACR_SERVER')}/claude-connect:{env('IMAGE_TAG')}",
+                    "resources": {"cpu": 0.5, "memory": "1Gi"},
+                    "volumeMounts": [{"volumeName": "cc-config", "mountPath": "/etc/cc-connect"}],
+                    "env": app_env,
+                },
+                {
+                    "name": "metrics-collector",
+                    "image": "otel/opentelemetry-collector-contrib:0.137.0",
+                    "command": ["/otelcol-contrib"],
+                    "args": ["--config=env:OTEL_CONFIG"],
+                    "resources": {"cpu": 0.25, "memory": "0.5Gi"},
+                    "env": [{"name": "OTEL_CONFIG",
+                             "value": Path("config/otel-collector.yaml").read_text()}],
+                },
+            ],
+        },
+    },
+}
+path = Path(env("PRIVATE_DIR")) / "app.json"
+path.write_text(json.dumps(app))
+path.chmod(0o600)
+PY
+az containerapp create -n "$APP_NAME" -g "$RG" --environment "$ENV_ID" \
+  --yaml "$PRIVATE_DIR/app.json" --output none
+```
+
+运行 `az containerapp create --yaml` 前请复查私有 JSON 中**仅**填写了目标应用、私有环境、预期 Secrets 与镜像（不要把文件内容显示在共享终端）。在 `CC_CONNECT_ENABLED=0` 时启动脚本仍会先使用身份登录 Azure，然后保持等待，不接收飞书消息。只有完成网络与凭据检查、明确授权群范围和无审批执行后才启用：
+
+```bash
+az containerapp show -g "$RG" -n "$APP_NAME" \
+  --query '{image:properties.template.containers[0].image,env:properties.environmentId,ingress:properties.configuration.ingress.external,port:properties.configuration.ingress.targetPort,secretNames:properties.configuration.secrets[].name}' -o json
+az containerapp update -g "$RG" -n "$APP_NAME" --container-name "$APP_NAME" \
+  --set-env-vars CC_CONNECT_ENABLED=1 --output none
+az containerapp show -g "$RG" -n "$APP_NAME" \
+  --query '{latest:properties.latestRevisionName,ready:properties.latestReadyRevisionName}' -o json
+rm -f "$PRIVATE_DIR/app.json" "$PRIVATE_DIR/cc-connect.toml"
+rmdir "$PRIVATE_DIR"
+unset FEISHU_APP_ID FEISHU_APP_SECRET ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN
+unset AZURE_SUPPORT_CONTACT_EMAIL AZURE_SUPPORT_CONTACT_FIRST_NAME AZURE_SUPPORT_CONTACT_LAST_NAME PRIVATE_DIR
+```
+
+若创建或更新失败，先查原因，再删除私有文件；不要把含凭据的文件上传到工单或仓库。支持工单功能每次提交前仍须展示完整草稿并获得用户明确批准；这些环境变量仅是联系人信息，不构成创建工单的授权。
+
+## 5. Prometheus 与 Grafana
+
+应用入口是同 VNet 内部环境的 HTTPS FQDN，路由到 Collector `9464`；主容器向侧车 `localhost:4318` 发送 OTLP。将下面 job 加入现有 Prometheus 的 `scrape_configs`（不要覆盖现有 jobs）；在**私网抓取主机**上替换变量并检查解析、证书与连通性：
+
+```yaml
+- job_name: claude-code-support
+  scrape_interval: 15s
+  metrics_path: /metrics
+  scheme: https
+  static_configs:
+    - targets: ["<APP_FQDN>"]
+```
+
+```bash
+export APP_FQDN="$(az containerapp show -g "$RG" -n "$APP_NAME" \
+  --query properties.configuration.ingress.fqdn -o tsv)"
+# 以下两条命令须在有私网连通性的抓取主机运行；先将 APP_FQDN 传给该主机。
+getent hosts "$APP_FQDN"
+curl --fail --show-error "https://$APP_FQDN/metrics"
+```
+
+修改 Prometheus 配置前备份原件，先运行 `promtool check config <prometheus.yml>`，再按现有的 systemd / Docker Compose 部署方式**仅重载或重启 Prometheus**。在 Prometheus 查询 `up{job="claude-code-support"}` 应为 `1`。授权真实会话后再检查 `claude_code_session_count_total` 和 `claude_code_token_usage_tokens_total`，无真实会话时没有业务序列不代表抓取失败；不要伪造指标。Grafana 导入 `grafana/dashboard.template.json` 前替换 `__PROMETHEUS_JOB__` 和 `__PROMETHEUS_DATASOURCE_UID__`，复用私网数据源。累计计数器可能在 exporter 重启时归零，用 `increase(...[1h])` 分析每小时增量。
+
+## 6. 运行检查与更新
+
+```bash
+export REVISION="$(az containerapp show -g "$RG" -n "$APP_NAME" \
+  --query properties.latestReadyRevisionName -o tsv)"
+az containerapp revision show -g "$RG" -n "$APP_NAME" --revision "$REVISION" \
+  --query '{state:properties.runningState,health:properties.healthState,replicas:properties.replicas}' -o json
+az containerapp replica list -g "$RG" -n "$APP_NAME" --revision "$REVISION" \
+  --query '[].{name:name,containers:properties.containers[].{name:name,ready:ready,restartCount:restartCount}}' -o json
+az containerapp logs show -g "$RG" -n "$APP_NAME" --revision "$REVISION" \
+  --container "$APP_NAME" --tail 30 --follow false
+```
+
+检查飞书连接启动、私网 `/metrics`、Prometheus target 与 Grafana 数据源；日志也可能包含敏感信息，仅在受控终端查看，不要贴到公共工单。分别用真实 Azure 咨询、排障、支持工单**草稿**和无关请求验证中文回复及范围限制（会调用模型，须先获费用授权）；不要为验收真的创建工单。`CLAUDE.md` 只是模型指引而非强制访问控制，不能保证恶意输入一定被拒绝；如需强制拒绝，应在消息进入模型前独立分类和拦截。Collector 的资源标签可能包含用户、会话或模型服务信息，只允许可信抓取器/Grafana 访问。
+
+更新镜像时以**新标签**重新执行 `az acr build`，用 `az containerapp update -g "$RG" -n "$APP_NAME" --container-name "$APP_NAME" --image "$ACR_SERVER/claude-connect:$IMAGE_TAG"` 部署，检查新修订健康后才清理旧镜像。变更 `cc-connect-config` Secret 后需重启活动修订（`az containerapp revision restart -g "$RG" -n "$APP_NAME" --revision "$REVISION"`），并重新核对挂载内容与飞书连接。不要将运行中的真实配置或模型令牌写入镜像/Git。

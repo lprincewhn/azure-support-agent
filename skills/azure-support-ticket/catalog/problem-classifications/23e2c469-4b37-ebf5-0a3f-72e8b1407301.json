@@ -1,0 +1,176 @@
+[
+  {
+    "displayName": "Configuration and Quota changes / Change SB topic size",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/ff472b9b-18d3-34e3-2197-da991e29d9bf",
+    "name": "ff472b9b-18d3-34e3-2197-da991e29d9bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Quota changes / Increase soft limit for SB objects",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/575b8965-e5ac-cb96-e8f3-d26e4fa6e057",
+    "name": "575b8965-e5ac-cb96-e8f3-d26e4fa6e057",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Quota changes / Request to increase the MU",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/0055f1ea-d04a-825d-52b0-b16cdd51530a",
+    "name": "0055f1ea-d04a-825d-52b0-b16cdd51530a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Quota changes / Request to increase the quota",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/c087c5ef-8823-dfe0-b6e3-f97936cbe615",
+    "name": "c087c5ef-8823-dfe0-b6e3-f97936cbe615",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Quota changes / Shared access policies",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/b89fb28e-aac2-9166-3d4a-f7e789e869b2",
+    "name": "b89fb28e-aac2-9166-3d4a-f7e789e869b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Geo-disaster Recovery with Metadata Issues",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/b255ea05-c784-3f2f-7baa-9626b18d5fb8",
+    "name": "b255ea05-c784-3f2f-7baa-9626b18d5fb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Geo-Replication Issues",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/a381bb9f-2546-e28e-4168-b4f25c59aaef",
+    "name": "a381bb9f-2546-e28e-4168-b4f25c59aaef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring, Alerts or Metrics / Alerts not working as expected",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/1e08b827-2ac3-9071-f999-9780d3a0cd32",
+    "name": "1e08b827-2ac3-9071-f999-9780d3a0cd32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring, Alerts or Metrics / How to configure alerts",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/b69e7bc9-bcb3-adbc-4b93-fbbd6d934343",
+    "name": "b69e7bc9-bcb3-adbc-4b93-fbbd6d934343",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring, Alerts or Metrics / How to monitor queues or topics",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/f64167a4-faaa-066a-5a04-8b0afcaccffb",
+    "name": "f64167a4-faaa-066a-5a04-8b0afcaccffb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem connecting to the service / Connection timing out",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/17924630-4385-28b0-3f88-c8882bbe3aaa",
+    "name": "17924630-4385-28b0-3f88-c8882bbe3aaa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem connecting to the service / Internal Server Error",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/eeaf8734-7c71-1cec-b5d3-814f667fa7b9",
+    "name": "eeaf8734-7c71-1cec-b5d3-814f667fa7b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem connecting to the service / Private Endpoint",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/1641c254-7326-4019-d518-7bdde618d042",
+    "name": "1641c254-7326-4019-d518-7bdde618d042",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem connecting to the service / Unauthorized to connect",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/f86f4104-8fde-b701-6ecf-af0ae5915801",
+    "name": "f86f4104-8fde-b701-6ecf-af0ae5915801",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem creating, deleting or managing resources / How to recover a deleted namespace",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/2256ba24-86b8-dbc8-50b1-add3fcb348cc",
+    "name": "2256ba24-86b8-dbc8-50b1-add3fcb348cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem creating, deleting or managing resources / Missing Queue, Topic or Subscription",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/e2d1f3d9-14a4-e9af-eb64-96d592175215",
+    "name": "e2d1f3d9-14a4-e9af-eb64-96d592175215",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem creating, deleting or managing resources / Moving from Standard to Premium",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/e7f6c953-5264-bc6c-7215-240ac8ac8d3c",
+    "name": "e7f6c953-5264-bc6c-7215-240ac8ac8d3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem creating, deleting or managing resources / Unable to create Queue, Topic or Subscription",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/a9de3972-ee9d-2bbe-5fdc-f7bd8f1f0523",
+    "name": "a9de3972-ee9d-2bbe-5fdc-f7bd8f1f0523",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem creating, deleting or managing resources / Unable to delete Queue, Topic or Subscription",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/c86ccc7d-1fa8-4349-352f-0c10b135d0c3",
+    "name": "c86ccc7d-1fa8-4349-352f-0c10b135d0c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem sending or receiving messages / Increase in Server Errors",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/afb3a330-60f5-bf5d-53d3-9cc2e4424c03",
+    "name": "afb3a330-60f5-bf5d-53d3-9cc2e4424c03",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem sending or receiving messages / Message send or receive is timing out",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/f7768999-126c-a73b-d2dd-800f28884c12",
+    "name": "f7768999-126c-a73b-d2dd-800f28884c12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem sending or receiving messages / MessageLockLost exception",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/206a84a4-ad3a-4ba4-073b-8866c38ce1d2",
+    "name": "206a84a4-ad3a-4ba4-073b-8866c38ce1d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem sending or receiving messages / Messages going to DeadLetter queue",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/9b133c14-2204-2c3f-4ec7-62c6d6f15b6a",
+    "name": "9b133c14-2204-2c3f-4ec7-62c6d6f15b6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem sending or receiving messages / Missing or duplicate messages",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/6c34a5dc-7a83-69f2-604a-7988d3cd47ed",
+    "name": "6c34a5dc-7a83-69f2-604a-7988d3cd47ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK, API, Client Libraries",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/036e5eb6-f7ee-2480-8f78-29f7096925a7",
+    "name": "036e5eb6-f7ee-2480-8f78-29f7096925a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Throttling and Performance issues / High CPU usage",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/f7825d65-9ec3-00ab-ca23-612b0a6c3562",
+    "name": "f7825d65-9ec3-00ab-ca23-612b0a6c3562",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Throttling and Performance issues / High latency in message processing",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/7face155-564b-46d7-7b0d-a8888ec85815",
+    "name": "7face155-564b-46d7-7b0d-a8888ec85815",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Throttling and Performance issues / High memory usage",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/ce7bb4c1-0d0e-d05b-e158-68f43f0f09a8",
+    "name": "ce7bb4c1-0d0e-d05b-e158-68f43f0f09a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Throttling and Performance issues / Namespace is being throttled",
+    "id": "/providers/Microsoft.Support/services/23e2c469-4b37-ebf5-0a3f-72e8b1407301/problemClassifications/b8a08cf8-c0f0-6a6a-b2b2-4a525fdae8b2",
+    "name": "b8a08cf8-c0f0-6a6a-b2b2-4a525fdae8b2",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

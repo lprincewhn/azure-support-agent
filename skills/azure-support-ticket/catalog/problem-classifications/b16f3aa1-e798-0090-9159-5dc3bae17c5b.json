@@ -1,0 +1,206 @@
+[
+  {
+    "displayName": "Problem with app or API integration / Authentication libraries (MSAL, OWIN or Katana)",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/d0a3c9bf-1771-7880-633c-fa098d79fdb6",
+    "name": "d0a3c9bf-1771-7880-633c-fa098d79fdb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with app or API integration / Azure AD-MS Graph API or other APIs",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/09ad8304-0e41-586d-81e5-05044d64b715",
+    "name": "09ad8304-0e41-586d-81e5-05044d64b715",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with app or API integration / Native Apps (Android, iOS, Xamarin, Desktop or etc.)",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/e299aa8f-db1b-2d52-3d94-2bbc5db5eecd",
+    "name": "e299aa8f-db1b-2d52-3d94-2bbc5db5eecd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with app or API integration / Tokens",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/793d8e76-5f91-92f9-eaf2-c1d6b0658c27",
+    "name": "793d8e76-5f91-92f9-eaf2-c1d6b0658c27",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with app or API integration / Web Apps (.NET, Java or etc.) and Single Page Applications (JavaScript)",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/ed804dcb-38df-3e51-974c-34d421931ab3",
+    "name": "ed804dcb-38df-3e51-974c-34d421931ab3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with directory or tenant management and user management / Adding or Deleting users",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/18312fe0-040a-f313-c9cf-2186a0f0c28b",
+    "name": "18312fe0-040a-f313-c9cf-2186a0f0c28b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with directory or tenant management and user management / Administrator unable to sign-in to B2C tenant",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/0a35b2c3-c13b-6235-02f4-60cfdc7758c8",
+    "name": "0a35b2c3-c13b-6235-02f4-60cfdc7758c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with directory or tenant management and user management / Audit logs and reporting",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/c5d97c6d-8fa3-81c2-2243-54c80d902627",
+    "name": "c5d97c6d-8fa3-81c2-2243-54c80d902627",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with directory or tenant management and user management / Creating, deleting, or linking a directory to a subscription",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/6b5003c0-49d5-e547-fe77-e0306130831f",
+    "name": "6b5003c0-49d5-e547-fe77-e0306130831f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with directory or tenant management and user management / Customizing b2clogin.com domain name",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/65dba244-30da-e8c3-62c1-c85c70a45dcd",
+    "name": "65dba244-30da-e8c3-62c1-c85c70a45dcd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with directory or tenant management and user management / Migrating users",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/0bd7d616-07bb-6bec-96c9-3c2e23e3c8b5",
+    "name": "0bd7d616-07bb-6bec-96c9-3c2e23e3c8b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with directory or tenant management and user management / Performance, throttling, and service limits",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/f5f8fdd5-3f88-42e6-ead2-f522437f0a22",
+    "name": "f5f8fdd5-3f88-42e6-ead2-f522437f0a22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with directory or tenant management and user management / Region availability and data residency",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/80a047a0-fe4c-9df8-33af-6aa2ed06551a",
+    "name": "80a047a0-fe4c-9df8-33af-6aa2ed06551a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / AADB2C error code investigation",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/36237a5d-cec0-3119-e9f4-ff8681c5ec2c",
+    "name": "36237a5d-cec0-3119-e9f4-ff8681c5ec2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Email based MFA one-time passcodes (OTP)",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/856dbc19-b492-6444-9738-fc84cfaa671f",
+    "name": "856dbc19-b492-6444-9738-fc84cfaa671f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Identity Experience Framework concepts",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/ba3cf1bc-f9fd-552e-8376-fe151bde7d37",
+    "name": "ba3cf1bc-f9fd-552e-8376-fe151bde7d37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Identity Experience Framework troubleshooting with Application Insights",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/db033092-1023-0b41-0517-41ffb61c7a56",
+    "name": "db033092-1023-0b41-0517-41ffb61c7a56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Identity providers",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/147a5c79-3885-5468-f8ec-33856a9dffb0",
+    "name": "147a5c79-3885-5468-f8ec-33856a9dffb0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Issues with documentation",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/a98073d9-4143-32bd-e3da-592a8be5c5cc",
+    "name": "a98073d9-4143-32bd-e3da-592a8be5c5cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Other issues",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/89af12c2-2d66-d3da-fd5d-4337dac23c83",
+    "name": "89af12c2-2d66-d3da-fd5d-4337dac23c83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Performance, throttling, and service limits",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/66352a5d-1d21-9749-ab92-cef2288992f1",
+    "name": "66352a5d-1d21-9749-ab92-cef2288992f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Phone based MFA one-time passcodes (OTP)",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/2b8f6266-e72a-6761-465d-eb824ff5db90",
+    "name": "2b8f6266-e72a-6761-465d-eb824ff5db90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Security",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/1e20bda7-485f-dfa4-c91e-c501d315adfe",
+    "name": "1e20bda7-485f-dfa4-c91e-c501d315adfe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / Tokens and sessions",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/f0bb83f4-88a9-d93c-1e9e-ddedb2a73c36",
+    "name": "f0bb83f4-88a9-d93c-1e9e-ddedb2a73c36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Custom Polices (Identity Experience Framework) / UI customization",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/e24fd483-e15a-4e1b-d282-b620cf56615c",
+    "name": "e24fd483-e15a-4e1b-d282-b620cf56615c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting User Flow / AADB2C error code investigation",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/1aac4835-5a86-fe92-1f12-bca9614d88d0",
+    "name": "1aac4835-5a86-fe92-1f12-bca9614d88d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting User Flow / Email based MFA one-time passcodes (OTP)",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/2558c05f-380f-b843-e7fa-cceae3403935",
+    "name": "2558c05f-380f-b843-e7fa-cceae3403935",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting User Flow / Identity Providers",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/e827e685-34de-a3b4-69ed-e2cf7d118ec3",
+    "name": "e827e685-34de-a3b4-69ed-e2cf7d118ec3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting User Flow / Issues with documentation",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/d9c18f3c-6c95-626b-0734-5ca546e56a59",
+    "name": "d9c18f3c-6c95-626b-0734-5ca546e56a59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting User Flow / Performance, throttling, and service limits",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/f0e6bd2c-e22b-75ee-7ea4-7be9b9f48c23",
+    "name": "f0e6bd2c-e22b-75ee-7ea4-7be9b9f48c23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting User Flow / Phone based MFA one-time passcodes (OTP)",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/ac578411-9d36-ba52-6442-5b2d2f62c0d1",
+    "name": "ac578411-9d36-ba52-6442-5b2d2f62c0d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting User Flow / Security",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/ce704694-cc29-5c81-3461-6d9cb95131da",
+    "name": "ce704694-cc29-5c81-3461-6d9cb95131da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting User Flow / Tokens and Sessions",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/bcf7a400-eb33-c207-03f0-a700cbb34834",
+    "name": "bcf7a400-eb33-c207-03f0-a700cbb34834",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting User Flow / UI customization",
+    "id": "/providers/Microsoft.Support/services/b16f3aa1-e798-0090-9159-5dc3bae17c5b/problemClassifications/9ccead8a-2fee-5e34-f427-c4a64a269afd",
+    "name": "9ccead8a-2fee-5e34-f427-c4a64a269afd",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

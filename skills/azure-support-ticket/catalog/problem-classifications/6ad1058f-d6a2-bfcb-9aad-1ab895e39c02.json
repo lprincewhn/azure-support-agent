@@ -1,0 +1,116 @@
+[
+  {
+    "displayName": "Application Gateway / Analyze allowed or blocked traffic",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/36668f84-9199-19de-cbba-68a1517ceb1e",
+    "name": "36668f84-9199-19de-cbba-68a1517ceb1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway / Configuration of WAF",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/c7c62ba3-102d-7494-da2f-abd3c8d199a2",
+    "name": "c7c62ba3-102d-7494-da2f-abd3c8d199a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway / Exclusions and Exceptions",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/79d8489c-bbe3-6802-ccb0-722057faf9db",
+    "name": "79d8489c-bbe3-6802-ccb0-722057faf9db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway / Global Parameters",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/bcf764b8-b254-ac5d-bb27-6812fc688c56",
+    "name": "bcf764b8-b254-ac5d-bb27-6812fc688c56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway / Help with mitigating false positives (Disable rules)",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/e021510e-d680-bba4-bc5d-8592af967a0f",
+    "name": "e021510e-d680-bba4-bc5d-8592af967a0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway / IP Reputation (Bot Mitigation)",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/9857577d-e273-1a7f-9c8f-9ea5404a42dd",
+    "name": "9857577d-e273-1a7f-9c8f-9ea5404a42dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway / WAF Per-Site Policy",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/9c54dafa-5e75-7382-9833-84b30162bf5e",
+    "name": "9c54dafa-5e75-7382-9833-84b30162bf5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway for Containers / Analyze allowed or blocked traffic",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/6ebe62da-5c04-161b-2c69-614211d6be7d",
+    "name": "6ebe62da-5c04-161b-2c69-614211d6be7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway for Containers / Configuration of WAF",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/c6f57224-4c06-6788-2d15-13da56631ccf",
+    "name": "c6f57224-4c06-6788-2d15-13da56631ccf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway for Containers / Exclusions and Global parameters",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/a9f9e52d-c14e-b289-a59a-f10f1b20872e",
+    "name": "a9f9e52d-c14e-b289-a59a-f10f1b20872e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway for Containers / Help with mitigating false positives",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/d50e315f-79d4-ae86-e736-7c58e9d487a6",
+    "name": "d50e315f-79d4-ae86-e736-7c58e9d487a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway for Containers / IP Reputation (Bot Mitigation)",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/c251d918-91ab-5d48-f006-8d08ecadf2e5",
+    "name": "c251d918-91ab-5d48-f006-8d08ecadf2e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Gateway for Containers / WAF Per-Site Policy",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/7682c9f1-1e6d-3c4a-5194-ff9a6f9eb763",
+    "name": "7682c9f1-1e6d-3c4a-5194-ff9a6f9eb763",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Front Door / Analyze allowed or blocked traffic",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/6a2af2c7-27e6-f88c-fb40-a21ee3232534",
+    "name": "6a2af2c7-27e6-f88c-fb40-a21ee3232534",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Front Door / Configuration of WAF",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/4119ae3b-6698-e5bb-5c6e-0220350c6500",
+    "name": "4119ae3b-6698-e5bb-5c6e-0220350c6500",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Front Door / Exclusions and Global parameters",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/a552d166-07b5-36a5-23a3-0387cee9401a",
+    "name": "a552d166-07b5-36a5-23a3-0387cee9401a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Front Door / Help with mitigating false positives (Disable rules)",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/60720f8f-a56c-c751-891c-cf8712ae9884",
+    "name": "60720f8f-a56c-c751-891c-cf8712ae9884",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Front Door / IP Reputation (Bot Mitigation)",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/984be491-566f-4447-11eb-98bae0becb5c",
+    "name": "984be491-566f-4447-11eb-98bae0becb5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Front Door / WAF Per-Site Policy",
+    "id": "/providers/Microsoft.Support/services/6ad1058f-d6a2-bfcb-9aad-1ab895e39c02/problemClassifications/816be74f-1b51-64f6-f84d-3c8f3d89e13b",
+    "name": "816be74f-1b51-64f6-f84d-3c8f3d89e13b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

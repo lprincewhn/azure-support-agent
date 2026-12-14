@@ -1,0 +1,164 @@
+[
+  {
+    "displayName": "Diagnostic logs are missing or delayed / Missing or delayed Azure Active Directory (AAD) Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/867aaa7c-d850-aadc-4653-33b8e643b12a",
+    "name": "867aaa7c-d850-aadc-4653-33b8e643b12a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic logs are missing or delayed / Missing or delayed Cosmos DB Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/d7fffb5e-0a7b-dc1b-dd8e-f6a0d7713900",
+    "name": "d7fffb5e-0a7b-dc1b-dd8e-f6a0d7713900",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic logs are missing or delayed / Missing or delayed Logs for all other resource types",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/891c2efa-6dd2-01df-9150-d99d76bd3f11",
+    "name": "891c2efa-6dd2-01df-9150-d99d76bd3f11",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic logs are missing or delayed / Missing or delayed Networking Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/a7118b0f-d1a2-0e0e-f187-b18340a31bdb",
+    "name": "a7118b0f-d1a2-0e0e-f187-b18340a31bdb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic logs are missing or delayed / Missing or delayed SQL Diagnostic Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/c2d40fae-1bf3-c133-112b-42863874cc5e",
+    "name": "c2d40fae-1bf3-c133-112b-42863874cc5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic logs are missing or delayed / Missing or delayed Storage Account Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/c67b1c18-e208-2bd0-dadc-fe4b29122bb8",
+    "name": "c67b1c18-e208-2bd0-dadc-fe4b29122bb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic logs are missing or delayed / Missing or delayed Storage Account Logs (Classic)",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/5ccffc0b-c86f-ccf9-79b5-88019c4b3b5d",
+    "name": "5ccffc0b-c86f-ccf9-79b5-88019c4b3b5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic logs are missing or delayed / Missing or delayed Virtual Machine (VM) Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/268a443a-01f7-7cbf-69be-bf9158357db8",
+    "name": "268a443a-01f7-7cbf-69be-bf9158357db8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding diagnostic logs / Understanding Azure Active Directory (AAD) logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/8bd78880-c93a-4248-0861-1c918f15641c",
+    "name": "8bd78880-c93a-4248-0861-1c918f15641c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding diagnostic logs / Understanding Cosmos DB Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/10b41c14-e74e-26ef-fc62-0a421418af0f",
+    "name": "10b41c14-e74e-26ef-fc62-0a421418af0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding diagnostic logs / Understanding logs for all other resources",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/304a59d1-f43a-c0fb-334a-8dfe7e6899f6",
+    "name": "304a59d1-f43a-c0fb-334a-8dfe7e6899f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding diagnostic logs / Understanding Networking Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/3a64f2de-7195-2d90-7bae-d48c331e25b1",
+    "name": "3a64f2de-7195-2d90-7bae-d48c331e25b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding diagnostic logs / Understanding SQL Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/3543862f-6339-7136-47f2-06db1f610b3d",
+    "name": "3543862f-6339-7136-47f2-06db1f610b3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding diagnostic logs / Understanding Storage Account Logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/64d2e10a-c62f-3fd9-5807-3a595604a550",
+    "name": "64d2e10a-c62f-3fd9-5807-3a595604a550",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding diagnostic logs / Understanding Storage Account Logs (Classic)",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/cfc068b8-4056-142b-1521-a61195dc1ee2",
+    "name": "cfc068b8-4056-142b-1521-a61195dc1ee2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help understanding diagnostic logs / Understanding Virtual Machine (VM) logs",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/72068676-b592-1b53-118e-af48f333aa17",
+    "name": "72068676-b592-1b53-118e-af48f333aa17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrating with Log Analytics or 3rd party SIEM tools / Integration with 3rd party SIEM tools",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/c9b059ea-c043-007b-d0bf-8f96aebdad4a",
+    "name": "c9b059ea-c043-007b-d0bf-8f96aebdad4a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrating with Log Analytics or 3rd party SIEM tools / Integration with Log Analytics",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/7e95fcb3-1c9c-d9a7-c0b6-3cc5ffedb5d4",
+    "name": "7e95fcb3-1c9c-d9a7-c0b6-3cc5ffedb5d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with configuring diagnostic settings / Diagnostic settings (Classic) for Storage Account",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/e363d2b0-a9ae-e802-2fa8-2e22843150da",
+    "name": "e363d2b0-a9ae-e802-2fa8-2e22843150da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with configuring diagnostic settings / Diagnostic settings for Azure Active Directory (AAD)",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/43dc3b56-39ca-2990-8d26-9aa311f16c13",
+    "name": "43dc3b56-39ca-2990-8d26-9aa311f16c13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with configuring diagnostic settings / Diagnostic settings for Cosmos DB",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/f5b61b9b-241e-436a-b071-bb3c01ef6cbf",
+    "name": "f5b61b9b-241e-436a-b071-bb3c01ef6cbf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with configuring diagnostic settings / Diagnostic settings for Networking resources",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/9745e790-e408-4466-1219-50f0b10adac6",
+    "name": "9745e790-e408-4466-1219-50f0b10adac6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with configuring diagnostic settings / Diagnostic settings for other resource types",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/1509af51-eb1c-5c8a-56c1-84a9680d7b7c",
+    "name": "1509af51-eb1c-5c8a-56c1-84a9680d7b7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with configuring diagnostic settings / Diagnostic settings for SQL Database",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/4b017476-391b-a9d7-0eff-746020c09df1",
+    "name": "4b017476-391b-a9d7-0eff-746020c09df1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with configuring diagnostic settings / Diagnostic settings for Storage Account",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/975817f9-fbd1-d96a-177c-ad63b58467f8",
+    "name": "975817f9-fbd1-d96a-177c-ad63b58467f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with configuring diagnostic settings / Diagnostic settings for Virtual Machine (VM)",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/f97f4a69-5a65-5370-f6c4-926183c70eff",
+    "name": "f97f4a69-5a65-5370-f6c4-926183c70eff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with exporting metrics using diagnostic settings",
+    "id": "/providers/Microsoft.Support/services/39dc26f0-c1b1-2323-c39f-3ae3860e0c37/problemClassifications/668bd76c-80f4-0276-2dcf-00c424827c28",
+    "name": "668bd76c-80f4-0276-2dcf-00c424827c28",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

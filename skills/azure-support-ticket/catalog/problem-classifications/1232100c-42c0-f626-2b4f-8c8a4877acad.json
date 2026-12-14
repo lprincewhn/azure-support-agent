@@ -1,0 +1,68 @@
+[
+  {
+    "displayName": "AKS / Linux VM",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/e370c8b6-72e6-d07c-3323-6ad7bf92357a",
+    "name": "e370c8b6-72e6-d07c-3323-6ad7bf92357a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS / Pod issue",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/ac98312f-beb5-4603-81f6-0f99dded5ea9",
+    "name": "ac98312f-beb5-4603-81f6-0f99dded5ea9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS / PowerShell cmdlet issue",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/8c4ae1ce-06f3-a142-e842-bcbafe47e4cb",
+    "name": "8c4ae1ce-06f3-a142-e842-bcbafe47e4cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS / Scaling issue",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/817ba96f-78b1-6098-fbd4-ea0edf6dd0ca",
+    "name": "817ba96f-78b1-6098-fbd4-ea0edf6dd0ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS / Windows VM",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/25bc89a1-16da-6152-3d0a-c284b8919952",
+    "name": "25bc89a1-16da-6152-3d0a-c284b8919952",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connecting to Azure Arc",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/b4726929-46d8-379c-7e22-583165d1d41c",
+    "name": "b4726929-46d8-379c-7e22-583165d1d41c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions / Extension installation issue",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/e3ae3191-51b2-c2d4-19ef-0b80489b5e4e",
+    "name": "e3ae3191-51b2-c2d4-19ef-0b80489b5e4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "GitOps and Flux deployment",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/5e131ab2-b0c8-f573-1caa-e93db4ac9987",
+    "name": "5e131ab2-b0c8-f573-1caa-e93db4ac9987",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and configuration / Deployment",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/4c7b6fb9-dbf5-0825-d426-0e362d565fd6",
+    "name": "4c7b6fb9-dbf5-0825-d426-0e362d565fd6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and configuration / Networking",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/0a34a8cc-83c0-c9fb-845d-22ba0f77c9bd",
+    "name": "0a34a8cc-83c0-c9fb-845d-22ba0f77c9bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and configuration / Uninstall issue",
+    "id": "/providers/Microsoft.Support/services/1232100c-42c0-f626-2b4f-8c8a4877acad/problemClassifications/393831f5-2f9b-7984-cfba-1e0df8a699bf",
+    "name": "393831f5-2f9b-7984-cfba-1e0df8a699bf",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

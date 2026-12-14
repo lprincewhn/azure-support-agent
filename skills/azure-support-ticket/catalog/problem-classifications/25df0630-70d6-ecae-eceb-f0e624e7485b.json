@@ -1,0 +1,170 @@
+[
+  {
+    "displayName": "I am facing an issue with Deployment / Source - Appliance",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/a5878455-d204-86fb-199c-8b3e68e6d677",
+    "name": "a5878455-d204-86fb-199c-8b3e68e6d677",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Deployment / Source - Configuration",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/8925fbb0-68d1-4ce0-7342-c710445d69c2",
+    "name": "8925fbb0-68d1-4ce0-7342-c710445d69c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Deployment / Source - Extension Download",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/bdd741bf-2c70-ad09-0576-701336947d4a",
+    "name": "bdd741bf-2c70-ad09-0576-701336947d4a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Deployment / Target - Configuration (quotas, plans, offers, etc)",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/4de5f4aa-418a-8089-ffa8-7814aa999bbc",
+    "name": "4de5f4aa-418a-8089-ffa8-7814aa999bbc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Deployment / Target - Extension Download",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/e5fae66a-8447-f99c-3dbe-3acc364abfb8",
+    "name": "e5fae66a-8447-f99c-3dbe-3acc364abfb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Deployment / Target - RP",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/55c84582-d011-4ca5-a27f-be5f8d8111cc",
+    "name": "55c84582-d011-4ca5-a27f-be5f8d8111cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Replication / Application consistent recovery points are not being generated",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/7165f854-ada5-a50d-08a8-1090e1f68265",
+    "name": "7165f854-ada5-a50d-08a8-1090e1f68265",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Replication / Crash-consistent recovery points are not being generated",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/a3bcd88e-ef03-8f52-9a9b-7a2b74b4c23c",
+    "name": "a3bcd88e-ef03-8f52-9a9b-7a2b74b4c23c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Replication / Critical events are generated even though latest recovery points are available",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/255b9d24-bcf3-de33-6798-dfb036f474fd",
+    "name": "255b9d24-bcf3-de33-6798-dfb036f474fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Replication / I am having issues with testing a failover",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/ab8fd818-4629-cd6b-952e-fe31acdd680a",
+    "name": "ab8fd818-4629-cd6b-952e-fe31acdd680a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Replication / I need help with disabling replication",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/74c237f9-9357-6985-979c-8b6f03bee0fe",
+    "name": "74c237f9-9357-6985-979c-8b6f03bee0fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Replication / I need help with resynchronization",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/18016708-5a6f-4713-5ca6-05aa3809775c",
+    "name": "18016708-5a6f-4713-5ca6-05aa3809775c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Replication / Initial replication Or synchronization is not progressing",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/98bf2f58-a59e-ec5a-3e29-005dfe8fe441",
+    "name": "98bf2f58-a59e-ec5a-3e29-005dfe8fe441",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Replication / Setting up replication agent extensions",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/c809596f-120b-1dc5-287e-b50ecfe3aa5b",
+    "name": "c809596f-120b-1dc5-287e-b50ecfe3aa5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with Replication / The first recovery point did not get generated",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/7d0040d2-fa16-27e4-ed94-f22a586baa09",
+    "name": "7d0040d2-fa16-27e4-ed94-f22a586baa09",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with reprotecting or failing back my machine / Failback failed",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/5384c259-28ff-12b5-d8ee-71f21cc45292",
+    "name": "5384c259-28ff-12b5-d8ee-71f21cc45292",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with reprotecting or failing back my machine / Reprotect failed",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/18a010df-a0c7-0c16-7e4e-6acc55213f7c",
+    "name": "18a010df-a0c7-0c16-7e4e-6acc55213f7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with reprotecting or failing back my machine / Reprotect is taking too long to complete",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/2584b08e-cc26-55b5-2c34-946bb7300917",
+    "name": "2584b08e-cc26-55b5-2c34-946bb7300917",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with health and monitoring of Appliance or RP / How-To and General Questions",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/c3e603bd-eb99-a46c-7f57-4163f87ef162",
+    "name": "c3e603bd-eb99-a46c-7f57-4163f87ef162",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with health and monitoring of Appliance or RP / I received a test-azurestack warning or error",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/50e08986-a89b-9bee-5b66-0986db30c3c8",
+    "name": "50e08986-a89b-9bee-5b66-0986db30c3c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with health and monitoring of Appliance or RP / I received an alert",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/36963356-5ef1-d0de-c070-a72cd85b6306",
+    "name": "36963356-5ef1-d0de-c070-a72cd85b6306",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Target Subscription Configuration / quotas, plans, offers, etc",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/e514cca5-1b1a-4b87-ef49-d71b77f75239",
+    "name": "e514cca5-1b1a-4b87-ef49-d71b77f75239",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information about getting started with Site Recovery / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/67ff3b15-1e83-eecf-dc8c-83a50e691d1b",
+    "name": "67ff3b15-1e83-eecf-dc8c-83a50e691d1b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information about getting started with Site Recovery / Powershell Support",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/9e6bb7b1-5012-b589-61dd-27bc59067d15",
+    "name": "9e6bb7b1-5012-b589-61dd-27bc59067d15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information about getting started with Site Recovery / Pricing",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/bb695513-8202-99f4-2775-18c76381c74b",
+    "name": "bb695513-8202-99f4-2775-18c76381c74b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information about getting started with Site Recovery / Replication Policy",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/906e9854-7786-6c1a-b1ab-6e7b0dd0f042",
+    "name": "906e9854-7786-6c1a-b1ab-6e7b0dd0f042",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information about getting started with Site Recovery / Setting up automation",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/8d4ac305-9dc3-3b44-1cb4-8fce2f1d4f8a",
+    "name": "8d4ac305-9dc3-3b44-1cb4-8fce2f1d4f8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information about getting started with Site Recovery / SLA Information",
+    "id": "/providers/Microsoft.Support/services/25df0630-70d6-ecae-eceb-f0e624e7485b/problemClassifications/9cecfa1d-bc43-aa22-e8ca-a10aa7508a1a",
+    "name": "9cecfa1d-bc43-aa22-e8ca-a10aa7508a1a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

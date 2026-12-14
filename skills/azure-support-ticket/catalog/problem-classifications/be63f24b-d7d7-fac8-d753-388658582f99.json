@@ -1,0 +1,248 @@
+[
+  {
+    "displayName": "Deidentification service / About the Deidentification service",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/188606ae-6e6c-7d5a-4aaf-ccfaaa7805e1",
+    "name": "188606ae-6e6c-7d5a-4aaf-ccfaaa7805e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deidentification service / Authentication and Authorization",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/1fbe833e-888e-9a16-99b5-6a6626bd5add",
+    "name": "1fbe833e-888e-9a16-99b5-6a6626bd5add",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deidentification service / Configuration and management",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/ec75b377-d13f-91b3-60d1-21b4e6e8d5d2",
+    "name": "ec75b377-d13f-91b3-60d1-21b4e6e8d5d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deidentification service / Deidentification API",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/c7286fda-3719-534f-81eb-b1332f50464c",
+    "name": "c7286fda-3719-534f-81eb-b1332f50464c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deidentification service / Deidentify documents in Azure Storage",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/96b6aeb1-7b5b-8659-8f76-4a16787962f7",
+    "name": "96b6aeb1-7b5b-8659-8f76-4a16787962f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deidentification service / Quotas",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/989d5cb7-9a36-cdff-146d-71900db210c4",
+    "name": "989d5cb7-9a36-cdff-146d-71900db210c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deidentification service / Security and Networking",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/c1732559-8056-3c5b-4a3d-78764d544603",
+    "name": "c1732559-8056-3c5b-4a3d-78764d544603",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DICOM service / About the DICOM Service",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/1f33bc09-2cac-fcd1-9b37-6c08a59dea2a",
+    "name": "1f33bc09-2cac-fcd1-9b37-6c08a59dea2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DICOM service / Configure customer-managed Keys",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/e14cbdc7-4330-6578-549d-256a3593a969",
+    "name": "e14cbdc7-4330-6578-549d-256a3593a969",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DICOM service / DICOM service authentication",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/f4f21cf4-95b9-421b-71fe-f3a7530c55dc",
+    "name": "f4f21cf4-95b9-421b-71fe-f3a7530c55dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DICOM service / Getting started with DICOM",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/73b63d23-07a2-6276-1ff6-e4ab124e946f",
+    "name": "73b63d23-07a2-6276-1ff6-e4ab124e946f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DICOM service / Logging",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/868a32d7-b5eb-10f2-5a89-7678580fefd6",
+    "name": "868a32d7-b5eb-10f2-5a89-7678580fefd6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Events / About Events",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/3b9b4f9e-452e-abb0-100a-26bea0c6579f",
+    "name": "3b9b4f9e-452e-abb0-100a-26bea0c6579f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Events / Getting started with Events",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/27dc8b7d-0a6e-b5ef-f153-168a5a01b921",
+    "name": "27dc8b7d-0a6e-b5ef-f153-168a5a01b921",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Events / Logging",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/70cf7403-9bdf-6171-bf36-a602b364fcd7",
+    "name": "70cf7403-9bdf-6171-bf36-a602b364fcd7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Events / Metrics",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/2b2911f3-382e-1352-2514-a93a3a83c02b",
+    "name": "2b2911f3-382e-1352-2514-a93a3a83c02b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Events / Troubleshooting",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/df94f95e-8623-4c23-49cc-7da5f6f65bf4",
+    "name": "df94f95e-8623-4c23-49cc-7da5f6f65bf4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / About the FHIR Service",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/8ddda888-a52d-956e-95d9-2832d872362c",
+    "name": "8ddda888-a52d-956e-95d9-2832d872362c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / Authentication",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/604d85ed-285b-9672-49be-7a74c7e20acc",
+    "name": "604d85ed-285b-9672-49be-7a74c7e20acc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / Bulk Operations",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/daff6480-5e32-2508-78aa-42c0cb5d0ee9",
+    "name": "daff6480-5e32-2508-78aa-42c0cb5d0ee9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / Business continuity",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/6cf940ab-a68f-c990-1741-e47897f9ed68",
+    "name": "6cf940ab-a68f-c990-1741-e47897f9ed68",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / Configure customer-managed Keys",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/e4adc9b1-30f9-7aff-3f48-d43413947491",
+    "name": "e4adc9b1-30f9-7aff-3f48-d43413947491",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / Convert data",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/8ccde602-47be-a37b-1202-c6ad210ed944",
+    "name": "8ccde602-47be-a37b-1202-c6ad210ed944",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / FHIR operations",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/bf930560-c08f-ce54-dfe5-b72ff9fd9ac6",
+    "name": "bf930560-c08f-ce54-dfe5-b72ff9fd9ac6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / FHIR search",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/fa0ef51e-14e4-73e1-72a3-8edd55e3d339",
+    "name": "fa0ef51e-14e4-73e1-72a3-8edd55e3d339",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / Getting started with FHIR",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/6e9bb614-7877-4d91-2ff9-66ccad1a6f26",
+    "name": "6e9bb614-7877-4d91-2ff9-66ccad1a6f26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / Import/Export FHIR data",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/45fb9d1f-31b5-0142-7de9-7bff4edc423c",
+    "name": "45fb9d1f-31b5-0142-7de9-7bff4edc423c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / Logging",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/fedcb912-be66-55f1-10f7-cefd486e42c7",
+    "name": "fedcb912-be66-55f1-10f7-cefd486e42c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / Migrating from Azure API for FHIR to Azure Health Data Services FHIR service",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/0c689c50-39c9-fe08-2ed8-8d6ab22d2466",
+    "name": "0c689c50-39c9-fe08-2ed8-8d6ab22d2466",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FHIR service / SMART on FHIR",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/e8bd7872-ffb3-4f55-7de8-eced05bfae9b",
+    "name": "e8bd7872-ffb3-4f55-7de8-eced05bfae9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health Data Services / About the Health Data Services",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/6ef43820-ff45-d51c-f693-3647f6b2388b",
+    "name": "6ef43820-ff45-d51c-f693-3647f6b2388b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health Data Services / Access Health Data Services data",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/1ec90f6d-67eb-6ded-45e0-b0f45cd14306",
+    "name": "1ec90f6d-67eb-6ded-45e0-b0f45cd14306",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health Data Services / Authentication",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/36d0ee10-b5c9-d293-f4e5-9c82835aad63",
+    "name": "36d0ee10-b5c9-d293-f4e5-9c82835aad63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health Data Services / Getting started with the Health Data Services",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/26d32efe-c8e3-62b2-c4e9-6a82ad899413",
+    "name": "26d32efe-c8e3-62b2-c4e9-6a82ad899413",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Health Data Services / Register applications",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/1ea2df60-1bd9-cf83-5fab-0c347918c5e6",
+    "name": "1ea2df60-1bd9-cf83-5fab-0c347918c5e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MedTech service / About the MedTech service",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/fcb86447-78bf-bf90-a4a0-1a2efb451420",
+    "name": "fcb86447-78bf-bf90-a4a0-1a2efb451420",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MedTech service / Getting started with the MedTech service",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/ff6d3c2d-f388-e0d3-1af5-2a8ef139206d",
+    "name": "ff6d3c2d-f388-e0d3-1af5-2a8ef139206d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MedTech service / Logging",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/268fc270-0cc9-1f2d-31fd-28f3716c0e01",
+    "name": "268fc270-0cc9-1f2d-31fd-28f3716c0e01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MedTech service / MedTech service mappings",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/bfba41c5-9916-6489-f56f-7d22d334ba2f",
+    "name": "bfba41c5-9916-6489-f56f-7d22d334ba2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MedTech service / Metrics",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/fe9ce103-355f-6b94-4001-e9ba5f2b2be3",
+    "name": "fe9ce103-355f-6b94-4001-e9ba5f2b2be3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MedTech service / Troubleshooting",
+    "id": "/providers/Microsoft.Support/services/be63f24b-d7d7-fac8-d753-388658582f99/problemClassifications/e0e1e8f8-c6c1-e6a3-16cc-cbdcc164fc77",
+    "name": "e0e1e8f8-c6c1-e6a3-16cc-cbdcc164fc77",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

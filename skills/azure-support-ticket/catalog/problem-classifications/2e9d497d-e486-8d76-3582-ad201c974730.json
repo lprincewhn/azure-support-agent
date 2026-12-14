@@ -1,0 +1,194 @@
+[
+  {
+    "displayName": "Acquiring a phone number",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/abf8aece-fd09-6bd5-0190-ab1fc9e12a7d",
+    "name": "abf8aece-fd09-6bd5-0190-ab1fc9e12a7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Advanced Messaging / Account registration",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/e1daef67-e4dc-480f-6f6c-627354ab6457",
+    "name": "e1daef67-e4dc-480f-6f6c-627354ab6457",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Advanced Messaging / Assistance with development",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/ee4a8d5a-8b63-8d63-9571-9a560463a4ad",
+    "name": "ee4a8d5a-8b63-8d63-9571-9a560463a4ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Advanced Messaging / Delivery and reliability",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/af7c709e-2876-9689-4143-14df132e0eae",
+    "name": "af7c709e-2876-9689-4143-14df132e0eae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Call Automation / Assistance with development",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/c168f33c-5a59-688e-ec29-56be752d8012",
+    "name": "c168f33c-5a59-688e-ec29-56be752d8012",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Call Automation / Quality and connectivity issues",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/99d54734-3485-d3b8-9183-5fa7a98d3174",
+    "name": "99d54734-3485-d3b8-9183-5fa7a98d3174",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Calling Client / Assistance with development",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/57d4d515-ccb7-76ef-ee7b-ad2c83b74d3a",
+    "name": "57d4d515-ccb7-76ef-ee7b-ad2c83b74d3a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Calling Client / Issues with calls involving Microsoft Teams users",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/07b1e41c-e545-c5fd-504a-aebe6d61e309",
+    "name": "07b1e41c-e545-c5fd-504a-aebe6d61e309",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Calling Client / Issues with Direct Routing",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/c14ced79-6a54-13b0-d4f1-30d87bdc7f70",
+    "name": "c14ced79-6a54-13b0-d4f1-30d87bdc7f70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Calling Client / Quality and connectivity issues",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/155caa99-24af-5c48-424c-3160fc12b1d1",
+    "name": "155caa99-24af-5c48-424c-3160fc12b1d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Chat / Assistance with development",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/598de717-d99b-9b85-4caa-bb3358ef6d99",
+    "name": "598de717-d99b-9b85-4caa-bb3358ef6d99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Chat / Delivery and reliability",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/7d517ab6-de1f-ebb7-0d1f-546403ebb630",
+    "name": "7d517ab6-de1f-ebb7-0d1f-546403ebb630",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Chat / Issues involving Microsoft Teams users",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/54ffcbf7-4d2e-bca0-6500-ea63583c829f",
+    "name": "54ffcbf7-4d2e-bca0-6500-ea63583c829f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Chat / Read receipts, typing indicators",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/74808527-ce9c-fde1-c572-930f147dcca6",
+    "name": "74808527-ce9c-fde1-c572-930f147dcca6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Chat / Users and threads",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/69dee453-bd7f-bb29-ea27-3a0aacc0b5b0",
+    "name": "69dee453-bd7f-bb29-ea27-3a0aacc0b5b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with email / Configuring domains",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/667d1254-a2eb-8c2c-e260-a9450d239e6d",
+    "name": "667d1254-a2eb-8c2c-e260-a9450d239e6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with email / Issues with SMTP",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/31f4db14-faa6-fff2-102b-ac54962b4583",
+    "name": "31f4db14-faa6-fff2-102b-ac54962b4583",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with email / Issues with the SDK",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/b96c5af2-10ea-6da0-ac95-7ed5611330ca",
+    "name": "b96c5af2-10ea-6da0-ac95-7ed5611330ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with email / Performance and delivery issues",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/7748c9ba-ed21-b9d4-149f-3db4744f44cd",
+    "name": "7748c9ba-ed21-b9d4-149f-3db4744f44cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with email / Quota Increase",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/ff116bb5-96e5-e40f-dea6-a80505ac31d6",
+    "name": "ff116bb5-96e5-e40f-dea6-a80505ac31d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Job Router",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/294a8f48-e8f7-5e30-8e03-7f9c74a50d0d",
+    "name": "294a8f48-e8f7-5e30-8e03-7f9c74a50d0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with One Phone System Calling",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/55c0ba0b-c848-9bcd-e0dd-ac1f9a2859f1",
+    "name": "55c0ba0b-c848-9bcd-e0dd-ac1f9a2859f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Resource Management / Assistance with development",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/b3206a01-de65-13d4-bc9d-f04d1b9771a9",
+    "name": "b3206a01-de65-13d4-bc9d-f04d1b9771a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Resource Management / Deletion",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/bc9f2964-5704-cc18-6e87-142cdf22a93e",
+    "name": "bc9f2964-5704-cc18-6e87-142cdf22a93e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Resource Management / Provisioning and deployment",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/a7da7067-bcf9-1774-24c3-ece3e8338cd8",
+    "name": "a7da7067-bcf9-1774-24c3-ece3e8338cd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with Security and Identity",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/c57349c2-3ed1-51fd-26c9-668f597d22f2",
+    "name": "c57349c2-3ed1-51fd-26c9-668f597d22f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with SMS / Acquiring short code",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/95bdc9a0-0f9b-74d5-4a80-9ca3c10732b7",
+    "name": "95bdc9a0-0f9b-74d5-4a80-9ca3c10732b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with SMS / Assistance with development",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/ea9a3f90-4765-d1db-4498-35c956cf0c33",
+    "name": "ea9a3f90-4765-d1db-4498-35c956cf0c33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with SMS / Delivery and reliability",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/43ae6b24-7545-82f0-815b-2a8e4492a73e",
+    "name": "43ae6b24-7545-82f0-815b-2a8e4492a73e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with SMS / Issues with enabling Alphanumeric Sender ID",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/ce0cc939-3fce-46ec-e454-376c0db47cc7",
+    "name": "ce0cc939-3fce-46ec-e454-376c0db47cc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with SMS / Issues with Toll Free Verification",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/7d16e870-a558-33c2-b1aa-da7e8dbd662c",
+    "name": "7d16e870-a558-33c2-b1aa-da7e8dbd662c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with SMS / Quota increase",
+    "id": "/providers/Microsoft.Support/services/2e9d497d-e486-8d76-3582-ad201c974730/problemClassifications/3aba81c1-5956-14d1-cbe5-04faf69553fb",
+    "name": "3aba81c1-5956-14d1-cbe5-04faf69553fb",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

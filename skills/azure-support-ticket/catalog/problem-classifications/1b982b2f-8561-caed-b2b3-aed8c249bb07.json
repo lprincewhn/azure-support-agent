@@ -1,0 +1,86 @@
+[
+  {
+    "displayName": "Investigate issues related to query execution / Problems accessing the query API, slow or query timing out",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/98427387-9c1e-786b-b431-86e29511e4da",
+    "name": "98427387-9c1e-786b-b431-86e29511e4da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue configuring Managed Prometheus alerts and recording rules",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/5c9e2c19-421d-2dc0-6607-9495196cc904",
+    "name": "5c9e2c19-421d-2dc0-6607-9495196cc904",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Azure Monitor workspace billing volume or usage limits",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/a7a1102f-3a95-f2cb-c0d0-d3f9cb2fbbbb",
+    "name": "a7a1102f-3a95-f2cb-c0d0-d3f9cb2fbbbb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to collecting data from your AKS clusters and other supported systems / Configuring data collection (Prometheus metrics)",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/fbb3ec7a-707f-6cef-6dec-33f539d64926",
+    "name": "fbb3ec7a-707f-6cef-6dec-33f539d64926",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to metrics usage insights",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/8097d036-0495-22a6-198b-3ad02bc1e3c1",
+    "name": "8097d036-0495-22a6-198b-3ad02bc1e3c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to using Grafana with your Azure Managed Prometheus",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/7204a701-6549-e6d3-d0b5-748124ad7632",
+    "name": "7204a701-6549-e6d3-d0b5-748124ad7632",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to workspace operations including create, delete, move, permissions and data security compliance and control / ARM templates, PowerShell and CLI",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/ceb136f0-a749-bff4-6314-2be4b258d8a4",
+    "name": "ceb136f0-a749-bff4-6314-2be4b258d8a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to workspace operations including create, delete, move, permissions and data security compliance and control / Create Azure Monitor workspace using portal",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/85c11a63-9068-025f-891b-cf99cf2bafbc",
+    "name": "85c11a63-9068-025f-891b-cf99cf2bafbc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to workspace operations including create, delete, move, permissions and data security compliance and control / Data export to Storage Account or Event Hub",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/ad921415-0f5b-11a5-23e4-dd4237559665",
+    "name": "ad921415-0f5b-11a5-23e4-dd4237559665",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to workspace operations including create, delete, move, permissions and data security compliance and control / Delete Azure Monitor workspace",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/cc6c8802-0826-accd-5d09-ef1e3757aff3",
+    "name": "cc6c8802-0826-accd-5d09-ef1e3757aff3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to workspace operations including create, delete, move, permissions and data security compliance and control / Encryption, privacy and compliance",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/55e4ab8d-b606-9c3f-c48c-8536194dc001",
+    "name": "55e4ab8d-b606-9c3f-c48c-8536194dc001",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to workspace operations including create, delete, move, permissions and data security compliance and control / Move workspace to a different subscription or resource group",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/f6dd0f5e-aeda-a794-b366-14262647bf3b",
+    "name": "f6dd0f5e-aeda-a794-b366-14262647bf3b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to workspace operations including create, delete, move, permissions and data security compliance and control / Permissions and access control (IAM)",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/4a8b1f05-e2cf-3d0c-c2fc-ce6532669df3",
+    "name": "4a8b1f05-e2cf-3d0c-c2fc-ce6532669df3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to workspace operations including create, delete, move, permissions and data security compliance and control / Restore deleted workspace",
+    "id": "/providers/Microsoft.Support/services/1b982b2f-8561-caed-b2b3-aed8c249bb07/problemClassifications/bcd59cfb-2611-1fde-d97b-98700c60a5f9",
+    "name": "bcd59cfb-2611-1fde-d97b-98700c60a5f9",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "displayName": "Agent issues / Help estimating required agent VM resources",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/c5429ef7-4de2-8299-864c-070eb1f6863a",
+    "name": "c5429ef7-4de2-8299-864c-070eb1f6863a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agent issues / Issue with agent registration and unregistration",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/28691064-b74b-09b5-b3ad-46e7b07fbec2",
+    "name": "28691064-b74b-09b5-b3ad-46e7b07fbec2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Logging and Monitoring / Help configuring copy logs",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/d79b9baa-9db5-b9fc-585b-1b5d376de1c1",
+    "name": "d79b9baa-9db5-b9fc-585b-1b5d376de1c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Logging and Monitoring / Help me understand copy log entries",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/3d2e563c-843f-fd11-b9f8-4960c51e6b89",
+    "name": "3d2e563c-843f-fd11-b9f8-4960c51e6b89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Logging and Monitoring / Incorrect metrics or questions with viewing metrics",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/0528fe59-8ec9-5ce7-7cf3-be17f0ade610",
+    "name": "0528fe59-8ec9-5ce7-7cf3-be17f0ade610",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Logging and Monitoring / Issue with Alerts",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/e20737fc-3e0f-f63b-e115-c12940a36278",
+    "name": "e20737fc-3e0f-f63b-e115-c12940a36278",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Logging and Monitoring / Issue with enabling, saving, extracting diagnostics logs",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/4f4d3282-a374-ac1b-45f9-268430ba77f9",
+    "name": "4f4d3282-a374-ac1b-45f9-268430ba77f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/aa8936cd-f964-12d8-b121-33f8bc8497b9",
+    "name": "aa8936cd-f964-12d8-b121-33f8bc8497b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issue configuring an agent",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/100710f5-1ebe-50ae-756f-d0eb1365867c",
+    "name": "100710f5-1ebe-50ae-756f-d0eb1365867c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issue configuring endpoints",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/2882db57-cf6e-7bc7-aca1-8f845e917fb2",
+    "name": "2882db57-cf6e-7bc7-aca1-8f845e917fb2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issue configuring job definitions",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/6a822c3f-517b-7f7c-bd2c-c5c1be58962f",
+    "name": "6a822c3f-517b-7f7c-bd2c-c5c1be58962f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issue configuring migration projects",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/12a49dd6-dc34-3fb8-18ef-dc8df54799fa",
+    "name": "12a49dd6-dc34-3fb8-18ef-dc8df54799fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issue with PowerShell, CLI or REST APIs",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/93316e42-3b7e-6a74-0120-215370825703",
+    "name": "93316e42-3b7e-6a74-0120-215370825703",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Supported sources and targets",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/12dbd0e9-e5ab-799b-6f21-43e82f153321",
+    "name": "12dbd0e9-e5ab-799b-6f21-43e82f153321",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Help recover a Storage Mover object",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/d4d6bcdb-3a07-a844-19e5-e4afd60287f9",
+    "name": "d4d6bcdb-3a07-a844-19e5-e4afd60287f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Issue deleting a Storage Mover object",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/e691a230-22aa-561f-57b5-01584eed5e2b",
+    "name": "e691a230-22aa-561f-57b5-01584eed5e2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help me understand migration options / Changing storage account redundancy to ZRS, GZRS, or RA-GZRS",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/519c02a1-913b-371b-a305-0f7a008ce8e9",
+    "name": "519c02a1-913b-371b-a305-0f7a008ce8e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help me understand migration options / Moving Azure file shares between Azure regions",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/7cd1afd5-e049-9350-6a46-e6a4eceefeca",
+    "name": "7cd1afd5-e049-9350-6a46-e6a4eceefeca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help me understand migration options / Moving blob data into Azure",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/3612ffe7-bc88-12ec-275d-b3df48e34229",
+    "name": "3612ffe7-bc88-12ec-275d-b3df48e34229",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help me understand migration options / Moving blobs between Azure regions",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/d4ab47fb-e80a-5e9e-0c84-0e7c901a9156",
+    "name": "d4ab47fb-e80a-5e9e-0c84-0e7c901a9156",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help me understand migration options / Moving file shares into Azure",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/9b722f92-00a7-fbaa-2c82-18a2d35fae26",
+    "name": "9b722f92-00a7-fbaa-2c82-18a2d35fae26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help me understand migration options / Moving resources between resource groups",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/30fb755a-216d-71cf-d7bf-b590ddedcbed",
+    "name": "30fb755a-216d-71cf-d7bf-b590ddedcbed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help me understand migration options / Moving resources between subscriptions",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/e595067f-b55a-c687-f6d0-0c5a06e0cc4d",
+    "name": "e595067f-b55a-c687-f6d0-0c5a06e0cc4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network and Connectivity issues / Agent and Storage Mover service connectivity issues",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/3c8fb935-69bd-e36f-9474-290e90d527d8",
+    "name": "3c8fb935-69bd-e36f-9474-290e90d527d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network and Connectivity issues / Agent and target Storage connectivity issues",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/0583b923-61cf-be2a-8549-c45060cd12fc",
+    "name": "0583b923-61cf-be2a-8549-c45060cd12fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network and Connectivity issues / Issue with Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/e0640544-4015-998c-1dc2-c24b05a27ad4",
+    "name": "e0640544-4015-998c-1dc2-c24b05a27ad4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / Migration is too slow",
+    "id": "/providers/Microsoft.Support/services/ba5ef5c8-031a-aa1e-76b6-bd58e6f5c452/problemClassifications/66482fdb-a3b7-f4f3-ed6e-a721f77c9aa7",
+    "name": "66482fdb-a3b7-f4f3-ed6e-a721f77c9aa7",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

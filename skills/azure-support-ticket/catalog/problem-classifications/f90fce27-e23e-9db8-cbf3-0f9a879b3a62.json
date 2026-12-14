@@ -1,0 +1,374 @@
+[
+  {
+    "displayName": "Agents / Agent connectivity",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/ce16bbec-2b84-a431-0da3-9d3a2b8a0edf",
+    "name": "ce16bbec-2b84-a431-0da3-9d3a2b8a0edf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agents / Agent Gray state",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/fe559011-e869-5f59-9daa-e5c1187d1b68",
+    "name": "fe559011-e869-5f59-9daa-e5c1187d1b68",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agents / Dual Homing",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/c31a5ea3-2749-c80e-411b-0f99dbda33f3",
+    "name": "c31a5ea3-2749-c80e-411b-0f99dbda33f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agents / Proxy agent",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/4bd5594f-fc58-ea94-53c3-978ec5a47992",
+    "name": "4bd5594f-fc58-ea94-53c3-978ec5a47992",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Audit Collection Services (ACS) / ACS database problems",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/4b2a4395-f17f-d96d-7805-5eaba728108e",
+    "name": "4b2a4395-f17f-d96d-7805-5eaba728108e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Audit Collection Services (ACS) / ACS does not collect data",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/89da9e75-36d4-7866-7e7d-b07f27f00a7c",
+    "name": "89da9e75-36d4-7866-7e7d-b07f27f00a7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Audit Collection Services (ACS) / ACS reports are incorrect",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/f65519b2-eaec-4fa9-31ec-f399fc40dbd3",
+    "name": "f65519b2-eaec-4fa9-31ec-f399fc40dbd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring / Management pack authoring console",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/9d90f072-97d2-9ddf-0188-0eeb21b444fc",
+    "name": "9d90f072-97d2-9ddf-0188-0eeb21b444fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring / Management pack objects",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/e6cf09d5-56b6-f450-f562-a1d8be935c0c",
+    "name": "e6cf09d5-56b6-f450-f562-a1d8be935c0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring / VSAE (Visual Studio Authoring Extension)",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/79f4ff1e-be5b-8430-96d3-b3d7dba76e57",
+    "name": "79f4ff1e-be5b-8430-96d3-b3d7dba76e57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring / Web application monitoring",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/6cd6756f-b6d4-b238-f975-960dd8ce1232",
+    "name": "6cd6756f-b6d4-b238-f975-960dd8ce1232",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring / Web Transaction monitoring",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/a131cad7-b95d-2dff-201f-995d96adeb8b",
+    "name": "a131cad7-b95d-2dff-201f-995d96adeb8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-Platform or Operations / Cross Platform Agent installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/7958b558-ba08-209e-83bd-9c83806ae18c",
+    "name": "7958b558-ba08-209e-83bd-9c83806ae18c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-Platform or Operations / Cross-platform monitoring issue",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/f31d4dc6-9b53-d6fb-5cf7-9c45ab808839",
+    "name": "f31d4dc6-9b53-d6fb-5cf7-9c45ab808839",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Packs / SCOM MP - Microsoft Products",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/c018c879-82fa-90ad-ae73-457acb79ba06",
+    "name": "c018c879-82fa-90ad-ae73-457acb79ba06",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Packs / SCOM MP - Third Party Products",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/4c4ce7d7-73fb-f29b-a480-714cd0fd1912",
+    "name": "4c4ce7d7-73fb-f29b-a480-714cd0fd1912",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Monitoring / Dashboard view does not populate",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/95374b0c-8e58-e86b-5dcb-9872fad0d79e",
+    "name": "95374b0c-8e58-e86b-5dcb-9872fad0d79e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Monitoring / Discovery fails",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/ce9082cc-7f9b-7664-ed04-adc413699ed8",
+    "name": "ce9082cc-7f9b-7664-ed04-adc413699ed8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Monitoring / Performance data is not collected",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/2d22a97b-d1c4-32fb-2261-16fa3d5472aa",
+    "name": "2d22a97b-d1c4-32fb-2261-16fa3d5472aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Monitoring / Trap alerts fail",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/ae3028fa-82cf-6972-b1e0-faa46a78a7e7",
+    "name": "ae3028fa-82cf-6972-b1e0-faa46a78a7e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notifications / Command Channel notifications",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/e4bc6124-1a58-7fd5-445e-0dda4d292c0e",
+    "name": "e4bc6124-1a58-7fd5-445e-0dda4d292c0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notifications / Email notifications",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/bd3a154a-6923-e210-7d44-b6d65a5d38ea",
+    "name": "bd3a154a-6923-e210-7d44-b6d65a5d38ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notifications / IM notifications",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/c3cdaca5-022b-8313-d1f9-6dc4a497bb4c",
+    "name": "c3cdaca5-022b-8313-d1f9-6dc4a497bb4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notifications / SMS notifications",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/1e63bb10-0179-238d-fe39-90fd0d17846f",
+    "name": "1e63bb10-0179-238d-fe39-90fd0d17846f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notifications / Teams",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/95a70c54-c4d3-ae08-0121-2b6b04c91d51",
+    "name": "95a70c54-c4d3-ae08-0121-2b6b04c91d51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Configuration processing",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/b942b841-7234-c498-ad84-b10a71e81f85",
+    "name": "b942b841-7234-c498-ad84-b10a71e81f85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Connected management groups",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/e356964f-03e2-b1ca-8ad1-4d0defc8219e",
+    "name": "e356964f-03e2-b1ca-8ad1-4d0defc8219e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Custom monitoring",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/b74c3ee1-577e-4462-c687-e4bf3e97bc26",
+    "name": "b74c3ee1-577e-4462-c687-e4bf3e97bc26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Dashboards",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/aa8af0cc-c29d-85e4-25ac-40bd82b208b0",
+    "name": "aa8af0cc-c29d-85e4-25ac-40bd82b208b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Disaster Recovery",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/18e75e82-8881-7bc0-202d-8a468e2da1ae",
+    "name": "18e75e82-8881-7bc0-202d-8a468e2da1ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Maintenance mode",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/00f3f9a7-d1e0-a1b5-195f-61820f841ec7",
+    "name": "00f3f9a7-d1e0-a1b5-195f-61820f841ec7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Maintenance Mode Schedule",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/72200abc-24d1-f4c0-e4e7-8c0978f63b34",
+    "name": "72200abc-24d1-f4c0-e4e7-8c0978f63b34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Management Server Gray state",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/cdb3bfe4-c039-6347-4c09-6ff70f7c5ec0",
+    "name": "cdb3bfe4-c039-6347-4c09-6ff70f7c5ec0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Microsoft Connector",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/cf7f9d51-b323-3fdf-6084-a95a4e5083d0",
+    "name": "cf7f9d51-b323-3fdf-6084-a95a4e5083d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Resource Pools",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/45077b37-140f-febb-3762-3dbc437891bd",
+    "name": "45077b37-140f-febb-3762-3dbc437891bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Runas Configuration",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/fb976b06-aebf-f1eb-aa78-f6774e7ac821",
+    "name": "fb976b06-aebf-f1eb-aa78-f6774e7ac821",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Security",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/34cd2e68-7993-2fd7-80fc-9885fd10c6bf",
+    "name": "34cd2e68-7993-2fd7-80fc-9885fd10c6bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations or Infrastructure / Third Party Connector",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/d2959330-7a8b-58c7-456e-153dff7bc3b6",
+    "name": "d2959330-7a8b-58c7-456e-153dff7bc3b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Database performance",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/c234a247-2fad-73ca-6c2f-6a17827ef672",
+    "name": "c234a247-2fad-73ca-6c2f-6a17827ef672",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Gateway performance",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/4db9cd57-3146-849b-3ca0-fde6740876d0",
+    "name": "4db9cd57-3146-849b-3ca0-fde6740876d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Management server performance",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/9c11a191-bc25-8a51-5fc4-d1185558e55e",
+    "name": "9c11a191-bc25-8a51-5fc4-d1185558e55e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Operations console performance",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/2179f2ea-316a-50af-7f01-62116bbfca1c",
+    "name": "2179f2ea-316a-50af-7f01-62116bbfca1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Other performance issue",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/4c8997b1-95ec-c8d5-c65d-3c4881796488",
+    "name": "4c8997b1-95ec-c8d5-c65d-3c4881796488",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Reports performance",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/c9502f51-f8bd-0899-8122-c7808c092d92",
+    "name": "c9502f51-f8bd-0899-8122-c7808c092d92",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Web console performance",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/643fd5b4-ecbb-bb41-637c-eab0ad6d8003",
+    "name": "643fd5b4-ecbb-bb41-637c-eab0ad6d8003",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Windows agent performance",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/cdec70b5-b2bf-3540-4638-f7b0cb566230",
+    "name": "cdec70b5-b2bf-3540-4638-f7b0cb566230",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Custom report",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/cf834283-4e1e-ddcc-791b-9b57b7d3a0af",
+    "name": "cf834283-4e1e-ddcc-791b-9b57b7d3a0af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Error running report",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/23f86887-106a-2a5a-b29b-e10c087cbea7",
+    "name": "23f86887-106a-2a5a-b29b-e10c087cbea7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Missing or inconsistent report data",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/34b60516-68f0-457d-3ddf-c159c296fd4c",
+    "name": "34b60516-68f0-457d-3ddf-c159c296fd4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Other reporting issue",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/4757b058-7cc8-9438-3ce3-5cc5fea93631",
+    "name": "4757b058-7cc8-9438-3ce3-5cc5fea93631",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / ACS installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/4feeb858-7094-3694-0e11-494beba5ec6a",
+    "name": "4feeb858-7094-3694-0e11-494beba5ec6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Active Directory Integration",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/4686774f-f2a0-b321-b6a7-1fa65ac645fb",
+    "name": "4686774f-f2a0-b321-b6a7-1fa65ac645fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Database installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/a9a392b9-c133-c824-7a2d-c1b36d5a11c0",
+    "name": "a9a392b9-c133-c824-7a2d-c1b36d5a11c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Gateway server installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/dbaf9323-326a-dcc9-6873-e6efb4b003cb",
+    "name": "dbaf9323-326a-dcc9-6873-e6efb4b003cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Management Server Installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/6c53f823-a396-1916-8e73-ee350fcff741",
+    "name": "6c53f823-a396-1916-8e73-ee350fcff741",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Migration",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/04eb0990-27e9-ba59-d9a1-dca06ff1943a",
+    "name": "04eb0990-27e9-ba59-d9a1-dca06ff1943a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Reporting server installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/d8c86595-abe5-3a8f-d579-b7bee9448fe6",
+    "name": "d8c86595-abe5-3a8f-d579-b7bee9448fe6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Update rollup installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/f41da871-165e-231e-3ea1-b4eac08a79f0",
+    "name": "f41da871-165e-231e-3ea1-b4eac08a79f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Upgrade",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/d0579227-5635-6381-eea4-38422975119f",
+    "name": "d0579227-5635-6381-eea4-38422975119f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Visio authoring tool (VSAE) installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/85f20f56-92ea-8948-46ac-457cdee1c987",
+    "name": "85f20f56-92ea-8948-46ac-457cdee1c987",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Web Console installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/465438e5-90f9-1ae8-e57f-6bc11b35f7e8",
+    "name": "465438e5-90f9-1ae8-e57f-6bc11b35f7e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup or Deployment / Windows Agent installation",
+    "id": "/providers/Microsoft.Support/services/f90fce27-e23e-9db8-cbf3-0f9a879b3a62/problemClassifications/9d242b9f-0682-c0e8-8cde-faee83263a35",
+    "name": "9d242b9f-0682-c0e8-8cde-faee83263a35",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

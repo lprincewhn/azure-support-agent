@@ -1,0 +1,146 @@
+[
+  {
+    "displayName": "How do I.. / Find supporting documentation",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/cb77a249-a2ad-7779-2a37-6259d3630abd",
+    "name": "cb77a249-a2ad-7779-2a37-6259d3630abd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Get guidance with PyTorch on Azure or AML",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/f74beacf-777d-f719-736e-5674178f410c",
+    "name": "f74beacf-777d-f719-736e-5674178f410c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ONNX / Problem with documentation",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/1e5794fa-1909-85cb-77e7-34ec4fb933cb",
+    "name": "1e5794fa-1909-85cb-77e7-34ec4fb933cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ONNX / Problem with installation",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/378eebc6-9194-3f84-da5b-58a47c3cf649",
+    "name": "378eebc6-9194-3f84-da5b-58a47c3cf649",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ONNX / Problem with model inference",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/5e8d7ff5-a224-9863-c95d-c9f046fbcb5b",
+    "name": "5e8d7ff5-a224-9863-c95d-c9f046fbcb5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ONNX / Problem with model training",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/32f21816-d245-f2ed-d288-0b38f3caed57",
+    "name": "32f21816-d245-f2ed-d288-0b38f3caed57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ONNX / Problem with Pytorch model conversion to ONNX",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/47f8df0f-c0d2-bd10-fb45-8cbc3435d16f",
+    "name": "47f8df0f-c0d2-bd10-fb45-8cbc3435d16f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other / Other Issue",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/ac189112-6582-2d61-3e28-d25a55b3f958",
+    "name": "ac189112-6582-2d61-3e28-d25a55b3f958",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Problem with model inference runtime performance",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/cea5bb29-2988-2a83-d6da-4a6171be89e6",
+    "name": "cea5bb29-2988-2a83-d6da-4a6171be89e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Problem with model training runtime performance",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/b0ebe217-5a69-97ce-533f-c24f92781ad4",
+    "name": "b0ebe217-5a69-97ce-533f-c24f92781ad4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler / Problem with documentation",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/3744ca5b-60b1-22b2-7fbc-7b31755e543a",
+    "name": "3744ca5b-60b1-22b2-7fbc-7b31755e543a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler / Problem with installation",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/52fba741-3e7a-94c9-f0af-2794c131fcf8",
+    "name": "52fba741-3e7a-94c9-f0af-2794c131fcf8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler / Problem with Profiler API",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/b7c89204-8575-4421-0738-422e6ffa483e",
+    "name": "b7c89204-8575-4421-0738-422e6ffa483e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler / Problem with TensorBoard Plugin",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/9de11308-45ae-35ce-440c-e02c97e260d8",
+    "name": "9de11308-45ae-35ce-440c-e02c97e260d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Core / Problem with documentation",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/080239b2-ab70-3470-4bb8-14b9b4037e3d",
+    "name": "080239b2-ab70-3470-4bb8-14b9b4037e3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Core / Problem with installation",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/9172fa93-9ee7-28ab-d59b-fd7dadd55dae",
+    "name": "9172fa93-9ee7-28ab-d59b-fd7dadd55dae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Core / Problem with loading data",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/b52ee596-d6d1-2a71-27ea-8dd3be844990",
+    "name": "b52ee596-d6d1-2a71-27ea-8dd3be844990",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Core / Problem with model inference",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/dd9ed578-e645-3b85-c3ad-dfd20c51757e",
+    "name": "dd9ed578-e645-3b85-c3ad-dfd20c51757e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Core / Problem with model training",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/47ee407c-7cf7-31f5-7c5e-ad5c0c09e3a5",
+    "name": "47ee407c-7cf7-31f5-7c5e-ad5c0c09e3a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Library / Problem with documentation",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/c1c62770-8f20-3c48-3edc-7e0c1e07f27e",
+    "name": "c1c62770-8f20-3c48-3edc-7e0c1e07f27e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Library / Problem with installation",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/78814073-219a-cb62-367d-351edbefdf72",
+    "name": "78814073-219a-cb62-367d-351edbefdf72",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Library / Problem with loading data",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/ed777fcb-c65a-9b96-2eea-2ea724c231ec",
+    "name": "ed777fcb-c65a-9b96-2eea-2ea724c231ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Library / Problem with model inference",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/fd5d32ec-4e86-a309-9970-10faf63b8640",
+    "name": "fd5d32ec-4e86-a309-9970-10faf63b8640",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PyTorch Library / Problem with model training",
+    "id": "/providers/Microsoft.Support/services/17cbfbe8-fbbe-a755-4cbc-14e025c370cd/problemClassifications/cb3667b6-a748-1e5b-58fe-6bcf5f5096dd",
+    "name": "cb3667b6-a748-1e5b-58fe-6bcf5f5096dd",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "NetScaler",
+    "id": "/providers/Microsoft.Support/services/722ccc66-c988-d2ac-1ec6-b7aebc857f2d/problemClassifications/35d42a38-f67b-3671-7dd2-7cb83fc1513d",
+    "name": "35d42a38-f67b-3671-7dd2-7cb83fc1513d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Virtual Appliance",
+    "id": "/providers/Microsoft.Support/services/722ccc66-c988-d2ac-1ec6-b7aebc857f2d/problemClassifications/8924768c-0663-a9a8-dbc3-634f14186123",
+    "name": "8924768c-0663-a9a8-dbc3-634f14186123",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual apps",
+    "id": "/providers/Microsoft.Support/services/722ccc66-c988-d2ac-1ec6-b7aebc857f2d/problemClassifications/ad51080e-e276-2037-cd68-074eb2d28d4e",
+    "name": "ad51080e-e276-2037-cd68-074eb2d28d4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Desktop(VDI)",
+    "id": "/providers/Microsoft.Support/services/722ccc66-c988-d2ac-1ec6-b7aebc857f2d/problemClassifications/e44772d1-54fa-e725-2014-6d70f7f820ae",
+    "name": "e44772d1-54fa-e725-2014-6d70f7f820ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Desktop(VDI) with Citrix Cloud",
+    "id": "/providers/Microsoft.Support/services/722ccc66-c988-d2ac-1ec6-b7aebc857f2d/problemClassifications/be5e9b3d-3257-ce3c-70ba-58e424b54251",
+    "name": "be5e9b3d-3257-ce3c-70ba-58e424b54251",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

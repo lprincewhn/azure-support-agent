@@ -1,0 +1,164 @@
+[
+  {
+    "displayName": "Capacity Management / Allow Listing Request",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/6a8fb0b8-59e5-cfc3-6ad3-5aaa6d210a66",
+    "name": "6a8fb0b8-59e5-cfc3-6ad3-5aaa6d210a66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Customer requests additional ExR Circuit",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/60ef8c03-41b4-93d2-8beb-c86912f9eff2",
+    "name": "60ef8c03-41b4-93d2-8beb-c86912f9eff2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Customer requests additional node quota",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/01bd540b-ff25-d79d-f676-12dd6fcbdb40",
+    "name": "01bd540b-ff25-d79d-f676-12dd6fcbdb40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Deleting a node/cluster",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/266d9173-4108-5d8c-6dcf-73692ba5de77",
+    "name": "266d9173-4108-5d8c-6dcf-73692ba5de77",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Deploying a node/cluster",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/c2c235cb-92a2-161d-00c3-b1057c5402ad",
+    "name": "c2c235cb-92a2-161d-00c3-b1057c5402ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Scaling a node/cluster",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/4a1f7906-5d3a-5481-28b2-4fa90d1bc127",
+    "name": "4a1f7906-5d3a-5481-28b2-4fa90d1bc127",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity between Azure vNet and Nutanix Cluster",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/69e57d39-7573-eced-4191-def6ff3640db",
+    "name": "69e57d39-7573-eced-4191-def6ff3640db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity between internet and Nutanix Cluster",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/51a610a9-2e3c-ce19-39d2-318feed78319",
+    "name": "51a610a9-2e3c-ce19-39d2-318feed78319",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity between onPrem and Nutanix Cluster",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/69beda46-e635-599e-d9a1-e6c13f01458e",
+    "name": "69beda46-e635-599e-d9a1-e6c13f01458e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Issue is not Described here",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/7c78ecfa-2bc4-0f25-95fe-58a4dee70bc1",
+    "name": "7c78ecfa-2bc4-0f25-95fe-58a4dee70bc1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Nutanix Layer Issues / Cost Analysis and Governance",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/77c37372-6617-1ebf-a982-a2bc57ee7b15",
+    "name": "77c37372-6617-1ebf-a982-a2bc57ee7b15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Nutanix Layer Issues / Nutanix Cluster Management issues",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/e51886b9-8902-e542-357e-826f5fb76ce1",
+    "name": "e51886b9-8902-e542-357e-826f5fb76ce1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Nutanix Layer Issues / Nutanix SDN/Networking Issue",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/f1ace965-9b2b-55d5-cf52-b0ffccda493a",
+    "name": "f1ace965-9b2b-55d5-cf52-b0ffccda493a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Nutanix Layer Issues / Nutanix User Management",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/b07b95e3-5e32-aae2-536a-c28730744077",
+    "name": "b07b95e3-5e32-aae2-536a-c28730744077",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Nutanix Layer Issues / Nutanix VM workloads",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/63d32f30-174b-bec3-3ca2-7511c63d023b",
+    "name": "63d32f30-174b-bec3-3ca2-7511c63d023b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Nutanix Layer Issues / Operational: Health, Alerts, Backup and Recovery",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/dfb736c8-3c44-ca2e-fa86-f5192c83e8ce",
+    "name": "dfb736c8-3c44-ca2e-fa86-f5192c83e8ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Compute Performance Issues",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/7e8a7dbd-258a-093e-5025-db0818a13558",
+    "name": "7e8a7dbd-258a-093e-5025-db0818a13558",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Network Performance Issues",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/a3687b05-5cca-b928-4864-e47476e067fa",
+    "name": "a3687b05-5cca-b928-4864-e47476e067fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Storage Performance Issue",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/d47abf30-568f-6d8c-cb7c-86c2e8ae2d6c",
+    "name": "d47abf30-568f-6d8c-cb7c-86c2e8ae2d6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Identity Management / Active Directory and Authentication Issues",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/48368e72-a1e4-b425-b2af-56d61cf2b942",
+    "name": "48368e72-a1e4-b425-b2af-56d61cf2b942",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Identity Management / App registration Issue",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/072af7a8-5423-9a5b-2713-179263c361a7",
+    "name": "072af7a8-5423-9a5b-2713-179263c361a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Management / Access to Prism/Management Portal",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/ce23ffdc-4462-3d2c-2bbd-a8759ea4330b",
+    "name": "ce23ffdc-4462-3d2c-2bbd-a8759ea4330b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Management / Access to services in Azure",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/ae4248d4-79fc-f987-15b4-e2cff97196ca",
+    "name": "ae4248d4-79fc-f987-15b4-e2cff97196ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Management / Access to services onPrem/internet/other clouds",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/f8d4cded-eca7-5228-0787-f26749299e07",
+    "name": "f8d4cded-eca7-5228-0787-f26749299e07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Management / DNS/AD issue",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/0ad4e652-db37-748e-0d90-cca664b0f9be",
+    "name": "0ad4e652-db37-748e-0d90-cca664b0f9be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Management / Missing Node",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/2e6088bd-c326-95e1-c0bf-30627328877c",
+    "name": "2e6088bd-c326-95e1-c0bf-30627328877c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Management / NTP Issues",
+    "id": "/providers/Microsoft.Support/services/e7735f37-971a-bdb3-8222-3628413e826a/problemClassifications/71953a8a-7857-e093-814c-2be062beadfe",
+    "name": "71953a8a-7857-e093-814c-2be062beadfe",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

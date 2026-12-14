@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "All VMs in Azure Start-Stop V2 Solution fail to start or stop",
+    "id": "/providers/Microsoft.Support/services/0ef96678-fa9b-9ea2-2cdc-39ee36e1f4db/problemClassifications/e6b852c4-2a6a-ad25-112d-ca578d2e519d",
+    "name": "e6b852c4-2a6a-ad25-112d-ca578d2e519d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Start-Stop V2 Solution execution fails with 403 Forbidden status",
+    "id": "/providers/Microsoft.Support/services/0ef96678-fa9b-9ea2-2cdc-39ee36e1f4db/problemClassifications/d3d41dd9-73fc-042b-1b98-2ae0b2f64f3a",
+    "name": "d3d41dd9-73fc-042b-1b98-2ae0b2f64f3a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot deploy Azure Start-Stop V2 Solution",
+    "id": "/providers/Microsoft.Support/services/0ef96678-fa9b-9ea2-2cdc-39ee36e1f4db/problemClassifications/b6cc7d35-5439-43ae-a602-04e03a5e867a",
+    "name": "b6cc7d35-5439-43ae-a602-04e03a5e867a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Questions about how to configure Azure Start-Stop V2",
+    "id": "/providers/Microsoft.Support/services/0ef96678-fa9b-9ea2-2cdc-39ee36e1f4db/problemClassifications/ca8c4398-fc51-3bd6-ebd0-4905899f1be9",
+    "name": "ca8c4398-fc51-3bd6-ebd0-4905899f1be9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Some VMs in Azure Start-Stop V2 Solution fail to start or stop",
+    "id": "/providers/Microsoft.Support/services/0ef96678-fa9b-9ea2-2cdc-39ee36e1f4db/problemClassifications/f8fb1bff-6170-653e-494b-ea873aad2ae5",
+    "name": "f8fb1bff-6170-653e-494b-ea873aad2ae5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VMs in Azure Start-Stop V2 Solution don't start or stop in correct sequence",
+    "id": "/providers/Microsoft.Support/services/0ef96678-fa9b-9ea2-2cdc-39ee36e1f4db/problemClassifications/a2a8a4dc-7484-a369-75ff-59785fb3fc46",
+    "name": "a2a8a4dc-7484-a369-75ff-59785fb3fc46",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Definition bandwidth or performance problems",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/d62b121f-c5da-ab5f-fbe9-8da8f9cc13e8",
+    "name": "d62b121f-c5da-ab5f-fbe9-8da8f9cc13e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Definition deployment issues",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/8a3b1132-3871-047d-7717-8953e2b5e3cc",
+    "name": "8a3b1132-3871-047d-7717-8953e2b5e3cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Definition details",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/d52c5ef3-c2ee-c6cf-625c-e8066c113e62",
+    "name": "d52c5ef3-c2ee-c6cf-625c-e8066c113e62",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Definition update error",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/3ccee52f-0624-3225-e129-0e3e90f3222b",
+    "name": "3ccee52f-0624-3225-e129-0e3e90f3222b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Detection information (threat, hash, context)",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/e2a08676-3ca0-97d5-e58a-c7afa79a34b1",
+    "name": "e2a08676-3ca0-97d5-e58a-c7afa79a34b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Malware false positive",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/9f485f27-59f4-242e-83bb-b462c311a406",
+    "name": "9f485f27-59f4-242e-83bb-b462c311a406",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Malware is not cleaned, detected, or quarantined",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/2cc6295f-f8d9-4aad-61af-eafad7fba44b",
+    "name": "2cc6295f-f8d9-4aad-61af-eafad7fba44b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Other",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/3174bb2b-7c0f-058e-0525-e668328a9632",
+    "name": "3174bb2b-7c0f-058e-0525-e668328a9632",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Problems caused by malware cleaning or malware remediation",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/291e04dd-fb9e-c141-0adb-68758393e269",
+    "name": "291e04dd-fb9e-c141-0adb-68758393e269",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Sample submission",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/910a7194-7569-345c-3376-ced2b70f6ac0",
+    "name": "910a7194-7569-345c-3376-ced2b70f6ac0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Anti-malware Definition Detection (Signatures) / Security portal (MMPC)",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/8c84ffa0-4008-6759-1d7a-4cc195d960ee",
+    "name": "8c84ffa0-4008-6759-1d7a-4cc195d960ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Deployment / Current anti-malware clients are not uninstalled or get reinstalled",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/bb73fdb1-4961-5677-5599-971c6b09949a",
+    "name": "bb73fdb1-4961-5677-5599-971c6b09949a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Deployment / General deployment questions",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/39fbf840-3fdf-dd01-231a-c4041bc53cbc",
+    "name": "39fbf840-3fdf-dd01-231a-c4041bc53cbc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Deployment / Other",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/910d6a98-5a3e-74ff-dffa-aec3080b3e80",
+    "name": "910d6a98-5a3e-74ff-dffa-aec3080b3e80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Policy / Guidance about how to design policies",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/062cdb8c-f799-1403-2548-823de09fef1e",
+    "name": "062cdb8c-f799-1403-2548-823de09fef1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Policy / Other",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/e316d772-4e48-9f0f-8dbd-c88d191c721c",
+    "name": "e316d772-4e48-9f0f-8dbd-c88d191c721c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Policy / Policy editing, policy deployment, or policy adherence",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/b918c89f-ff74-c3e9-dcb9-311645dc7177",
+    "name": "b918c89f-ff74-c3e9-dcb9-311645dc7177",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Policy / Policy exclusions",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/4851341e-8124-2c3e-f3fc-13be6e23a5ee",
+    "name": "4851341e-8124-2c3e-f3fc-13be6e23a5ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Problems / Application compatibility (another application has problems)",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/3958e508-965f-b484-e0c5-0d7d16b609e9",
+    "name": "3958e508-965f-b484-e0c5-0d7d16b609e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Problems / Endpoint Protection client stops responding or crashes",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/418b6ac3-11f7-0bff-da7d-cb996c906d56",
+    "name": "418b6ac3-11f7-0bff-da7d-cb996c906d56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Problems / Interoperability with other security product",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/6562af7b-58f8-4e72-17b5-57f36333e0b9",
+    "name": "6562af7b-58f8-4e72-17b5-57f36333e0b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Problems / Other",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/4e638b81-d82e-dc52-c938-1b9aee34d957",
+    "name": "4e638b81-d82e-dc52-c938-1b9aee34d957",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Problems / Performance",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/eaa9ed57-ec0d-99e0-d263-d5121d6b1056",
+    "name": "eaa9ed57-ec0d-99e0-d263-d5121d6b1056",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Problems / Scan issues",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/72532108-a457-fe4d-c7e1-92a126928bf3",
+    "name": "72532108-a457-fe4d-c7e1-92a126928bf3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Problems / Scanning errors",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/30d2d559-2a2c-615d-ec54-be89fbec7591",
+    "name": "30d2d559-2a2c-615d-ec54-be89fbec7591",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Problems / User interface",
+    "id": "/providers/Microsoft.Support/services/a96cb196-59fe-00a7-5ff7-889765d10494/problemClassifications/3ffb1434-a553-73cc-079f-70090c457a1e",
+    "name": "3ffb1434-a553-73cc-079f-70090c457a1e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "displayName": "Client Tools and Portal / Azure Data Studio (ADS)",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/7662f3dd-5906-4c59-c02a-c5938923d730",
+    "name": "7662f3dd-5906-4c59-c02a-c5938923d730",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Tools and Portal / Monitoring (Metrics and Logging)",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/4e854c96-add2-cd35-4019-53173f826cb1",
+    "name": "4e854c96-add2-cd35-4019-53173f826cb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Tools and Portal / Other client tools and APIs (ODBC, OLE DB, .NET, JDBC)",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/b0053bab-cf14-b5a9-2711-8af8afd8da33",
+    "name": "b0053bab-cf14-b5a9-2711-8af8afd8da33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Tools and Portal / PowerShell, Azure CLI and REST APIs",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/ccc38b3f-d4bd-0583-232f-b62b9dc1f35a",
+    "name": "ccc38b3f-d4bd-0583-232f-b62b9dc1f35a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Tools and Portal / SQL Server Data Tools (SSDT) and Azure DevOps CI/CD",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/f0747367-c572-78c4-2241-c493ac1c1df7",
+    "name": "f0747367-c572-78c4-2241-c493ac1c1df7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Tools and Portal / SQL Server Management Studio (SSMS)",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/acf338e9-03cc-25b0-14a6-6b14c7b70e84",
+    "name": "acf338e9-03cc-25b0-14a6-6b14c7b70e84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / Client drivers and APIs",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/1a326fd3-abd8-cc9f-d105-e17ed751d97e",
+    "name": "1a326fd3-abd8-cc9f-d105-e17ed751d97e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / Logins and Users",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/cf031b32-f8ea-fe6d-02d2-706767d8debc",
+    "name": "cf031b32-f8ea-fe6d-02d2-706767d8debc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / Network settings, TCP ports and firewalls",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/6c2b2415-da02-411b-4093-e6b16c0280a0",
+    "name": "6c2b2415-da02-411b-4093-e6b16c0280a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / Private links",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/9b537054-788b-bffa-873c-e5d376ee7cc5",
+    "name": "9b537054-788b-bffa-873c-e5d376ee7cc5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / VNET Service Endpoints",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/96285cce-c26c-cac0-bdb9-048dc52d5582",
+    "name": "96285cce-c26c-cac0-bdb9-048dc52d5582",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Cannot open server y requested by the login (Error 40532 or 40615)",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/c626eb57-2704-1398-3d8b-56f6f8ee986e",
+    "name": "c626eb57-2704-1398-3d8b-56f6f8ee986e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Connection timeouts",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/a8f1521a-e696-4795-214b-3b41774b015a",
+    "name": "a8f1521a-e696-4795-214b-3b41774b015a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Database X on server Y is not currently available (Error 40613)",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/82bba05f-dbe5-ef97-51d7-a878aed0001a",
+    "name": "82bba05f-dbe5-ef97-51d7-a878aed0001a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Dropped connections",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/458667d2-a058-cfa2-2e38-cb4652366893",
+    "name": "458667d2-a058-cfa2-2e38-cb4652366893",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Login failed (Error 18456)",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/c16f516f-668a-d531-7921-4a567fb72e18",
+    "name": "c16f516f-668a-d531-7921-4a567fb72e18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Other error not listed",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/cb4f65bc-6499-a2a4-5296-4f12db7388d2",
+    "name": "cb4f65bc-6499-a2a4-5296-4f12db7388d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Resource Health events",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/78d61d53-f659-cd7e-295f-d1ce28957b88",
+    "name": "78d61d53-f659-cd7e-295f-d1ce28957b88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Scale, Pause, Resume or Delete / Billing",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/d2261515-323d-bc11-d72d-658f55cf262d",
+    "name": "d2261515-323d-bc11-d72d-658f55cf262d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Scale, Pause, Resume or Delete / Create or delete a dedicated SQL pool",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/9942b868-1662-8d9c-41fe-2ee1216222cc",
+    "name": "9942b868-1662-8d9c-41fe-2ee1216222cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Scale, Pause, Resume or Delete / Creating Workspace for existing dedicated SQL pool (SQL DW) instances",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/dbcfc5b3-01b3-1f57-311b-cbb2728bfad6",
+    "name": "dbcfc5b3-01b3-1f57-311b-cbb2728bfad6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Scale, Pause, Resume or Delete / Deployments using ARM templates, REST API, Powershell or Azure CLI",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/d504a4d6-77a0-d6e2-a0e3-6c617bfe93c8",
+    "name": "d504a4d6-77a0-d6e2-a0e3-6c617bfe93c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Scale, Pause, Resume or Delete / Pause or resume dedicated SQL pool",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/e8e588b5-a36c-6ff0-2cf2-a125daa4a5b5",
+    "name": "e8e588b5-a36c-6ff0-2cf2-a125daa4a5b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Scale, Pause, Resume or Delete / Scale a dedicated SQL pool",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/973c4b28-02c5-a8b7-36cf-e59ac45e2605",
+    "name": "973c4b28-02c5-a8b7-36cf-e59ac45e2605",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Import, Export (ETL) and Migration / Migrate data to a dedicated SQL pool",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/f453b1e6-6b57-8157-8070-2389fe8f06ad",
+    "name": "f453b1e6-6b57-8157-8070-2389fe8f06ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Import, Export (ETL) and Migration / Move data between different SQL pools",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/4c101eff-e8b6-9c26-66a4-5283f599f2df",
+    "name": "4c101eff-e8b6-9c26-66a4-5283f599f2df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Import, Export (ETL) and Migration / Other data loading questions",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/eacdb13f-3bea-3383-26a8-3757d3aeab64",
+    "name": "eacdb13f-3bea-3383-26a8-3757d3aeab64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Import, Export (ETL) and Migration / Using Azure Data Factory",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/d0178a8d-1141-e682-e1ed-808ba0b02cac",
+    "name": "d0178a8d-1141-e682-e1ed-808ba0b02cac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Import, Export (ETL) and Migration / Using Azure Databricks",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/78d8dd64-fdf4-9192-0eec-1f4664443f42",
+    "name": "78d8dd64-fdf4-9192-0eec-1f4664443f42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Import, Export (ETL) and Migration / Using bcp or SQLBulkCopy API",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/2250d11a-1a6a-859c-c884-fcb6e870fe67",
+    "name": "2250d11a-1a6a-859c-c884-fcb6e870fe67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Import, Export (ETL) and Migration / Using COPY INTO",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/ac7bdcbc-d402-83e6-50c4-3491ef5cfd53",
+    "name": "ac7bdcbc-d402-83e6-50c4-3491ef5cfd53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Import, Export (ETL) and Migration / Using Polybase",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/4bf87bb4-ca9b-43b0-f4d7-f16eb80b0c34",
+    "name": "4bf87bb4-ca9b-43b0-f4d7-f16eb80b0c34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Import, Export (ETL) and Migration / Using SSIS",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/e60f1527-a4da-60cb-1b7a-2542433a21bb",
+    "name": "e60f1527-a4da-60cb-1b7a-2542433a21bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance Schedules, Backup and Restore / Backup, Restore and recovery strategy guidance",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/594052fb-c7c8-bec8-6b5d-0add35734c33",
+    "name": "594052fb-c7c8-bec8-6b5d-0add35734c33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance Schedules, Backup and Restore / Configuring Maintenance Schedule Window and notifications",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/11bead5a-5669-8047-42e9-1103381ad378",
+    "name": "11bead5a-5669-8047-42e9-1103381ad378",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance Schedules, Backup and Restore / Maintenance event outside of maintenance window",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/efa0352e-0803-70dd-824b-ad9b1d9d5c8d",
+    "name": "efa0352e-0803-70dd-824b-ad9b1d9d5c8d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance Schedules, Backup and Restore / Restoring from backup",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/5cbe5543-9a4d-335b-e38f-6c8138c4b9ca",
+    "name": "5cbe5543-9a4d-335b-e38f-6c8138c4b9ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Accessing storage",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/b2fb3122-56bc-39d8-1acc-2857c7cf4fbd",
+    "name": "b2fb3122-56bc-39d8-1acc-2857c7cf4fbd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Blocking and deadlocks",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/b87a960c-8514-a77f-e1f9-1ad4b32f7b49",
+    "name": "b87a960c-8514-a77f-e1f9-1ad4b32f7b49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Other errors and exceptions",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/6bc92bd8-e23d-1f2c-75fc-76c3ad4018c1",
+    "name": "6bc92bd8-e23d-1f2c-75fc-76c3ad4018c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Query optimization and performance tuning guidance",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/f02eb0fb-667f-e13c-4884-c1ea77fed77a",
+    "name": "f02eb0fb-667f-e13c-4884-c1ea77fed77a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Query timeouts",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/aa5cf2d5-0a7e-9f84-3225-c0ec49a886e3",
+    "name": "aa5cf2d5-0a7e-9f84-3225-c0ec49a886e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Slow or hung query",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/7fc56d74-f45c-c0fd-7e1e-d97f496d20af",
+    "name": "7fc56d74-f45c-c0fd-7e1e-d97f496d20af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / TempDB errors",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/e84fefc9-9098-2645-fc4e-2768e0adf585",
+    "name": "e84fefc9-9098-2645-fc4e-2768e0adf585",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Workload Management",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/d2a27772-9de5-e717-a681-c62d84cdb207",
+    "name": "d2a27772-9de5-e717-a681-c62d84cdb207",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Access control to SQL endpoints and objects",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/013ac484-fec5-ec46-8756-f0ed7969347d",
+    "name": "013ac484-fec5-ec46-8756-f0ed7969347d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Access control to storage",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/18d441dc-c124-39b0-aa67-ec607e3ed591",
+    "name": "18d441dc-c124-39b0-aa67-ec607e3ed591",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Advanced Threat Protection",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/9543ae46-9319-ca3d-8571-074216152c34",
+    "name": "9543ae46-9319-ca3d-8571-074216152c34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Auditing",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/1cb2193e-3d74-b5a6-f42c-7f4ab1b0b14c",
+    "name": "1cb2193e-3d74-b5a6-f42c-7f4ab1b0b14c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Column-level and row-level security, column-level encryption",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/8ce1385f-a2cc-e0d0-68f0-b3264ea1560d",
+    "name": "8ce1385f-a2cc-e0d0-68f0-b3264ea1560d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Data Discovery and Classification",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/47b5a29a-0461-5256-2440-3a45abdc1703",
+    "name": "47b5a29a-0461-5256-2440-3a45abdc1703",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Dynamic Data Masking",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/a7dd7291-0644-78f2-a931-e21f9fa91183",
+    "name": "a7dd7291-0644-78f2-a931-e21f9fa91183",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Transparent Data Encryption (TDE) and customer-managed keys (CMK)",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/e6ba4d52-299b-c0d5-e52b-86f2699b7028",
+    "name": "e6ba4d52-299b-c0d5-e52b-86f2699b7028",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Vulnerability assessment",
+    "id": "/providers/Microsoft.Support/services/6175465c-97bb-e2fe-3e94-a8ffccdb3dd1/problemClassifications/1e2952ae-2b83-c7a5-f22f-2bbfa4d126de",
+    "name": "1e2952ae-2b83-c7a5-f22f-2bbfa4d126de",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

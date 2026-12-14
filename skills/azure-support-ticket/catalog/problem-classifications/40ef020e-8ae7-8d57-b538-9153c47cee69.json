@@ -1,0 +1,338 @@
+[
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / AG Configuration (create, alter, remove) or General questions",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/19eb9efe-2dc6-063d-b8ed-4afc69f130f5",
+    "name": "19eb9efe-2dc6-063d-b8ed-4afc69f130f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / AG Data Movement (redo, synchronization, latency)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/6098c17a-ac9a-71ff-76a5-44e8cd0a204b",
+    "name": "6098c17a-ac9a-71ff-76a5-44e8cd0a204b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / Availability Group(AG) Failover and Failure",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/c6ae426a-1244-6a3a-2adc-8431b93f0e20",
+    "name": "c6ae426a-1244-6a3a-2adc-8431b93f0e20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / Clustering technologies",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/a44ed411-cb2d-c891-0329-ea146d02639e",
+    "name": "a44ed411-cb2d-c891-0329-ea146d02639e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / Connection to AG (listener, read-only replicas, load balancer, DNN)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/23ce80a8-309f-8a8d-8708-b310368a5bdb",
+    "name": "23ce80a8-309f-8a8d-8708-b310368a5bdb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / Connection to FCI (load balancer, VNN, DNN)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/f07476f5-bb04-fb5b-09fa-ee2d872b88ff",
+    "name": "f07476f5-bb04-fb5b-09fa-ee2d872b88ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / Database mirroring",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/956d3cf7-d1a4-0bd8-d71c-d655eb6db46f",
+    "name": "956d3cf7-d1a4-0bd8-d71c-d655eb6db46f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / FCI Configuration (create, alter, remove) or General questions",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/45476875-3e04-cf50-de6c-32e02c7e8e96",
+    "name": "45476875-3e04-cf50-de6c-32e02c7e8e96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / Log shipping",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/1413b4d0-a936-e928-f47b-81460ea28740",
+    "name": "1413b4d0-a936-e928-f47b-81460ea28740",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Always On (AG and Failover Cluster Instance) / SQL Replication",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/e78bf686-f834-d301-92fa-e2cd25f8b720",
+    "name": "e78bf686-f834-d301-92fa-e2cd25f8b720",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Automated or Managed backup",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/72d14431-fb9e-7a21-0fa8-d3e4ac446e7a",
+    "name": "72d14431-fb9e-7a21-0fa8-d3e4ac446e7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Backup Database to disk or URL (Azure Storage)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/38c81d7b-4e45-7de9-ef14-826c110c293e",
+    "name": "38c81d7b-4e45-7de9-ef14-826c110c293e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Restore Database from disk or URL (Azure Storage)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/5ad83cc4-9cb6-96b2-e47c-3f7c81be7757",
+    "name": "5ad83cc4-9cb6-96b2-e47c-3f7c81be7757",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / SQL Database Backup or Restore is slow",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/5d27baf4-4346-1ec5-fbe8-3f3d206b52aa",
+    "name": "5d27baf4-4346-1ec5-fbe8-3f3d206b52aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my VM",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/45854b7f-7e61-db3b-aaef-4b93452db351",
+    "name": "45854b7f-7e61-db3b-aaef-4b93452db351",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to SQL Instance",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/bbced0ca-41db-1090-add7-919480c1a25a",
+    "name": "bbced0ca-41db-1090-add7-919480c1a25a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / All operations on SQL are slow",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/8d7964d6-457f-6e8b-2bd7-507d76c2bc7a",
+    "name": "8d7964d6-457f-6e8b-2bd7-507d76c2bc7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / High CPU utilization by SQL",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/700b7373-442e-1065-7a07-8900132b2934",
+    "name": "700b7373-442e-1065-7a07-8900132b2934",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / High Memory utilization by SQL",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/e3047edd-cdd5-47cd-b6b9-6c99277b0644",
+    "name": "e3047edd-cdd5-47cd-b6b9-6c99277b0644",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Issues with Index operations and Statistics",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/c5c26bf4-6b0a-2f75-78a3-506880c5382f",
+    "name": "c5c26bf4-6b0a-2f75-78a3-506880c5382f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Query performance or timeout, Blocking, Deadlocks",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/31d4616a-3b97-d50c-4554-68869426174b",
+    "name": "31d4616a-3b97-d50c-4554-68869426174b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Virtual machine is slow or unresponsive",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/39aecc70-1a0b-eb6b-6ab9-e4934092f0ba",
+    "name": "39aecc70-1a0b-eb6b-6ab9-e4934092f0ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication, Log shipping and Mirroring / Database Mirroring (DBM)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/f203b991-52a8-af21-53b9-0d8b08ebb73c",
+    "name": "f203b991-52a8-af21-53b9-0d8b08ebb73c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication, Log shipping and Mirroring / Log Shipping",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/63240426-9a02-020e-f4b4-345cac4cf5ed",
+    "name": "63240426-9a02-020e-f4b4-345cac4cf5ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication, Log shipping and Mirroring / SQL Replication, Change Tracking, Change Data Capture",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/cdfa6862-934f-357c-b1fb-862347b2e217",
+    "name": "cdfa6862-934f-357c-b1fb-862347b2e217",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / Cannot start SQL Service",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/a78dae41-427d-064a-5a35-b5cf927df25f",
+    "name": "a78dae41-427d-064a-5a35-b5cf927df25f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / Database Mail",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/3d17a3bd-8090-656b-3753-e08d4339a3d8",
+    "name": "3d17a3bd-8090-656b-3753-e08d4339a3d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / Database space issues",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/f7c87420-3d37-7852-5d19-da4c38c2849d",
+    "name": "f7c87420-3d37-7852-5d19-da4c38c2849d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / Database(Corrupt, recovery pending, suspect)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/9c76e0dd-df60-838e-10b9-375aa163842a",
+    "name": "9c76e0dd-df60-838e-10b9-375aa163842a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / Issues with Tools (SSMS,ADS,SQLCMD,SQL PS)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/9a952d75-c265-0c36-e472-78bc516edb30",
+    "name": "9a952d75-c265-0c36-e472-78bc516edb30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / Linked Server, Distributed Transactions (MSDTC)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/74a0cb62-86e7-b47c-b6ff-0a5f58e93a31",
+    "name": "74a0cb62-86e7-b47c-b6ff-0a5f58e93a31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / Machine Learning Services (in database)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/742fe83a-eb06-9101-16d3-cfd83554e0c0",
+    "name": "742fe83a-eb06-9101-16d3-cfd83554e0c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / Migrate to SQL VM",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/94b94f0f-ee3f-489c-612f-ce96515d1252",
+    "name": "94b94f0f-ee3f-489c-612f-ce96515d1252",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/0a218d32-4f34-f8bd-6ce1-c9cbf1a4d115",
+    "name": "0a218d32-4f34-f8bd-6ce1-c9cbf1a4d115",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / Polybase",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/f9046b82-3517-40ae-6aa3-0a76d2a0e22c",
+    "name": "f9046b82-3517-40ae-6aa3-0a76d2a0e22c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / SQL Server Agent service and SQL Agent jobs",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/87f80ec6-12d9-d240-c0f0-5128cbae5ae7",
+    "name": "87f80ec6-12d9-d240-c0f0-5128cbae5ae7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Administration and Management / SQL server generated memory dumps",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/d2fd4c84-fed3-f66b-2290-e90d3907a601",
+    "name": "d2fd4c84-fed3-f66b-2290-e90d3907a601",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Licensing, Installation and Patching / Change SQL License to PAYG, AHUB , DR on Portal",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/cd1f84f1-fba1-6248-c7fc-45adb0dc857c",
+    "name": "cd1f84f1-fba1-6248-c7fc-45adb0dc857c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Licensing, Installation and Patching / Change SQL Server Version or Edition inside VM",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/bb5e85ab-0e90-9baf-085a-f1f431869d1d",
+    "name": "bb5e85ab-0e90-9baf-085a-f1f431869d1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Licensing, Installation and Patching / Failed to install SQL, CU, Service Pack or Patch",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/9d26eeb6-1ce7-3b4a-e674-07ca2f5bc728",
+    "name": "9d26eeb6-1ce7-3b4a-e674-07ca2f5bc728",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Licensing, Installation and Patching / General Licensing questions",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/44463bdc-037c-7030-5630-c4247cb463bc",
+    "name": "44463bdc-037c-7030-5630-c4247cb463bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Licensing, Installation and Patching / Modernization Advisor",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/51a75ce5-2288-e5c8-56c3-bb9899305622",
+    "name": "51a75ce5-2288-e5c8-56c3-bb9899305622",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Licensing, Installation and Patching / SQL IaaS Agent Extension and Features",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/a775cca7-4706-0cc2-2c4b-26016cc9ef83",
+    "name": "a775cca7-4706-0cc2-2c4b-26016cc9ef83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Licensing, Installation and Patching / SQL image provisioning",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/0240003a-9fb4-9b87-60fb-aca99a28368f",
+    "name": "0240003a-9fb4-9b87-60fb-aca99a28368f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Integration Services (SSIS) / Crash or unexpected termination in package execution",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/c63a44ff-3edb-66df-1cd2-6d4f54812eb6",
+    "name": "c63a44ff-3edb-66df-1cd2-6d4f54812eb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Integration Services (SSIS) / Issue in Package deployment",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/9694f5f6-a65b-24e9-435f-2c9d8b25d048",
+    "name": "9694f5f6-a65b-24e9-435f-2c9d8b25d048",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Integration Services (SSIS) / Issue in performance of package execution",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/04a19860-19d7-3ecc-b004-58a9cb79dca8",
+    "name": "04a19860-19d7-3ecc-b004-58a9cb79dca8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Integration Services (SSIS) / Issue in SSIS Service",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/0670bf89-60d0-81e8-3c9c-ea8f3ae17be1",
+    "name": "0670bf89-60d0-81e8-3c9c-ea8f3ae17be1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Integration Services (SSIS) / Issue or errors in package execution",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/9ae4a0dd-ee94-2c56-005e-042b19150853",
+    "name": "9ae4a0dd-ee94-2c56-005e-042b19150853",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Security / Authorization issues (Users, Roles, Permissions)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/9ae29eb1-3d9e-f0f5-480b-ed5b2c66d602",
+    "name": "9ae29eb1-3d9e-f0f5-480b-ed5b2c66d602",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Security / Certificate Management, SSL and TLS",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/0e5822d2-be3e-1e76-a0d8-11fdb11f875b",
+    "name": "0e5822d2-be3e-1e76-a0d8-11fdb11f875b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Security / Encryption, TDE, Azure Key Vault (AKV)",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/34cdf090-b690-e9d5-ff0e-00fa45888438",
+    "name": "34cdf090-b690-e9d5-ff0e-00fa45888438",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Security / Microsoft Entra authentication for SQL",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/85edcd93-fb91-e6b9-f5fe-b834988aa089",
+    "name": "85edcd93-fb91-e6b9-f5fe-b834988aa089",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Security / SQL Auditing",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/16e481ef-0343-70e8-1611-74cc49f6b01f",
+    "name": "16e481ef-0343-70e8-1611-74cc49f6b01f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine Management / Cannot stop, start or restart a VM",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/d0a9d3ad-2417-74f1-0ee6-5bc021759606",
+    "name": "d0a9d3ad-2417-74f1-0ee6-5bc021759606",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine Management / Virtual machine restarts",
+    "id": "/providers/Microsoft.Support/services/40ef020e-8ae7-8d57-b538-9153c47cee69/problemClassifications/bac9129b-9fe8-762d-b89b-98def211d208",
+    "name": "bac9129b-9fe8-762d-b89b-98def211d208",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

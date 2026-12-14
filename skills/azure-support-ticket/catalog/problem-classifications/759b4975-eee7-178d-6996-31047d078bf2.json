@@ -1,0 +1,206 @@
+[
+  {
+    "displayName": "Classic resource issues",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/f409cfe3-bd3f-84c8-3712-1c355e29fa5d",
+    "name": "f409cfe3-bd3f-84c8-3712-1c355e29fa5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Circuit / Circuit is in a failed state",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/b122d0d1-0721-f707-8c9a-d3266a05992d",
+    "name": "b122d0d1-0721-f707-8c9a-d3266a05992d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Circuit / Downgrade Circuit SKU or Bandwidth",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/173b0e85-84d5-f7b4-4725-e405e980965e",
+    "name": "173b0e85-84d5-f7b4-4725-e405e980965e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Circuit / Other issues with circuit creation",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/cf597290-1ad6-d841-99fc-d47072c40810",
+    "name": "cf597290-1ad6-d841-99fc-d47072c40810",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Circuit / Upgrade Circuit SKU or Bandwidth",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/cc01e3be-37f6-a828-d5f3-c4a57ca18560",
+    "name": "cc01e3be-37f6-a828-d5f3-c4a57ca18560",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Gateway / Access issues to ExpressRoute resources",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/dd3838f9-bb33-cc62-c848-19df0b25f0c2",
+    "name": "dd3838f9-bb33-cc62-c848-19df0b25f0c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Gateway / Configure Maintenance Window",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/5c4cee5d-a098-4831-f3d7-fdedad88c685",
+    "name": "5c4cee5d-a098-4831-f3d7-fdedad88c685",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Gateway / ExpressRoute and VPN Gateway coexistence",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/0d7bc25a-a5fe-4655-e3b8-57e71f71d72d",
+    "name": "0d7bc25a-a5fe-4655-e3b8-57e71f71d72d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Gateway / Issues in configuring ExpressRoute Gateway",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/a290a31d-727b-1ee4-9637-963c101bebb5",
+    "name": "a290a31d-727b-1ee4-9637-963c101bebb5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Gateway / SKU Changes",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/90722f15-8081-3582-f09a-eee7d3ec66a0",
+    "name": "90722f15-8081-3582-f09a-eee7d3ec66a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Peerings, FastPath, Global Reach / ExpressRoute Global Reach",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/07592935-e4fe-03a6-1c9a-245123dbae6e",
+    "name": "07592935-e4fe-03a6-1c9a-245123dbae6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Peerings, FastPath, Global Reach / FastPath",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/8eb83003-262a-fccc-6d02-88afe2b2c597",
+    "name": "8eb83003-262a-fccc-6d02-88afe2b2c597",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Peerings, FastPath, Global Reach / Microsoft Peering",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/a4616177-9fc0-24fe-20d3-289ab93ad3f6",
+    "name": "a4616177-9fc0-24fe-20d3-289ab93ad3f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring ExpressRoute Peerings, FastPath, Global Reach / Private Peering",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/19ab803d-6a8c-cd31-6959-ad2be043f2a7",
+    "name": "19ab803d-6a8c-cd31-6959-ad2be043f2a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity & Performance Issues / Issue across Microsoft Peering (Azure Public, M365, O365 service)",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/346a7f9c-3e2a-d757-ab5f-07ddc02934d8",
+    "name": "346a7f9c-3e2a-d757-ab5f-07ddc02934d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity & Performance Issues / Issue with Private peering",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/5eeac25e-b74e-c079-d92b-8e42f5fd431f",
+    "name": "5eeac25e-b74e-c079-d92b-8e42f5fd431f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity & Performance Issues / Other related issues",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/cff932c9-6384-ea54-38c0-440f459f31ae",
+    "name": "cff932c9-6384-ea54-38c0-440f459f31ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity & Performance Issues / Rate Limiting",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/f372bdb2-23b8-beb5-7cbb-3c6ad8cde6bc",
+    "name": "f372bdb2-23b8-beb5-7cbb-3c6ad8cde6bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "De-provisioning Issues / ExpressRoute Circuit",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/a83622d7-d94a-8811-f012-cc79a343a359",
+    "name": "a83622d7-d94a-8811-f012-cc79a343a359",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "De-provisioning Issues / ExpressRoute Gateway",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/798d14bd-c5e2-d316-0383-a46ebc22c405",
+    "name": "798d14bd-c5e2-d316-0383-a46ebc22c405",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "De-provisioning Issues / ExpressRoute Global Reach",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/db3b11d1-064e-11d9-5f15-652e06351b19",
+    "name": "db3b11d1-064e-11d9-5f15-652e06351b19",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "De-provisioning Issues / ExpressRoute Peerings",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/b13c519c-5f31-e812-00d5-24879c7f788f",
+    "name": "b13c519c-5f31-e812-00d5-24879c7f788f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "De-provisioning Issues / FastPath",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/bfc2f8cc-90d3-3e05-a15b-ab2ea7ffba9a",
+    "name": "bfc2f8cc-90d3-3e05-a15b-ab2ea7ffba9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "De-provisioning Issues / Provider Issues",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/21793932-b981-28c9-c47a-cf4f98f02b33",
+    "name": "21793932-b981-28c9-c47a-cf4f98f02b33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration for ExpressRoute-associated virtual networks from the classic deployment model",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/91ebdc1e-a04a-89df-f81d-d6209e40ff49",
+    "name": "91ebdc1e-a04a-89df-f81d-d6209e40ff49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Metric Issues / Issues configuring Connection Monitor for ExpressRoute",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/ffa898e3-a4ad-0ee7-e97d-9effb961745e",
+    "name": "ffa898e3-a4ad-0ee7-e97d-9effb961745e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Metric Issues / Metrics missing or Incorrect data displayed in the metrics",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/f8b6bd87-2ada-dd8d-7ecc-187b3d833cb8",
+    "name": "f8b6bd87-2ada-dd8d-7ecc-187b3d833cb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Metric Issues / My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/75dfe73a-d599-422d-d348-081fb07ca91f",
+    "name": "75dfe73a-d599-422d-d348-081fb07ca91f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Metric Issues / Network Insights",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/77bc0494-cf4d-117d-efc2-99b43efce457",
+    "name": "77bc0494-cf4d-117d-efc2-99b43efce457",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Metric Issues / RHC or Resource Health check issue",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/65a621a2-1517-7e86-3388-9595acc2842e",
+    "name": "65a621a2-1517-7e86-3388-9595acc2842e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Metric Issues / Traffic Collector",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/5144a5ac-b60e-ca7f-460c-5c61b717a2bb",
+    "name": "5144a5ac-b60e-ca7f-460c-5c61b717a2bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Metric Issues / Troubleshooting Issues detected by Connection Monitor",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/45587a6c-effc-4e0d-6619-2a45b63fc56a",
+    "name": "45587a6c-effc-4e0d-6619-2a45b63fc56a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resiliency / Resiliency Insights",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/a87f10e9-7bc2-f3b3-7cee-d79e7c3bf55b",
+    "name": "a87f10e9-7bc2-f3b3-7cee-d79e7c3bf55b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resiliency / Resiliency Validation",
+    "id": "/providers/Microsoft.Support/services/759b4975-eee7-178d-6996-31047d078bf2/problemClassifications/3ce4fa19-302f-c106-ff2f-ebaab89ca61f",
+    "name": "3ce4fa19-302f-c106-ff2f-ebaab89ca61f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

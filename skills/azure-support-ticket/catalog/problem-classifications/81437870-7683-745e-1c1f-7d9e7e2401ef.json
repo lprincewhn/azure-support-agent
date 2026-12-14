@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Authoring Custom Configuration",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/5eefad3f-3f84-c58c-f691-e98d3608fa6a",
+    "name": "5eefad3f-3f84-c58c-f691-e98d3608fa6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Baseline security issues",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/a2593153-99b9-97aa-b8ae-9b2b656c119c",
+    "name": "a2593153-99b9-97aa-b8ae-9b2b656c119c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Enable / Deployment at Scale",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/e6db3e03-7d5e-dbb7-cc97-4f5d756dee11",
+    "name": "e6db3e03-7d5e-dbb7-cc97-4f5d756dee11",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Enable / Enable a Single Machine",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/bac532c0-dd30-2607-26a1-9704d52c02c2",
+    "name": "bac532c0-dd30-2607-26a1-9704d52c02c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/21ce04e2-79b8-d244-3996-0de9486f2f86",
+    "name": "21ce04e2-79b8-d244-3996-0de9486f2f86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policy Compliance",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/a2421848-415e-865a-fb23-8989747e2692",
+    "name": "a2421848-415e-865a-fb23-8989747e2692",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policy extension problems",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/69ca9ab2-ac78-b51f-b5d7-e5e3c4365ced",
+    "name": "69ca9ab2-ac78-b51f-b5d7-e5e3c4365ced",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remediation / Continuous",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/6e8fbf01-8e80-43b3-1261-251b05835c2e",
+    "name": "6e8fbf01-8e80-43b3-1261-251b05835c2e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remediation / Disable",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/ea126f78-0890-b63a-28f4-50340b024ead",
+    "name": "ea126f78-0890-b63a-28f4-50340b024ead",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remediation / On-Demand",
+    "id": "/providers/Microsoft.Support/services/81437870-7683-745e-1c1f-7d9e7e2401ef/problemClassifications/cacff2db-36c1-74a1-4911-517129aa77ee",
+    "name": "cacff2db-36c1-74a1-4911-517129aa77ee",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

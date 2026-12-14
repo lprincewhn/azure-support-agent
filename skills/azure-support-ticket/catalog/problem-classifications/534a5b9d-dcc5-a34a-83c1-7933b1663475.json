@@ -1,0 +1,110 @@
+[
+  {
+    "displayName": "Access Control (RBAC/ABAC)",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/0cf936c5-6977-27b9-b633-6ea0b98ec46f",
+    "name": "0cf936c5-6977-27b9-b633-6ea0b98ec46f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Approvals",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/e7bbd529-0fee-9157-04b8-ad9e671d67cd",
+    "name": "e7bbd529-0fee-9157-04b8-ad9e671d67cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/8670ef7e-b7c9-0b6c-e8ac-400b4b6fa7de",
+    "name": "8670ef7e-b7c9-0b6c-e8ac-400b4b6fa7de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Policies deployed by AVE",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/aca8a06c-c665-3c96-6672-7504caccb4a8",
+    "name": "aca8a06c-c665-3c96-6672-7504caccb4a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/b148288b-9068-aba8-915a-a0ad9eb451c4",
+    "name": "b148288b-9068-aba8-915a-a0ad9eb451c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Community / Firewall",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/1063a357-8e00-bb9e-d0ef-f1ac2e5f7a4e",
+    "name": "1063a357-8e00-bb9e-d0ef-f1ac2e5f7a4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Community / vWAN",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/65a2c64b-4fdd-f377-bf93-f3b69c91dde4",
+    "name": "65a2c64b-4fdd-f377-bf93-f3b69c91dde4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compliance",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/c9383afa-ea7f-7547-e1c0-d68d6f4e8254",
+    "name": "c9383afa-ea7f-7547-e1c0-d68d6f4e8254",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection Manager / Community and Enclave Endpoints",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/8fa7caf6-a0a2-abca-4b96-4d73c658e8ba",
+    "name": "8fa7caf6-a0a2-abca-4b96-4d73c658e8ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection Manager / Enclave Connections",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/e179c9d4-4ba7-eb69-a007-698f03d8a6dd",
+    "name": "e179c9d4-4ba7-eb69-a007-698f03d8a6dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection Manager / Transit Hub",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/cdf2dd95-8404-b32b-02d4-52e73621edbb",
+    "name": "cdf2dd95-8404-b32b-02d4-52e73621edbb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enclaves / Subnet Config",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/4df4203d-2312-a2c6-943f-fd94ef3cd98d",
+    "name": "4df4203d-2312-a2c6-943f-fd94ef3cd98d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Logging and Monitoring",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/2aebb7d4-62ed-2dd6-f37f-2989c5a746c7",
+    "name": "2aebb7d4-62ed-2dd6-f37f-2989c5a746c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance Mode",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/077aff78-8afd-88af-28c0-0a58e748618f",
+    "name": "077aff78-8afd-88af-28c0-0a58e748618f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/d4a74349-027e-4ce9-6721-aa61ae3effac",
+    "name": "d4a74349-027e-4ce9-6721-aa61ae3effac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workloads / Resource Group",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/1abd35da-5b9b-12a1-7e84-eaf13f4ef59e",
+    "name": "1abd35da-5b9b-12a1-7e84-eaf13f4ef59e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workloads / Service Catalog Templates",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/84250c1d-b686-7c3d-2a03-a47396394e41",
+    "name": "84250c1d-b686-7c3d-2a03-a47396394e41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workloads / Workload Resource",
+    "id": "/providers/Microsoft.Support/services/534a5b9d-dcc5-a34a-83c1-7933b1663475/problemClassifications/025ac70c-ff11-3123-a72d-97a90de1dc93",
+    "name": "025ac70c-ff11-3123-a72d-97a90de1dc93",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

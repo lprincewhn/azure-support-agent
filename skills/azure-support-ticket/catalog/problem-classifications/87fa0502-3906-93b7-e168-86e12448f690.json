@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "API call fails",
+    "id": "/providers/Microsoft.Support/services/87fa0502-3906-93b7-e168-86e12448f690/problemClassifications/664098ce-1d4d-214c-3735-361ccfe56054",
+    "name": "664098ce-1d4d-214c-3735-361ccfe56054",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Did not receive RCA or have question regarding RCA",
+    "id": "/providers/Microsoft.Support/services/87fa0502-3906-93b7-e168-86e12448f690/problemClassifications/28d2ffea-4d48-6bd5-fef1-e9befac3fc08",
+    "name": "28d2ffea-4d48-6bd5-fef1-e9befac3fc08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed Identity issue",
+    "id": "/providers/Microsoft.Support/services/87fa0502-3906-93b7-e168-86e12448f690/problemClassifications/62151df1-cd40-fdde-5509-80a5d9a7333a",
+    "name": "62151df1-cd40-fdde-5509-80a5d9a7333a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Issue is not described here",
+    "id": "/providers/Microsoft.Support/services/87fa0502-3906-93b7-e168-86e12448f690/problemClassifications/ae7f8c10-059b-09b9-d337-eb91fcb68cd2",
+    "name": "ae7f8c10-059b-09b9-d337-eb91fcb68cd2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Questions or problems using the API",
+    "id": "/providers/Microsoft.Support/services/87fa0502-3906-93b7-e168-86e12448f690/problemClassifications/9f18859d-7ff8-d3ec-c30c-6c91effd5797",
+    "name": "9f18859d-7ff8-d3ec-c30c-6c91effd5797",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Viewing Reported Impacts",
+    "id": "/providers/Microsoft.Support/services/87fa0502-3906-93b7-e168-86e12448f690/problemClassifications/0dc7c34a-87cd-f5f7-ea3a-b138cbeceb29",
+    "name": "0dc7c34a-87cd-f5f7-ea3a-b138cbeceb29",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

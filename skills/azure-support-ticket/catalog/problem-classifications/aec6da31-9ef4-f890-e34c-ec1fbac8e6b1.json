@@ -1,0 +1,296 @@
+[
+  {
+    "displayName": "Backup, Restore and Business Continuity / Learn about business continuity options",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/84b3466e-a14e-e79a-17e6-10196368d33e",
+    "name": "84b3466e-a14e-e79a-17e6-10196368d33e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup, Restore and Business Continuity / pg_dump or pg_restore",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/55e6a011-52b3-cda0-6aaa-81b85087ab40",
+    "name": "55e6a011-52b3-cda0-6aaa-81b85087ab40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup, Restore and Business Continuity / Point in time restore",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/a83024a5-278f-0d67-7fbe-7fd915407f3b",
+    "name": "a83024a5-278f-0d67-7fbe-7fd915407f3b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection to Cluster / Connection is dropped or terminated",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/57d510ac-0d71-7405-d1b6-ad6f79ba8099",
+    "name": "57d510ac-0d71-7405-d1b6-ad6f79ba8099",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection to Cluster / Connection issues with Pgshell",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/d99581e1-ef82-f8c7-b1bc-6031c73a2aba",
+    "name": "d99581e1-ef82-f8c7-b1bc-6031c73a2aba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection to Cluster / Connection through Private Access",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/1e5ba8cc-6a72-217d-d05c-1413dd50fa51",
+    "name": "1e5ba8cc-6a72-217d-d05c-1413dd50fa51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection to Cluster / Connection through Public Access",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/d714d25a-b96d-680f-4fbd-b03db80096fc",
+    "name": "d714d25a-b96d-680f-4fbd-b03db80096fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection to Cluster / Connection to Cluster for the first time",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/c5092a6c-e5d7-bd38-ee30-4530e4cdacb4",
+    "name": "c5092a6c-e5d7-bd38-ee30-4530e4cdacb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection to Cluster / Coordinator or worker node is unavailable",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/29d37b02-d7fd-a9f1-f3ae-d6d469e6e168",
+    "name": "29d37b02-d7fd-a9f1-f3ae-d6d469e6e168",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / Add node issue",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/0a8c4371-c0c3-42dc-a49e-ef6265c9d603",
+    "name": "0a8c4371-c0c3-42dc-a49e-ef6265c9d603",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / ARM templates, CLI, REST API",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/7c20dee0-8901-d1cb-fead-d5b1e5a7c8b3",
+    "name": "7c20dee0-8901-d1cb-fead-d5b1e5a7c8b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / Hyperscale (Citus) and CKAN deployment",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/0a6acefa-1f05-357b-712c-746df14985d2",
+    "name": "0a6acefa-1f05-357b-712c-746df14985d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / Monitoring and alerts",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/d26c55c2-8878-0b5c-c925-830268eee62c",
+    "name": "d26c55c2-8878-0b5c-c925-830268eee62c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / Scaling Compute",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/84226c31-16d1-3ff0-d03c-64cc9aa784f1",
+    "name": "84226c31-16d1-3ff0-d03c-64cc9aa784f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / Scaling Storage",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/fb968f0f-3c95-664b-ddcc-744863482d0e",
+    "name": "fb968f0f-3c95-664b-ddcc-744863482d0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / Server group (cluster) creation",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/c000eb2f-03d1-2a4f-532d-42f9f9673535",
+    "name": "c000eb2f-03d1-2a4f-532d-42f9f9673535",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Distribution Issue / How to choose a distribution column",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/9fd6c1f4-0d08-c36c-fbcf-e077601d5ffb",
+    "name": "9fd6c1f4-0d08-c36c-fbcf-e077601d5ffb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Distribution Issue / Rebalancing shards",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/7d27b234-c961-42be-d472-7481b96c1277",
+    "name": "7d27b234-c961-42be-d472-7481b96c1277",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Distribution Issue / Unable to distribute data",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/7c6313b6-1944-5536-71de-442b4a79f143",
+    "name": "7c6313b6-1944-5536-71de-442b4a79f143",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data modeling / How to distribute data",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/85505f90-4da9-551b-14a4-4057dff5b08c",
+    "name": "85505f90-4da9-551b-14a4-4057dff5b08c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Version Upgrades and Maintenance / PostgreSQL and Citus Version Upgrade",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/f9e9dad0-8739-c083-72f6-d368471021d2",
+    "name": "f9e9dad0-8739-c083-72f6-d368471021d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Version Upgrades and Maintenance / Scheduled Maintenance",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/fff41b2a-647b-4599-a648-ef9817a5b8cf",
+    "name": "fff41b2a-647b-4599-a648-ef9817a5b8cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions / Issues with extensions",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/621b0919-2ac7-64ed-4c63-ffd8ee020910",
+    "name": "621b0919-2ac7-64ed-4c63-ffd8ee020910",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions / Request support for new extension",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/e39d6676-3eaf-1575-1f94-18f4af4c5cba",
+    "name": "e39d6676-3eaf-1575-1f94-18f4af4c5cba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "High Availability / Enabling and disabling High Availability",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/4f1cdd7e-8154-2dd9-a571-dcabf69a0357",
+    "name": "4f1cdd7e-8154-2dd9-a571-dcabf69a0357",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "High Availability / Failover issue",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/ceb41d07-9278-a07f-cc16-42fc0fabe217",
+    "name": "ceb41d07-9278-a07f-cc16-42fc0fabe217",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "High Availability / Standby unavailable",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/df4985f1-5c1a-2740-a3dc-73f60b625101",
+    "name": "df4985f1-5c1a-2740-a3dc-73f60b625101",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrate to Elastic Cluster for PostgreSQL / CosmosDB for PostgreSQL Retirement FAQ's",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/159c8b6b-f943-f111-88b4-000d3a14159b",
+    "name": "159c8b6b-f943-f111-88b4-000d3a14159b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrate to Elastic Cluster for PostgreSQL / Help with cluster sizing",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/89c49745-1b84-f1d7-4a90-e1a90e6fcbe1",
+    "name": "89c49745-1b84-f1d7-4a90-e1a90e6fcbe1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrate to Elastic Cluster for PostgreSQL / Help with Migrating CosmosDB for PostgreSQL to Elastic Cluster for PostgreSQL ",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/eabbbae4-a223-7fcb-56db-c68d59a9aecc",
+    "name": "eabbbae4-a223-7fcb-56db-c68d59a9aecc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrate to Elastic Cluster for PostgreSQL / Migrate to Elastic cluster for PostgreSQL",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/e3498e19-fa29-f111-8341-000d3a1f0cba",
+    "name": "e3498e19-fa29-f111-8341-000d3a1f0cba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Metric values",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/575707f9-5900-8acf-13aa-c133a78ab0cc",
+    "name": "575707f9-5900-8acf-13aa-c133a78ab0cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Server logs",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/b4d91522-8145-9bfa-8911-c0c68b9a11f0",
+    "name": "b4d91522-8145-9bfa-8911-c0c68b9a11f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Setting up monitoring and alerts",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/f67eba15-eb59-b942-fdce-a07affa71998",
+    "name": "f67eba15-eb59-b942-fdce-a07affa71998",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Query Execution / Data ingestion performance",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/4bf96f85-6180-3c56-2959-c9ddc5ed5fb1",
+    "name": "4bf96f85-6180-3c56-2959-c9ddc5ed5fb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Query Execution / High \"select 1\" latency",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/42846a82-67f7-f409-a5a1-683a98233d64",
+    "name": "42846a82-67f7-f409-a5a1-683a98233d64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Query Execution / Server hit maximum connection limit",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/ea9c3bab-3484-b601-2cf1-5ddd8f3a9ba2",
+    "name": "ea9c3bab-3484-b601-2cf1-5ddd8f3a9ba2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Query Execution / Slow query performance or timeouts",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/7374ef37-dc19-b702-ba9a-1fef3826849c",
+    "name": "7374ef37-dc19-b702-ba9a-1fef3826849c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Query Execution / Unexpected behavior, errors or exceptions executing a query",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/f3868eb3-1b44-c4b5-1740-b48b1719f53e",
+    "name": "f3868eb3-1b44-c4b5-1740-b48b1719f53e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Query Execution / Unexpected increase in CPU, Memory or IO",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/d85c58cc-4fb8-538c-8bbf-5697071f8e25",
+    "name": "d85c58cc-4fb8-538c-8bbf-5697071f8e25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal, Client Tools and APIs / Azure Data Studio",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/fe3b331d-748b-2d9d-0a0c-518655dd7d97",
+    "name": "fe3b331d-748b-2d9d-0a0c-518655dd7d97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal, Client Tools and APIs / Azure Portal",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/7495b3c1-2e32-9df5-752a-67a191740e18",
+    "name": "7495b3c1-2e32-9df5-752a-67a191740e18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal, Client Tools and APIs / Client drivers and API’s",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/7663d4f7-49db-268b-d749-6eac72a7de40",
+    "name": "7663d4f7-49db-268b-d749-6eac72a7de40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication / Issues with replication",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/15dc8c56-9eea-bc80-65de-63250cd27582",
+    "name": "15dc8c56-9eea-bc80-65de-63250cd27582",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication / Replication Lag",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/64cc42af-dbd4-198d-4cd5-b3878e8778c8",
+    "name": "64cc42af-dbd4-198d-4cd5-b3878e8778c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server Parameters / Modify server parameters",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/41c3d955-953a-3e43-5cb5-4df4e6ea6982",
+    "name": "41c3d955-953a-3e43-5cb5-4df4e6ea6982",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server Parameters / Server parameter not listed",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/23e4b625-e008-76e2-2e43-103f9fdb53fb",
+    "name": "23e4b625-e008-76e2-2e43-103f9fdb53fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrade Free Trial / How to import free Trial data",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/1c20fb48-d93d-e66d-5cbb-714f7cba2925",
+    "name": "1c20fb48-d93d-e66d-5cbb-714f7cba2925",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrade Free Trial / Unable to import",
+    "id": "/providers/Microsoft.Support/services/aec6da31-9ef4-f890-e34c-ec1fbac8e6b1/problemClassifications/dc0623be-dc9c-c021-642f-58e9d0b21844",
+    "name": "dc0623be-dc9c-c021-642f-58e9d0b21844",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "displayName": "Authentication / Setting up Arc SQL to use Active directory or Entra",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/783bdc50-0b77-4ed8-5731-e1db96a27cd3",
+    "name": "783bdc50-0b77-4ed8-5731-e1db96a27cd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication / Setting up Arc SQL to use Active directory or Entra - Issue with Active Directory Connector (ADC)",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/58f77d0b-f777-99ec-144b-91b91562463d",
+    "name": "58f77d0b-f777-99ec-144b-91b91562463d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication / Setting up Arc SQL to use Active directory or Entra - Issue with Customer-Managed KeyTabs (CMK)",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/41859fa7-c5d4-b3b8-91c2-7b6716e34f79",
+    "name": "41859fa7-c5d4-b3b8-91c2-7b6716e34f79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication / Setting up Arc SQL to use Active directory or Entra - Issue with System-Managed KeyTabs (SMK)",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/6f60617f-642e-fb1d-ed21-bd0e4a5cb0ad",
+    "name": "6f60617f-642e-fb1d-ed21-bd0e4a5cb0ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Arc Data Services Usage Tracking / Issues while exporting usage file from cluster",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/acfe2bd8-0950-7a14-1f1b-202562873071",
+    "name": "acfe2bd8-0950-7a14-1f1b-202562873071",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Arc Data Services Usage Tracking / Issues while uploading usage file to Azure",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/8e7c6f39-6f56-9325-98ae-a22324d1a184",
+    "name": "8e7c6f39-6f56-9325-98ae-a22324d1a184",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Arc Data Services Usage Tracking / My issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/11efd171-d401-f096-1395-f237e4c3b0e4",
+    "name": "11efd171-d401-f096-1395-f237e4c3b0e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Errors with az dump collection",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/2c1e2bce-efb9-c70e-a6b4-1795c4fb52c4",
+    "name": "2c1e2bce-efb9-c70e-a6b4-1795c4fb52c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Errors with az log collection",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/a1487cd6-057c-c211-52ed-24886a3e273b",
+    "name": "a1487cd6-057c-c211-52ed-24886a3e273b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Issues while managing Controller in (ADS, az, Kubectl , Azure Portal)",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/2cfe0b34-6999-630f-d6c4-92147957898e",
+    "name": "2cfe0b34-6999-630f-d6c4-92147957898e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Issues while updating an existing Controller Plane Configuration",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/d9132cc5-b5c3-fadd-3519-07a0e644ede3",
+    "name": "d9132cc5-b5c3-fadd-3519-07a0e644ede3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Issues while updating an existing Monitoring Plane Configuration",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/d24aad30-7f4c-2a2b-f8fc-72879e1cc816",
+    "name": "d24aad30-7f4c-2a2b-f8fc-72879e1cc816",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Issues with Controller Endpoints",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/327efdeb-2c5e-469b-fc3d-712f43710577",
+    "name": "327efdeb-2c5e-469b-fc3d-712f43710577",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Issues with Controller plane pods or containers",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/e96b9ec4-4d59-f79a-9a67-d9f8cbc7a838",
+    "name": "e96b9ec4-4d59-f79a-9a67-d9f8cbc7a838",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Issues with Monitoring Endpoints",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/b3e869d3-3fe6-3368-4b84-a37b791a4290",
+    "name": "b3e869d3-3fe6-3368-4b84-a37b791a4290",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Issues with Monitoring plane pods or containers",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/4405828f-306d-4fa2-6b0e-a364872103cc",
+    "name": "4405828f-306d-4fa2-6b0e-a364872103cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / My issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/321c67d6-fc1f-f65f-c854-0b2679a1b1bf",
+    "name": "321c67d6-fc1f-f65f-c854-0b2679a1b1bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Administration / Performance (CPU, Memory, Disk) related issues",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/c8535d36-dad9-8d04-1395-51c97ea43e58",
+    "name": "c8535d36-dad9-8d04-1395-51c97ea43e58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Create / Deployment Customization Issues",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/482eeeee-add9-0bd3-af37-1d948ddf2701",
+    "name": "482eeeee-add9-0bd3-af37-1d948ddf2701",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Create / Deployment is not responding with progress",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/0f77c93d-dee1-3963-1fe6-6aee644164a2",
+    "name": "0f77c93d-dee1-3963-1fe6-6aee644164a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Create / Failures during Create Data Controller",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/96d9b589-a9bc-c698-6bbf-225cc0f0f62a",
+    "name": "96d9b589-a9bc-c698-6bbf-225cc0f0f62a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Create / My issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/24ecc735-18d0-8a0e-f059-7fb24c9d2229",
+    "name": "24ecc735-18d0-8a0e-f059-7fb24c9d2229",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Create / Pre-Deployment Queries",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/38347f23-04d8-5269-f81e-22b7cb5b2048",
+    "name": "38347f23-04d8-5269-f81e-22b7cb5b2048",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Delete / Delete Controller is not responding with progress",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/fab17800-9dc6-a1ed-3c45-8a7637a44425",
+    "name": "fab17800-9dc6-a1ed-3c45-8a7637a44425",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Delete / Failures during Delete Controller",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/4b65f7d3-1835-641a-f01d-d68f1fb046cc",
+    "name": "4b65f7d3-1835-641a-f01d-d68f1fb046cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Delete / My issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/b2979868-ce69-200f-3974-da64427e61a0",
+    "name": "b2979868-ce69-200f-3974-da64427e61a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Delete / Pre-Deletion Queries",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/6207c90b-641b-eb66-422c-8ff1025774f8",
+    "name": "6207c90b-641b-eb66-422c-8ff1025774f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Monitoring and Logging / Cannot access logs of Controller containers (kubectl, Kibana etc.)",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/5a1c58ad-b839-19ab-875e-75ed4ff55919",
+    "name": "5a1c58ad-b839-19ab-875e-75ed4ff55919",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Monitoring and Logging / Issues with Grafana Dashboards for Controller Plane pods",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/00d65952-debd-a72a-2af9-1acfc93eb034",
+    "name": "00d65952-debd-a72a-2af9-1acfc93eb034",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Monitoring and Logging / Issues with Kibana Dashboards for Controller Plane pods",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/51e6b653-73ed-47cc-d9a4-6d1068258e4c",
+    "name": "51e6b653-73ed-47cc-d9a4-6d1068258e4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Monitoring and Logging / My issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/13157fcd-1649-aae8-ef6a-af388b9264f4",
+    "name": "13157fcd-1649-aae8-ef6a-af388b9264f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Security / Help with controller credentials recovery",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/1bb98a42-4db1-8de5-9281-71af5a7d0f67",
+    "name": "1bb98a42-4db1-8de5-9281-71af5a7d0f67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Security / Help with re-setting controller credentials",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/8fdccd12-209d-1d63-b864-405692feb427",
+    "name": "8fdccd12-209d-1d63-b864-405692feb427",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Security / Issues logging into Data Services Controller",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/d7c18803-5f7e-e4d2-b487-6c9955d98e5b",
+    "name": "d7c18803-5f7e-e4d2-b487-6c9955d98e5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Security / My issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/d23d207f-f223-5f27-0df8-2ad5dcc04411",
+    "name": "d23d207f-f223-5f27-0df8-2ad5dcc04411",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Controller Security / Security Audit Software assessment indicating Security Risk",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/d1620535-0847-ad69-ac05-9c2f7c218052",
+    "name": "d1620535-0847-ad69-ac05-9c2f7c218052",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor Azure Arc Data Services in Azure Portal / Deleted Data Services Objects visible in Azure Portal Post upload",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/a16dd731-db69-3109-344c-073acc9c6505",
+    "name": "a16dd731-db69-3109-344c-073acc9c6505",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor Azure Arc Data Services in Azure Portal / Issues while exporting Data Services logs from cluster",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/65fbd870-5558-715d-2a92-9ba97c645241",
+    "name": "65fbd870-5558-715d-2a92-9ba97c645241",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor Azure Arc Data Services in Azure Portal / Issues while exporting Data Services Metrics from cluster",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/757273c2-4639-72d2-107f-1c005db57fcc",
+    "name": "757273c2-4639-72d2-107f-1c005db57fcc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor Azure Arc Data Services in Azure Portal / Issues while uploading Data Services Logs to Azure",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/97b5c8c9-aa49-247a-1376-e1949dbcf38a",
+    "name": "97b5c8c9-aa49-247a-1376-e1949dbcf38a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor Azure Arc Data Services in Azure Portal / Issues while uploading Data Services Metrics to Azure",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/39251db7-a00f-c4b8-27e2-edbb1fa15bb8",
+    "name": "39251db7-a00f-c4b8-27e2-edbb1fa15bb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor Azure Arc Data Services in Azure Portal / Issues with Data Services Monitoring Dashboards in Azure Portal",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/05a1c070-0ace-8cdb-40ca-c14eaae95a00",
+    "name": "05a1c070-0ace-8cdb-40ca-c14eaae95a00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor Azure Arc Data Services in Azure Portal / Issues with Querying Data Services logs in Azure Portal",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/14c61ed8-06c8-72cb-9d2a-6381843e872d",
+    "name": "14c61ed8-06c8-72cb-9d2a-6381843e872d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor Azure Arc Data Services in Azure Portal / My issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/96688e94-a6f6-c814-fe38-c9965a195e47",
+    "name": "96688e94-a6f6-c814-fe38-c9965a195e47",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor Azure Arc Data Services in Azure Portal / New Data Services Objects not visible in Azure Portal Post upload",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/f09cd4d3-5278-3fb5-2f63-f4f8539caefb",
+    "name": "f09cd4d3-5278-3fb5-2f63-f4f8539caefb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrades and Maintenance Windows / General Questions",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/34523a8b-23ae-d03f-9b38-4f1cf9a9223d",
+    "name": "34523a8b-23ae-d03f-9b38-4f1cf9a9223d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrades and Maintenance Windows / Maintenance Window Issue",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/10f1770f-0de1-1b66-e4f3-28ce61cb0c60",
+    "name": "10f1770f-0de1-1b66-e4f3-28ce61cb0c60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrades and Maintenance Windows / Upgrade Failure",
+    "id": "/providers/Microsoft.Support/services/ab3e222e-3538-2b59-d3e8-963047a08f8b/problemClassifications/24a39e8c-a032-acd8-db04-d16bfb09d584",
+    "name": "24a39e8c-a032-acd8-db04-d16bfb09d584",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

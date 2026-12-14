@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "Attestation with SQL Server",
+    "id": "/providers/Microsoft.Support/services/a3247669-8dd8-ffa6-e0b2-c603cb95bf6c/problemClassifications/5f88156d-33e3-2332-361c-4a2aad65d2fe",
+    "name": "5f88156d-33e3-2332-361c-4a2aad65d2fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Active Directory (AAD) Issues",
+    "id": "/providers/Microsoft.Support/services/a3247669-8dd8-ffa6-e0b2-c603cb95bf6c/problemClassifications/db265e2c-784c-58bc-c559-9ff146341bad",
+    "name": "db265e2c-784c-58bc-c559-9ff146341bad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration Issues (Enclave Attestation)",
+    "id": "/providers/Microsoft.Support/services/a3247669-8dd8-ffa6-e0b2-c603cb95bf6c/problemClassifications/42603265-96cc-75f5-8dc3-74435b925572",
+    "name": "42603265-96cc-75f5-8dc3-74435b925572",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Issue is not described in the other topics",
+    "id": "/providers/Microsoft.Support/services/a3247669-8dd8-ffa6-e0b2-c603cb95bf6c/problemClassifications/0aef7a9f-1d15-a591-8ab5-1b06b539831e",
+    "name": "0aef7a9f-1d15-a591-8ab5-1b06b539831e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policy Issues",
+    "id": "/providers/Microsoft.Support/services/a3247669-8dd8-ffa6-e0b2-c603cb95bf6c/problemClassifications/3744c485-e6ae-7792-a4e6-351f06ec3142",
+    "name": "3744c485-e6ae-7792-a4e6-351f06ec3142",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine Issues",
+    "id": "/providers/Microsoft.Support/services/a3247669-8dd8-ffa6-e0b2-c603cb95bf6c/problemClassifications/b6a643dc-15ff-ca82-675c-5b272ead4fec",
+    "name": "b6a643dc-15ff-ca82-675c-5b272ead4fec",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

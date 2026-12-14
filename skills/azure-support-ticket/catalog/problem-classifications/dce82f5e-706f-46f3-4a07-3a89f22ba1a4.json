@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "Issues related to data flow / Issue collecting Open Telemetry data",
+    "id": "/providers/Microsoft.Support/services/dce82f5e-706f-46f3-4a07-3a89f22ba1a4/problemClassifications/1496e86e-a169-6690-732b-175c37385f08",
+    "name": "1496e86e-a169-6690-732b-175c37385f08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to data flow / Issue collecting Syslog data",
+    "id": "/providers/Microsoft.Support/services/dce82f5e-706f-46f3-4a07-3a89f22ba1a4/problemClassifications/076e59ff-03aa-d977-6321-16058a8d70d3",
+    "name": "076e59ff-03aa-d977-6321-16058a8d70d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to deployment failures",
+    "id": "/providers/Microsoft.Support/services/dce82f5e-706f-46f3-4a07-3a89f22ba1a4/problemClassifications/be281f40-81c1-8c0b-9b33-10219f906c38",
+    "name": "be281f40-81c1-8c0b-9b33-10219f906c38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to installing a pipeline instance",
+    "id": "/providers/Microsoft.Support/services/dce82f5e-706f-46f3-4a07-3a89f22ba1a4/problemClassifications/8ac96129-00ab-b4eb-80f3-56c0e3acc094",
+    "name": "8ac96129-00ab-b4eb-80f3-56c0e3acc094",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to missing data in a Log Analytics workspace",
+    "id": "/providers/Microsoft.Support/services/dce82f5e-706f-46f3-4a07-3a89f22ba1a4/problemClassifications/a9b001ca-377a-d7ed-b916-144d37cbeb2c",
+    "name": "a9b001ca-377a-d7ed-b916-144d37cbeb2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to network configurations",
+    "id": "/providers/Microsoft.Support/services/dce82f5e-706f-46f3-4a07-3a89f22ba1a4/problemClassifications/f95b3151-b236-62d6-e531-8651809605b9",
+    "name": "f95b3151-b236-62d6-e531-8651809605b9",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

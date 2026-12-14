@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Configuration and Setup / Access issues to Route Server resources",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/907093c3-67b5-3d0e-8304-0221638e1d1b",
+    "name": "907093c3-67b5-3d0e-8304-0221638e1d1b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure alerting in Azure Monitor",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/b7333335-7cb5-2603-f08c-f82f8225e1a4",
+    "name": "b7333335-7cb5-2603-f08c-f82f8225e1a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure BGP between the Route Server and an NVA",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/e97711a2-ea35-1cb0-49da-df48b7a05a72",
+    "name": "e97711a2-ea35-1cb0-49da-df48b7a05a72",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure BGP between the Route Server and on Prem Router",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/6ba18114-732b-3a9c-c0ef-ed872b93b4d4",
+    "name": "6ba18114-732b-3a9c-c0ef-ed872b93b4d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Create and configure a Route Server",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/2f7d1850-627b-b8f7-8f09-93ae9daadbd6",
+    "name": "2f7d1850-627b-b8f7-8f09-93ae9daadbd6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity issues between a Network Virtual Appliance (NVA) and an Azure Virtual Machine (VM)",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/2213705c-43f2-5dc5-1e22-ff401868f26f",
+    "name": "2213705c-43f2-5dc5-1e22-ff401868f26f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity issues between a Network Virtual Appliance (NVA) and ExpressRoute or Azure VPN",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/d661ba2d-252a-f341-ad46-e34f34a5973e",
+    "name": "d661ba2d-252a-f341-ad46-e34f34a5973e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity issues between Route Server and Remote Device",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/49a87b5f-11ba-3486-454a-4201369710fb",
+    "name": "49a87b5f-11ba-3486-454a-4201369710fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Delete a Route Server",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/faccb65c-e255-d9bb-6bf1-1ca72d2de8c4",
+    "name": "faccb65c-e255-d9bb-6bf1-1ca72d2de8c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Deprovision BGP sessions",
+    "id": "/providers/Microsoft.Support/services/c0ea59a0-318d-3a01-8b10-eeb155952e7c/problemClassifications/3848787c-613a-993c-5a5d-e277c1ee94a1",
+    "name": "3848787c-613a-993c-5a5d-e277c1ee94a1",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

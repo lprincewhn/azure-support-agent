@@ -1,0 +1,368 @@
+[
+  {
+    "displayName": "Alerts, Metrics and Logging / Find who accessed or used my storage resource",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/58fe1fd6-6c28-7f1c-dac4-139947d3d79c",
+    "name": "58fe1fd6-6c28-7f1c-dac4-139947d3d79c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Help me understand the Diagnostics log entries",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/97418f3a-52c6-406f-0088-731833a8d089",
+    "name": "97418f3a-52c6-406f-0088-731833a8d089",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Incorrect metrics or questions with viewing metrics",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/94717063-2ec0-6c80-97d7-c3cbf3853409",
+    "name": "94717063-2ec0-6c80-97d7-c3cbf3853409",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Issues with Alerts",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/08599e8d-18bf-e254-584d-5565021ba399",
+    "name": "08599e8d-18bf-e254-584d-5565021ba399",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Monitoring - Issues with enabling, saving, extracting diagnostics logs",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/70d7c3e1-dc4a-9f84-e09f-3dc4ebfa7db4",
+    "name": "70d7c3e1-dc4a-9f84-e09f-3dc4ebfa7db4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Files Snapshots",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/2c4bca0f-56c8-119b-e54d-72a4788e67dc",
+    "name": "2c4bca0f-56c8-119b-e54d-72a4788e67dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Endpoints / Issues with approving or rejecting Private Endpoint connections",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/b2167af8-20dd-631f-0ed5-32a773b24fe3",
+    "name": "b2167af8-20dd-631f-0ed5-32a773b24fe3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Endpoints / Issues with connecting to storage account over Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/0b0e3c60-2dcd-e7a2-5f38-9b525b5e2759",
+    "name": "0b0e3c60-2dcd-e7a2-5f38-9b525b5e2759",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Endpoints / Issues with creating or deleting Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/aa8c5243-1ee5-6c22-b700-0bc2fd0961bb",
+    "name": "aa8c5243-1ee5-6c22-b700-0bc2fd0961bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Azure Files Backup and Restore",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/c30113f7-947a-413c-16f0-909a9406ed79",
+    "name": "c30113f7-947a-413c-16f0-909a9406ed79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issue connecting NFS share",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/f1d6ac85-c92f-4f99-bf2c-6d540e56b011",
+    "name": "f1d6ac85-c92f-4f99-bf2c-6d540e56b011",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issue with Azure AD Authentication over REST",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/43d98b77-c85d-6fc0-75d3-e218dfd26937",
+    "name": "43d98b77-c85d-6fc0-75d3-e218dfd26937",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issue with managed identity authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/deb8a52d-dac4-f011-bbd3-6045bdef3e02",
+    "name": "deb8a52d-dac4-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issue with Microsoft Entra Domain Services authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/09b45bac-6b2a-89c7-06eb-caff4fbd91ee",
+    "name": "09b45bac-6b2a-89c7-06eb-caff4fbd91ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issue with Microsoft Entra Kerberos authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/d7e61524-9380-6ce4-5b86-193faa08c9d2",
+    "name": "d7e61524-9380-6ce4-5b86-193faa08c9d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issue with On-premise Active Directory (AD DS) authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/1d059f97-f57a-d21c-8350-04bbc48c2cff",
+    "name": "1d059f97-f57a-d21c-8350-04bbc48c2cff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issue with Storage Account Key authentication - SMB",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/42d618cb-f7fa-922f-b8dc-2542fd8df51f",
+    "name": "42d618cb-f7fa-922f-b8dc-2542fd8df51f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issues using Shared Access Signature (SAS Token)",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/a231b0db-7cc1-f011-bbd3-7c1e5259c590",
+    "name": "a231b0db-7cc1-f011-bbd3-7c1e5259c590",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issues with configuring Network Security Perimeter(NSP)",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/99f14250-5a81-095c-e498-c4056a7c5cf3",
+    "name": "99f14250-5a81-095c-e498-c4056a7c5cf3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Help me choose a data migration solution",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/53d90559-ecad-3ee5-a056-4f534eaf42fe",
+    "name": "53d90559-ecad-3ee5-a056-4f534eaf42fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Issues with StorSimple migration",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/09653adc-2dcc-2eba-d597-e3996cdd0895",
+    "name": "09653adc-2dcc-2eba-d597-e3996cdd0895",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Problems with using AzCopy",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/f2fbfc5f-4a32-8426-eadb-40f68b90ac40",
+    "name": "f2fbfc5f-4a32-8426-eadb-40f68b90ac40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Problems with using Storage Explorer",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/ce719ce5-5d2c-bd7a-9678-6c8798b587b1",
+    "name": "ce719ce5-5d2c-bd7a-9678-6c8798b587b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Troubleshooting migration issue",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/074d4e14-899f-e4ab-c633-37d7f3156da5",
+    "name": "074d4e14-899f-e4ab-c633-37d7f3156da5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Issue using soft delete feature",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/ca340fe3-819f-65b4-3cc2-fb74324af74a",
+    "name": "ca340fe3-819f-65b4-3cc2-fb74324af74a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Recover deleted storage account",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/d4ac1605-dd7d-12be-317b-6a7210155d52",
+    "name": "d4ac1605-dd7d-12be-317b-6a7210155d52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Recover Files Data",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/3cb74e31-afca-4651-c186-5f7493918121",
+    "name": "3cb74e31-afca-4651-c186-5f7493918121",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Unable to delete file",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/953c1476-5c7d-82c5-9e5b-101f5205c77c",
+    "name": "953c1476-5c7d-82c5-9e5b-101f5205c77c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Azure CLI",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/eb808e84-cd86-0324-b1dc-cb07fbc9e43f",
+    "name": "eb808e84-cd86-0324-b1dc-cb07fbc9e43f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Client Library",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/632f449f-9eeb-d7ac-c4d4-a73d7c28d16f",
+    "name": "632f449f-9eeb-d7ac-c4d4-a73d7c28d16f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / PowerShell",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/7d96524b-7e5e-2fff-0202-c10a261dc9d5",
+    "name": "7d96524b-7e5e-2fff-0202-c10a261dc9d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / REST APIs",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/13f20cfb-a2ca-a799-8724-16e6f27c18a0",
+    "name": "13f20cfb-a2ca-a799-8724-16e6f27c18a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / Issue encrypting with Customer Managed Keys(CMK)",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/2c47c51b-cfdf-e705-4523-c509ce3d7e96",
+    "name": "2c47c51b-cfdf-e705-4523-c509ce3d7e96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / Issues with Client-Side Encryption",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/719186d7-6677-0e90-3bf7-104bef29e900",
+    "name": "719186d7-6677-0e90-3bf7-104bef29e900",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Agent - Installation or upgrade is failing",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/169b716f-bede-f5a8-661b-0a653ddd5b46",
+    "name": "169b716f-bede-f5a8-661b-0a653ddd5b46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Agent - Unable to register a server",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/75836059-6b5f-54d0-53b1-62918442f0e1",
+    "name": "75836059-6b5f-54d0-53b1-62918442f0e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Cloud Tiering - Files are failing to recall or Tier",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/591f03fc-963a-3228-8440-b578e5ee36aa",
+    "name": "591f03fc-963a-3228-8440-b578e5ee36aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Cloud Tiering - Tiering policy not met",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/32176a18-5df5-d64e-e0d4-039dd45b43f6",
+    "name": "32176a18-5df5-d64e-e0d4-039dd45b43f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Issues with configuring Managed Identities",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/89893a55-1d52-d869-26e3-da10c5260846",
+    "name": "89893a55-1d52-d869-26e3-da10c5260846",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Management - Registered server state is appears offline",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/cb2a3730-21f2-dff5-4747-50624eceb793",
+    "name": "cb2a3730-21f2-dff5-4747-50624eceb793",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Management - Unable to create or delete a cloud endpoint or sync group",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/0287e230-4d63-b7e5-f748-3ff5b144539c",
+    "name": "0287e230-4d63-b7e5-f748-3ff5b144539c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Management - Unable to create, modify or delete a server endpoint",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/c537b39d-68d6-fde6-dee6-b3b363f42cfe",
+    "name": "c537b39d-68d6-fde6-dee6-b3b363f42cfe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Sync - File conflicts",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/17d1d8d2-5c99-4312-2e78-1ce5d1da777c",
+    "name": "17d1d8d2-5c99-4312-2e78-1ce5d1da777c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Sync - Files are not syncing from Azure file share to server",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/a92972dc-80b4-3f93-8633-14d549befc21",
+    "name": "a92972dc-80b4-3f93-8633-14d549befc21",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Sync - Files are not syncing from server to Azure file share",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/73e75115-cb6b-edf1-3b8c-d09bb74e841c",
+    "name": "73e75115-cb6b-edf1-3b8c-d09bb74e841c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Sync - Performance",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/44407d6c-ddb2-98cb-b0c1-72cfe2264e82",
+    "name": "44407d6c-ddb2-98cb-b0c1-72cfe2264e82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File Sync / Sync - Server endpoint health status in the portal - Pending or Error",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/0ce5bed2-b9b2-9788-0a8c-26157579e8be",
+    "name": "0ce5bed2-b9b2-9788-0a8c-26157579e8be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mount Issue / Issue mounting NFS share",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/f37bdbf4-8c0a-60c0-32cb-1f97aaaf373a",
+    "name": "f37bdbf4-8c0a-60c0-32cb-1f97aaaf373a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mount Issue / Issue with managed identity authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/dbb8a52d-dac4-f011-bbd3-6045bdef3e02",
+    "name": "dbb8a52d-dac4-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mount Issue / Issue with Microsoft Entra Domain Services authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/a19838d9-0512-3094-d8d8-b3fcee37176b",
+    "name": "a19838d9-0512-3094-d8d8-b3fcee37176b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mount Issue / Issue with Microsoft Entra Kerberos authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/1aadd6ac-a73f-2ab2-48e0-e329b5f74372",
+    "name": "1aadd6ac-a73f-2ab2-48e0-e329b5f74372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mount Issue / Issue with On-premise Active Directory (AD DS) authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/666965d7-4372-b9c4-3a92-3b27fc68596e",
+    "name": "666965d7-4372-b9c4-3a92-3b27fc68596e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mount Issue / Issue with Storage Account Key authentication - SMB",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/9903dbb4-58d8-ee91-dcd6-fe29e30d8439",
+    "name": "9903dbb4-58d8-ee91-dcd6-fe29e30d8439",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / High latency",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/6cff0c87-2930-bd01-e513-9a36b116ce1d",
+    "name": "6cff0c87-2930-bd01-e513-9a36b116ce1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Low throughput",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/af514a0d-d0f4-ea27-4478-38b97c9c3523",
+    "name": "af514a0d-d0f4-ea27-4478-38b97c9c3523",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issue with setting up managed identity based authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/e1b8a52d-dac4-f011-bbd3-6045bdef3e02",
+    "name": "e1b8a52d-dac4-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issues setting up Azure AD Authentication over REST",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/532dc647-addf-c536-111f-67753cf86f38",
+    "name": "532dc647-addf-c536-111f-67753cf86f38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issues setting up Microsoft Entra Domain Services authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/fc08cf9e-397d-6ccb-046d-32224503dd29",
+    "name": "fc08cf9e-397d-6ccb-046d-32224503dd29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issues setting up Microsoft Entra Kerberos authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/d1194400-1924-443f-1335-9cd4dd55c1c8",
+    "name": "d1194400-1924-443f-1335-9cd4dd55c1c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issues setting up On-premise Active Directory (AD DS) authentication",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/7261aa6c-f772-babc-331c-9f0ff6f82e7f",
+    "name": "7261aa6c-f772-babc-331c-9f0ff6f82e7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Tiers - Transaction optimized, Hot, Cool",
+    "id": "/providers/Microsoft.Support/services/30dfd88b-b455-1748-a4a0-e4c5aa795663/problemClassifications/873364bb-2df4-8c3c-cb1c-cd0d3889d779",
+    "name": "873364bb-2df4-8c3c-cb1c-cd0d3889d779",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

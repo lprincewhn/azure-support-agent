@@ -1,0 +1,92 @@
+[
+  {
+    "displayName": "Deployment Issue / Deployment Issue related to Compute(VM)",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/019240f8-04dc-5cc8-087a-321298a56ca1",
+    "name": "019240f8-04dc-5cc8-087a-321298a56ca1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issue / Deployment Issue related to Keyvault",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/74f02e49-3867-b1de-18ee-58a5eb4dbed0",
+    "name": "74f02e49-3867-b1de-18ee-58a5eb4dbed0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issue / Deployment Issue related to Storage",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/d2742041-49b6-3022-812f-adb020517fc6",
+    "name": "d2742041-49b6-3022-812f-adb020517fc6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issue / Deployment Issue(General)",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/edab4e07-7923-d2de-f83f-cb8c90ac548b",
+    "name": "edab4e07-7923-d2de-f83f-cb8c90ac548b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issue / Registering an existing SAP System on Azure to ACSS",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/244b6ea7-1047-338a-04eb-448ed62d0f28",
+    "name": "244b6ea7-1047-338a-04eb-448ed62d0f28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help Installing SAP software on the deployed infrastructure / SAP Package (ansible 2.9.27)",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/30a341c6-5bf4-29b3-0535-0ff6d8c48cbb",
+    "name": "30a341c6-5bf4-29b3-0535-0ff6d8c48cbb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help Installing SAP software on the deployed infrastructure / SAP Package (azure cli 2.30.0)",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/44202490-b829-e956-e0b6-406c04eb6602",
+    "name": "44202490-b829-e956-e0b6-406c04eb6602",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help Installing SAP software on the deployed infrastructure / SAP Package (jq-1.6)",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/2a801389-6241-285a-6bc7-e8702ed6a249",
+    "name": "2a801389-6241-285a-6bc7-e8702ed6a249",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help Installing SAP software on the deployed infrastructure / SAP Package (Other)",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/0e11d4bc-7dde-cc64-5129-061193da7aeb",
+    "name": "0e11d4bc-7dde-cc64-5129-061193da7aeb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help Installing SAP software on the deployed infrastructure / SAP Package (PIP 3 - pip-21.3.1.tar.gz)",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/bd3d1276-87e8-49bd-e70b-07938f51cf6f",
+    "name": "bd3d1276-87e8-49bd-e70b-07938f51cf6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Help Installing SAP software on the deployed infrastructure / SAP Package (Wheel 0.37.1)",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/32e3451d-0f80-73d4-1660-085b70ea276d",
+    "name": "32e3451d-0f80-73d4-1660-085b70ea276d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with quality insights",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/20525b8b-33c3-0abe-8062-e43a7c1bcc83",
+    "name": "20525b8b-33c3-0abe-8062-e43a7c1bcc83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/533c82b9-8822-aeb5-7f09-dcc7e0df1cd2",
+    "name": "533c82b9-8822-aeb5-7f09-dcc7e0df1cd2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Starting and Stopping of SAP systems / Starting and stopping of application tier (Central Service instance or App server instance)",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/639ad290-2aea-744b-a16a-e8b8e7fbdf34",
+    "name": "639ad290-2aea-744b-a16a-e8b8e7fbdf34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Starting and Stopping of SAP systems / Starting and stopping of database instance",
+    "id": "/providers/Microsoft.Support/services/9db8a797-7fec-d348-fc3e-c24665973f2c/problemClassifications/6c991ede-f119-73fe-2586-812b63a8b6a9",
+    "name": "6c991ede-f119-73fe-2586-812b63a8b6a9",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

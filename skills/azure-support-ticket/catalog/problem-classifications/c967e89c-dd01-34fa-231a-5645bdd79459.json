@@ -1,0 +1,182 @@
+[
+  {
+    "displayName": "Azure Policy for Managed HSM",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/50447730-3328-2c3f-fe5f-d8f172d08cdf",
+    "name": "50447730-3328-2c3f-fe5f-d8f172d08cdf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Creating a full Managed HSM backup",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/28e96b56-15e3-01e2-c03e-d8461fd10087",
+    "name": "28e96b56-15e3-01e2-c03e-d8461fd10087",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Creating a Managed HSM (different SKUs)",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/fd7077dd-da05-e781-96c3-b51757da05a4",
+    "name": "fd7077dd-da05-e781-96c3-b51757da05a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Creating a new Managed HSM",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/20ebd674-2394-67fb-a256-549573a7862c",
+    "name": "20ebd674-2394-67fb-a256-549573a7862c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Logging and auditing",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/41ce763f-24ad-4d33-6060-35b7d2630843",
+    "name": "41ce763f-24ad-4d33-6060-35b7d2630843",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Manage firewall and Vnet configuration for Managed HSM",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/733fba78-2163-186a-22d8-f9528e9a91ea",
+    "name": "733fba78-2163-186a-22d8-f9528e9a91ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Managing an existing Managed HSM",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/8a8b057a-4f8c-9946-a72f-8d5dff682898",
+    "name": "8a8b057a-4f8c-9946-a72f-8d5dff682898",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Moving a Managed HSM from one subscription to another",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/d5a04645-cfb0-2ef2-583a-1150257fb270",
+    "name": "d5a04645-cfb0-2ef2-583a-1150257fb270",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Restoring a single key from backup",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/e4d06142-d8f6-0142-4bb7-d544ca9c4a81",
+    "name": "e4d06142-d8f6-0142-4bb7-d544ca9c4a81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Restoring Managed HSM from full backup",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/30b52247-8353-3040-91e1-3353314fdd92",
+    "name": "30b52247-8353-3040-91e1-3353314fdd92",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Throttling limits and security domains",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/0396ca5f-3d55-377d-8e1c-fab1df6fb4e2",
+    "name": "0396ca5f-3d55-377d-8e1c-fab1df6fb4e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Managed HSM / Use Managed HSM with soft delete",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/540bf35d-a8ea-eb42-4eaa-2514543a5cdd",
+    "name": "540bf35d-a8ea-eb42-4eaa-2514543a5cdd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing for Managed HSM / Authenticating with Managed Service Identity (MSI)",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/9149de88-4ea1-64aa-8faa-10f5d67d4029",
+    "name": "9149de88-4ea1-64aa-8faa-10f5d67d4029",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing for Managed HSM / Creating a service principal",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/90aff723-b964-6e1a-1aa2-eaa51ae9dee3",
+    "name": "90aff723-b964-6e1a-1aa2-eaa51ae9dee3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing for Managed HSM / Other topics related to developing for Managed HSM",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/fbbab029-f434-b711-9ece-866418e41668",
+    "name": "fbbab029-f434-b711-9ece-866418e41668",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing keys in a Managed HSM / Creating or managing keys",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/68026474-20d7-1761-29c6-a6413c724648",
+    "name": "68026474-20d7-1761-29c6-a6413c724648",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing keys in a Managed HSM / Importing a key from an HSM",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/0f61c607-7de6-f1b0-8314-ef19e211f2ab",
+    "name": "0f61c607-7de6-f1b0-8314-ef19e211f2ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing keys in a Managed HSM / Importing existing keys to Managed HSM",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/fd513722-bf3b-37ee-c082-fcf1cf8462f9",
+    "name": "fd513722-bf3b-37ee-c082-fcf1cf8462f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing keys in a Managed HSM / Key storage",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/9aa8b079-78ab-6ade-2a02-7028ff30ef56",
+    "name": "9aa8b079-78ab-6ade-2a02-7028ff30ef56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing keys in a Managed HSM / Recover Lost or Deleted Keys",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/6535fb50-789c-f6fa-179d-3159cfd743d4",
+    "name": "6535fb50-789c-f6fa-179d-3159cfd743d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role-based Access Control for Managed HSM / Assigning built-in roles to Users",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/f7c7c8bb-5ff1-97ab-093c-f29ab3b327bf",
+    "name": "f7c7c8bb-5ff1-97ab-093c-f29ab3b327bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role-based Access Control for Managed HSM / Authorizing users to create keys",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/3ee936cc-abe7-6058-c60f-72f027d1337f",
+    "name": "3ee936cc-abe7-6058-c60f-72f027d1337f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role-based Access Control for Managed HSM / Defining custom roles",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/a704f778-85d4-0e20-8fbd-2b061fb98c86",
+    "name": "a704f778-85d4-0e20-8fbd-2b061fb98c86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role-based Access Control for Managed HSM / Per-key access control using RBAC",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/f2a59867-861e-2ed7-5084-945cc3a0d09a",
+    "name": "f2a59867-861e-2ed7-5084-945cc3a0d09a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Managed HSM with Applications / Application cannot obtain or use a key",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/72aa3e82-16bf-1090-b3e9-ece205f079bc",
+    "name": "72aa3e82-16bf-1090-b3e9-ece205f079bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Managed HSM with Applications / Authorizing or deauthorizing applications to use keys",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/51e5a597-442a-82cf-f735-b0b1bd90e867",
+    "name": "51e5a597-442a-82cf-f735-b0b1bd90e867",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Managed HSM with Applications / Configuring an application for multi-region redundant operation",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/ca60a51e-fe6d-2769-ffb2-7e5d2b2540f1",
+    "name": "ca60a51e-fe6d-2769-ffb2-7e5d2b2540f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Managed HSM with Applications / Configuring applications to MHSM SSL/TLS Offload Library",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/776804aa-08e5-ddd4-d2c3-19d8dad8b44e",
+    "name": "776804aa-08e5-ddd4-d2c3-19d8dad8b44e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Managed HSM with Applications / Configuring applications to use keys",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/61a3dc94-bc01-265b-2834-44744543e167",
+    "name": "61a3dc94-bc01-265b-2834-44744543e167",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Managed HSM with Applications / Developing an application to use Managed HSM",
+    "id": "/providers/Microsoft.Support/services/c967e89c-dd01-34fa-231a-5645bdd79459/problemClassifications/4a60dcf1-3914-06b3-cac4-c8a1e5df1a85",
+    "name": "4a60dcf1-3914-06b3-cac4-c8a1e5df1a85",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

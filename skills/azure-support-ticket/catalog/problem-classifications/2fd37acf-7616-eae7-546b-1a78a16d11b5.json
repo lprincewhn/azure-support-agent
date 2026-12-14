@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "ASE Down",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/fc52611a-6707-3a0f-536e-d3329f5caf95",
+    "name": "fc52611a-6707-3a0f-536e-d3329f5caf95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/e4bf12b0-c3d2-4be5-e697-0a7710ebcded",
+    "name": "e4bf12b0-c3d2-4be5-e697-0a7710ebcded",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/cfaf122c-93a9-a462-8b68-40ca78b60f32",
+    "name": "cfaf122c-93a9-a462-8b68-40ca78b60f32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Connectivity (VNet or on-prem)",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/55478fe2-d5c6-fb26-5036-71c92605e4e6",
+    "name": "55478fe2-d5c6-fb26-5036-71c92605e4e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / DNS",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/d4c516ed-2e74-11ef-64bd-44166f243226",
+    "name": "d4c516ed-2e74-11ef-64bd-44166f243226",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publishing a Web App to an ASE",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/0f52080e-91d3-1802-6392-95005c073a1e",
+    "name": "0f52080e-91d3-1802-6392-95005c073a1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scale ASE Instances",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/1ed1ed67-33e4-7bb1-c5c8-b894eff756d4",
+    "name": "1ed1ed67-33e4-7bb1-c5c8-b894eff756d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL and Certificates",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/54c25fd7-8832-211b-9c56-dee03f9b847b",
+    "name": "54c25fd7-8832-211b-9c56-dee03f9b847b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create ASE",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/2e73f50d-acc8-36ce-0f74-9b9828eb3eeb",
+    "name": "2e73f50d-acc8-36ce-0f74-9b9828eb3eeb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Web App Performance and Availability",
+    "id": "/providers/Microsoft.Support/services/2fd37acf-7616-eae7-546b-1a78a16d11b5/problemClassifications/cb367000-943d-fd11-ae05-dfa37d51654d",
+    "name": "cb367000-943d-fd11-ae05-dfa37d51654d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

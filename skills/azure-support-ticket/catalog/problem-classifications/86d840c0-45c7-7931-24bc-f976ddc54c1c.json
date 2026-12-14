@@ -1,0 +1,272 @@
+[
+  {
+    "displayName": "Authentication with the Report Server / Issues with Authentication (NTLM, Kerberos, etc)",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/ff2cd7ae-0775-3380-5b82-9ba9e61abd4e",
+    "name": "ff2cd7ae-0775-3380-5b82-9ba9e61abd4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication with the Report Server / Issues with Custom Authentication",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/bf4ec579-5f13-f9fd-684e-b93b54d2c711",
+    "name": "bf4ec579-5f13-f9fd-684e-b93b54d2c711",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Connect to Report Server / Connecting through WAP, AD FS or Proxy",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/1972cd80-88f1-bc42-10c6-ac27d31aa8df",
+    "name": "1972cd80-88f1-bc42-10c6-ac27d31aa8df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Connect to Report Server / Error when connecting to Report Server",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/c66da784-cb64-960a-78bc-4795e68ab7ac",
+    "name": "c66da784-cb64-960a-78bc-4795e68ab7ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Connect to Report Server / Slow connection to Report Server",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/f2155cdd-1691-8aa1-2091-33abb4cf6fa6",
+    "name": "f2155cdd-1691-8aa1-2091-33abb4cf6fa6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity to Office Online Server / Connectivity or Configuration Issue to OOS",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/63618663-76f7-1a71-74c3-39f5df56b643",
+    "name": "63618663-76f7-1a71-74c3-39f5df56b643",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data source connectivity / Data Sources - unable to connect to Microsoft SQL Analysis Services or Azure Analysis Services",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/de1f6bd1-a618-6741-ecfc-17e5a5f1fe5b",
+    "name": "de1f6bd1-a618-6741-ecfc-17e5a5f1fe5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data source connectivity / Data Sources - unable to connect to Microsoft SQL Server or Microsoft Azure SQL Database",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/37efa4e5-1d60-a4db-60a1-0880ac02378b",
+    "name": "37efa4e5-1d60-a4db-60a1-0880ac02378b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data source connectivity / Data Sources - unable to connect to Oracle, Teradata, DB2 and others",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/d7ea53e4-afd2-355d-f1e9-20b7b87080cd",
+    "name": "d7ea53e4-afd2-355d-f1e9-20b7b87080cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensibility and APIs / Issues with RS.exe, SOAP API or REST API",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/cee27d68-557a-99e6-a2da-ac18a0914c57",
+    "name": "cee27d68-557a-99e6-a2da-ac18a0914c57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensibility and APIs / Other custom extension",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/51169b69-2e84-ee51-61f2-af6343a000fd",
+    "name": "51169b69-2e84-ee51-61f2-af6343a000fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hosted SSAS issues / Configuration",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/099ad11e-ef99-f8c8-c0aa-6eeb03b2cc56",
+    "name": "099ad11e-ef99-f8c8-c0aa-6eeb03b2cc56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hosted SSAS issues / Connectivity issues from PBIRS",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/c3c9b337-bc0a-3ba6-a8ca-0bae77d211b5",
+    "name": "c3c9b337-bc0a-3ba6-a8ca-0bae77d211b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hosted SSAS issues / Slow Performance",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/206a4bd9-da6a-d5aa-9aec-9cf3b8014ef2",
+    "name": "206a4bd9-da6a-d5aa-9aec-9cf3b8014ef2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile reports and KPIs / KPI issue",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/1e8e4171-e399-3e90-6253-16d4c7d99da9",
+    "name": "1e8e4171-e399-3e90-6253-16d4c7d99da9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile reports and KPIs / Mobile report issue",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/866c933f-540a-5f02-04eb-0c2d04ff2c7b",
+    "name": "866c933f-540a-5f02-04eb-0c2d04ff2c7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile reports and KPIs / Power BI Mobile app issue",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/fe59020f-1670-a913-7975-4b8963b114bf",
+    "name": "fe59020f-1670-a913-7975-4b8963b114bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Power BI (PBIX) report rendering in report server / Issue with data source",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/a75b3234-6ed6-0d93-aa9f-b0b155f6a66d",
+    "name": "a75b3234-6ed6-0d93-aa9f-b0b155f6a66d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Power BI (PBIX) report rendering in report server / Issue with PBI Desktop",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/ea84cbda-bdfd-4272-9af2-6c8d184bc153",
+    "name": "ea84cbda-bdfd-4272-9af2-6c8d184bc153",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Power BI (PBIX) report rendering in report server / Issue with row-level security (RLS)",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/08ba6e99-1fec-421d-eed0-cb965c630869",
+    "name": "08ba6e99-1fec-421d-eed0-cb965c630869",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Power BI (PBIX) report rendering in report server / Issue with visualization",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/374a70f9-0389-8e5a-0874-8dc3c4b60b01",
+    "name": "374a70f9-0389-8e5a-0874-8dc3c4b60b01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Printing / Issue with print to PDF",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/0bdc6dbd-f5bd-afb0-fd0a-b0e286d71218",
+    "name": "0bdc6dbd-f5bd-afb0-fd0a-b0e286d71218",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RDL report creation and design / Report design with Microsoft Report Builder",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/986a9270-122f-467f-c294-2312092a7884",
+    "name": "986a9270-122f-467f-c294-2312092a7884",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RDL report creation and design / Report design with SSDT",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/40f9aa3f-29c7-2336-de67-a8e72cf3cf7c",
+    "name": "40f9aa3f-29c7-2336-de67-a8e72cf3cf7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RDL report rendering / Error when rendering report in browser",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/1a734470-34e9-4b9b-ad96-47bcb157d0c6",
+    "name": "1a734470-34e9-4b9b-ad96-47bcb157d0c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RDL report rendering / Rendering to CSV, XML, MHTML or others",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/1244830b-abe6-14ba-15f5-74562b64a964",
+    "name": "1244830b-abe6-14ba-15f5-74562b64a964",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RDL report rendering / Rendering to Excel, Word, PowerPoint",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/f98af9a5-68f9-b741-cc5c-d925a123bd6d",
+    "name": "f98af9a5-68f9-b741-cc5c-d925a123bd6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RDL report rendering / Rendering to PDF, TIFF",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/e2d9ee50-99eb-87f6-9396-b86b30f0484f",
+    "name": "e2d9ee50-99eb-87f6-9396-b86b30f0484f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Report Server Installation and Configuration / Issues with Encryption Keys",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/e28a0766-0178-2823-d133-f0080dc1bb2c",
+    "name": "e28a0766-0178-2823-d133-f0080dc1bb2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Report Server Installation and Configuration / Issues with Installation or Upgrade",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/ab9b412f-b2cb-345e-800b-fd17b825521c",
+    "name": "ab9b412f-b2cb-345e-800b-fd17b825521c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Report Server Installation and Configuration / Issues with RS Configuration Manager",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/546acaf8-5c94-96a0-b5bd-bbac7d8b40c6",
+    "name": "546acaf8-5c94-96a0-b5bd-bbac7d8b40c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Report Server Installation and Configuration / Issues with Scale-out Deployment",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/5149cf1c-03b4-707f-0963-7d436b4c955a",
+    "name": "5149cf1c-03b4-707f-0963-7d436b4c955a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Report Server Installation and Configuration / Issues with SSL or TLS",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/6befb423-e9c0-8676-7864-07f787d6f3df",
+    "name": "6befb423-e9c0-8676-7864-07f787d6f3df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Report Server Security and Protection / Roles and Permissions",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/bbe1ab6a-df0f-91d0-7b26-64d16765333f",
+    "name": "bbe1ab6a-df0f-91d0-7b26-64d16765333f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Report Server Security and Protection / Vulnerability assessment",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/2e89f9fb-ce22-71fc-5c94-c52e9d917dd5",
+    "name": "2e89f9fb-ce22-71fc-5c94-c52e9d917dd5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scheduled refresh in Power BI Report Server / Delay in scheduled refresh",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/a13f01ec-0e90-c793-dad4-b2997d0fdda2",
+    "name": "a13f01ec-0e90-c793-dad4-b2997d0fdda2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scheduled refresh in Power BI Report Server / Error in scheduled refresh",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/f70d373a-fcaa-137d-73d1-98e3154b46d7",
+    "name": "f70d373a-fcaa-137d-73d1-98e3154b46d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow or unresponsive performance / Overall slow performance of Report Server",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/b1661720-9ef1-92fa-d6ab-8486ad45dd84",
+    "name": "b1661720-9ef1-92fa-d6ab-8486ad45dd84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow or unresponsive performance / Specific report performance",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/3f38ee33-cdb7-f3f2-e1f9-38fedded0aad",
+    "name": "3f38ee33-cdb7-f3f2-e1f9-38fedded0aad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Report Viewer control / Local Processing Mode (RDLC)",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/a756bf1f-5b50-3a90-e81e-548052b59200",
+    "name": "a756bf1f-5b50-3a90-e81e-548052b59200",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Report Viewer control / Remote Processing Mode (RDL)",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/154532ee-211f-d73f-a318-9f3a14d73a53",
+    "name": "154532ee-211f-d73f-a318-9f3a14d73a53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with subscriptions / Issues with data-driven subscriptions",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/e7980211-15cc-d316-0261-971f986e9e21",
+    "name": "e7980211-15cc-d316-0261-971f986e9e21",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with subscriptions / Issues with email subscriptions",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/2bfcd30c-3c8a-4b61-17a4-68ed01a8706c",
+    "name": "2bfcd30c-3c8a-4b61-17a4-68ed01a8706c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with subscriptions / Issues with file share subscriptions",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/85bb798f-14c9-a46c-3b03-84d00c3bd6a0",
+    "name": "85bb798f-14c9-a46c-3b03-84d00c3bd6a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with subscriptions / Issues with shared schedules or SQL Agent",
+    "id": "/providers/Microsoft.Support/services/86d840c0-45c7-7931-24bc-f976ddc54c1c/problemClassifications/f327021a-d680-39c7-f99a-458dcd6ce84c",
+    "name": "f327021a-d680-39c7-f99a-458dcd6ce84c",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

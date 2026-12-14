@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "CLI Command",
+    "id": "/providers/Microsoft.Support/services/70a6ce77-640d-fb3b-d2e2-942c479a929b/problemClassifications/97e3077d-f2db-56f9-309a-50139fdc2c8d",
+    "name": "97e3077d-f2db-56f9-309a-50139fdc2c8d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Doesn't Work on My Browser",
+    "id": "/providers/Microsoft.Support/services/70a6ce77-640d-fb3b-d2e2-942c479a929b/problemClassifications/71c8fc50-ecf6-0c39-b338-4873d076b69e",
+    "name": "71c8fc50-ecf6-0c39-b338-4873d076b69e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failed to mount storage",
+    "id": "/providers/Microsoft.Support/services/70a6ce77-640d-fb3b-d2e2-942c479a929b/problemClassifications/a63a9c47-b2b4-b986-94e6-9bfda91ea95f",
+    "name": "a63a9c47-b2b4-b986-94e6-9bfda91ea95f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Not Available in My Region",
+    "id": "/providers/Microsoft.Support/services/70a6ce77-640d-fb3b-d2e2-942c479a929b/problemClassifications/9239d69f-e0f5-8df0-3ada-fd34c33eb1e2",
+    "name": "9239d69f-e0f5-8df0-3ada-fd34c33eb1e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Powershell Command",
+    "id": "/providers/Microsoft.Support/services/70a6ce77-640d-fb3b-d2e2-942c479a929b/problemClassifications/b9101c1d-fceb-66c6-c827-fd1e12b7d0e7",
+    "name": "b9101c1d-fceb-66c6-c827-fd1e12b7d0e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Time out / Time out is too short",
+    "id": "/providers/Microsoft.Support/services/70a6ce77-640d-fb3b-d2e2-942c479a929b/problemClassifications/48d11a2e-88af-35b3-ea2d-919a839b8f95",
+    "name": "48d11a2e-88af-35b3-ea2d-919a839b8f95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Time out / Timed out before 20 min",
+    "id": "/providers/Microsoft.Support/services/70a6ce77-640d-fb3b-d2e2-942c479a929b/problemClassifications/5d856490-85ac-81d3-0c37-4975c940b0e9",
+    "name": "5d856490-85ac-81d3-0c37-4975c940b0e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to Start Concurrent Sessions",
+    "id": "/providers/Microsoft.Support/services/70a6ce77-640d-fb3b-d2e2-942c479a929b/problemClassifications/06613cd4-b6e5-52ff-14fb-6d1984f27b60",
+    "name": "06613cd4-b6e5-52ff-14fb-6d1984f27b60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to upload files",
+    "id": "/providers/Microsoft.Support/services/70a6ce77-640d-fb3b-d2e2-942c479a929b/problemClassifications/64c9cdf4-f610-00b1-7dc9-c595eea376cc",
+    "name": "64c9cdf4-f610-00b1-7dc9-c595eea376cc",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

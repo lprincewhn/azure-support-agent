@@ -1,0 +1,182 @@
+[
+  {
+    "displayName": "Blob Integration / Archiving Performance",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/ff9aa477-3e17-f111-8341-002248324b5a",
+    "name": "ff9aa477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blob Integration / Archiving performance or percent complete related issues",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/3d30f979-d960-f348-48ea-f871a6a9cafe",
+    "name": "3d30f979-d960-f348-48ea-f871a6a9cafe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blob Integration / Import or Export Performance",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/029ba477-3e17-f111-8341-002248324b5a",
+    "name": "029ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blob Integration / Import or Export Questions",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/069ba477-3e17-f111-8341-002248324b5a",
+    "name": "069ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blob Integration / Importing/Exporting performance or percent complete related issues",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/3383b884-8d90-07a0-56ed-385afc1e74d1",
+    "name": "3383b884-8d90-07a0-56ed-385afc1e74d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blob Integration / Importing/Exporting questions",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/9d3ee410-c2fb-d5fb-c1b3-0f91d237bcf5",
+    "name": "9d3ee410-c2fb-d5fb-c1b3-0f91d237bcf5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Access / Client Eviction",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/0d9ba477-3e17-f111-8341-002248324b5a",
+    "name": "0d9ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Access / Client Installation",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/099ba477-3e17-f111-8341-002248324b5a",
+    "name": "099ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Access / Mounting File System",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/109ba477-3e17-f111-8341-002248324b5a",
+    "name": "109ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Access Issues / Lustre Client installation",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/0e8f86d8-4440-e370-7647-cf536d17f177",
+    "name": "0e8f86d8-4440-e370-7647-cf536d17f177",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Access Issues / Mounting Lustre File System",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/51c3a494-e8aa-86f4-c51c-c745a847838d",
+    "name": "51c3a494-e8aa-86f4-c51c-c745a847838d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File System / Client Eviction",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/2a9ba477-3e17-f111-8341-002248324b5a",
+    "name": "2a9ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File System / Network Issues",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/1e9ba477-3e17-f111-8341-002248324b5a",
+    "name": "1e9ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File System / Network-related issue",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/279ba477-3e17-f111-8341-002248324b5a",
+    "name": "279ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "File System / Performance",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/239ba477-3e17-f111-8341-002248324b5a",
+    "name": "239ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Setup / Blob Integration and permission configuration",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/46b0aa02-bf1b-9fa9-4b7c-4b7699c41333",
+    "name": "46b0aa02-bf1b-9fa9-4b7c-4b7699c41333",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Setup / Blob Integration and Permissions",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/139ba477-3e17-f111-8341-002248324b5a",
+    "name": "139ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Setup / Create a File System",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/189ba477-3e17-f111-8341-002248324b5a",
+    "name": "189ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Setup / Creating a file system",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/ae8298cd-1583-a7b0-fcb4-5fdf7c6fdf08",
+    "name": "ae8298cd-1583-a7b0-fcb4-5fdf7c6fdf08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Setup / Network Configuration",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/1b9ba477-3e17-f111-8341-002248324b5a",
+    "name": "1b9ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Setup / Networking configuration",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/f1d29720-b32c-08c2-ac18-8dd31c25cfb8",
+    "name": "f1d29720-b32c-08c2-ac18-8dd31c25cfb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance / Maintenance issues",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/b39c960e-546b-b754-c80f-df1ef9060695",
+    "name": "b39c960e-546b-b754-c80f-df1ef9060695",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance / Maintenance window configuration",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/45e5d5ee-398f-f1bc-8177-133027dcd145",
+    "name": "45e5d5ee-398f-f1bc-8177-133027dcd145",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance / Maintenance Windows",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/319ba477-3e17-f111-8341-002248324b5a",
+    "name": "319ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance / Upgrades",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/2d9ba477-3e17-f111-8341-002248324b5a",
+    "name": "2d9ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/fc075aa3-02e7-d705-1e10-593880f5436f",
+    "name": "fc075aa3-02e7-d705-1e10-593880f5436f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / File system performance",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/64b311e0-d7c3-71f1-f8ef-130a5ea00897",
+    "name": "64b311e0-d7c3-71f1-f8ef-130a5ea00897",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Networking related issues",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/7a28cab7-126c-5fca-0071-4b0f2e2ffb68",
+    "name": "7a28cab7-126c-5fca-0071-4b0f2e2ffb68",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Capacity Increases / Request Capacity Increase",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/399ba477-3e17-f111-8341-002248324b5a",
+    "name": "399ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Capacity Increases / Request Larger File System",
+    "id": "/providers/Microsoft.Support/services/76cd10bf-6048-7e15-3e5a-bca3cfdd5959/problemClassifications/3c9ba477-3e17-f111-8341-002248324b5a",
+    "name": "3c9ba477-3e17-f111-8341-002248324b5a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

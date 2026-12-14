@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "AKS hybrid cluster provisioning from Azure / Azure RBAC for cluster creation",
+    "id": "/providers/Microsoft.Support/services/32545be3-202c-9cd6-2031-98e763d29b5e/problemClassifications/c737ce0f-7c2a-4083-5eb1-3ca14a4c61a0",
+    "name": "c737ce0f-7c2a-4083-5eb1-3ca14a4c61a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS hybrid cluster provisioning from Azure / Create and manage AKS clusters from Azure",
+    "id": "/providers/Microsoft.Support/services/32545be3-202c-9cd6-2031-98e763d29b5e/problemClassifications/e3d472fa-c22b-26cd-c0fb-d9db44c4f0f0",
+    "name": "e3d472fa-c22b-26cd-c0fb-d9db44c4f0f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS hybrid cluster provisioning from Azure / Setup and configuration",
+    "id": "/providers/Microsoft.Support/services/32545be3-202c-9cd6-2031-98e763d29b5e/problemClassifications/d2f9e7fd-11a7-d8b9-b182-3efbffb8abe8",
+    "name": "d2f9e7fd-11a7-d8b9-b182-3efbffb8abe8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Containers and Docker",
+    "id": "/providers/Microsoft.Support/services/32545be3-202c-9cd6-2031-98e763d29b5e/problemClassifications/57d2ade5-2f07-25ce-d048-c83d9f3acafb",
+    "name": "57d2ade5-2f07-25ce-d048-c83d9f3acafb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failover clustering",
+    "id": "/providers/Microsoft.Support/services/32545be3-202c-9cd6-2031-98e763d29b5e/problemClassifications/c030c1bb-fc12-ae80-ce93-07f72ab4ad8b",
+    "name": "c030c1bb-fc12-ae80-ce93-07f72ab4ad8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kubernetes",
+    "id": "/providers/Microsoft.Support/services/32545be3-202c-9cd6-2031-98e763d29b5e/problemClassifications/d41b09d1-0ec9-f9ef-44ae-9645828e593b",
+    "name": "d41b09d1-0ec9-f9ef-44ae-9645828e593b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup, deployment, and configuration",
+    "id": "/providers/Microsoft.Support/services/32545be3-202c-9cd6-2031-98e763d29b5e/problemClassifications/6ee2db68-11f2-3f50-6c3f-e780375b9587",
+    "name": "6ee2db68-11f2-3f50-6c3f-e780375b9587",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Win Admin Center Plug-in",
+    "id": "/providers/Microsoft.Support/services/32545be3-202c-9cd6-2031-98e763d29b5e/problemClassifications/c8921aa0-2460-07a7-7494-82fd433be8ba",
+    "name": "c8921aa0-2460-07a7-7494-82fd433be8ba",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "displayName": "Application assessment (new experience) / Creating or recalculating performance-based application assessment",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/eeb6ba17-a17f-2329-1472-5390c21e35f3",
+    "name": "eeb6ba17-a17f-2329-1472-5390c21e35f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application assessment (new experience) / Exporting application assessment",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/cca88a35-d455-fade-ebb1-b23fb9daccb9",
+    "name": "cca88a35-d455-fade-ebb1-b23fb9daccb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application assessment (new experience) / Readiness, cost estimates, right-sizing target recommendations and confidence rating issues",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/a855a3a5-5974-8d63-efce-27273cee06ea",
+    "name": "a855a3a5-5974-8d63-efce-27273cee06ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application assessment (new experience) / Recommended migration path based on migration preference",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/ca5ad5a3-6d56-20fe-7b89-a063e87b7a43",
+    "name": "ca5ad5a3-6d56-20fe-7b89-a063e87b7a43",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assessment / Azure App Service assessment readiness, cost estimate, and migration recommendation",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/9b33de38-29fc-3055-3cc1-bb13a7488814",
+    "name": "9b33de38-29fc-3055-3cc1-bb13a7488814",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assessment / Azure Database for PostgreSQL assessment readiness, cost estimate and migration recommendation",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/a32c8d35-16d5-db99-3b1f-fb0d041b4921",
+    "name": "a32c8d35-16d5-db99-3b1f-fb0d041b4921",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assessment / Azure File Shares",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/cc77ab70-6d00-f111-8406-0022482c2815",
+    "name": "cc77ab70-6d00-f111-8406-0022482c2815",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assessment / Azure Migrate Business Case",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/a6619d2a-3fca-9cac-6769-2d05d1cb9ae9",
+    "name": "a6619d2a-3fca-9cac-6769-2d05d1cb9ae9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assessment / Azure SQL assessment readiness, cost estimate and migration recommendation",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/88d44f31-fceb-6fbd-ff3b-7517e7d34f5a",
+    "name": "88d44f31-fceb-6fbd-ff3b-7517e7d34f5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assessment / Azure VM and AVS assessment readiness, cost estimates, and confidence rating issues",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/2834f3f3-b6dc-b787-6d8b-5ab0f5f1147e",
+    "name": "2834f3f3-b6dc-b787-6d8b-5ab0f5f1147e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assessment / Creating, updating and exporting assessments",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/1e73ada6-9864-d644-cdf9-1933710be40a",
+    "name": "1e73ada6-9864-d644-cdf9-1933710be40a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assessment / MySQL assessment readiness, cost estimate and migration recommendation",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/e630be8a-9d1b-d927-d318-f74c25d6c9fb",
+    "name": "e630be8a-9d1b-d927-d318-f74c25d6c9fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Cannot create projects due to missing Azure Migrate Owner permissions",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/7f8b282f-dc48-8edc-e22c-ba281a27034f",
+    "name": "7f8b282f-dc48-8edc-e22c-ba281a27034f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Cannot find existing project",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/96845980-d4cf-a2c9-42ab-424a5a08ff7e",
+    "name": "96845980-d4cf-a2c9-42ab-424a5a08ff7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Deleting an Azure Migrate project",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/399a2a99-8faa-954f-13ec-807b6a5fd6d0",
+    "name": "399a2a99-8faa-954f-13ec-807b6a5fd6d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Deployment issues with Azure Migrate appliance for Hyper-V",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/d58d6a41-4dbe-17f2-9bc2-3db0e08e1c9e",
+    "name": "d58d6a41-4dbe-17f2-9bc2-3db0e08e1c9e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Deployment issues with Azure Migrate appliance for Physical",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/8104acc7-ab9c-1bdd-96a2-b66989deb215",
+    "name": "8104acc7-ab9c-1bdd-96a2-b66989deb215",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Deployment issues with Azure Migrate appliance for VMware",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/d31f6427-e825-339e-fc83-2c13d3d83e3c",
+    "name": "d31f6427-e825-339e-fc83-2c13d3d83e3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Issues in creating a migrate project with Arc resources",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/691f1c31-b4c0-c30d-d906-2f55ac956e5d",
+    "name": "691f1c31-b4c0-c30d-d906-2f55ac956e5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Issues with Action Center",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/2df3c12a-6f05-168a-d6b6-a0a2d823cc7a",
+    "name": "2df3c12a-6f05-168a-d6b6-a0a2d823cc7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Know more about Azure Migrate",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/4fa98d21-ff9f-7b43-aec3-6fe095de405d",
+    "name": "4fa98d21-ff9f-7b43-aec3-6fe095de405d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Migrate Project / Know more about Azure Migrate builit in roles",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/5d9c6091-c9f1-aa52-0527-7306db8cd4d7",
+    "name": "5d9c6091-c9f1-aa52-0527-7306db8cd4d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Application discovery through portal & CSV import",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/3e515faa-e9d8-d9ce-84f3-c16d44cfce65",
+    "name": "3e515faa-e9d8-d9ce-84f3-c16d44cfce65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Dependency analysis - Agent based",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/cb09b507-d9e9-5d2b-b806-12b3d3ba4e17",
+    "name": "cb09b507-d9e9-5d2b-b806-12b3d3ba4e17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Dependency analysis - Agentless(Hyper-V/Physical)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/71f4846e-904d-1e63-dc4d-8fbcf36ab4cb",
+    "name": "71f4846e-904d-1e63-dc4d-8fbcf36ab4cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Dependency analysis - Agentless(VMware)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/4208a2a6-5625-5d63-2c62-044392903034",
+    "name": "4208a2a6-5625-5d63-2c62-044392903034",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Discovery of Arc enabled Server and Arc enabled SQL Servers",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/078668d3-f843-46bd-8c9c-efe94a200182",
+    "name": "078668d3-f843-46bd-8c9c-efe94a200182",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Discovery of File Shares",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/cf77ab70-6d00-f111-8406-0022482c2815",
+    "name": "cf77ab70-6d00-f111-8406-0022482c2815",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Discovery of MySQL Databases",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/09c5be60-b228-7058-feac-21d8ef355586",
+    "name": "09c5be60-b228-7058-feac-21d8ef355586",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Discovery of PostgreSQL Instances",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/46e5d57c-5395-3ae3-545b-c430c447b3f6",
+    "name": "46e5d57c-5395-3ae3-545b-c430c447b3f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Discovery of Servers - Appliance",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/c36222fd-4503-8115-9973-ca9851cf2b04",
+    "name": "c36222fd-4503-8115-9973-ca9851cf2b04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Discovery of SQL Databases",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/7f8cd061-f491-2e27-9e11-30b8b2003624",
+    "name": "7f8cd061-f491-2e27-9e11-30b8b2003624",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Discovery of web apps",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/2f626ef7-fee0-0495-84b3-e23782dd20e3",
+    "name": "2f626ef7-fee0-0495-84b3-e23782dd20e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Insights - Security",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/450973e7-75c0-0cdf-3384-1140c6f3613f",
+    "name": "450973e7-75c0-0cdf-3384-1140c6f3613f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Software inventory - Hyper-V/Physical",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/629a983a-3c48-b1d9-7b62-3f1400577d61",
+    "name": "629a983a-3c48-b1d9-7b62-3f1400577d61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discovery / Software inventory - VMware",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/1c4205b9-52b3-c9d7-742e-4c5a3cc76729",
+    "name": "1c4205b9-52b3-c9d7-742e-4c5a3cc76729",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IaC Redeploy Disk Migration",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/46f01d4e-5611-ca12-9cd7-cb0da78d25d2",
+    "name": "46f01d4e-5611-ca12-9cd7-cb0da78d25d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating ASP.NET and Java web apps to AKS / Issues with migrating ASP.NET applications",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/985b1271-cbea-0944-7b49-d1e59bb00f6b",
+    "name": "985b1271-cbea-0944-7b49-d1e59bb00f6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating ASP.NET and Java web apps to AKS / Issues with migrating Java web applications",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/30ffc40c-fae2-8937-b679-a88d02d6f6f5",
+    "name": "30ffc40c-fae2-8937-b679-a88d02d6f6f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating physical servers, Hyper-V, AWS instances, and VMs from other clouds",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/3985c162-eb57-dad1-5ae0-6ba9474f3c5b",
+    "name": "3985c162-eb57-dad1-5ae0-6ba9474f3c5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating VMware VMs (agent based)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/e255c19d-3e8e-8be3-10a3-af00244635ef",
+    "name": "e255c19d-3e8e-8be3-10a3-af00244635ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating VMware VMs (agentless) / Delta Sync Replication failure (agentless replication)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/1cd5bc5a-7394-0132-a62b-b6d895f52bec",
+    "name": "1cd5bc5a-7394-0132-a62b-b6d895f52bec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating VMware VMs (agentless) / Enable Replication failure (agentless replication)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/ac10ccbd-0ddd-4cc8-7a2a-e74394e2008e",
+    "name": "ac10ccbd-0ddd-4cc8-7a2a-e74394e2008e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating VMware VMs (agentless) / Final Sync failure (agentless replication)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/0690aa66-9d89-7e97-4828-7ae2da118882",
+    "name": "0690aa66-9d89-7e97-4828-7ae2da118882",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating VMware VMs (agentless) / Initial Replication failure (agentless replication)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/4a04a55a-efc9-002f-1519-cbf8f38e5d4b",
+    "name": "4a04a55a-efc9-002f-1519-cbf8f38e5d4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating VMware VMs (agentless) / Migrated VM not booting or Cannot connect to the VM",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/2547e8ff-ab92-dcb6-7f85-9b451aa5d5e5",
+    "name": "2547e8ff-ab92-dcb6-7f85-9b451aa5d5e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating VMware VMs (agentless) / Migration failure (agentless replication)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/a692ed11-8282-4a5a-11fb-ebba9a3826f3",
+    "name": "a692ed11-8282-4a5a-11fb-ebba9a3826f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating VMware VMs (agentless) / Replication failure due to missing Azure permissions",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/b23267ea-4af6-5dda-e9f9-9b0b92d42be0",
+    "name": "b23267ea-4af6-5dda-e9f9-9b0b92d42be0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating VMware VMs (agentless) / Test Migration Failure (agentless replication)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/c7e18d91-1e32-cdd0-d7ec-4e04cee58778",
+    "name": "c7e18d91-1e32-cdd0-d7ec-4e04cee58778",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating web apps to Azure App Service",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/ee031aa5-22ec-04b5-558b-66ffd0aa4259",
+    "name": "ee031aa5-22ec-04b5-558b-66ffd0aa4259",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Agent / Platform Landing Zone",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/c977ab70-6d00-f111-8406-0022482c2815",
+    "name": "c977ab70-6d00-f111-8406-0022482c2815",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Agent / Response Accuracy",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/c677ab70-6d00-f111-8406-0022482c2815",
+    "name": "c677ab70-6d00-f111-8406-0022482c2815",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tagging workloads (new experience) / Adding tags to workloads",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/aa228502-2757-58e2-8efa-9d8265992632",
+    "name": "aa228502-2757-58e2-8efa-9d8265992632",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tagging workloads (new experience) / Deleting tags from the workloads",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/2fefd530-d86e-d510-323a-556bba20ef0c",
+    "name": "2fefd530-d86e-d510-323a-556bba20ef0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tagging workloads (new experience) / Editing tags that are already applied to the workloads",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/11ea6701-24fd-df3c-aacc-1b4178561386",
+    "name": "11ea6701-24fd-df3c-aacc-1b4178561386",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tagging workloads (new experience) / Incorrect assignment of tags",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/6d3da9b3-b0d9-4c60-58a7-41da6db12b58",
+    "name": "6d3da9b3-b0d9-4c60-58a7-41da6db12b58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Wave Planning / Cannot execute waves due to missing Azure permissions",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/96d87780-802b-3079-b24b-70cc6b15897d",
+    "name": "96d87780-802b-3079-b24b-70cc6b15897d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Wave Planning / Creating and updating wave plans",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/b0efdb85-2af7-5cb3-276b-b1c5ceb552c7",
+    "name": "b0efdb85-2af7-5cb3-276b-b1c5ceb552c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Server EOS Upgrade",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/e6e12962-f4d0-1105-ff40-81b62a112968",
+    "name": "e6e12962-f4d0-1105-ff40-81b62a112968",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload assessment (new experience) / Azure SQL readiness, cost estimates, right-sizing target recommendations and confidence rating issues or assessment export",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/ac7786d4-a652-94d0-2638-9c0d99947228",
+    "name": "ac7786d4-a652-94d0-2638-9c0d99947228",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload assessment (new experience) / Azure VM readiness, cost estimates, right-sizing target recommendations and confidence rating issues or assessment export",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/ded1b0b8-a3a4-a610-3544-e6ce029f8c6c",
+    "name": "ded1b0b8-a3a4-a610-3544-e6ce029f8c6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload assessment (new experience) / Creating or recalculating performance-based SQL assessment",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/b822a23d-010e-7969-d43e-a456f2df82ac",
+    "name": "b822a23d-010e-7969-d43e-a456f2df82ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload assessment (new experience) / Creating or recalculating performance-based VM or AVS assessment",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/912a83a7-1fb4-c3a6-6255-de531a686487",
+    "name": "912a83a7-1fb4-c3a6-6255-de531a686487",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload assessment (new experience) / MySQL readiness, cost estimates, right-sizing target recommendations and confidence rating issues or assessment export",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/4e31d0e8-cad1-ab68-8768-75836aea4790",
+    "name": "4e31d0e8-cad1-ab68-8768-75836aea4790",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload assessment (new experience) / Web App on Azure assessment code scan sync using (AppCAT)",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/ce1734b8-9461-b306-a83d-bb86a22e5d3a",
+    "name": "ce1734b8-9461-b306-a83d-bb86a22e5d3a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload assessment (new experience) / Web App on Azure readiness, cost estimates, right-sizing target recommendations and confidence rating issues or assessment export",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/ba40d07d-b795-3474-a3bf-f6d0646d64cb",
+    "name": "ba40d07d-b795-3474-a3bf-f6d0646d64cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload assessment (new experience) / Workload assessment (new experience: Migration issues and warnings remediation",
+    "id": "/providers/Microsoft.Support/services/ef44dd7b-4344-edcf-2eb1-f6f094fd46a3/problemClassifications/6038ca29-f5be-eee8-b000-d9aa62126d1b",
+    "name": "6038ca29-f5be-eee8-b000-d9aa62126d1b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Details about an existing Customer Lockbox request (current or past)",
+    "id": "/providers/Microsoft.Support/services/33476b0f-7f52-9f63-56d0-5924636304ff/problemClassifications/844f50fc-d826-13df-d37c-5e017812f44a",
+    "name": "844f50fc-d826-13df-d37c-5e017812f44a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors or issues while using Customer Lockbox",
+    "id": "/providers/Microsoft.Support/services/33476b0f-7f52-9f63-56d0-5924636304ff/problemClassifications/de531035-2426-ed2d-d014-75ff52cf3d4a",
+    "name": "de531035-2426-ed2d-d014-75ff52cf3d4a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I want to know more about Customer Lockbox",
+    "id": "/providers/Microsoft.Support/services/33476b0f-7f52-9f63-56d0-5924636304ff/problemClassifications/5c6a5c6d-5e75-cb46-ae18-00d2c9bce1dd",
+    "name": "5c6a5c6d-5e75-cb46-ae18-00d2c9bce1dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I would like a test Customer Lockbox request from Microsoft",
+    "id": "/providers/Microsoft.Support/services/33476b0f-7f52-9f63-56d0-5924636304ff/problemClassifications/1b1977a6-090b-f159-74b0-1ce8b5e732af",
+    "name": "1b1977a6-090b-f159-74b0-1ce8b5e732af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Request Customer Lockbox or special features to be enabled for your Cloud tenant (Opt-in or Opt-Out)",
+    "id": "/providers/Microsoft.Support/services/33476b0f-7f52-9f63-56d0-5924636304ff/problemClassifications/f5022379-64d5-3658-08a4-d7427eb2ebd3",
+    "name": "f5022379-64d5-3658-08a4-d7427eb2ebd3",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

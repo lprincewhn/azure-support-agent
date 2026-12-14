@@ -1,0 +1,8 @@
+[
+  {
+    "displayName": "Migration to Fabric Eventhouse",
+    "id": "/providers/Microsoft.Support/services/5e76fec8-ad4b-4350-47e6-9b90efd844dc/problemClassifications/39500e9b-a478-7dac-2172-8a3cc554c635",
+    "name": "39500e9b-a478-7dac-2172-8a3cc554c635",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

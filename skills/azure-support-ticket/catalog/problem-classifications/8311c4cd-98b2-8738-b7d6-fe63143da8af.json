@@ -1,0 +1,116 @@
+[
+  {
+    "displayName": "Create a site / Error: Site already associated with subscription scope",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/2b7a522b-1f0d-acc0-84d0-18281692af91",
+    "name": "2b7a522b-1f0d-acc0-84d0-18281692af91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create a site / Microsoft.Edge RP not registered",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/cbbb7198-7460-e58e-5bc3-631d68b501aa",
+    "name": "cbbb7198-7460-e58e-5bc3-631d68b501aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create a site / Resource group is greyed out",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/dc143307-1bad-b9a0-e37d-7f96c8c7e336",
+    "name": "dc143307-1bad-b9a0-e37d-7f96c8c7e336",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error:  No data available / Azure Arc enabled Server resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/4ce8fcba-c7bb-597f-227e-ab97d9966b2d",
+    "name": "4ce8fcba-c7bb-597f-227e-ab97d9966b2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error:  No data available / Azure Local resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/5ae0f7d9-ca83-1b9d-61cd-eef17e7da960",
+    "name": "5ae0f7d9-ca83-1b9d-61cd-eef17e7da960",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error:  No data available / Other Azure resource not supported by Site Manager",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/8a0db4ef-1144-dee9-d82c-ff074c4fa67f",
+    "name": "8a0db4ef-1144-dee9-d82c-ff074c4fa67f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Not seeing any monitoring data from resources in a site / Azure Arc enabled Server resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/f125be8d-c260-ad96-6e3f-e690f5871d18",
+    "name": "f125be8d-c260-ad96-6e3f-e690f5871d18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Not seeing any monitoring data from resources in a site / Azure Local resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/964ed8de-791f-ba4c-e927-ff363fea7649",
+    "name": "964ed8de-791f-ba4c-e927-ff363fea7649",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Not seeing any monitoring data from resources in a site / Other Azure resource not supported by Site Manager",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/e5f4bd58-6231-4885-413f-04c1371d4019",
+    "name": "e5f4bd58-6231-4885-413f-04c1371d4019",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Rename a site / Cannot rename my site",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/0193c9a4-0471-72c4-42a9-3f9e2f215fde",
+    "name": "0193c9a4-0471-72c4-42a9-3f9e2f215fde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource is not present in the Sites view / Azure Arc enabled Server resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/6fa1d510-f455-4891-49bb-347a27ac78ae",
+    "name": "6fa1d510-f455-4891-49bb-347a27ac78ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource is not present in the Sites view / Azure Local resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/206dbacc-f960-e4e9-3668-197ac6c5266a",
+    "name": "206dbacc-f960-e4e9-3668-197ac6c5266a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource is not present in the Sites view / Other Azure resource not supported by Site Manager",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/1a7613cc-dae8-c9c6-8d20-e56896820a7f",
+    "name": "1a7613cc-dae8-c9c6-8d20-e56896820a7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Site Manager status mismatch / Azure Arc enabled Server resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/5e4c25c9-925c-0299-3592-540e655b51ed",
+    "name": "5e4c25c9-925c-0299-3592-540e655b51ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Site Manager status mismatch / Azure Local resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/86b523e0-a47a-b635-ad29-8dbbf77f63f7",
+    "name": "86b523e0-a47a-b635-ad29-8dbbf77f63f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Site Manager status mismatch / Other Azure resource not supported by Site Manager",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/744236fa-7863-2988-051e-1d15274544f5",
+    "name": "744236fa-7863-2988-051e-1d15274544f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "The resource is not producing an update status / Azure Arc enabled Server resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/13d994b0-312d-d8de-4e95-76ad581c0602",
+    "name": "13d994b0-312d-d8de-4e95-76ad581c0602",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "The resource is not producing an update status / Azure Local resource",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/2cd787d9-c186-d6eb-7846-352ecc753ef3",
+    "name": "2cd787d9-c186-d6eb-7846-352ecc753ef3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "The resource is not producing an update status / Other Azure resource not supported by Site Manager",
+    "id": "/providers/Microsoft.Support/services/8311c4cd-98b2-8738-b7d6-fe63143da8af/problemClassifications/f9ae5998-61bc-237b-ebc3-a29864ee2e81",
+    "name": "f9ae5998-61bc-237b-ebc3-a29864ee2e81",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

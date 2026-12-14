@@ -1,0 +1,68 @@
+[
+  {
+    "displayName": "Configuration and setup / Configure auditing",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/89ea5dd2-e146-d6ce-9560-2aa13d5ea138",
+    "name": "89ea5dd2-e146-d6ce-9560-2aa13d5ea138",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure Bastion gateway",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/77be103e-7220-e714-ab1e-2f4c45808b4f",
+    "name": "77be103e-7220-e714-ab1e-2f4c45808b4f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Delete Bastion gateway",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/b4b4603b-0e1a-9676-7307-e3d418ad3d8a",
+    "name": "b4b4603b-0e1a-9676-7307-e3d418ad3d8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Failure to connect using native client",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/5ee257e6-2c99-d992-2ad5-4285846d5b4e",
+    "name": "5ee257e6-2c99-d992-2ad5-4285846d5b4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Failure to connect using RDP",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/31d77946-bdda-a6df-795b-7c77954a8f6f",
+    "name": "31d77946-bdda-a6df-795b-7c77954a8f6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Failure to connect using SSH",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/28dd2113-e1d4-6bdd-d10b-2437f17bbf4b",
+    "name": "28dd2113-e1d4-6bdd-d10b-2437f17bbf4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Kerberos",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/6186ac4e-ca9b-32db-0a09-d682fbcd5733",
+    "name": "6186ac4e-ca9b-32db-0a09-d682fbcd5733",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Have a lag while using my RDP or SSH session",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/1d177292-c93c-1a7b-390c-f55a89ad5eeb",
+    "name": "1d177292-c93c-1a7b-390c-f55a89ad5eeb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Have other performance issues while using my RDP or SSH session",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/f29d63f8-1bf0-9767-3d74-a7f6f1fe0847",
+    "name": "f29d63f8-1bf0-9767-3d74-a7f6f1fe0847",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Usability / Have trouble using my RDP session or not responding as expected",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/051c4bf5-0c78-0491-afde-b9271a239b05",
+    "name": "051c4bf5-0c78-0491-afde-b9271a239b05",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Usability / Have trouble using my SSH session or not responding as expected",
+    "id": "/providers/Microsoft.Support/services/ffc9bb42-93e4-eb40-5421-ba3537f3a012/problemClassifications/ba979106-8f4f-b639-c09e-92022c0b3f7b",
+    "name": "ba979106-8f4f-b639-c09e-92022c0b3f7b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "displayName": "Configuration and Monitoring",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/d5d82181-4c07-2fed-7f4f-abaf6b70f652",
+    "name": "d5d82181-4c07-2fed-7f4f-abaf6b70f652",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Performance / Client Dev Environment",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/4cedaf45-cce0-b88b-7720-3e040ea92842",
+    "name": "4cedaf45-cce0-b88b-7720-3e040ea92842",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Performance / Connectivity Issue",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/7f6ee347-8fb2-f602-f6ee-e469fffa9c25",
+    "name": "7f6ee347-8fb2-f602-f6ee-e469fffa9c25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Performance / Others",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/aa650d5c-b148-7a55-dd35-0864811f3c78",
+    "name": "aa650d5c-b148-7a55-dd35-0864811f3c78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Performance / Performance issue",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/a52fd00c-908a-7aa0-4710-e236d8177f83",
+    "name": "a52fd00c-908a-7aa0-4710-e236d8177f83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Performance / Service Availability",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/6083357a-5a58-704b-2efa-08d77ef9836f",
+    "name": "6083357a-5a58-704b-2efa-08d77ef9836f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How Do I",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/d7ca83f9-a9a4-f7b2-391a-a7877e54677d",
+    "name": "d7ca83f9-a9a4-f7b2-391a-a7877e54677d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ledger Operations / Others",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/8e21f1b0-9f6e-1c52-5881-553acff2adce",
+    "name": "8e21f1b0-9f6e-1c52-5881-553acff2adce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ledger Operations / Performance",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/a647b838-bcb2-d487-1fb0-11fe7d2228cc",
+    "name": "a647b838-bcb2-d487-1fb0-11fe7d2228cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ledger Operations / Reading and Writing data",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/a927c746-0401-9745-c481-66923c3da692",
+    "name": "a927c746-0401-9745-c481-66923c3da692",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ledger Provisioning and Management",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/a21c06b6-fbf1-c05a-1d00-f39e5f1d6394",
+    "name": "a21c06b6-fbf1-c05a-1d00-f39e5f1d6394",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem is not described Here",
+    "id": "/providers/Microsoft.Support/services/6db223ca-4ea9-41b9-af8a-61a0a5b6a150/problemClassifications/1c715187-eca7-9ee9-5cc9-52ba4c75050e",
+    "name": "1c715187-eca7-9ee9-5cc9-52ba4c75050e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

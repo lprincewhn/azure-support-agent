@@ -1,0 +1,218 @@
+[
+  {
+    "displayName": "Operator - Backup and Restore / Back Up Questions or Issues",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/5d71149f-5706-2361-5d45-96d53fb4517a",
+    "name": "5d71149f-5706-2361-5d45-96d53fb4517a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Backup and Restore / Restoration Questions or Issues",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/b08cd6a1-051b-4e0c-fea0-18acf65fe4c1",
+    "name": "b08cd6a1-051b-4e0c-fea0-18acf65fe4c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Billing, Offers and Plans / Billing question or issues",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/d4a5c555-aab0-22c7-6e04-841f99f47856",
+    "name": "d4a5c555-aab0-22c7-6e04-841f99f47856",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Billing, Offers and Plans / Creating Offers and Plans in Azure Stack Hub",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/813d4964-9a13-a3df-983d-641d27de81cc",
+    "name": "813d4964-9a13-a3df-983d-641d27de81cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / Certificate Issues or Questions",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/19f7df2d-9ac6-4788-bf6c-27ff76527b83",
+    "name": "19f7df2d-9ac6-4788-bf6c-27ff76527b83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / Fileserver Issues or Questions",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/915661ae-adfc-4b2b-80a3-dac02aa6381e",
+    "name": "915661ae-adfc-4b2b-80a3-dac02aa6381e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / Issues Provisioning Groups, Accounts and Access Control",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/eb365bb3-a0ba-aae0-fc81-08d5ece9776e",
+    "name": "eb365bb3-a0ba-aae0-fc81-08d5ece9776e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / Licensing Questions or Issues",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/1ebecfed-bc40-fe4c-9f18-7928a3003fa9",
+    "name": "1ebecfed-bc40-fe4c-9f18-7928a3003fa9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / New Installation Failure",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/68480a15-5a29-5fce-d502-6d26ddccfddf",
+    "name": "68480a15-5a29-5fce-d502-6d26ddccfddf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / New Installation Questions",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/7bd971f8-4db6-92d4-bbab-13960ba80623",
+    "name": "7bd971f8-4db6-92d4-bbab-13960ba80623",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / Pre-install questions including Capacity and Network Planning",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/182c4ec0-496f-d6cb-c99d-403a3a7b5434",
+    "name": "182c4ec0-496f-d6cb-c99d-403a3a7b5434",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / Questions about a Highly Available deployment",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/6d36861c-a622-2e25-8115-694d90956691",
+    "name": "6d36861c-a622-2e25-8115-694d90956691",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / SQL Always On issues or questions",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/66066623-52db-a124-1610-31f7a2d8e651",
+    "name": "66066623-52db-a124-1610-31f7a2d8e651",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / Uninstall or removal of App Services",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/401033ce-e78e-2041-a0fe-08fb0e41ab5a",
+    "name": "401033ce-e78e-2041-a0fe-08fb0e41ab5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Installation and Upgrade / Upgrade Failures or Issues",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/c4448873-9668-02b9-fed2-523ff13a7973",
+    "name": "c4448873-9668-02b9-fed2-523ff13a7973",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Maintenance and Capacity Planning / Auto-Repair Issues or questions",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/a1ba1593-93ef-0255-ff6d-0b4405e73e2c",
+    "name": "a1ba1593-93ef-0255-ff6d-0b4405e73e2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Maintenance and Capacity Planning / Capacity management - Scale out issues",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/a353ae35-6ce0-47c2-3d47-b78ef3a60d5c",
+    "name": "a353ae35-6ce0-47c2-3d47-b78ef3a60d5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Maintenance and Capacity Planning / Quota - Issues with Quotas (create, delete)",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/96c03837-f315-8a55-d41c-b48e43c22ff3",
+    "name": "96c03837-f315-8a55-d41c-b48e43c22ff3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Maintenance and Capacity Planning / Secrets and Certificate rotation issues",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/fea12242-5e10-6727-02cd-c10200391c97",
+    "name": "fea12242-5e10-6727-02cd-c10200391c97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Maintenance and Capacity Planning / Worker Roles - Issues adding additional Worker roles",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/85a31b8b-4128-c8f0-d36f-eff1ff895028",
+    "name": "85a31b8b-4128-c8f0-d36f-eff1ff895028",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Maintenance and Capacity Planning / Worker Roles - Issues scaling out Worker roles",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/cbaed472-2030-36b2-8457-29d0120192e7",
+    "name": "cbaed472-2030-36b2-8457-29d0120192e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Maintenance and Capacity Planning / Worker Roles - Not in ready state",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/d8a27c51-68d3-019d-6c78-7b8a44fe40c7",
+    "name": "d8a27c51-68d3-019d-6c78-7b8a44fe40c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator - Maintenance and Capacity Planning / Worker Tiers - Issue with Worker tiers",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/051e3ff9-fd48-cc67-de02-fcf145402ac1",
+    "name": "051e3ff9-fd48-cc67-de02-fcf145402ac1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Issues / Connectivity Issues (Portal Loading)",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/72b3d2e1-d8fd-e95d-ec2a-43b2f134f8ba",
+    "name": "72b3d2e1-d8fd-e95d-ec2a-43b2f134f8ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Issues / Error Failed to load App Service extension",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/37f18de7-7cf4-24e2-c396-2a8c61bd0b4c",
+    "name": "37f18de7-7cf4-24e2-c396-2a8c61bd0b4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Issues / Portal failing to load",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/515730aa-6ed5-3f06-5bea-1c43181380bf",
+    "name": "515730aa-6ed5-3f06-5bea-1c43181380bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Issues deploying services via Pipeline",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/f239d4f4-de87-5afb-e7e3-abb7725f5c46",
+    "name": "f239d4f4-de87-5afb-e7e3-abb7725f5c46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Issues related to hosting websites and Web Apps",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/26c466e4-e528-4c5c-79d0-e416b99d94a2",
+    "name": "26c466e4-e528-4c5c-79d0-e416b99d94a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Issues with API Apps for hosting REST APIs",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/2c39278f-bc52-b1b2-9d01-23cfaf21042c",
+    "name": "2c39278f-bc52-b1b2-9d01-23cfaf21042c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Questions or Issues with Azure Functions",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/9dfd660f-9e81-94e7-cc01-ce4ee5a24511",
+    "name": "9dfd660f-9e81-94e7-cc01-ce4ee5a24511",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Web App Extension - Issues adding web app extension",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/3b179fc8-6a68-76ba-02ed-f3f1dcb78c58",
+    "name": "3b179fc8-6a68-76ba-02ed-f3f1dcb78c58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Web Apps - Creation, Deletion or Management",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/bfa89e1a-2a09-faff-03c8-dbaeb64848d3",
+    "name": "bfa89e1a-2a09-faff-03c8-dbaeb64848d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Web Apps - down or reporting errors",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/544f6b3b-cc59-984d-a7ba-25633607d01f",
+    "name": "544f6b3b-cc59-984d-a7ba-25633607d01f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Web Apps - Performance Issues",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/c0ab263d-fe74-cbaa-f9f9-7795428abbb0",
+    "name": "c0ab263d-fe74-cbaa-f9f9-7795428abbb0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Websites - Issues deploying websites",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/77deb19f-29e7-d7b1-55bc-8ad0443d8107",
+    "name": "77deb19f-29e7-d7b1-55bc-8ad0443d8107",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant issues / Websites - Websites unavailable",
+    "id": "/providers/Microsoft.Support/services/0420c0b3-5e23-1475-d8ad-c883ef940b46/problemClassifications/e0ef6031-56bc-d619-9757-eac27be06432",
+    "name": "e0ef6031-56bc-d619-9757-eac27be06432",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

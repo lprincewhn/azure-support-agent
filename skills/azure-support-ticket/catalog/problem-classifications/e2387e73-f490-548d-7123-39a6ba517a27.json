@@ -1,0 +1,44 @@
+[
+  {
+    "displayName": "Admin & Management",
+    "id": "/providers/Microsoft.Support/services/e2387e73-f490-548d-7123-39a6ba517a27/problemClassifications/fa7d686e-f1a8-a934-bef2-c3307eb2cadf",
+    "name": "fa7d686e-f1a8-a934-bef2-c3307eb2cadf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Engineering",
+    "id": "/providers/Microsoft.Support/services/e2387e73-f490-548d-7123-39a6ba517a27/problemClassifications/ec93424c-0b46-b4a1-c4ec-fb7c0821ba57",
+    "name": "ec93424c-0b46-b4a1-c4ec-fb7c0821ba57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Factory",
+    "id": "/providers/Microsoft.Support/services/e2387e73-f490-548d-7123-39a6ba517a27/problemClassifications/0df60fc4-a68e-e046-eb8f-de2eca6ee308",
+    "name": "0df60fc4-a68e-e046-eb8f-de2eca6ee308",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Science",
+    "id": "/providers/Microsoft.Support/services/e2387e73-f490-548d-7123-39a6ba517a27/problemClassifications/5793b4a0-bdb7-98b2-e64e-644c773459a6",
+    "name": "5793b4a0-bdb7-98b2-e64e-644c773459a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Warehouse",
+    "id": "/providers/Microsoft.Support/services/e2387e73-f490-548d-7123-39a6ba517a27/problemClassifications/84232fe9-de2b-7de7-232b-f389cadf0c97",
+    "name": "84232fe9-de2b-7de7-232b-f389cadf0c97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Databases",
+    "id": "/providers/Microsoft.Support/services/e2387e73-f490-548d-7123-39a6ba517a27/problemClassifications/95b69f81-fe41-d6c9-52e9-2933a1f14ebd",
+    "name": "95b69f81-fe41-d6c9-52e9-2933a1f14ebd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Real-Time Intelligence",
+    "id": "/providers/Microsoft.Support/services/e2387e73-f490-548d-7123-39a6ba517a27/problemClassifications/e7657de9-96e8-3cb6-014b-d833847122d8",
+    "name": "e7657de9-96e8-3cb6-014b-d833847122d8",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

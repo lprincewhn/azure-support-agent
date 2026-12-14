@@ -1,0 +1,260 @@
+[
+  {
+    "displayName": "Backup and Restore / AzAcSnap",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/c715091a-b8dd-99ac-e1d7-b8f4807a6631",
+    "name": "c715091a-b8dd-99ac-e1d7-b8f4807a6631",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / I need assistance with backup",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/9d8990c4-9934-051e-c53a-683a615e2934",
+    "name": "9d8990c4-9934-051e-c53a-683a615e2934",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / I need assistance with restoring my system",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/31edc6d5-30b0-18c0-6d4c-255a7c0fd0d0",
+    "name": "31edc6d5-30b0-18c0-6d4c-255a7c0fd0d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / I need guidance with snapshots",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/024efad0-f398-cb16-73de-c41375ac1a16",
+    "name": "024efad0-f398-cb16-73de-c41375ac1a16",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/d4e0c64b-409b-9c81-59ce-e6eaa1425dcd",
+    "name": "d4e0c64b-409b-9c81-59ce-e6eaa1425dcd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Troubleshoot my restore issue",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/d8209789-674e-1915-71f7-578d2641c6d2",
+    "name": "d8209789-674e-1915-71f7-578d2641c6d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Troubleshoot my snapshot issues",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/6d7771e1-c39e-f005-f864-a9acbc702c55",
+    "name": "6d7771e1-c39e-f005-f864-a9acbc702c55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect / Failure to connect using SSH port",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/164ce4af-621c-ba69-e9a8-613ea0a7dc37",
+    "name": "164ce4af-621c-ba69-e9a8-613ea0a7dc37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect / Help reset my root password",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/e35a80ac-807f-b349-0ebc-1a7711261e45",
+    "name": "e35a80ac-807f-b349-0ebc-1a7711261e45",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect / My configuration change impacted connectivity",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/644740b4-ddd7-e614-7925-370dfae8c729",
+    "name": "644740b4-ddd7-e614-7925-370dfae8c729",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/ce31bb01-bf15-f028-94ef-1cd7b4fcc335",
+    "name": "ce31bb01-bf15-f028-94ef-1cd7b4fcc335",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect / My system is not booting",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/af46b75e-13c2-4af4-f2e1-4a521b8823e5",
+    "name": "af46b75e-13c2-4af4-f2e1-4a521b8823e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect / Trouble my system's firewall",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/d838a6cb-a307-7c77-1b48-0389f36fb5dd",
+    "name": "d838a6cb-a307-7c77-1b48-0389f36fb5dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect / Troubleshoot my network security group (NSG)",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/277012b6-49ff-5e90-b000-a764e85cefc8",
+    "name": "277012b6-49ff-5e90-b000-a764e85cefc8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect / Troubleshoot my proxy connection",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/eae4c28d-8857-56fe-0e7d-ffd90acbeb7b",
+    "name": "eae4c28d-8857-56fe-0e7d-ffd90acbeb7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Start or Stop / Cannot start after a configuration change",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/5dd75100-b343-7411-f4b5-48e4ccc286a5",
+    "name": "5dd75100-b343-7411-f4b5-48e4ccc286a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Start or Stop / I received a disk related error",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/e94fa5e4-96df-0c2d-b9f7-bf7079338ba0",
+    "name": "e94fa5e4-96df-0c2d-b9f7-bf7079338ba0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Start or Stop / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/081c910c-f8d9-860d-0bf2-634f45feff12",
+    "name": "081c910c-f8d9-860d-0bf2-634f45feff12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Start or Stop / My system is not booting",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/542149e0-e33b-e87a-b228-08dd9bbd4503",
+    "name": "542149e0-e33b-e87a-b228-08dd9bbd4503",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Start or Stop / My system is unresponsive to start or stop operations",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/16af51d9-7286-e9f1-4b11-8ae47d03e269",
+    "name": "16af51d9-7286-e9f1-4b11-8ae47d03e269",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / I need assistance with monitoring",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/873f3caa-e1ac-e8a1-3cb8-487e8adf7601",
+    "name": "873f3caa-e1ac-e8a1-3cb8-487e8adf7601",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / I need help configuring a proxy",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/0720e5da-f09a-bc9c-9d89-df5ca50872c3",
+    "name": "0720e5da-f09a-bc9c-9d89-df5ca50872c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / I need help with time synchronization",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/92650567-e040-d1dc-1dd8-91c08daa6e94",
+    "name": "92650567-e040-d1dc-1dd8-91c08daa6e94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / I need to resize my system",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/409bc175-f48d-6da4-06d5-c43466603999",
+    "name": "409bc175-f48d-6da4-06d5-c43466603999",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / My issue is a full volume (LUNs)",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/c821ae31-d18e-cdd6-a9f4-7745bce48177",
+    "name": "c821ae31-d18e-cdd6-a9f4-7745bce48177",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/d40eb5eb-71a8-7cef-9eae-d74d81f03257",
+    "name": "d40eb5eb-71a8-7cef-9eae-d74d81f03257",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Setup SnapCenter for HLI",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/806e99ea-1b88-04c6-4398-6a937e9f8fb6",
+    "name": "806e99ea-1b88-04c6-4398-6a937e9f8fb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Troubleshoot issues with OS updates",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/42f08690-dd2d-aef2-9f55-1e85e96e8bff",
+    "name": "42f08690-dd2d-aef2-9f55-1e85e96e8bff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating a Large Instance / How do I provision a large instance",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/df63e96c-c2e1-600e-e0fd-7c1cbb17c97c",
+    "name": "df63e96c-c2e1-600e-e0fd-7c1cbb17c97c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating a Large Instance / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/9300e7c1-aef9-2b44-c323-5d61a2565a83",
+    "name": "9300e7c1-aef9-2b44-c323-5d61a2565a83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embrace",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/7895a994-916f-c73a-1695-b1139239efeb",
+    "name": "7895a994-916f-c73a-1695-b1139239efeb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance Requests / Customer Initiated Maintenance",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/d0cafc69-3e73-463c-cda8-fdb047f2a634",
+    "name": "d0cafc69-3e73-463c-cda8-fdb047f2a634",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance Requests / Microsoft Initiated Maintenance",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/da5ce404-36c5-c96c-9435-2284b5a07ae6",
+    "name": "da5ce404-36c5-c96c-9435-2284b5a07ae6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / CPU usage is higher than expected",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/523b0155-42df-c238-936d-469e28d428fa",
+    "name": "523b0155-42df-c238-936d-469e28d428fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Disk throughput is slower than expected",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/f4a88a76-2cf3-7f7e-6c8e-57d07af746e7",
+    "name": "f4a88a76-2cf3-7f7e-6c8e-57d07af746e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Guidance for system sizing and throughput",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/db4602fb-a7ca-3f21-7d84-22faa2ff14fe",
+    "name": "db4602fb-a7ca-3f21-7d84-22faa2ff14fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Memory errors have been detected",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/336bc769-f458-9f74-ee11-c7f6310113d1",
+    "name": "336bc769-f458-9f74-ee11-c7f6310113d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Memory usage is higher than expected",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/c1976782-03de-b5d1-34e3-1317e86453a6",
+    "name": "c1976782-03de-b5d1-34e3-1317e86453a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/bf98b91f-45e9-c617-6c31-ae0dec7c91af",
+    "name": "bf98b91f-45e9-c617-6c31-ae0dec7c91af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Network throughput is slower than expected",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/1484a934-7238-15fa-6f75-ab0825ffc28e",
+    "name": "1484a934-7238-15fa-6f75-ab0825ffc28e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource restarted or stopped unexpectedly / Help diagnose my system restart issue",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/31033922-0c3a-ac41-2c44-57e894e41079",
+    "name": "31033922-0c3a-ac41-2c44-57e894e41079",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource restarted or stopped unexpectedly / My OS is causing restarts",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/af553642-291a-8575-f95a-09b9ff658aa4",
+    "name": "af553642-291a-8575-f95a-09b9ff658aa4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource restarted or stopped unexpectedly / Request Root Cause Statement for recent availability impact",
+    "id": "/providers/Microsoft.Support/services/dd1ed832-cfdd-b06b-d11b-77b590a10d4c/problemClassifications/56beccec-9c3e-5381-775b-61abdd4f08db",
+    "name": "56beccec-9c3e-5381-775b-61abdd4f08db",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

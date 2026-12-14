@@ -1,0 +1,86 @@
+[
+  {
+    "displayName": "Advisor Resiliency Reviews",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/a15ee149-80c5-6fef-e00d-74065e38507a",
+    "name": "a15ee149-80c5-6fef-e00d-74065e38507a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advisor Score / Advisor Score is not updating",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/14725e04-d38a-a846-908f-cf66ae9497a7",
+    "name": "14725e04-d38a-a846-908f-cf66ae9497a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advisor Score / I need help understanding my Advisor Score",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/0ca04a6d-f085-986e-314c-7309fc0967b8",
+    "name": "0ca04a6d-f085-986e-314c-7309fc0967b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advisor Score / My recommendation is not correct",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/66ebc2b8-93f9-ceb1-acdc-727ca9bfba29",
+    "name": "66ebc2b8-93f9-ceb1-acdc-727ca9bfba29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advisor Score / Score Displayed is not Correct",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/98d2ad6d-15d7-cdd6-9ae0-5f62adbc298e",
+    "name": "98d2ad6d-15d7-cdd6-9ae0-5f62adbc298e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Services Recommendations",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/81272a17-5a6b-3cec-7d9d-67f348c3e7bc",
+    "name": "81272a17-5a6b-3cec-7d9d-67f348c3e7bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Recommendation Service issues",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/c4e3f60e-7b9b-2f62-b9e0-810fc55ca949",
+    "name": "c4e3f60e-7b9b-2f62-b9e0-810fc55ca949",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Defender for Cloud Recommendations",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/b333aa2e-770e-11da-1da4-0d7c6061772a",
+    "name": "b333aa2e-770e-11da-1da4-0d7c6061772a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Recommendations",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/e697236b-eaa0-19ae-2bbe-95096f1a4af8",
+    "name": "e697236b-eaa0-19ae-2bbe-95096f1a4af8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Redis Cache Recommendations",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/96d6ae40-8744-1917-cade-79bf3d84784f",
+    "name": "96d6ae40-8744-1917-cade-79bf3d84784f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reserved Instances(RI) and Cost Recommendations",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/162c2f18-f794-0b97-62c8-4a4457c56422",
+    "name": "162c2f18-f794-0b97-62c8-4a4457c56422",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Recommendations",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/5f8b7a07-8f51-8d88-5778-46618179dca5",
+    "name": "5f8b7a07-8f51-8d88-5778-46618179dca5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine Recommendations",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/6b907804-6588-6626-ae06-e62453c88263",
+    "name": "6b907804-6588-6626-ae06-e62453c88263",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Well-Architected Framework Assessments",
+    "id": "/providers/Microsoft.Support/services/26d8424b-0a41-4443-cbc6-0309ea8708d0/problemClassifications/40dfd4b6-4817-21e0-9d49-60436ede706b",
+    "name": "40dfd4b6-4817-21e0-9d49-60436ede706b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

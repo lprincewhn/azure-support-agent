@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "APIs",
+    "id": "/providers/Microsoft.Support/services/4be91ca7-f109-c1f4-c7d0-d1377e8fb2dc/problemClassifications/15070143-d717-9c6f-561c-a36456761363",
+    "name": "15070143-d717-9c6f-561c-a36456761363",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environments",
+    "id": "/providers/Microsoft.Support/services/4be91ca7-f109-c1f4-c7d0-d1377e8fb2dc/problemClassifications/88657410-b4be-e776-d987-2c2a42a6b662",
+    "name": "88657410-b4be-e776-d987-2c2a42a6b662",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metadata",
+    "id": "/providers/Microsoft.Support/services/4be91ca7-f109-c1f4-c7d0-d1377e8fb2dc/problemClassifications/ff93129c-24ce-e0f5-d20a-8a573c78625e",
+    "name": "ff93129c-24ce-e0f5-d20a-8a573c78625e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Creation or Deployment",
+    "id": "/providers/Microsoft.Support/services/4be91ca7-f109-c1f4-c7d0-d1377e8fb2dc/problemClassifications/d8bed082-8bc7-435d-7424-a42329daee51",
+    "name": "d8bed082-8bc7-435d-7424-a42329daee51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspaces",
+    "id": "/providers/Microsoft.Support/services/4be91ca7-f109-c1f4-c7d0-d1377e8fb2dc/problemClassifications/0b7b6168-54a3-8b38-5b14-2b31616e728d",
+    "name": "0b7b6168-54a3-8b38-5b14-2b31616e728d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

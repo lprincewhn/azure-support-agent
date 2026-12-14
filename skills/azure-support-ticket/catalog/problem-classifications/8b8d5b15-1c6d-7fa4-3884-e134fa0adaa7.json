@@ -1,0 +1,104 @@
+[
+  {
+    "displayName": "Automation (CLI) / DevCenter admin actions",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/790bf77a-8843-3ad4-7b26-c80fe7015a5d",
+    "name": "790bf77a-8843-3ad4-7b26-c80fe7015a5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation (CLI) / DevCenter dev actions",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/e9d40059-6ca4-54a1-ef19-bddad4b760aa",
+    "name": "e9d40059-6ca4-54a1-ef19-bddad4b760aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Configure Dev Box Pools",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/39b209f5-539c-ff1f-a7bd-f0508e7be1a7",
+    "name": "39b209f5-539c-ff1f-a7bd-f0508e7be1a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Configure hibernation",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/e7bffd5c-6d0e-aa4e-7fbb-e9df0d8116cb",
+    "name": "e7bffd5c-6d0e-aa4e-7fbb-e9df0d8116cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Configure Network Connections",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/055dd721-ce51-18a8-52a0-e9bc760011e6",
+    "name": "055dd721-ce51-18a8-52a0-e9bc760011e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Manage Dev Box Definitions",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/748e4f09-f9b7-3eeb-c935-b8eb57d11f2a",
+    "name": "748e4f09-f9b7-3eeb-c935-b8eb57d11f2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Manage DevCenter Compute Galleries",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/236cd33f-98aa-8958-f1dd-4ee783d10793",
+    "name": "236cd33f-98aa-8958-f1dd-4ee783d10793",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Manage DevCenters",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/e1395424-9dd3-5ffa-182f-d01b17b57a0f",
+    "name": "e1395424-9dd3-5ffa-182f-d01b17b57a0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Manage Projects",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/a4f7bc13-9202-4434-7406-08cd933e65ef",
+    "name": "a4f7bc13-9202-4434-7406-08cd933e65ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Manage Schedules",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/8d55978d-d77a-93cf-09b0-07b5672a00f8",
+    "name": "8d55978d-d77a-93cf-09b0-07b5672a00f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Role Assignments",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/0b06d5b1-0e16-7262-ba24-1e67dffc3e96",
+    "name": "0b06d5b1-0e16-7262-ba24-1e67dffc3e96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer portal (devportal.microsoft.com) / Connecting to a Dev Box",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/dd1a1fe0-323a-778b-ec36-aee1dda4a538",
+    "name": "dd1a1fe0-323a-778b-ec36-aee1dda4a538",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer portal (devportal.microsoft.com) / Create or delete Dev Boxes",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/5c183f5f-5a54-0859-442d-67eacf663747",
+    "name": "5c183f5f-5a54-0859-442d-67eacf663747",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer portal (devportal.microsoft.com) / Hibernate Dev Boxes",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/86284051-1bab-eaf9-0046-1ca835831e21",
+    "name": "86284051-1bab-eaf9-0046-1ca835831e21",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer portal (devportal.microsoft.com) / Portal access",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/3199fb68-f183-b275-031c-58537cffb69f",
+    "name": "3199fb68-f183-b275-031c-58537cffb69f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer portal (devportal.microsoft.com) / Resume Dev Boxes after hibernation",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/859d6b44-99a0-4144-d6b1-d28ea04cfc07",
+    "name": "859d6b44-99a0-4144-d6b1-d28ea04cfc07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer portal (devportal.microsoft.com) / Start or stop Dev Boxes",
+    "id": "/providers/Microsoft.Support/services/8b8d5b15-1c6d-7fa4-3884-e134fa0adaa7/problemClassifications/0d580da4-7da9-5705-328b-ac80cf2d97b4",
+    "name": "0d580da4-7da9-5705-328b-ac80cf2d97b4",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

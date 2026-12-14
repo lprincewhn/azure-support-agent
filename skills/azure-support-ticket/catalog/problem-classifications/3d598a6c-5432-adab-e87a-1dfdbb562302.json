@@ -1,0 +1,74 @@
+[
+  {
+    "displayName": "Client Access Issues",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/6bc3fbc5-17f9-9857-7b4b-dfabfd6c99b4",
+    "name": "6bc3fbc5-17f9-9857-7b4b-dfabfd6c99b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/af9d4f7b-91c8-f018-5b37-7a69416fd917",
+    "name": "af9d4f7b-91c8-f018-5b37-7a69416fd917",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/9187a38c-1292-1e3b-d72b-0033d2122ca9",
+    "name": "9187a38c-1292-1e3b-d72b-0033d2122ca9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Documentation Request",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/9472b3d4-7a4f-13f9-3538-4d4c479cc5f5",
+    "name": "9472b3d4-7a4f-13f9-3538-4d4c479cc5f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Setup",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/67d7ad1d-b5d1-a6ce-0686-807c7b1f625b",
+    "name": "67d7ad1d-b5d1-a6ce-0686-807c7b1f625b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "License Activation",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/aa142c1e-3739-8597-8a58-5684c567833f",
+    "name": "aa142c1e-3739-8597-8a58-5684c567833f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance Activity",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/a06b9821-6ca0-3619-912d-c4d15b9b3a88",
+    "name": "a06b9821-6ca0-3619-912d-c4d15b9b3a88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Problem is not listed",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/b5841dfc-014c-1e26-f59f-1cbe5c769237",
+    "name": "b5841dfc-014c-1e26-f59f-1cbe5c769237",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/30727852-b965-91c7-70ab-880d58a4f8eb",
+    "name": "30727852-b965-91c7-70ab-880d58a4f8eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/c35c616c-4483-1905-d58d-6547d5747613",
+    "name": "c35c616c-4483-1905-d58d-6547d5747613",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "System Failure or Service Restart",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/cf98b184-f0bf-4095-88a5-6aee9040f307",
+    "name": "cf98b184-f0bf-4095-88a5-6aee9040f307",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrade Assistance",
+    "id": "/providers/Microsoft.Support/services/3d598a6c-5432-adab-e87a-1dfdbb562302/problemClassifications/52673056-bad5-eb0e-7060-8db0aa3d3c0f",
+    "name": "52673056-bad5-eb0e-7060-8db0aa3d3c0f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

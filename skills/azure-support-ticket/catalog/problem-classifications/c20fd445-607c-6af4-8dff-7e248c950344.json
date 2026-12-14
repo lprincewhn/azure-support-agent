@@ -1,0 +1,98 @@
+[
+  {
+    "displayName": "Client Tools / Authentication",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/f2ada834-ecb7-41c2-b711-cd70c191e594",
+    "name": "f2ada834-ecb7-41c2-b711-cd70c191e594",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Tools / Other",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/99fcc7c9-cea8-d137-be93-9e0efb1e8e5d",
+    "name": "99fcc7c9-cea8-d137-be93-9e0efb1e8e5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs / Job Failed",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/468b9b0c-ba64-fdc9-44df-a0a949228967",
+    "name": "468b9b0c-ba64-fdc9-44df-a0a949228967",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs / Job Stuck For A Long Time",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/8828e682-df1e-d76f-714e-ae89c8a07286",
+    "name": "8828e682-df1e-d76f-714e-ae89c8a07286",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs / Problem Accessing IO Data For A Job",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/f1e0fa23-f8d3-6f89-6e13-12c5e821969f",
+    "name": "f1e0fa23-f8d3-6f89-6e13-12c5e821969f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs / Problem Cancelling A Job",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/ac39e528-69e9-1dab-21af-cc03c364d8bb",
+    "name": "ac39e528-69e9-1dab-21af-cc03c364d8bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs / Problem Querying List Of Jobs",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/b1b822a5-696b-3bec-a3b5-125e63a7d4ef",
+    "name": "b1b822a5-696b-3bec-a3b5-125e63a7d4ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs / Problem Querying Status Of A Job",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/936f0f62-0a2f-59c6-733b-91c0c762d55c",
+    "name": "936f0f62-0a2f-59c6-733b-91c0c762d55c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs / Problem Submitting A Job",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/8033c24f-8ee8-ec36-793b-2555e7913d15",
+    "name": "8033c24f-8ee8-ec36-793b-2555e7913d15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs / Problem With Job Output",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/45597cec-f154-1c7c-1871-bd267dfc7d02",
+    "name": "45597cec-f154-1c7c-1871-bd267dfc7d02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/7bd84be5-629c-17fa-3b08-1edbc5b329fe",
+    "name": "7bd84be5-629c-17fa-3b08-1edbc5b329fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspaces / Problem Adding A Provider",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/63b1205d-839c-0c05-89a6-6ac1074a1df5",
+    "name": "63b1205d-839c-0c05-89a6-6ac1074a1df5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspaces / Problem Deleting A Workspace",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/103e9f90-7dc0-8649-626d-f4c63ac59353",
+    "name": "103e9f90-7dc0-8649-626d-f4c63ac59353",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspaces / Problem Deploying A Workspace",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/a3c9df33-27bd-2fd5-023f-29afeb923c9b",
+    "name": "a3c9df33-27bd-2fd5-023f-29afeb923c9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspaces / Problem Removing A Provider",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/3ff8109f-6bce-4734-a419-49a6e81179b8",
+    "name": "3ff8109f-6bce-4734-a419-49a6e81179b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspaces / Provider Not Available",
+    "id": "/providers/Microsoft.Support/services/c20fd445-607c-6af4-8dff-7e248c950344/problemClassifications/f725c1bc-e3b5-d4eb-23ac-bd22533f791f",
+    "name": "f725c1bc-e3b5-d4eb-23ac-bd22533f791f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

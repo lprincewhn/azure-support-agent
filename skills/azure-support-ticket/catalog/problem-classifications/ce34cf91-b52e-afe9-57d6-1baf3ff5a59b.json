@@ -1,0 +1,74 @@
+[
+  {
+    "displayName": "Configuration and Setup / Configuring dependent network resources",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/b0ddef62-ca20-644b-ecd4-6df83945f929",
+    "name": "b0ddef62-ca20-644b-ecd4-6df83945f929",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configuring other related resources",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/862fed6c-e64e-fc45-def1-7a71d36097f4",
+    "name": "862fed6c-e64e-fc45-def1-7a71d36097f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / HSM resources in the Azure portal",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/c4f8e550-1142-7a01-057c-da1fc1c2a9fb",
+    "name": "c4f8e550-1142-7a01-057c-da1fc1c2a9fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issues deleting resources",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/7ba89a6b-5a8b-bd48-9309-fef23d105450",
+    "name": "7ba89a6b-5a8b-bd48-9309-fef23d105450",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issues provisioning an HSM",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/38da06e2-3232-029f-3a26-da610e226e77",
+    "name": "38da06e2-3232-029f-3a26-da610e226e77",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Other configuration issue not listed above",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/c9ce79f7-cacf-cf94-e5ac-04d42939bc94",
+    "name": "c9ce79f7-cacf-cf94-e5ac-04d42939bc94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issue after restart",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/d17e75ac-e43d-d5ff-c321-1b1b6d7a05e1",
+    "name": "d17e75ac-e43d-d5ff-c321-1b1b6d7a05e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issues with Network Connectivity",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/e96598ee-8809-a95e-4fe3-ceda7a5f7796",
+    "name": "e96598ee-8809-a95e-4fe3-ceda7a5f7796",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HSM Software and Configuration",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/7b74a64d-dcbf-2155-c491-1d8265e55912",
+    "name": "7b74a64d-dcbf-2155-c491-1d8265e55912",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/8df011ca-9bde-9d35-21a8-e16e7316a185",
+    "name": "8df011ca-9bde-9d35-21a8-e16e7316a185",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Problem is not Described Here",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/8abaedd9-e7e3-adb2-7b60-2cc2bfdc654a",
+    "name": "8abaedd9-e7e3-adb2-7b60-2cc2bfdc654a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance",
+    "id": "/providers/Microsoft.Support/services/ce34cf91-b52e-afe9-57d6-1baf3ff5a59b/problemClassifications/bd78b453-4f02-2c21-5fae-da1776e4ae3d",
+    "name": "bd78b453-4f02-2c21-5fae-da1776e4ae3d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

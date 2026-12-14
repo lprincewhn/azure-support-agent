@@ -1,0 +1,194 @@
+[
+  {
+    "displayName": "Availability and Performance / Poor performance",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/de52974f-1034-56e1-499f-cf7c30635d7d",
+    "name": "de52974f-1034-56e1-499f-cf7c30635d7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance / Service unavailable",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/1a1ad985-5491-c008-0c87-ef2b764786e4",
+    "name": "1a1ad985-5491-c008-0c87-ef2b764786e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Authentication failures",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/10611741-74d1-87ac-83a5-327a40f0db6c",
+    "name": "10611741-74d1-87ac-83a5-327a40f0db6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Data is missing or Delayed",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/28fae9cc-840e-da03-38d5-c37c151bbab9",
+    "name": "28fae9cc-840e-da03-38d5-c37c151bbab9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Exceptions",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/5de598e7-e02d-b10d-3493-c08a63dd6be5",
+    "name": "5de598e7-e02d-b10d-3493-c08a63dd6be5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Results not as expected",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/18e63780-90f2-a383-731a-2ecd8d81e83d",
+    "name": "18e63780-90f2-a383-731a-2ecd8d81e83d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Timeouts",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/b9c90027-af46-0b79-c080-fc162bc99a02",
+    "name": "b9c90027-af46-0b79-c080-fc162bc99a02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Change device property, measurements or settings",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/9eea697b-d23f-07ba-3cb0-968f82644ab9",
+    "name": "9eea697b-d23f-07ba-3cb0-968f82644ab9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Connect a device to IoT Central",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/cf53e261-2b03-dd0e-f6cc-b13c286082d1",
+    "name": "cf53e261-2b03-dd0e-f6cc-b13c286082d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Continuous data export",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/d6eba1a1-f180-c651-7f8e-bb8bf554e0d9",
+    "name": "d6eba1a1-f180-c651-7f8e-bb8bf554e0d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Request a feature",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/cbecb5b7-5710-0f47-59e7-971a15fa80bc",
+    "name": "cbecb5b7-5710-0f47-59e7-971a15fa80bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Setup and manage organizations",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/c6248d61-6408-7d73-b0e5-cc9f1c44474e",
+    "name": "c6248d61-6408-7d73-b0e5-cc9f1c44474e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Setup Azure Sphere",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/d7ddaf25-98d3-5eaa-0a16-244735b8de7c",
+    "name": "d7ddaf25-98d3-5eaa-0a16-244735b8de7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Supported data formats",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/6fd64304-ca93-ecc4-eb63-d54703e6f4f8",
+    "name": "6fd64304-ca93-ecc4-eb63-d54703e6f4f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Use a device SDK",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/ad386921-7c86-20d8-f5f9-1f82f8f583cd",
+    "name": "ad386921-7c86-20d8-f5f9-1f82f8f583cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I.. / Using REST APIs",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/5d54f198-f821-1a2c-8a36-11957228cd81",
+    "name": "5d54f198-f821-1a2c-8a36-11957228cd81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with IoT Central Applications / Add or manage analytics",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/90ac6220-99c9-fd20-80a7-4a2722432a14",
+    "name": "90ac6220-99c9-fd20-80a7-4a2722432a14",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with IoT Central Applications / Add or manage application templates",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/02d4fa0a-a1ed-6c19-669b-14aee35cc810",
+    "name": "02d4fa0a-a1ed-6c19-669b-14aee35cc810",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with IoT Central Applications / Add or manage dashboards",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/c06d9570-a759-821e-1204-65ab6ffee9bf",
+    "name": "c06d9570-a759-821e-1204-65ab6ffee9bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with IoT Central Applications / Add or manage device groups and templates",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/11b6e163-e60c-60e9-ee7a-47a95b20535e",
+    "name": "11b6e163-e60c-60e9-ee7a-47a95b20535e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with IoT Central Applications / Add or manage jobs",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/d7b139e0-ee42-926c-1bab-6a613d51ae26",
+    "name": "d7b139e0-ee42-926c-1bab-6a613d51ae26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with IoT Central Applications / Add or manage rules",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/75e5fc5a-43d3-ccbd-dce7-865b988b506f",
+    "name": "75e5fc5a-43d3-ccbd-dce7-865b988b506f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with IoT Central Applications / Problems creating an application",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/559df691-1147-cd27-5945-c0139585ddc1",
+    "name": "559df691-1147-cd27-5945-c0139585ddc1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with IoT Central Applications / Roles or Users",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/0d5b8d21-5713-43d5-a7a2-4436833fd6f6",
+    "name": "0d5b8d21-5713-43d5-a7a2-4436833fd6f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem Related to the Azure Portal",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/f020bfe9-d5b8-ee15-ee3f-8a06384352cf",
+    "name": "f020bfe9-d5b8-ee15-ee3f-8a06384352cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Pricing / Convert trial to paid application",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/b30ad610-cb04-a8ec-d6d2-6d352742bd6d",
+    "name": "b30ad610-cb04-a8ec-d6d2-6d352742bd6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Pricing / Device quotas",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/b4191dfd-e213-9ce1-3242-0e3e94f03494",
+    "name": "b4191dfd-e213-9ce1-3242-0e3e94f03494",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Pricing / My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/1074be73-d8bc-c1ab-f963-535dec8bfcae",
+    "name": "1074be73-d8bc-c1ab-f963-535dec8bfcae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Pricing / Quota and usage validation",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/57590e4f-f7ca-3ee2-1066-5a79fb9c0af7",
+    "name": "57590e4f-f7ca-3ee2-1066-5a79fb9c0af7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security or Compliance / Data retention",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/d88f4592-af09-baa1-5377-fdcd77f83cc9",
+    "name": "d88f4592-af09-baa1-5377-fdcd77f83cc9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security or Compliance / GDPR compliance",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/0ae0f627-9e73-8777-c3e2-dadbaebffcd4",
+    "name": "0ae0f627-9e73-8777-c3e2-dadbaebffcd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security or Compliance / ISO, HIPAA, PCI and other certification issues",
+    "id": "/providers/Microsoft.Support/services/fb35bf64-b744-16ba-68d1-e1853af0816e/problemClassifications/e11cffc9-11de-4422-0747-dbc4e1fc70d7",
+    "name": "e11cffc9-11de-4422-0747-dbc4e1fc70d7",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

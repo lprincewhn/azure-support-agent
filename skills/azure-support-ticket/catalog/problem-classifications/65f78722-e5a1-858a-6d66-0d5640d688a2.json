@@ -1,0 +1,314 @@
+[
+  {
+    "displayName": "Connectivity and performance / See slow performance when reading or writing to shares",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/938e811e-6256-8d98-5631-64199a816623",
+    "name": "938e811e-6256-8d98-5631-64199a816623",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and performance / Unable to connect my device to Azure",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/fd3c94c4-c464-f292-f232-4d1a46d66857",
+    "name": "fd3c94c4-c464-f292-f232-4d1a46d66857",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and performance / Unable to connect to device local UI",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/ab65579c-1105-49bf-b337-19130ce1cda5",
+    "name": "ab65579c-1105-49bf-b337-19130ce1cda5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and performance / Unable to receive alerts for device events",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/6eb37b55-3948-c878-27d1-248c45727f36",
+    "name": "6eb37b55-3948-c878-27d1-248c45727f36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Configuration and Setup / See issues with web proxy settings",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/03695322-6686-4449-1a9b-9b143a01c27f",
+    "name": "03695322-6686-4449-1a9b-9b143a01c27f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Configuration and Setup / Unable to activate my device with the activation key",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/e904dc94-6e56-fd87-4cde-ca8b5a6972e8",
+    "name": "e904dc94-6e56-fd87-4cde-ca8b5a6972e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Configuration and Setup / Unable to configure certificates",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/6471a9bd-7097-7613-16e8-37360041617a",
+    "name": "6471a9bd-7097-7613-16e8-37360041617a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Configuration and Setup / Unable to configure device ports",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/5a7f3ab8-8be8-ce38-fe58-f400969ce80e",
+    "name": "5a7f3ab8-8be8-ce38-fe58-f400969ce80e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Configuration and Setup / Unable to configure network settings",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/db5f7978-48b6-a76e-e057-13b06b57916c",
+    "name": "db5f7978-48b6-a76e-e057-13b06b57916c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Configuration and Setup / Unable to download or install updates",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/80545b24-be80-3275-6ba2-474530bb9699",
+    "name": "80545b24-be80-3275-6ba2-474530bb9699",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Configuration and Setup / Unable to reset my device",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/db5c3727-c272-523f-4979-793f9f900250",
+    "name": "db5c3727-c272-523f-4979-793f9f900250",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Configuration and Setup / Unable to setup VPN",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/03f11e31-9932-78fc-f358-32d97d1a5be3",
+    "name": "03f11e31-9932-78fc-f358-32d97d1a5be3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device ordering and return / Device hardware specifications don't match my order",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/9070f700-cb2a-00e2-bb05-e9d601c5e913",
+    "name": "9070f700-cb2a-00e2-bb05-e9d601c5e913",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device ordering and return / Return my device",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/56fc8acc-bbcf-27f2-df2d-da0cae893267",
+    "name": "56fc8acc-bbcf-27f2-df2d-da0cae893267",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device ordering and return / Track my order status",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/918716fc-b634-5280-5e7f-9c384cc0a6a3",
+    "name": "918716fc-b634-5280-5e7f-9c384cc0a6a3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device ordering and return / Unable to order device with my subscription",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/9f3a049e-38f4-0c83-54ae-b3aba22274be",
+    "name": "9f3a049e-38f4-0c83-54ae-b3aba22274be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge Compute modules / How to and general questions",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/5ccfb1a1-afdb-044a-c51a-9922da87cf25",
+    "name": "5ccfb1a1-afdb-044a-c51a-9922da87cf25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge Compute modules / See IoT Edge runtime error",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/ca66abb0-cd7d-3c4e-bd89-876b2ffee080",
+    "name": "ca66abb0-cd7d-3c4e-bd89-876b2ffee080",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge Compute modules / See issues with IoT Edge container deployment",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/f8bd535b-0be2-9634-4ee0-be03578aa296",
+    "name": "f8bd535b-0be2-9634-4ee0-be03578aa296",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge Compute modules / Unable to configure a trigger",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/f8091e6e-242d-5200-2c29-fa9508ec2716",
+    "name": "f8091e6e-242d-5200-2c29-fa9508ec2716",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge Compute modules / Unable to configure shares for compute",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/03de1b7a-2c2c-82c7-a0f4-616847e76564",
+    "name": "03de1b7a-2c2c-82c7-a0f4-616847e76564",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware issues / Device doesn't boot up",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/c6dae5a9-0a40-dbfb-d685-4aaf1f53fcf0",
+    "name": "c6dae5a9-0a40-dbfb-d685-4aaf1f53fcf0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware issues / Device is lost or damaged",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/cda27e79-343e-3ead-2490-a2b8e9612032",
+    "name": "cda27e79-343e-3ead-2490-a2b8e9612032",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware issues / Device network interface card not working",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/62ee3ccc-7f2a-5203-e7e6-deabd55465f0",
+    "name": "62ee3ccc-7f2a-5203-e7e6-deabd55465f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware issues / Other hardware issues",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/857bd4bd-e148-eab5-bff4-7562858a70ce",
+    "name": "857bd4bd-e148-eab5-bff4-7562858a70ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Device from Azure Stack Hub / Experiencing issues with VM running the Gateway",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/0a61f579-9b8e-2dbb-172f-49708276b267",
+    "name": "0a61f579-9b8e-2dbb-172f-49708276b267",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Device from Azure Stack Hub / Issue with Device RP deployed on Azure Stack Hub",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/dc17bd21-18eb-072a-dedc-831dbe0111f8",
+    "name": "dc17bd21-18eb-072a-dedc-831dbe0111f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shares and Data Tiering / Files in the shares not syncing to Azure",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/0d451364-b13d-2c55-fc89-0ef2349f1960",
+    "name": "0d451364-b13d-2c55-fc89-0ef2349f1960",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shares and Data Tiering / Unable to configure bandwidth schedules",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/8e8fca06-e95e-c862-85fd-c6bfce36740e",
+    "name": "8e8fca06-e95e-c862-85fd-c6bfce36740e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shares and Data Tiering / Unable to connect to NFS share",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/2075c67b-0173-a8a6-662b-fc82319b78e7",
+    "name": "2075c67b-0173-a8a6-662b-fc82319b78e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shares and Data Tiering / Unable to connect to SMB share",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/fb75ce90-27ab-9da2-3478-853c333ad256",
+    "name": "fb75ce90-27ab-9da2-3478-853c333ad256",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shares and Data Tiering / Unable to create or add a storage account",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/0e0476ff-5f3a-ec2c-5310-bbf6359e3046",
+    "name": "0e0476ff-5f3a-ec2c-5310-bbf6359e3046",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shares and Data Tiering / Unable to create shares",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/2852f5c7-022b-ee83-1d95-cd848b02168e",
+    "name": "2852f5c7-022b-ee83-1d95-cd848b02168e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shares and Data Tiering / Unable to manage users",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/462df9df-7738-7ed0-2b29-ae194f5a9182",
+    "name": "462df9df-7738-7ed0-2b29-ae194f5a9182",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Support for Kubernetes / Experiencing poor performance for Kubernetes cluster",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/5c82922b-1b19-3ee7-dd6a-ff46809b8adb",
+    "name": "5c82922b-1b19-3ee7-dd6a-ff46809b8adb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Support for Kubernetes / Hardware acceleration (Container using GPU)",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/cb86c027-fa13-7c8a-5408-da27143497ea",
+    "name": "cb86c027-fa13-7c8a-5408-da27143497ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Support for Kubernetes / How to and general questions",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/61e4aec2-3e93-0987-903e-dbe3f4b6d92d",
+    "name": "61e4aec2-3e93-0987-903e-dbe3f4b6d92d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Support for Kubernetes / Issue creating or accessing storage with Kubernetes cluster",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/b9e32e77-582c-46bc-b8b1-a9e9564613e4",
+    "name": "b9e32e77-582c-46bc-b8b1-a9e9564613e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Support for Kubernetes / Issue creating or updating Kubernetes cluster",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/5886f4fa-fb43-e15f-cce2-03d1d6080660",
+    "name": "5886f4fa-fb43-e15f-cce2-03d1d6080660",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Support for Kubernetes / Issue with accessing or managing Kubernetes cluster",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/63943186-21f3-34cc-a572-22f589021967",
+    "name": "63943186-21f3-34cc-a572-22f589021967",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Support for Kubernetes / Issue with application deployment to Kubernetes cluster via IoT Edge",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/b1688bed-e575-a02a-d8cd-5f7a78d5e4c8",
+    "name": "b1688bed-e575-a02a-d8cd-5f7a78d5e4c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Support for Kubernetes / Issue with application deployment via kubectl",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/b72b640d-be01-ddc4-9b25-ef4dab452271",
+    "name": "b72b640d-be01-ddc4-9b25-ef4dab452271",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / How to and general questions",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/35bd0771-b81d-6336-b750-5567f73a0964",
+    "name": "35bd0771-b81d-6336-b750-5567f73a0964",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / Issues with attaching and detaching disks",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/276b7fa6-8b84-788d-971b-6821385d450c",
+    "name": "276b7fa6-8b84-788d-971b-6821385d450c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / NIC creation fails while creating VM",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/cdea9d20-1bf7-f588-e0b6-1a0b3284ea94",
+    "name": "cdea9d20-1bf7-f588-e0b6-1a0b3284ea94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / Unable to  Stop, Start, Delete, Restart VM",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/e8c6764f-3282-6f8b-8a96-0cceb749ff25",
+    "name": "e8c6764f-3282-6f8b-8a96-0cceb749ff25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / Unable to connect to my VM",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/ada6f71b-5756-1937-da37-df40364f2387",
+    "name": "ada6f71b-5756-1937-da37-df40364f2387",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / Unable to connect using the EdgeArmUser credentials",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/7c7215ba-1ff0-fca9-dc70-b649401ac44a",
+    "name": "7c7215ba-1ff0-fca9-dc70-b649401ac44a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / Unable to delete an existing image from the device",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/ec181c11-7c68-1e46-7c30-3b779af25082",
+    "name": "ec181c11-7c68-1e46-7c30-3b779af25082",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / Unable to delete an existing VM",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/7cd98ee7-c62f-8c91-52dd-556adfcfa37c",
+    "name": "7cd98ee7-c62f-8c91-52dd-556adfcfa37c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / Unable to download an image to the device",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/ab01c3e5-59a5-24a9-3a62-aed4f172398a",
+    "name": "ab01c3e5-59a5-24a9-3a62-aed4f172398a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines on Stack Edge / Unable to reset the EdgeArmUser password",
+    "id": "/providers/Microsoft.Support/services/65f78722-e5a1-858a-6d66-0d5640d688a2/problemClassifications/580290dc-8b5d-736c-e09f-6fd2d22f535d",
+    "name": "580290dc-8b5d-736c-e09f-6fd2d22f535d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

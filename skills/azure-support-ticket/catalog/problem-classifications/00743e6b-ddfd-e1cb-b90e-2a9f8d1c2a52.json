@@ -1,0 +1,812 @@
+[
+  {
+    "displayName": "Active Directory connector issue with Azure NetApp Files. / AD errors when accessing a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/9af6b1d1-d27f-3f98-5a4e-cf51df01bb45",
+    "name": "9af6b1d1-d27f-3f98-5a4e-cf51df01bb45",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Active Directory connector issue with Azure NetApp Files. / AD Permission errors",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/1dbc6583-1736-4333-87e4-a2b4add732c0",
+    "name": "1dbc6583-1736-4333-87e4-a2b4add732c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Active Directory connector issue with Azure NetApp Files. / Issue setting up AD Connection",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/7862ad71-4d78-cb12-9b6a-f4745f731338",
+    "name": "7862ad71-4d78-cb12-9b6a-f4745f731338",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Active Directory connector issue with Azure NetApp Files. / Issues with Multiple Active Directory Configurations",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/567f1ca0-5b13-3332-47f6-2fe1a1913a91",
+    "name": "567f1ca0-5b13-3332-47f6-2fe1a1913a91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Active Directory connector issue with Azure NetApp Files. / Modify AD connector",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/8900b978-184c-1a6a-f4eb-f9d6e134890f",
+    "name": "8900b978-184c-1a6a-f4eb-f9d6e134890f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Volume Group / Issues with creating an application volume group",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/1e9c1542-ab04-9609-61c8-5f5d8a3fcba5",
+    "name": "1e9c1542-ab04-9609-61c8-5f5d8a3fcba5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Volume Group / Issues with deleting an application volume group",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/e8dcf577-db91-1300-c060-8d98386e6e28",
+    "name": "e8dcf577-db91-1300-c060-8d98386e6e28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Backup performance issue",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/93d5482d-875b-e40f-88be-852d1f47f2c4",
+    "name": "93d5482d-875b-e40f-88be-852d1f47f2c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Backups not working after policy assignment",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/a49bd8af-3f62-8506-e04b-30e44df7ae1f",
+    "name": "a49bd8af-3f62-8506-e04b-30e44df7ae1f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Unable to assign backup policy to a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/52e9675e-2ad0-985b-b82f-1f6c61b3a1e2",
+    "name": "52e9675e-2ad0-985b-b82f-1f6c61b3a1e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Unable to create manual backup",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/811034ef-96eb-896a-364a-60708108a7bf",
+    "name": "811034ef-96eb-896a-364a-60708108a7bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Unable to create or delete backup policy",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/6a0c3a7e-727d-a509-1ecf-71830a03d014",
+    "name": "6a0c3a7e-727d-a509-1ecf-71830a03d014",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Unable to restore backup",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/134318c8-2d11-0b04-dc7e-5a5768ddecba",
+    "name": "134318c8-2d11-0b04-dc7e-5a5768ddecba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Unable to restore single file or volume from backup",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/e01ccbe5-82a0-ef27-c714-07b283daf3a7",
+    "name": "e01ccbe5-82a0-ef27-c714-07b283daf3a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Volumes / Issues with Network Connectivity between External Netapp and ANF Clusters",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/e64fb88b-9aba-f011-bbd3-6045bdef3e02",
+    "name": "e64fb88b-9aba-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Volumes / Issues with replication between source volume and ANF cache volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/9dbdbf85-9aba-f011-bbd3-6045bdef3e02",
+    "name": "9dbdbf85-9aba-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Volumes / Unable to create ANF cache volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/ea4fb88b-9aba-f011-bbd3-6045bdef3e02",
+    "name": "ea4fb88b-9aba-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Volumes / Unable to delete ANF cache volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/ec4fb88b-9aba-f011-bbd3-6045bdef3e02",
+    "name": "ec4fb88b-9aba-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Volumes / Unable to Peer External Netapp and ANF clusters",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/e84fb88b-9aba-f011-bbd3-6045bdef3e02",
+    "name": "e84fb88b-9aba-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Volumes / Unable to read or write ANF cache volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/d12616ae-f3d1-f011-bbd3-7c1e520dd6c8",
+    "name": "d12616ae-f3d1-f011-bbd3-7c1e520dd6c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Issue with flexible service level",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/d01afcfd-ca09-7faf-2af3-20514d88f555",
+    "name": "d01afcfd-ca09-7faf-2af3-20514d88f555",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Issues creating or deleting a Capacity Pool",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/9181dea5-d934-f188-49c4-4c23f2ee6f5f",
+    "name": "9181dea5-d934-f188-49c4-4c23f2ee6f5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Issues with Cool Access enabled capacity pools",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/3d7caf5d-12e7-4658-ce72-fdd89220bda5",
+    "name": "3d7caf5d-12e7-4658-ce72-fdd89220bda5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Unable to change the service levels for an existing volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/8a3624f5-b2c0-079f-366b-7128ad64b49f",
+    "name": "8a3624f5-b2c0-079f-366b-7128ad64b49f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Unable to convert an Auto QoS Capacity Pool to Manual",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/abc67081-6bc4-401f-9d31-1f8ea0df33bd",
+    "name": "abc67081-6bc4-401f-9d31-1f8ea0df33bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Unable to create a Manual QoS Capacity Pool",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/c3cbd42c-2f03-ecc8-eacd-1ba32c17b0e1",
+    "name": "c3cbd42c-2f03-ecc8-eacd-1ba32c17b0e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Unable to move the volume to a pool in different NetAppAccount",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/7b7172ad-355f-3a01-0d11-43dd72446647",
+    "name": "7b7172ad-355f-3a01-0d11-43dd72446647",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Unable to move to capacity Pool with a different QOS Type",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/62a2094a-0e33-d5f3-fb85-f5d896b422f0",
+    "name": "62a2094a-0e33-d5f3-fb85-f5d896b422f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Unable to resize a Capacity Pool",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/6eedca85-fd40-cfea-19b4-5f170f906edd",
+    "name": "6eedca85-fd40-cfea-19b4-5f170f906edd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Pools / Unable to see the volume after the move",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/e9aef702-b019-f3c3-74f2-77dfc33d0ba2",
+    "name": "e9aef702-b019-f3c3-74f2-77dfc33d0ba2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Change Quota Limits (Increase Regional Resource Limit per Subscription)",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/cab92454-b04f-ce23-e363-5aadf695e7dc",
+    "name": "cab92454-b04f-ce23-e363-5aadf695e7dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Issue while creating source or destination data protection volumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/f84e0632-9637-3bc7-21c4-5b89025ca0d6",
+    "name": "f84e0632-9637-3bc7-21c4-5b89025ca0d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Issue with Replication for large volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/08930be6-6f40-0e31-17e7-b366550ed5ac",
+    "name": "08930be6-6f40-0e31-17e7-b366550ed5ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Issues breaking a replication relationship",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/eca173da-b194-44b9-1627-a1eb287b53c4",
+    "name": "eca173da-b194-44b9-1627-a1eb287b53c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Issues deleting source or destination volumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/9b62bc2b-ed1f-6913-a1ba-279edda8de50",
+    "name": "9b62bc2b-ed1f-6913-a1ba-279edda8de50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Issues during resync",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/5a983f25-71c8-d119-1892-133bbbc30d9a",
+    "name": "5a983f25-71c8-d119-1892-133bbbc30d9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Issues with re-establishing the deleted replication relation",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/d0aa2ccd-6430-ebd7-e1d4-b25ad1a1b045",
+    "name": "d0aa2ccd-6430-ebd7-e1d4-b25ad1a1b045",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Issues with snapshot creation from policy",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/c84cd699-6daf-c19b-69c6-72f5b28445b9",
+    "name": "c84cd699-6daf-c19b-69c6-72f5b28445b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Managing snapshots for replication volumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/5a6d0e1a-d1ea-0475-a05d-69a83e21e259",
+    "name": "5a6d0e1a-d1ea-0475-a05d-69a83e21e259",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Replication performance issues",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/cc1b47e8-031d-c621-bafd-ec2d1cfac477",
+    "name": "cc1b47e8-031d-c621-bafd-ec2d1cfac477",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cross-region or cross-zone replication / Replication relationship is showing as unhealthy or not available",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/e643f4af-b65e-158f-dc5b-91adf349ddf6",
+    "name": "e643f4af-b65e-158f-dc5b-91adf349ddf6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / REST API",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/effc4583-021b-fc40-09bb-390c0bbaeb55",
+    "name": "effc4583-021b-fc40-09bb-390c0bbaeb55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / SDK and CLI",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/c29cc663-e2f6-2aa4-1694-4b57de98485d",
+    "name": "c29cc663-e2f6-2aa4-1694-4b57de98485d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Error creating a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/59c44945-d392-9923-644f-d8a7c1e44788",
+    "name": "59c44945-d392-9923-644f-d8a7c1e44788",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Error deleting a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/a5b063af-3b81-e645-4395-3b6463a2a8e1",
+    "name": "a5b063af-3b81-e645-4395-3b6463a2a8e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Issue with Files",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/01bdaec4-fbe2-81a4-5ea3-df64b3c5db67",
+    "name": "01bdaec4-fbe2-81a4-5ea3-df64b3c5db67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Issues converting Networking feature for a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/8e38f565-835d-2222-f00b-46b4c6d856ce",
+    "name": "8e38f565-835d-2222-f00b-46b4c6d856ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Issues with Advanced Ransomware Protection",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/7ef5c6cd-b1d7-f011-8544-7c1e52470d6f",
+    "name": "7ef5c6cd-b1d7-f011-8544-7c1e52470d6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Issues with Cool Access enabled volumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/87ea54d3-6189-fe66-f1fb-722259415e5c",
+    "name": "87ea54d3-6189-fe66-f1fb-722259415e5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Issues with Volume Availability Zone",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/422944d2-7ff6-9f87-a935-d052b32c2bb6",
+    "name": "422944d2-7ff6-9f87-a935-d052b32c2bb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Mount issues",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/30f69ac2-b511-585e-7f55-d403136b9ccf",
+    "name": "30f69ac2-b511-585e-7f55-d403136b9ccf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Permission issues",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/9a01521a-2dc8-eeb5-1a44-d3c096832dcb",
+    "name": "9a01521a-2dc8-eeb5-1a44-d3c096832dcb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Preflight Validation failure",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/3346cb66-74af-3ed5-1f82-44af101fedb3",
+    "name": "3346cb66-74af-3ed5-1f82-44af101fedb3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Unable to edit volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/6b5ed2c2-8b0a-f8af-d282-0fec433f597f",
+    "name": "6b5ed2c2-8b0a-f8af-d282-0fec433f597f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dual protocol volume - Create, delete or mount issues / Unable to resize a Volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/6eba5e21-369c-f496-4803-82817662e048",
+    "name": "6eba5e21-369c-f496-4803-82817662e048",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Elastic Zone-Redundant / Backup",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/53a5aafa-82b6-f011-bbd3-6045bdef3e02",
+    "name": "53a5aafa-82b6-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Elastic Zone-Redundant / CMK",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/4fa5aafa-82b6-f011-bbd3-6045bdef3e02",
+    "name": "4fa5aafa-82b6-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Elastic Zone-Redundant / NFS Volume (deploy, resize, delete, mount)",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/7bab706d-d3df-66a6-2d31-fe0dbe82e63f",
+    "name": "7bab706d-d3df-66a6-2d31-fe0dbe82e63f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Elastic Zone-Redundant / SMB Volume (deploy, resize, delete, mount)",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/3ce93063-cb58-903d-5852-bb2ad3fb33cb",
+    "name": "3ce93063-cb58-903d-5852-bb2ad3fb33cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Elastic Zone-Redundant / Storage Pool (deploy, resize, delete)",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/6f76f29d-7afd-53e6-456d-33308464b6f5",
+    "name": "6f76f29d-7afd-53e6-456d-33308464b6f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Elastic Zone-Redundant / Your issue is not Listed here",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/d7e2ea58-7d31-f80c-b8b9-1dfdeb2331cb",
+    "name": "d7e2ea58-7d31-f80c-b8b9-1dfdeb2331cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Large Volume / Issues with extra-large volumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/9bbdbf85-9aba-f011-bbd3-6045bdef3e02",
+    "name": "9bbdbf85-9aba-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Large Volume / Issues with large volume breakthrough mode",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/a2571da8-f3d1-f011-bbd3-7c1e520dd6c8",
+    "name": "a2571da8-f3d1-f011-bbd3-7c1e520dd6c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Large Volume / Request large volume capacity increase beyond the 30 percent limit",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/8ad2483b-70fd-93d5-7c76-4c5aa72ca689",
+    "name": "8ad2483b-70fd-93d5-7c76-4c5aa72ca689",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Assistant / Issues with Migration replication between source volume and ANF Volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/faf6b210-5665-2a1b-8059-21ca97be624f",
+    "name": "faf6b210-5665-2a1b-8059-21ca97be624f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Assistant / Issues with Network Connectivity between External Netapp and ANF Clusters",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/6d7cbdc7-1a8d-2165-21d9-67a5193e07f9",
+    "name": "6d7cbdc7-1a8d-2165-21d9-67a5193e07f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Assistant / Unable to Peer External Netapp and ANF clusters",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/9d31b70f-2e72-b541-3eab-14bfba373a78",
+    "name": "9d31b70f-2e72-b541-3eab-14bfba373a78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring - Alerts, Metrics and Logging / File Access Log issues",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/99da0682-190d-65f8-769e-ad745d663092",
+    "name": "99da0682-190d-65f8-769e-ad745d663092",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring - Alerts, Metrics and Logging / Metrics are not accurate or are not populating",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/da3b3384-184a-18f7-60f7-bf43d92c6833",
+    "name": "da3b3384-184a-18f7-60f7-bf43d92c6833",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring - Alerts, Metrics and Logging / Volume latency and throughput metrics are missing in the portal",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/c8914693-f259-07d9-64ec-303adabce04d",
+    "name": "c8914693-f259-07d9-64ec-303adabce04d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Error creating a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/538d7160-9e00-3b7d-5fea-39d0e472f4be",
+    "name": "538d7160-9e00-3b7d-5fea-39d0e472f4be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Error deleting a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/ce57f012-54fc-8ab7-13e9-bfc68713dc07",
+    "name": "ce57f012-54fc-8ab7-13e9-bfc68713dc07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Issue with Files",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/b751661b-2de9-2b17-74ed-959099e6e5b8",
+    "name": "b751661b-2de9-2b17-74ed-959099e6e5b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Issues converting Networking feature for a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/b13287a0-8559-001e-39f9-b5de885c69f4",
+    "name": "b13287a0-8559-001e-39f9-b5de885c69f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Issues NFSv4 ID Domain For Non LDAP Volumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/01344da1-cbcb-5630-67f6-96ff00c999ba",
+    "name": "01344da1-cbcb-5630-67f6-96ff00c999ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Issues with Advanced Ransomware Protection",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/98f5c6cd-b1d7-f011-8544-7c1e52470d6f",
+    "name": "98f5c6cd-b1d7-f011-8544-7c1e52470d6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Issues with Cool Access enabled volumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/29338a24-e140-2186-d7f4-1767afe3a2a9",
+    "name": "29338a24-e140-2186-d7f4-1767afe3a2a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Issues with subvolumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/ee9dbb45-d7b3-f1dc-fc23-e56a0f038d27",
+    "name": "ee9dbb45-d7b3-f1dc-fc23-e56a0f038d27",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Issues with user and group quota",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/519edd1c-53b9-e0c2-28d9-eeb9917f089d",
+    "name": "519edd1c-53b9-e0c2-28d9-eeb9917f089d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Issues with Volume Availability Zone",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/13e29701-4d8c-ae06-adb1-a399546df867",
+    "name": "13e29701-4d8c-ae06-adb1-a399546df867",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Mount issues",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/9b19390f-f84b-ed7d-ef90-e851f104928f",
+    "name": "9b19390f-f84b-ed7d-ef90-e851f104928f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / NFSv4.1 Kerberos - Getting Access Denied while Mounting the Volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/203fe46c-3751-8650-35be-fcbbe8866530",
+    "name": "203fe46c-3751-8650-35be-fcbbe8866530",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / NFSv4.1 Kerberos - Permission Denied Error while mounting the Volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/ca0fc347-adb3-113d-c98a-aef9dc06106e",
+    "name": "ca0fc347-adb3-113d-c98a-aef9dc06106e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / NFSv4.1 Kerberos- Kerberos Authentication failure",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/6cf537f9-ae21-100c-bafa-8ec578d9b6b0",
+    "name": "6cf537f9-ae21-100c-bafa-8ec578d9b6b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Preflight Validation failure",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/3f8692c2-2a5b-b676-dd63-be23b637e2c3",
+    "name": "3f8692c2-2a5b-b676-dd63-be23b637e2c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Unable to delete Network interface",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/60a984df-b20a-e898-fc90-e066b56672ba",
+    "name": "60a984df-b20a-e898-fc90-e066b56672ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Unable to edit volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/589233f1-5620-dcea-f028-13e663bd5cca",
+    "name": "589233f1-5620-dcea-f028-13e663bd5cca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS volume - Create, delete or mount issues / Unable to resize a Volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/8920c7ff-5258-d4e2-edc1-778148fbce46",
+    "name": "8920c7ff-5258-d4e2-edc1-778148fbce46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Object REST API (S3-compatible) / Databricks Instance with problem specific to Azure Netapp Files",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/4a5a94cc-685e-5ffe-3763-21a98801b91b",
+    "name": "4a5a94cc-685e-5ffe-3763-21a98801b91b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Object REST API (S3-compatible) / Databricks Setup or Configuration",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/0fdf7236-9181-e8c0-f678-c251a7c46154",
+    "name": "0fdf7236-9181-e8c0-f678-c251a7c46154",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Object REST API (S3-compatible) / My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/1786fd0b-453e-ba28-9e27-4f64673fc1fe",
+    "name": "1786fd0b-453e-ba28-9e27-4f64673fc1fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Object REST API (S3-compatible) / OneLake Error or problem with Fabric",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/8b63b374-2d60-3095-2d6b-f7f60fd62c34",
+    "name": "8b63b374-2d60-3095-2d6b-f7f60fd62c34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Object REST API (S3-compatible) / OneLake instance with problem specific to Azure Netapp Files",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/2dbbc771-8c63-1b34-b8d4-7c43c3b683ab",
+    "name": "2dbbc771-8c63-1b34-b8d4-7c43c3b683ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Object REST API (S3-compatible) / OneLake Setup or Configuration",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/2593cf2e-a0cf-8930-fdcd-45d2dbcc2801",
+    "name": "2593cf2e-a0cf-8930-fdcd-45d2dbcc2801",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Volume latency is higher than expected",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/d741738a-4b37-e571-a672-e8c60199c86c",
+    "name": "d741738a-4b37-e571-a672-e8c60199c86c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Volume throughput or IOPS is lower than expected",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/0620ceb9-7aa1-79ff-4583-3df5e08cf7e5",
+    "name": "0620ceb9-7aa1-79ff-4583-3df5e08cf7e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Identity Management / Active Directory Domain Services and authentication",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/7510959c-2d0c-dedf-fd21-21a35aa0bfeb",
+    "name": "7510959c-2d0c-dedf-fd21-21a35aa0bfeb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Identity Management / Can not Create, Update or Delete AD Connector",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/b3031cf8-d69c-a21f-3514-40267e873c1c",
+    "name": "b3031cf8-d69c-a21f-3514-40267e873c1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Identity Management / Issue with CMK migration",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/3a2e285b-1254-cbe7-bad3-e860cd247bef",
+    "name": "3a2e285b-1254-cbe7-bad3-e860cd247bef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Identity Management / Issues with configuring customer-managed keys stored in Azure Key Vault",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/f7e8e8cd-a6c0-f02b-cfd5-8b35ee969383",
+    "name": "f7e8e8cd-a6c0-f02b-cfd5-8b35ee969383",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Identity Management / Issues with Cross Tenant Customer managed Keys",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/e7c08340-27b4-86e5-374c-048e85581d20",
+    "name": "e7c08340-27b4-86e5-374c-048e85581d20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Identity Management / Issues with Double encryption at rest",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/871be13c-b765-d2d8-80d6-fb151e3ae8f9",
+    "name": "871be13c-b765-d2d8-80d6-fb151e3ae8f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Error creating a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/8ec88927-e19b-137c-42e1-09758f3e2726",
+    "name": "8ec88927-e19b-137c-42e1-09758f3e2726",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Error deleting a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/d920ca0c-affb-bf73-0888-5d8f7fbfbc06",
+    "name": "d920ca0c-affb-bf73-0888-5d8f7fbfbc06",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Issue with Files",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/0faab0d3-8f56-06ff-b6f9-d7cbc14a2c89",
+    "name": "0faab0d3-8f56-06ff-b6f9-d7cbc14a2c89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Issues converting Networking feature for a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/e7c2e555-c132-69a1-cb4c-6ba63e965b6e",
+    "name": "e7c2e555-c132-69a1-cb4c-6ba63e965b6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Issues with Advanced Ransomware Protection",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/9ff5c6cd-b1d7-f011-8544-7c1e52470d6f",
+    "name": "9ff5c6cd-b1d7-f011-8544-7c1e52470d6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Issues with Cool Access enabled volumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/af0b7c22-2913-54f2-9cda-91ae856c43a2",
+    "name": "af0b7c22-2913-54f2-9cda-91ae856c43a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Issues with Preferred AD server support for LDAP volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/72307ad8-02e9-0a73-c7fb-b4eb073e0e3c",
+    "name": "72307ad8-02e9-0a73-c7fb-b4eb073e0e3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Issues with user and group quota",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/88eda936-df54-e5db-b4bb-293c7276b38a",
+    "name": "88eda936-df54-e5db-b4bb-293c7276b38a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Issues with Volume Availability Zone",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/86aa72db-d0ad-985e-e067-3fb738470999",
+    "name": "86aa72db-d0ad-985e-e067-3fb738470999",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Mount issues",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/a2dba57f-c9c2-78e2-9d9f-9f2bd1d09601",
+    "name": "a2dba57f-c9c2-78e2-9d9f-9f2bd1d09601",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Preflight Validation failure",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/f658b942-7ee8-bec2-7216-e6e2cd16ff9e",
+    "name": "f658b942-7ee8-bec2-7216-e6e2cd16ff9e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Unable to delete Network interface",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/0c352deb-9d68-4e1b-08fb-80a1d0fafbd7",
+    "name": "0c352deb-9d68-4e1b-08fb-80a1d0fafbd7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Unable to edit volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/de2e3154-5960-e6d5-253d-575a34143ef1",
+    "name": "de2e3154-5960-e6d5-253d-575a34143ef1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SMB volume - Create, delete or mount issues / Unable to resize a Volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/7a57e215-3301-f6a7-0060-5f4b2b88de09",
+    "name": "7a57e215-3301-f6a7-0060-5f4b2b88de09",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SnapShots / Issues with Short Term Clone from SnapShots",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/483e28f9-13f8-1ae4-cdeb-4d45791db4fb",
+    "name": "483e28f9-13f8-1ae4-cdeb-4d45791db4fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SnapShots / Issues with snapshot creation from policy",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/239cfba7-6991-956c-ea46-05e3c4ce715a",
+    "name": "239cfba7-6991-956c-ea46-05e3c4ce715a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SnapShots / Managing Snapshots",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/0018b74d-930c-cf2a-060e-83c196e427dd",
+    "name": "0018b74d-930c-cf2a-060e-83c196e427dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SnapShots / Managing snapshots for replication volumes",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/3f472b23-b5a7-8f1b-45c5-b526ec755de5",
+    "name": "3f472b23-b5a7-8f1b-45c5-b526ec755de5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SnapShots / Unable to assign snapshot policy to a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/47d74934-0a59-8aee-f077-d501f5426c54",
+    "name": "47d74934-0a59-8aee-f077-d501f5426c54",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SnapShots / Unable to create or delete snapshot policy",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/0e2c7e3f-92cb-08e5-de24-06827055a608",
+    "name": "0e2c7e3f-92cb-08e5-de24-06827055a608",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SnapShots / Unable to delete snapshot policy from a volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/6cda57d8-5464-e95c-32ff-b879ff806274",
+    "name": "6cda57d8-5464-e95c-32ff-b879ff806274",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SnapShots / Unable to restore single file or volume from snapshot",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/e821e5f0-e1f8-228d-d507-d44e1780f280",
+    "name": "e821e5f0-e1f8-228d-d507-d44e1780f280",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to access to Volume - Permission issue / Connectivity issue",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/13d41396-9067-9fea-dac5-e74c6d024b5e",
+    "name": "13d41396-9067-9fea-dac5-e74c6d024b5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to access to Volume - Permission issue / Permission denied error when accessing volume",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/240b92cc-8719-085c-e6ae-6e0c7da7123e",
+    "name": "240b92cc-8719-085c-e6ae-6e0c7da7123e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to Connect to Volume - Network issue / Issues Connecting from Azure Native VM/Virtual Network",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/00343328-3935-dc0f-7a70-aaa062e25f1a",
+    "name": "00343328-3935-dc0f-7a70-aaa062e25f1a",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to Connect to Volume - Network issue / Issues Connecting Over Cross-Region VNet Peering",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/4427a044-eab7-46b3-1733-d789efb80ea9",
+    "name": "4427a044-eab7-46b3-1733-d789efb80ea9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to Connect to Volume - Network issue / Issues connecting to Volume via Express route",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/3152b6cb-9a5c-3ac2-730b-8642647db6a4",
+    "name": "3152b6cb-9a5c-3ac2-730b-8642647db6a4",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to Connect to Volume - Network issue / Issues Connecting via Site-to-Site VPN",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/de387b27-7a88-361f-4028-f96abf72e895",
+    "name": "de387b27-7a88-361f-4028-f96abf72e895",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create or delete a NetApp account",
+    "id": "/providers/Microsoft.Support/services/00743e6b-ddfd-e1cb-b90e-2a9f8d1c2a52/problemClassifications/038efcdd-579a-816e-43b0-476ecb2e33cd",
+    "name": "038efcdd-579a-816e-43b0-476ecb2e33cd",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

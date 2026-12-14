@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Creating Managed Applications Definitions / CreateUiDefinition.json issues",
+    "id": "/providers/Microsoft.Support/services/7fa9504c-364e-66b7-830e-f1333a2e4fe4/problemClassifications/9c46776a-01bf-dc7f-87ec-cb5c5ab177a4",
+    "name": "9c46776a-01bf-dc7f-87ec-cb5c5ab177a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating Managed Applications Definitions / Publishing issues",
+    "id": "/providers/Microsoft.Support/services/7fa9504c-364e-66b7-830e-f1333a2e4fe4/problemClassifications/0401cc2f-19a0-94ce-79a8-0c38a7894e04",
+    "name": "0401cc2f-19a0-94ce-79a8-0c38a7894e04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying Managed Applications",
+    "id": "/providers/Microsoft.Support/services/7fa9504c-364e-66b7-830e-f1333a2e4fe4/problemClassifications/80d7e517-6471-655b-c5bb-d76ca2d18be9",
+    "name": "80d7e517-6471-655b-c5bb-d76ca2d18be9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other",
+    "id": "/providers/Microsoft.Support/services/7fa9504c-364e-66b7-830e-f1333a2e4fe4/problemClassifications/a7fce9e6-3e24-6912-c048-b98f069f0073",
+    "name": "a7fce9e6-3e24-6912-c048-b98f069f0073",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal UI",
+    "id": "/providers/Microsoft.Support/services/7fa9504c-364e-66b7-830e-f1333a2e4fe4/problemClassifications/07a6fd64-74a9-c484-3881-fa02edefaf35",
+    "name": "07a6fd64-74a9-c484-3881-fa02edefaf35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Post-Deployment Management Issues / Modifying resources",
+    "id": "/providers/Microsoft.Support/services/7fa9504c-364e-66b7-830e-f1333a2e4fe4/problemClassifications/f8163eb7-00ec-068a-f637-4c3422cceec4",
+    "name": "f8163eb7-00ec-068a-f637-4c3422cceec4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Post-Deployment Management Issues / Resource locks",
+    "id": "/providers/Microsoft.Support/services/7fa9504c-364e-66b7-830e-f1333a2e4fe4/problemClassifications/51e93d7e-bccb-0370-ec0c-d408b54cf336",
+    "name": "51e93d7e-bccb-0370-ec0c-d408b54cf336",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Post-Deployment Management Issues / User authorization (RBAC)",
+    "id": "/providers/Microsoft.Support/services/7fa9504c-364e-66b7-830e-f1333a2e4fe4/problemClassifications/cd964200-5015-38ee-c752-5b0922d65651",
+    "name": "cd964200-5015-38ee-c752-5b0922d65651",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

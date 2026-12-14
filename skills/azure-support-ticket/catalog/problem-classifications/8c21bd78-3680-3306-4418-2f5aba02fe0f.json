@@ -1,0 +1,80 @@
+[
+  {
+    "displayName": "Configuration / Cache Volumes",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/22bad540-6246-1d69-8c77-06bc297f68cb",
+    "name": "22bad540-6246-1d69-8c77-06bc297f68cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Communication with Blob",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/e211d385-1138-f0a9-4abc-0469e7b6cf64",
+    "name": "e211d385-1138-f0a9-4abc-0469e7b6cf64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Monitoring",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/f7124127-0277-da68-c387-3cd2708ae191",
+    "name": "f7124127-0277-da68-c387-3cd2708ae191",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Provisioning for Unbacked or Cloud-backed Bottomless Ingest",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/1a3e9b80-f158-b2a1-6e3e-6d27bf212c8e",
+    "name": "1a3e9b80-f158-b2a1-6e3e-6d27bf212c8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Updating Edge Volume",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/63c873ba-282e-6006-9285-e4dc3e189e8c",
+    "name": "63c873ba-282e-6006-9285-e4dc3e189e8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation Process of Extension / Issue creating or accessing storage with arc-connected Kubernetes cluster",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/9f7356aa-b235-eedc-348e-c6bbda5a3c80",
+    "name": "9f7356aa-b235-eedc-348e-c6bbda5a3c80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation Process of Extension / Issue creating or updating arc-connected Kubernetes cluster",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/989e3105-6aca-66e9-9df0-ab84f6f83891",
+    "name": "989e3105-6aca-66e9-9df0-ab84f6f83891",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation Process of Extension / Issue with accessing or managing arc-connected Kubernetes cluster",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/aa0d91aa-1d34-943a-a25b-7c17e9cdd315",
+    "name": "aa0d91aa-1d34-943a-a25b-7c17e9cdd315",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation Process of Extension / Issues with deployment",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/e45f60b3-1445-e3f6-45d8-bccededfe303",
+    "name": "e45f60b3-1445-e3f6-45d8-bccededfe303",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation Process of Extension / Unable to Arc-connect Kubernetes Cluster",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/1429b49b-8c99-9004-89e2-00d02f0c672f",
+    "name": "1429b49b-8c99-9004-89e2-00d02f0c672f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/0764e6e4-6a83-202e-385f-fce66c5a69b1",
+    "name": "0764e6e4-6a83-202e-385f-fce66c5a69b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Files are not uploading/taking a long time to upload to the Azure Portal",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/a9f05c3f-ccbb-e5d1-f96f-1d5c88313e65",
+    "name": "a9f05c3f-ccbb-e5d1-f96f-1d5c88313e65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Unbacked IO Performance",
+    "id": "/providers/Microsoft.Support/services/8c21bd78-3680-3306-4418-2f5aba02fe0f/problemClassifications/18adb907-9917-529a-ede5-adc5c47056f8",
+    "name": "18adb907-9917-529a-ede5-adc5c47056f8",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

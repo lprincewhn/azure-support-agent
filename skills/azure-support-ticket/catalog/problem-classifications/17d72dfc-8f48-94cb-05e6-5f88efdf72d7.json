@@ -1,0 +1,1022 @@
+[
+  {
+    "displayName": "AKS Backup / Backup is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e1434ecf-d35d-ece8-0f11-203ff3c30d6e",
+    "name": "e1434ecf-d35d-ece8-0f11-203ff3c30d6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Backup is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/5e3a0296-94ae-196e-e535-0053b8e4d7f7",
+    "name": "5e3a0296-94ae-196e-e535-0053b8e4d7f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / How-to and general questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a5353525-60fa-6621-429e-285c74af6e01",
+    "name": "a5353525-60fa-6621-429e-285c74af6e01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Issue modifying existing AKS backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/df18d033-f220-6905-d369-b1327ce2319a",
+    "name": "df18d033-f220-6905-d369-b1327ce2319a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Issues with Backup Extension",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/449e2147-e113-6ad6-0020-d6c10ae88fb0",
+    "name": "449e2147-e113-6ad6-0020-d6c10ae88fb0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Issues with Trusted Access",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/f5c5f48e-cc1b-938e-6bb0-529747a0d9bd",
+    "name": "f5c5f48e-cc1b-938e-6bb0-529747a0d9bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Restore from vault is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/86af9961-a5a6-9525-478a-7e63400f4089",
+    "name": "86af9961-a5a6-9525-478a-7e63400f4089",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Restore from vault is taking time",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/2a420f21-ac2b-1181-0028-edceee56727c",
+    "name": "2a420f21-ac2b-1181-0028-edceee56727c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Restore is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/1fbd61ba-ad5a-9297-3b2b-da481aa5e6d7",
+    "name": "1fbd61ba-ad5a-9297-3b2b-da481aa5e6d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/4b42d2bc-bbcc-aff2-5693-81966361c3c1",
+    "name": "4b42d2bc-bbcc-aff2-5693-81966361c3c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Roles and Permission issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/d915ad54-0c8e-edf7-6822-242c64c0edde",
+    "name": "d915ad54-0c8e-edf7-6822-242c64c0edde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Tiering is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/24d08f35-a5d1-4aa2-6624-3498aa333b23",
+    "name": "24d08f35-a5d1-4aa2-6624-3498aa333b23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Tiering is failing with permission issue",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/d6e741e4-f4e1-dc6a-3df4-bf0fd7dbfd53",
+    "name": "d6e741e4-f4e1-dc6a-3df4-bf0fd7dbfd53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Tiering is not starting",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/c2b01e75-3e74-1d1f-98f4-0e678bd4781f",
+    "name": "c2b01e75-3e74-1d1f-98f4-0e678bd4781f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Backup / Tiering is taking time",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/db29cbeb-d300-62e2-e005-7762cb210fe0",
+    "name": "db29cbeb-d300-62e2-e005-7762cb210fe0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Configuring alerts and reports",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/facffb3f-1f0e-8690-a8e3-e77c13f984b1",
+    "name": "facffb3f-1f0e-8690-a8e3-e77c13f984b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Data discrepancy issues in Backup Reports",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/c90ff4d7-4208-e862-33af-9425680a804d",
+    "name": "c90ff4d7-4208-e862-33af-9425680a804d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / How to configure alert on succeeded jobs?",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/22f343c7-9fae-5a39-5d4b-7a143a93beb6",
+    "name": "22f343c7-9fae-5a39-5d4b-7a143a93beb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / How to send backup failure alerts to ticketing systems?",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/b45cbcbb-3ceb-3c96-c879-7664afe1b9b6",
+    "name": "b45cbcbb-3ceb-3c96-c879-7664afe1b9b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / How-to and general questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/2335c289-b688-dbfd-738c-e25f972c2733",
+    "name": "2335c289-b688-dbfd-738c-e25f972c2733",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Issue with Activity Log alerts",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/feff31a0-4170-d304-23ef-addf77ec2afe",
+    "name": "feff31a0-4170-d304-23ef-addf77ec2afe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Issue with Azure Monitoring alerts",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/83324f9a-9a98-d142-3663-13362d8f3183",
+    "name": "83324f9a-9a98-d142-3663-13362d8f3183",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Issue with classic backup alerts (email)",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/c19ade04-bba2-f4e8-0cf6-8687420d1fc5",
+    "name": "c19ade04-bba2-f4e8-0cf6-8687420d1fc5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Issues with Metrics and Metric Alerts",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/970ef839-f221-345e-0698-5f629c2cfd65",
+    "name": "970ef839-f221-345e-0698-5f629c2cfd65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Migration from classic alerts to Azure Monitor alerts",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/33cfff87-eee9-64ee-eaff-56a468f4f8f1",
+    "name": "33cfff87-eee9-64ee-eaff-56a468f4f8f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Reports - issues with Diagnostics Settings",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/52f1a27a-c8a2-9455-896c-c3ee9c6d07d9",
+    "name": "52f1a27a-c8a2-9455-896c-c3ee9c6d07d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Reports - issues with Log Analytics report",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e5f6de9a-f8f6-2cbe-ea0d-e7d53693407f",
+    "name": "e5f6de9a-f8f6-2cbe-ea0d-e7d53693407f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics, Reports and Resource Health / Resource Health - Events and Alerts",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a38cfac8-e26e-46f9-68b6-324dc5d85638",
+    "name": "a38cfac8-e26e-46f9-68b6-324dc5d85638",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Blob Backup / Backup not taking place as expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/049331c8-641d-0229-6a40-f639299238e2",
+    "name": "049331c8-641d-0229-6a40-f639299238e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Blob Backup / How-to and general questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e620021b-cd89-5739-7a8e-801d1c1f4313",
+    "name": "e620021b-cd89-5739-7a8e-801d1c1f4313",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Blob Backup / Issues with configuring backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/faf922c4-f0d5-56dc-40ef-b2867c109feb",
+    "name": "faf922c4-f0d5-56dc-40ef-b2867c109feb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Blob Backup / Issues with restore",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/870c95f9-ec92-a3ca-34a5-6a0f0d7924d6",
+    "name": "870c95f9-ec92-a3ca-34a5-6a0f0d7924d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Blob Backup / Management issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/d2f7b08b-6ed1-8b81-e62a-2bc0b1f599ff",
+    "name": "d2f7b08b-6ed1-8b81-e62a-2bc0b1f599ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Lake Storage Backup / Backup not taking place as expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/7e14b868-1be9-f4e7-4933-ad9015533518",
+    "name": "7e14b868-1be9-f4e7-4933-ad9015533518",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Lake Storage Backup / Issues with configuring backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/de55721a-f77b-4405-f30b-44b3631cc2fc",
+    "name": "de55721a-f77b-4405-f30b-44b3631cc2fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Lake Storage Backup / Issues with restore",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a3e0dfb3-4b16-13ee-be55-da21e7348a1b",
+    "name": "a3e0dfb3-4b16-13ee-be55-da21e7348a1b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Lake Storage Backup / Management issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/692b57f2-33b1-60c6-31bb-39faf5b8611b",
+    "name": "692b57f2-33b1-60c6-31bb-39faf5b8611b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for MySQL Flexible Servers Backup / Backup is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/eebf0bd2-0bfd-cf53-469e-b746eb065249",
+    "name": "eebf0bd2-0bfd-cf53-469e-b746eb065249",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for MySQL Flexible Servers Backup / Issues in Configuring Backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/20cce7f5-95bf-9c53-4062-e7d8c7c43e48",
+    "name": "20cce7f5-95bf-9c53-4062-e7d8c7c43e48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for MySQL Flexible Servers Backup / Issues with Restore",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/44b7ec2e-fd42-48a6-be16-f53361e7c487",
+    "name": "44b7ec2e-fd42-48a6-be16-f53361e7c487",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL Flexible Servers Backup / Backup is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/933fdcfa-2996-8d02-aae7-ca88da5d2d8f",
+    "name": "933fdcfa-2996-8d02-aae7-ca88da5d2d8f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL Flexible Servers Backup / Issues in Configuring Backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/2f30a652-1926-8d59-a42c-dd6610f77245",
+    "name": "2f30a652-1926-8d59-a42c-dd6610f77245",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL Flexible Servers Backup / Issues with Restore",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/65a204ae-7b81-920f-64f8-06b53605ebb6",
+    "name": "65a204ae-7b81-920f-64f8-06b53605ebb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL servers Backup / Backup is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/71b8a691-b08d-aed0-b9e0-065a500d2e63",
+    "name": "71b8a691-b08d-aed0-b9e0-065a500d2e63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL servers Backup / Backup or restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/b8c1f594-f5bd-1d3c-303a-0a6801b6d236",
+    "name": "b8c1f594-f5bd-1d3c-303a-0a6801b6d236",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL servers Backup / Configure backup - Failed due to missing permission",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/90e71726-3a12-bccc-a091-608505de202e",
+    "name": "90e71726-3a12-bccc-a091-608505de202e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL servers Backup / Configure backup - unable to configure backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/60fd1a57-31a1-1831-c15d-bdc855300732",
+    "name": "60fd1a57-31a1-1831-c15d-bdc855300732",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL servers Backup / How-to and general questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e051c30f-4890-b18d-31ec-b6738c6bf734",
+    "name": "e051c30f-4890-b18d-31ec-b6738c6bf734",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL servers Backup / Restore is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/0bcc58c1-b355-7c32-41ab-ad0c5b31a230",
+    "name": "0bcc58c1-b355-7c32-41ab-ad0c5b31a230",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Database for PostgreSQL servers Backup / Restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/4d06a961-ec3b-4978-3bff-8ef847c62d26",
+    "name": "4d06a961-ec3b-4978-3bff-8ef847c62d26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Backup / Backup is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/6d7d76d6-7547-a837-2cb6-926c4d60972b",
+    "name": "6d7d76d6-7547-a837-2cb6-926c4d60972b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Backup / Backup is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/ced6912a-0f66-4cde-93c7-b0ea835a301d",
+    "name": "ced6912a-0f66-4cde-93c7-b0ea835a301d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Backup / How-to and general questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/1fe9f914-3dd2-05dc-4439-4e02a3258f65",
+    "name": "1fe9f914-3dd2-05dc-4439-4e02a3258f65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Backup / Issue modifying existing managed disk backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e22c5c5f-b4bf-bc54-033d-784b4fcbf9d0",
+    "name": "e22c5c5f-b4bf-bc54-033d-784b4fcbf9d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Backup / Issue with configure or enable backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/6ef7131b-6534-c75d-35df-f14f3309fd98",
+    "name": "6ef7131b-6534-c75d-35df-f14f3309fd98",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Backup / Restore is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/34ce90e6-4d21-2f6c-12d0-3b8a4305de2d",
+    "name": "34ce90e6-4d21-2f6c-12d0-3b8a4305de2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Backup / Restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/8be6bd4d-b058-2f92-60f6-cf01cd5ad6c8",
+    "name": "8be6bd4d-b058-2f92-60f6-cf01cd5ad6c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Elastic SAN Backup / Backup is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a1965706-e10c-6e14-3da3-28bee4dad7fe",
+    "name": "a1965706-e10c-6e14-3da3-28bee4dad7fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Elastic SAN Backup / Issues in Configuring Backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/16d05afc-1d1d-d852-82c1-1f063e74588e",
+    "name": "16d05afc-1d1d-d852-82c1-1f063e74588e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Elastic SAN Backup / Issues with Restore",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/86df9cd8-35b1-b6ee-82a0-9714ae66beff",
+    "name": "86df9cd8-35b1-b6ee-82a0-9714ae66beff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Files Backup (for managed file shares in Azure) / Backup is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/141e378a-1466-bbca-cbf0-43c82f7982d7",
+    "name": "141e378a-1466-bbca-cbf0-43c82f7982d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Files Backup (for managed file shares in Azure) / Backup is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a96ff2f6-1274-f022-4321-43fd1beac140",
+    "name": "a96ff2f6-1274-f022-4321-43fd1beac140",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Files Backup (for managed file shares in Azure) / How-to and general questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/ba22529d-1d3c-a97a-3ed7-b662850d525f",
+    "name": "ba22529d-1d3c-a97a-3ed7-b662850d525f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Files Backup (for managed file shares in Azure) / Issue configuring backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/4bb7598d-8140-f9b4-62b9-65fc04d5a9ae",
+    "name": "4bb7598d-8140-f9b4-62b9-65fc04d5a9ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Files Backup (for managed file shares in Azure) / Management issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/f53b0b53-ee00-ad7f-1279-8bd4d85df1e3",
+    "name": "f53b0b53-ee00-ad7f-1279-8bd4d85df1e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Files Backup (for managed file shares in Azure) / Restore is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/025dc143-378e-9b1c-ca0d-7056de378d44",
+    "name": "025dc143-378e-9b1c-ca0d-7056de378d44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Files Backup (for managed file shares in Azure) / Restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/c4e0c92b-47a8-fbf4-b071-f52e01d5f239",
+    "name": "c4e0c92b-47a8-fbf4-b071-f52e01d5f239",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Backup failing for Linux",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/79c28470-7917-6671-055d-668754e214e0",
+    "name": "79c28470-7917-6671-055d-668754e214e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Backup failing for Windows",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e3b27cc4-cda5-965b-7fb6-06fac0e6f6b0",
+    "name": "e3b27cc4-cda5-965b-7fb6-06fac0e6f6b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Backup failing with Extension or Provisioning State issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/fa7b44a7-1961-a5b5-5de8-a0f5be30f15d",
+    "name": "fa7b44a7-1961-a5b5-5de8-a0f5be30f15d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Backup failing with Guest Agent issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/617ce4e5-3c7b-c972-ad22-bd34753b9a2e",
+    "name": "617ce4e5-3c7b-c972-ad22-bd34753b9a2e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Backup taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/5ac4d72a-7814-6c56-4e28-2694b5e77f1e",
+    "name": "5ac4d72a-7814-6c56-4e28-2694b5e77f1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Feature request",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/ed35ef48-803c-6896-9adf-c226eb606279",
+    "name": "ed35ef48-803c-6896-9adf-c226eb606279",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Guidelines and best practices",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/db4ac868-3787-043f-4cd6-397d4cb798cc",
+    "name": "db4ac868-3787-043f-4cd6-397d4cb798cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Issues in configuring, enabling or disabling backups",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/d4fb7bab-207d-54e6-4463-473bd9f65d1d",
+    "name": "d4fb7bab-207d-54e6-4463-473bd9f65d1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Issues in managing recovery points",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/ca4a4f85-79ec-5df0-6af2-ddeef4786ee0",
+    "name": "ca4a4f85-79ec-5df0-6af2-ddeef4786ee0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Issues with Database consistent snapshots",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/8987fa34-6c38-c1f0-4ab0-0c002f288b39",
+    "name": "8987fa34-6c38-c1f0-4ab0-0c002f288b39",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Issues with File Recovery",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/7a630d4f-4c26-5d75-a53a-702599efd3bf",
+    "name": "7a630d4f-4c26-5d75-a53a-702599efd3bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Preview features",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/c2c3bf5d-fbd2-e79b-b34b-890667254076",
+    "name": "c2c3bf5d-fbd2-e79b-b34b-890667254076",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Restore failing for Linux",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/2497a519-665c-6844-a061-c6a7b9cb955d",
+    "name": "2497a519-665c-6844-a061-c6a7b9cb955d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Restore failing for Windows",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/08b22f15-5b92-c873-e513-18e02aa112f0",
+    "name": "08b22f15-5b92-c873-e513-18e02aa112f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Machine VM Backup / Restore taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/4dd6a432-1c5a-b3a6-ec45-5de2e6f04137",
+    "name": "4dd6a432-1c5a-b3a6-ec45-5de2e6f04137",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Retention Policy / Creating, reducing or extending schedule or retention policy",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/8480d52a-a8ec-350a-db73-d3d6e340e65f",
+    "name": "8480d52a-a8ec-350a-db73-d3d6e340e65f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Retention Policy / Issues related to enhanced backup policy for Azure Virtual Machines",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/acba2be3-1bcd-dbb2-f74b-3ce6f318451b",
+    "name": "acba2be3-1bcd-dbb2-f74b-3ce6f318451b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Retention Policy / Retention policy changes not behaving as expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/512b3c82-374d-6ec9-991f-b512e00a2619",
+    "name": "512b3c82-374d-6ec9-991f-b512e00a2619",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup Center / Failure while loading or viewing results",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e17d1bc6-a2fe-90de-c8b6-268d9789439c",
+    "name": "e17d1bc6-a2fe-90de-c8b6-268d9789439c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup Center / How-To and Advisory Questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/45a27718-3732-3ba8-a95d-020609193033",
+    "name": "45a27718-3732-3ba8-a95d-020609193033",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup Center / My data is missing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/21f43be7-6093-a9c3-f1c6-823bb5935f0d",
+    "name": "21f43be7-6093-a9c3-f1c6-823bb5935f0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup Center / Need help understanding metrics",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/634437e6-de50-c3b6-b6f5-c6fabd2d9829",
+    "name": "634437e6-de50-c3b6-b6f5-c6fabd2d9829",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup Center / Need help understanding results",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/3558f593-2228-b334-4110-727ac2265f8a",
+    "name": "3558f593-2228-b334-4110-727ac2265f8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup Center / Viewing incorrect or unexpected results",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e2916875-7650-54c9-da2e-12fe9b7f0f26",
+    "name": "e2916875-7650-54c9-da2e-12fe9b7f0f26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / Files and folder Backup is completing with warnings",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/9ac29c1e-09e4-fb51-e38f-5b5c9f6e793a",
+    "name": "9ac29c1e-09e4-fb51-e38f-5b5c9f6e793a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / Files and folder Backup is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/0913c7f3-a6b2-24f7-9f62-b6840ee0a0f0",
+    "name": "0913c7f3-a6b2-24f7-9f62-b6840ee0a0f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / Files and folder Backup or Restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e4725ce4-df8c-6909-b091-5e8444c8bf5a",
+    "name": "e4725ce4-df8c-6909-b091-5e8444c8bf5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / Files and folder Restore is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/eab84889-cf25-635b-c726-bad7da3b1400",
+    "name": "eab84889-cf25-635b-c726-bad7da3b1400",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / How-to and general questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/ff4b14ac-e42e-ad91-cd8c-54e3ede63c12",
+    "name": "ff4b14ac-e42e-ad91-cd8c-54e3ede63c12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / Issue in installing agent",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/865656dd-967f-18f8-1355-e6050c573e7b",
+    "name": "865656dd-967f-18f8-1355-e6050c573e7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / Offline backup or seeding issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/582ce448-8421-7f2d-36a3-30dfe668ab28",
+    "name": "582ce448-8421-7f2d-36a3-30dfe668ab28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / Registration and configuration issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a81cd101-0447-ca5e-2d61-1adab0047774",
+    "name": "a81cd101-0447-ca5e-2d61-1adab0047774",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / Scheduled backups do not start automatically",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/aabc4776-d533-3958-2df4-db2e83bc442e",
+    "name": "aabc4776-d533-3958-2df4-db2e83bc442e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / System State Backup or Restore is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/345e1c89-9409-88f9-528e-594576216ed5",
+    "name": "345e1c89-9409-88f9-528e-594576216ed5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup using the Azure Backup Agent (MARS) / System State Backup or restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/d1b240ee-a308-c891-a94d-3a422b54c818",
+    "name": "d1b240ee-a308-c891-a94d-3a422b54c818",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business Continuity Center / Azure Copilot for Business Continuity Center",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/9278efa9-1d34-3d2c-2dd6-4f47b6dd6218",
+    "name": "9278efa9-1d34-3d2c-2dd6-4f47b6dd6218",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business Continuity Center / I need help with Monitoring",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/dca7e26c-37a8-3be7-6346-3c1eee0af244",
+    "name": "dca7e26c-37a8-3be7-6346-3c1eee0af244",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business Continuity Center / I need help with Protection Management",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/dcf13f7c-f76b-893c-db7c-0535587cedd7",
+    "name": "dcf13f7c-f76b-893c-db7c-0535587cedd7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business Continuity Center / I need help with Security Posture",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/dceef745-0c73-9b66-148c-79eb1ce5876d",
+    "name": "dceef745-0c73-9b66-148c-79eb1ce5876d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business Continuity Center / My data is missing or incorrect",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/2f435ec0-8868-092e-2de6-5acc40af8a3d",
+    "name": "2f435ec0-8868-092e-2de6-5acc40af8a3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Azure Backup Server setup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/581704e0-7bc4-5699-33d8-800148685057",
+    "name": "581704e0-7bc4-5699-33d8-800148685057",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Backup or Restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/447ef6e9-53f5-715e-1d68-09e9ab8e08b7",
+    "name": "447ef6e9-53f5-715e-1d68-09e9ab8e08b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Backup to Azure is Failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/92f207c2-1fad-b6e3-5dd5-a06f31a634f9",
+    "name": "92f207c2-1fad-b6e3-5dd5-a06f31a634f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Backup to Disk on MABS",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/b01100b5-80db-a47e-e855-c71b705dbdff",
+    "name": "b01100b5-80db-a47e-e855-c71b705dbdff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Connectivity Issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/500e3d11-0466-b91c-6693-d5f7b69973eb",
+    "name": "500e3d11-0466-b91c-6693-d5f7b69973eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Crash Issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/ff421589-ed0f-4788-6fb3-ae2d2b1f758a",
+    "name": "ff421589-ed0f-4788-6fb3-ae2d2b1f758a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Issue configuring or enabling online backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/d7e4bacd-18cf-e240-7b27-17285784450a",
+    "name": "d7e4bacd-18cf-e240-7b27-17285784450a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Restore from Azure is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/fec5da8b-9acf-4c9c-19ca-2fc0bdd4d88c",
+    "name": "fec5da8b-9acf-4c9c-19ca-2fc0bdd4d88c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Restore from Disk on MABS",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/3688d18b-5cb0-acd8-36c0-574b1d49678a",
+    "name": "3688d18b-5cb0-acd8-36c0-574b1d49678a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Azure Backup Server (MABS) / Restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a58dd7d1-2b80-0623-67fa-81e712aa3cce",
+    "name": "a58dd7d1-2b80-0623-67fa-81e712aa3cce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PowerShell, CLI, Templates, REST API or SDK / Issue or query related to ARM Templates",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/eafaa15a-8b0d-12a9-4123-bfb814f45bfe",
+    "name": "eafaa15a-8b0d-12a9-4123-bfb814f45bfe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PowerShell, CLI, Templates, REST API or SDK / Issue or query related to CLI",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a34823f8-38ab-45a0-50f1-7559c340cd94",
+    "name": "a34823f8-38ab-45a0-50f1-7559c340cd94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PowerShell, CLI, Templates, REST API or SDK / Issue or query related to PowerShell",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/f892138d-a194-3ea9-2973-bb41be190bcb",
+    "name": "f892138d-a194-3ea9-2973-bb41be190bcb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PowerShell, CLI, Templates, REST API or SDK / Issue or query related to REST API",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/2b46c8c2-fdaf-fdf5-05f1-0452bad6772c",
+    "name": "2b46c8c2-fdaf-fdf5-05f1-0452bad6772c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SAP ASE database in Azure VM Backup / Backup is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/0257b12a-3ff6-2079-3f0d-b4526279a99d",
+    "name": "0257b12a-3ff6-2079-3f0d-b4526279a99d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SAP ASE database in Azure VM Backup / Configure Backups - Unable to discover VM/ DB instance or unable to configure or disable backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/317f5e4a-0a3d-f430-22e2-23c04ec1ed92",
+    "name": "317f5e4a-0a3d-f430-22e2-23c04ec1ed92",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SAP ASE database in Azure VM Backup / How to and General Questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/b0f006c3-11da-7a99-054f-38b5244742b6",
+    "name": "b0f006c3-11da-7a99-054f-38b5244742b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SAP ASE database in Azure VM Backup / Restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/5dcec143-91f3-8cc5-b1f7-4c1e2cfb5655",
+    "name": "5dcec143-91f3-8cc5-b1f7-4c1e2cfb5655",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SAP HANA database in Azure VM Backup / Backint Streaming backups - Backups are failing or taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/5d74c65b-b117-5f87-b31b-44ad19f8a533",
+    "name": "5d74c65b-b117-5f87-b31b-44ad19f8a533",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SAP HANA database in Azure VM Backup / Configure Backint Streaming Backups - Unable to discover VM or DB or unable to configure or disable backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/95c36c0c-9fad-f13d-d32e-301ee4b0434a",
+    "name": "95c36c0c-9fad-f13d-d32e-301ee4b0434a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SAP HANA database in Azure VM Backup / How-to and general questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/290d4e28-c993-9f20-bdcb-8a91c163d14e",
+    "name": "290d4e28-c993-9f20-bdcb-8a91c163d14e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SAP HANA database in Azure VM Backup / Policy - issues with add, modify, or change of policy",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/1a72b00f-016c-493d-1caa-a70aa40f24b7",
+    "name": "1a72b00f-016c-493d-1caa-a70aa40f24b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SAP HANA database in Azure VM Backup / Restore using Backint Streaming - Restores are failing or taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/0fa367fe-2f1d-157c-a27f-46db83437cd2",
+    "name": "0fa367fe-2f1d-157c-a27f-46db83437cd2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Access control (IAM) and role permission",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/795919c4-a3a9-5a24-22eb-b4575fb409ad",
+    "name": "795919c4-a3a9-5a24-22eb-b4575fb409ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Immutable vaults",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/ee8fd7cb-8582-4ea9-85f4-ed4dff65f21e",
+    "name": "ee8fd7cb-8582-4ea9-85f4-ed4dff65f21e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issue or query related to encryption",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/303d2f00-a651-bf3f-c2ba-fb8143b6b436",
+    "name": "303d2f00-a651-bf3f-c2ba-fb8143b6b436",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Malicious activity suspected or detected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/1960cb7e-3b5f-f2dc-d0ed-276be81c6c76",
+    "name": "1960cb7e-3b5f-f2dc-d0ed-276be81c6c76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Multi-User Authentication (MUA), Resource Guard",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/74fffe46-08c4-09d5-eec3-f487d33043cf",
+    "name": "74fffe46-08c4-09d5-eec3-f487d33043cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/7c5935dd-862b-a32a-66a0-76725cf38323",
+    "name": "7c5935dd-862b-a32a-66a0-76725cf38323",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Soft delete",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/37a54738-62ed-50aa-db27-f0e75996fec4",
+    "name": "37a54738-62ed-50aa-db27-f0e75996fec4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Threat Detection with MDC Integration",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/58ce39d9-e4c0-f011-bbd3-7c1e5259c590",
+    "name": "58ce39d9-e4c0-f011-bbd3-7c1e5259c590",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Site Recovery or Replication Issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/442e8b71-0da4-f68c-9943-68da5a2d36b7",
+    "name": "442e8b71-0da4-f68c-9943-68da5a2d36b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Backup (scheduled backup) is not run automatically",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/1621a0b2-d93a-9327-b149-de9c05ce34f5",
+    "name": "1621a0b2-d93a-9327-b149-de9c05ce34f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Backup is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/8a20733c-a8ca-b943-14b8-c1a23fac7b70",
+    "name": "8a20733c-a8ca-b943-14b8-c1a23fac7b70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Backup is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/f0fad4eb-24c9-e20c-a9d9-2b007ca3bc30",
+    "name": "f0fad4eb-24c9-e20c-a9d9-2b007ca3bc30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Configure backup - cannot add or modify backup policy",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/170223c7-8bbb-b571-7a03-458e44b86177",
+    "name": "170223c7-8bbb-b571-7a03-458e44b86177",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Configure backup - unable to configure or disable DB backup",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/efd4ca51-f106-18d9-1d69-2a5cbb368683",
+    "name": "efd4ca51-f106-18d9-1d69-2a5cbb368683",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Configure backup - unable to discover DB",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/6608af94-b1e5-4d3c-99e3-b27a8d647c80",
+    "name": "6608af94-b1e5-4d3c-99e3-b27a8d647c80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Configure backup - unable to discover VM",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e78e4d71-a3a5-84fc-d05d-92a76efd9ae8",
+    "name": "e78e4d71-a3a5-84fc-d05d-92a76efd9ae8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / How-to and general questions",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/383972df-72a6-a96f-7175-784c9c608366",
+    "name": "383972df-72a6-a96f-7175-784c9c608366",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Restore is failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/fcfbccab-ae1d-eede-1342-ea7c9020e469",
+    "name": "fcfbccab-ae1d-eede-1342-ea7c9020e469",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Restore is taking longer than expected",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a877219b-ea84-abdd-7f6c-06602c2cd811",
+    "name": "a877219b-ea84-abdd-7f6c-06602c2cd811",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server in Azure VM Backup / Troubleshoot SQL Server In Azure VM networking issues",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/50f14cd3-f6b0-27d9-99bb-899804fad635",
+    "name": "50f14cd3-f6b0-27d9-99bb-899804fad635",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage replication, tiers and cost / Issue or query regarding backup charges or optimizing costs",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/7c097cf8-5476-c075-3369-c6a40ca556c8",
+    "name": "7c097cf8-5476-c075-3369-c6a40ca556c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage replication, tiers and cost / Issue or query related to archive storage",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/56aca31b-af1c-b85c-0dd3-d1fd57fa5a75",
+    "name": "56aca31b-af1c-b85c-0dd3-d1fd57fa5a75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage replication, tiers and cost / Issue or query related to Cross Region Restore (CRR)",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/2bd1c6f9-a2fd-2a67-99fb-334d1aeee4e7",
+    "name": "2bd1c6f9-a2fd-2a67-99fb-334d1aeee4e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage replication, tiers and cost / Issue or query related to snapshot storage",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/42bdefc8-33aa-5751-6c59-3eb4e3a86290",
+    "name": "42bdefc8-33aa-5751-6c59-3eb4e3a86290",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage replication, tiers and cost / Issue or query with modifying GRS/LRS/ZRS replication setting",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/fdd9fd30-64f9-338c-be04-ca50b8232414",
+    "name": "fdd9fd30-64f9-338c-be04-ca50b8232414",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "System Center Data Protection Manager to Azure / Backup is Failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e35a92cb-35c8-21b2-50b3-2a4c1ca3dcc7",
+    "name": "e35a92cb-35c8-21b2-50b3-2a4c1ca3dcc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "System Center Data Protection Manager to Azure / Crash Issues with MARS Agent",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/6d42b7a3-e981-adfa-0087-508817e90b74",
+    "name": "6d42b7a3-e981-adfa-0087-508817e90b74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "System Center Data Protection Manager to Azure / Installation Issues with MARS Agent",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/f98eac2e-fe0c-e446-2b6f-7d41bc5ceb4e",
+    "name": "f98eac2e-fe0c-e446-2b6f-7d41bc5ceb4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "System Center Data Protection Manager to Azure / Issues or Questions with Billing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/8d40d75e-5268-8551-5cb8-ceefe948249c",
+    "name": "8d40d75e-5268-8551-5cb8-ceefe948249c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "System Center Data Protection Manager to Azure / Online Issues with MARS Agent",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/c90368c1-3ca9-45dd-dec1-174bd677debc",
+    "name": "c90368c1-3ca9-45dd-dec1-174bd677debc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "System Center Data Protection Manager to Azure / Restore is Failing",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/4e56c76e-33bd-b493-e21e-172fa1635b55",
+    "name": "4e56c76e-33bd-b493-e21e-172fa1635b55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "System Center Data Protection Manager to Azure / Slow Performance",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/6d0a3eb1-7dcb-60d2-17e8-0539cf7021ec",
+    "name": "6d0a3eb1-7dcb-60d2-17e8-0539cf7021ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "System Center Data Protection Manager to Azure / Synchronization issues with Recovery Services Vault",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/a5820663-4177-c293-fded-a5d846f579eb",
+    "name": "a5820663-4177-c293-fded-a5d846f579eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vault delete and move / Issue or query deleting protected items",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/afa86fa2-eb24-54f3-b9cc-039be73eebe4",
+    "name": "afa86fa2-eb24-54f3-b9cc-039be73eebe4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vault delete and move / Issue or query moving vault or protected items",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/e2bc8d87-ac15-698b-4521-a8010fa3b7bc",
+    "name": "e2bc8d87-ac15-698b-4521-a8010fa3b7bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vault delete and move / Query related to accidental deletion of backups",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/4447f4b7-aaab-650e-9c62-dbfb9a14baa7",
+    "name": "4447f4b7-aaab-650e-9c62-dbfb9a14baa7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vault delete and move / Vault cannot be deleted due to existing Azure Backup items",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/1a2ba24b-38b1-0824-d74d-9eadfc22d5e6",
+    "name": "1a2ba24b-38b1-0824-d74d-9eadfc22d5e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vault delete and move / Vault cannot be deleted due to existing Azure Migrate items",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/20fdbda9-aaad-698b-7c20-5d748032c2fb",
+    "name": "20fdbda9-aaad-698b-7c20-5d748032c2fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vault delete and move / Vault cannot be deleted due to existing Azure Site Recovery items",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/d8ea4d01-0dbe-77a7-1acb-c682a69ff96b",
+    "name": "d8ea4d01-0dbe-77a7-1acb-c682a69ff96b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vault delete and move / Vault cannot be deleted due to items in soft deleted state",
+    "id": "/providers/Microsoft.Support/services/17d72dfc-8f48-94cb-05e6-5f88efdf72d7/problemClassifications/20b4d1ac-e665-8b36-2942-c6475064097f",
+    "name": "20b4d1ac-e665-8b36-2942-c6475064097f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

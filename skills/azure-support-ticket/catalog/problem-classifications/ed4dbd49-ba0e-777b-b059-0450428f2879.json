@@ -1,0 +1,86 @@
+[
+  {
+    "displayName": "Configuration and Setup / Issues with creating Elastic SAN resources",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/355e0037-a44c-2dbc-3ab8-a2c3eedce7f9",
+    "name": "355e0037-a44c-2dbc-3ab8-a2c3eedce7f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issues with Volume Group Encryption setup",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/5a9ba8dd-5621-7f33-44de-caa613e7b30b",
+    "name": "5a9ba8dd-5621-7f33-44de-caa613e7b30b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issues with Volume Import/Export setup",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/4f0fa74b-ff33-b54d-2454-83c2c2aa5e10",
+    "name": "4f0fa74b-ff33-b54d-2454-83c2c2aa5e10",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issues with Volume Snanpshot setup",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/39ce9af2-3fae-3c36-140f-5eb80f3d2720",
+    "name": "39ce9af2-3fae-3c36-140f-5eb80f3d2720",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity issues (Linux)",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/5e967f55-a0fb-0c22-82e0-7b74396f2d93",
+    "name": "5e967f55-a0fb-0c22-82e0-7b74396f2d93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity issues (Windows)",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/0ded515d-0b96-4988-53fe-ac01fb2f7ab4",
+    "name": "0ded515d-0b96-4988-53fe-ac01fb2f7ab4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Help recover deleted Elastic SAN resource",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/f47f84c6-6b95-1ad6-b6a3-240249e94850",
+    "name": "f47f84c6-6b95-1ad6-b6a3-240249e94850",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Issues with Elastic SAN resource deletion",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/6299d98a-5627-6308-50f3-811f344ac776",
+    "name": "6299d98a-5627-6308-50f3-811f344ac776",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics, Logging and Monitoring / Incorrect metrics or questions with viewing metrics",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/b6a29288-dfb2-4a97-6092-585277650443",
+    "name": "b6a29288-dfb2-4a97-6092-585277650443",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics, Logging and Monitoring / Issues with enabling, saving, extracting diagnostics logs",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/861bafc0-bdbb-6223-93bd-b58ab84d4c14",
+    "name": "861bafc0-bdbb-6223-93bd-b58ab84d4c14",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / Issues with Azure Private Endpoints setup",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/76540881-f0bb-1f2b-1c4d-a74fb5e82f75",
+    "name": "76540881-f0bb-1f2b-1c4d-a74fb5e82f75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / Issues with Network Access Rules setup",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/c54d257f-6e13-f97e-4348-fa184d198ed0",
+    "name": "c54d257f-6e13-f97e-4348-fa184d198ed0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / High latency",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/e9d6dc5e-87d4-cc05-ddec-7be382e3cf2b",
+    "name": "e9d6dc5e-87d4-cc05-ddec-7be382e3cf2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Low throughput",
+    "id": "/providers/Microsoft.Support/services/ed4dbd49-ba0e-777b-b059-0450428f2879/problemClassifications/88b85fca-bd24-a850-8429-d0ceb9e8286b",
+    "name": "88b85fca-bd24-a850-8429-d0ceb9e8286b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

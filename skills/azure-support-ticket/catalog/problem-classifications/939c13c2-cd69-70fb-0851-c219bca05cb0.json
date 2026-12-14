@@ -1,0 +1,116 @@
+[
+  {
+    "displayName": "AKS Integration / AKS Integration Add-On",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/5683c157-7e29-7898-da20-2d9c5f234f26",
+    "name": "5683c157-7e29-7898-da20-2d9c5f234f26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Configure association",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/c9c8beb7-26b6-ed24-2f64-f2dea411fe5a",
+    "name": "c9c8beb7-26b6-ed24-2f64-f2dea411fe5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Configure frontend",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/ac47e80e-5ad5-2ef0-fd74-b0aab56dbade",
+    "name": "ac47e80e-5ad5-2ef0-fd74-b0aab56dbade",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Gateway API configuration",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/06c8356c-2edf-bd63-d8c5-aa2fb94c7600",
+    "name": "06c8356c-2edf-bd63-d8c5-aa2fb94c7600",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Helm Deployments",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/54c23112-9e16-319e-2ffb-a20ef30c3838",
+    "name": "54c23112-9e16-319e-2ffb-a20ef30c3838",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Ingress Spec configuration",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/d2f3aa3f-5986-f85c-3dec-25e10d20d21b",
+    "name": "d2f3aa3f-5986-f85c-3dec-25e10d20d21b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Other",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/4f60344f-6e40-6f0f-e8f9-2e4f70e7d02e",
+    "name": "4f60344f-6e40-6f0f-e8f9-2e4f70e7d02e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / 4xx errors",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/ff71998e-2e48-36fc-1db2-0079cec55440",
+    "name": "ff71998e-2e48-36fc-1db2-0079cec55440",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / 5xx errors",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/2b43315e-03ac-3682-6ae5-0a4fc3b82050",
+    "name": "2b43315e-03ac-3682-6ae5-0a4fc3b82050",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Backend health",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/294fc227-5e8d-8ff3-bce9-cead5f3aa90c",
+    "name": "294fc227-5e8d-8ff3-bce9-cead5f3aa90c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Other",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/8b6feb35-600c-aa9a-32c5-3dd70ab3f98e",
+    "name": "8b6feb35-600c-aa9a-32c5-3dd70ab3f98e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General Guidance or Advisory",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/6ab512cb-3290-59b0-ab61-979890054730",
+    "name": "6ab512cb-3290-59b0-ab61-979890054730",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration / AGIC to Application Gateway for Containers",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/25e3c121-769a-6290-b79f-fed44e1d59b5",
+    "name": "25e3c121-769a-6290-b79f-fed44e1d59b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / Diagnostic logs",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/74b06652-ada9-82fc-661a-ea5e0eb1aa83",
+    "name": "74b06652-ada9-82fc-661a-ea5e0eb1aa83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Scaling / Autoscaling",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/1b76cab6-ed2c-aa28-4e15-8c71f19289c1",
+    "name": "1b76cab6-ed2c-aa28-4e15-8c71f19289c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Scaling / High latency",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/a91f4794-f8e7-4139-6be8-13eac1a68c7a",
+    "name": "a91f4794-f8e7-4139-6be8-13eac1a68c7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Scaling / Manual scaling",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/cad120d6-3b70-a9fc-e676-ab612638e1a5",
+    "name": "cad120d6-3b70-a9fc-e676-ab612638e1a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Scaling / Monitoring performance",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/91298bf2-7515-138f-f7f3-24ab157e7ca2",
+    "name": "91298bf2-7515-138f-f7f3-24ab157e7ca2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Scaling / Other",
+    "id": "/providers/Microsoft.Support/services/939c13c2-cd69-70fb-0851-c219bca05cb0/problemClassifications/f930f96f-1fd4-93f4-e267-a95d1f6d0df6",
+    "name": "f930f96f-1fd4-93f4-e267-a95d1f6d0df6",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

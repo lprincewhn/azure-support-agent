@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "Issue with Configuration Profiles",
+    "id": "/providers/Microsoft.Support/services/b661f9c2-28ee-800a-b621-118a6787a8e6/problemClassifications/faa96fae-a0b8-314d-43aa-5136ebc6ca61",
+    "name": "faa96fae-a0b8-314d-43aa-5136ebc6ca61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Machine configuration policies",
+    "id": "/providers/Microsoft.Support/services/b661f9c2-28ee-800a-b621-118a6787a8e6/problemClassifications/f0aae3d6-179f-aad2-68ee-511fc1b830e9",
+    "name": "f0aae3d6-179f-aad2-68ee-511fc1b830e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Update Management",
+    "id": "/providers/Microsoft.Support/services/b661f9c2-28ee-800a-b621-118a6787a8e6/problemClassifications/91560781-c81d-6f58-b0dc-44aefaa0aabd",
+    "name": "91560781-c81d-6f58-b0dc-44aefaa0aabd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with VM Insights",
+    "id": "/providers/Microsoft.Support/services/b661f9c2-28ee-800a-b621-118a6787a8e6/problemClassifications/1cfb2c6e-f58b-844f-13a5-d965020217c6",
+    "name": "1cfb2c6e-f58b-844f-13a5-d965020217c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Need Assistance Migrating to Azure Policy",
+    "id": "/providers/Microsoft.Support/services/b661f9c2-28ee-800a-b621-118a6787a8e6/problemClassifications/9c5db8c6-f73c-6688-3c5e-b79000d5aabf",
+    "name": "9c5db8c6-f73c-6688-3c5e-b79000d5aabf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Status state is incorrect",
+    "id": "/providers/Microsoft.Support/services/b661f9c2-28ee-800a-b621-118a6787a8e6/problemClassifications/417a542d-74b7-7fa6-a89d-31b145a54117",
+    "name": "417a542d-74b7-7fa6-a89d-31b145a54117",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

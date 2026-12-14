@@ -1,0 +1,14 @@
+[
+  {
+    "displayName": "Install and Configuration issues",
+    "id": "/providers/Microsoft.Support/services/7abd0735-9829-ba74-d1a8-9b1c50ccb410/problemClassifications/6d8f107a-4da4-cb82-6d17-20132ee8e596",
+    "name": "6d8f107a-4da4-cb82-6d17-20132ee8e596",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Key Rotation issues",
+    "id": "/providers/Microsoft.Support/services/7abd0735-9829-ba74-d1a8-9b1c50ccb410/problemClassifications/a229f3fd-31a9-84af-366f-91ac2fd1b17c",
+    "name": "a229f3fd-31a9-84af-366f-91ac2fd1b17c",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

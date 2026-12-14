@@ -1,0 +1,218 @@
+[
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Configure Azure Firewall to route Internet traffic to on-premises firewall (Forced Tunneling)",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/48997156-6f17-15a7-89d0-b3fffb28db26",
+    "name": "48997156-6f17-15a7-89d0-b3fffb28db26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Configure Explicit Proxy",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/852e43e9-1e8e-c30b-c36a-e6921f6f7cbb",
+    "name": "852e43e9-1e8e-c30b-c36a-e6921f6f7cbb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Configure Threat Intelligence",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/f077aaa1-21bf-aabe-9b2c-4b902f464c82",
+    "name": "f077aaa1-21bf-aabe-9b2c-4b902f464c82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Filter traffic based on IP address using network rule collections",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/734feb0a-af96-f189-c497-6221eaf473ff",
+    "name": "734feb0a-af96-f189-c497-6221eaf473ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / IP Groups",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/7f3b601a-210b-c434-b8bc-894bfbe4a854",
+    "name": "7f3b601a-210b-c434-b8bc-894bfbe4a854",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Issues with DNS Proxy or Custom DNS",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/cefce28d-aaab-cdb7-d80d-a426be688f47",
+    "name": "cefce28d-aaab-cdb7-d80d-a426be688f47",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Issues with Policy Draft",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/604c424c-c6b9-2228-7217-5c842587ae94",
+    "name": "604c424c-c6b9-2228-7217-5c842587ae94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Restrict outgoing FQDN traffic using application rule collections",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/29e65458-f193-de7b-1240-eb43ccf63a3c",
+    "name": "29e65458-f193-de7b-1240-eb43ccf63a3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Secure Hybrid Network connecting Azure VNETs and on-premises",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/ddf2679e-a079-0a9c-b6d9-65464d99b567",
+    "name": "ddf2679e-a079-0a9c-b6d9-65464d99b567",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Secure NAT access to Azure Virtual Machines from Internet",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/413856ff-c781-1189-a8fe-e8b4455f4f9b",
+    "name": "413856ff-c781-1189-a8fe-e8b4455f4f9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy and configure Azure Firewall (Initial Setup) / Secure Virtual Network deployed in Azure",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/781d786b-704c-6669-3cf2-3f441ebe80f8",
+    "name": "781d786b-704c-6669-3cf2-3f441ebe80f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Azure Firewall  (Operational) / Configure Maintenance Window",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/adf2a83a-77d8-1c95-71ea-acac536ad2a6",
+    "name": "adf2a83a-77d8-1c95-71ea-acac536ad2a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Azure Firewall  (Operational) / Deploy Azure Firewall with multiple public IP addresses",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/c6c22f13-5e75-84f0-3fec-db46ba4dcea6",
+    "name": "c6c22f13-5e75-84f0-3fec-db46ba4dcea6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Azure Firewall  (Operational) / Integrate Azure Firewall with Azure Standard Load Balancer",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/1f00bdff-02fc-71d5-632d-bdd0df2852fd",
+    "name": "1f00bdff-02fc-71d5-632d-bdd0df2852fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Azure Firewall  (Operational) / Monitor Azure Firewall logs and metrics",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/6d4ba807-fccc-37bd-337d-ca99e558be58",
+    "name": "6d4ba807-fccc-37bd-337d-ca99e558be58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Virtual Appliance Firewall",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/06eafdeb-9ac2-60cd-ffc8-293e3f7b3da6",
+    "name": "06eafdeb-9ac2-60cd-ffc8-293e3f7b3da6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secure PaaS applications / Allow outbound access to ASE platform traffic",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/bf605b66-0c39-a64b-6fca-c6e271a06dd1",
+    "name": "bf605b66-0c39-a64b-6fca-c6e271a06dd1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secure PaaS applications / Secure Azure Kubernetes Service",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/9a4516ab-686a-9c1e-0a84-46d32d63bc52",
+    "name": "9a4516ab-686a-9c1e-0a84-46d32d63bc52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secure PaaS applications / Secure SQL applications",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/6eb45f32-3f95-3e8a-f12b-089fe74f9779",
+    "name": "6eb45f32-3f95-3e8a-f12b-089fe74f9779",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secure PaaS applications / Secure Virtual Desktop Infrastructure",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/c5859dc3-4f95-df5a-c033-b3cfe5752005",
+    "name": "c5859dc3-4f95-df5a-c033-b3cfe5752005",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Access issues to Azure Firewall resources",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/36fdb395-3b63-6ddb-5738-e0c4f7175142",
+    "name": "36fdb395-3b63-6ddb-5738-e0c4f7175142",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Auto-Learn SNAT Private Range through Route Service",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/7e50cbdf-4d86-3d37-13e0-a7e3d9449065",
+    "name": "7e50cbdf-4d86-3d37-13e0-a7e3d9449065",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Azure Firewall is in Failed State",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/12356b4d-5d87-9a5e-aeb0-29f13d0bcca1",
+    "name": "12356b4d-5d87-9a5e-aeb0-29f13d0bcca1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / IP Groups",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/44725f6a-7bd1-7612-3595-1e16574578e2",
+    "name": "44725f6a-7bd1-7612-3595-1e16574578e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / IPv6",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/dea0395d-ee62-5dd4-5395-b83fab4c7547",
+    "name": "dea0395d-ee62-5dd4-5395-b83fab4c7547",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Issues with deleting resource",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/8e726b33-fa61-0403-2925-f8779974a317",
+    "name": "8e726b33-fa61-0403-2925-f8779974a317",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Issues with IDPS",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/3a1a2348-9de7-573a-8f59-f6d6788d6155",
+    "name": "3a1a2348-9de7-573a-8f59-f6d6788d6155",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Issues with Scaling",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/16edef5d-e275-39c5-7ca1-b01264a72d54",
+    "name": "16edef5d-e275-39c5-7ca1-b01264a72d54",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Issues with SSL termination, TLS inspection and certificate management",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/b3a431e0-d4d3-b826-4230-13fa3a1a5418",
+    "name": "b3a431e0-d4d3-b826-4230-13fa3a1a5418",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Issues with updating or removing Azure Firewall rules",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/a70aa706-16c0-0431-5fd0-746862fdcfdb",
+    "name": "a70aa706-16c0-0431-5fd0-746862fdcfdb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Latency issues with Traffic via Azure Firewall",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/3e881f53-ff55-03f0-5881-975a380b0625",
+    "name": "3e881f53-ff55-03f0-5881-975a380b0625",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Packet Capture",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/3b9f60f3-d225-a47f-31b8-bfbedb8c3542",
+    "name": "3b9f60f3-d225-a47f-31b8-bfbedb8c3542",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Traffic bypassing Azure Firewall",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/9008718b-dacb-c810-567d-0635093fb794",
+    "name": "9008718b-dacb-c810-567d-0635093fb794",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Traffic via Azure Firewall is blocked",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/90d17ec4-5c3d-5c47-3857-7324c5934582",
+    "name": "90d17ec4-5c3d-5c47-3857-7324c5934582",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Traffic via Explicit Proxy",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/550f1627-7eab-8045-254c-b58ea4d7bc78",
+    "name": "550f1627-7eab-8045-254c-b58ea4d7bc78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshoot Failures / Troubleshoot SNAT port utilization issue",
+    "id": "/providers/Microsoft.Support/services/3b799b70-420a-6397-e69c-853341d0eab5/problemClassifications/05740b45-b947-37c9-6a8c-8746de65d262",
+    "name": "05740b45-b947-37c9-6a8c-8746de65d262",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

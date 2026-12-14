@@ -1,0 +1,188 @@
+[
+  {
+    "displayName": "AKS Engine Installation and Upgrade issues / Issues adding AKS Base image to Azure Stack Marketplace",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/6129bbcf-c40a-1b90-7fe3-bea9690f9e3e",
+    "name": "6129bbcf-c40a-1b90-7fe3-bea9690f9e3e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Engine Installation and Upgrade issues / Issues creating SPN in AD FS",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/6d07e7cc-a408-cb49-e6ba-c1767f349c02",
+    "name": "6d07e7cc-a408-cb49-e6ba-c1767f349c02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Engine Installation and Upgrade issues / Issues creating SPN in Azure AD",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/e8ce881b-56e8-6e1f-fe94-faef20c5b41f",
+    "name": "e8ce881b-56e8-6e1f-fe94-faef20c5b41f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Engine Installation and Upgrade issues / Issues installing AKS Engine on Linux",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/1ca9475f-cc3a-10a8-6eba-ef13e9e763d2",
+    "name": "1ca9475f-cc3a-10a8-6eba-ef13e9e763d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Engine Installation and Upgrade issues / Issues installing AKS Engine on Windows",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/26afb04b-698d-9e38-1595-f48016ee1e73",
+    "name": "26afb04b-698d-9e38-1595-f48016ee1e73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Engine Installation and Upgrade issues / Issues with AKS Base Ubuntu Image",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/f41ea50c-df1a-5f70-b787-69476208a13f",
+    "name": "f41ea50c-df1a-5f70-b787-69476208a13f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Engine Installation and Upgrade issues / Issues with Linux Custom Script extension",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/b0dcb088-4085-b1ad-6abe-98282050a3a7",
+    "name": "b0dcb088-4085-b1ad-6abe-98282050a3a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AKS Engine Installation and Upgrade issues / Platform Image is missing or unavailable",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/76fcc3a6-d42c-6dde-45b8-e46ed0add799",
+    "name": "76fcc3a6-d42c-6dde-45b8-e46ed0add799",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Create, Upgrade or Delete / I am unable to delete Cluster or Resource Group",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/5a522cdb-1d44-5e73-7b5d-13b0f1e27b2e",
+    "name": "5a522cdb-1d44-5e73-7b5d-13b0f1e27b2e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Create, Upgrade or Delete / I cannot scale up or down my existing cluster",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/9f8d8c91-aeec-c261-8077-9cd81b5b854e",
+    "name": "9f8d8c91-aeec-c261-8077-9cd81b5b854e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Create, Upgrade or Delete / I have problem or question related to Cluster Creation",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/8e0a744f-2de3-c488-13ef-d370ddb1f483",
+    "name": "8e0a744f-2de3-c488-13ef-d370ddb1f483",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Create, Upgrade or Delete / I have problem or question related to Cluster Upgrade",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/63d8a36b-59af-b707-4cd3-13e556006568",
+    "name": "63d8a36b-59af-b707-4cd3-13e556006568",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Create, Upgrade or Delete / I need help in updating an existing cluster configuration",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/186f050c-53dd-9bff-9080-4cfbc7f0e31c",
+    "name": "186f050c-53dd-9bff-9080-4cfbc7f0e31c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Create, Upgrade or Delete / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/42c46183-f834-8450-9276-e19a7afcf0e2",
+    "name": "42c46183-f834-8450-9276-e19a7afcf0e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / APIServer or Kubectl issues",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/62322077-79a0-6941-b6a5-cfa536f08f43",
+    "name": "62322077-79a0-6941-b6a5-cfa536f08f43",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / I am facing Performance (CPU, Memory, Disk) related issues",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/734816c0-647a-ca44-2bf7-5ca434f93321",
+    "name": "734816c0-647a-ca44-2bf7-5ca434f93321",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / I have problem accessing kube dashboard",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/0989c2eb-7c2a-ca1a-dde6-2bf7c5e9e905",
+    "name": "0989c2eb-7c2a-ca1a-dde6-2bf7c5e9e905",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / I need help in updating an existing cluster configuration",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/32381b20-0198-047c-4050-7eb51a2cb09d",
+    "name": "32381b20-0198-047c-4050-7eb51a2cb09d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / I see nodes in NotReady state",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/c372c320-2202-a94c-1bcb-234df7769a6c",
+    "name": "c372c320-2202-a94c-1bcb-234df7769a6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / My Cluster is in Failed state or unresponsive",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/d01d44d7-9cbb-9d14-8a9e-b62758a8378f",
+    "name": "d01d44d7-9cbb-9d14-8a9e-b62758a8378f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / My issue is related to Pods on an existing cluster",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/2d5e1915-c7ec-ab56-ac51-8931d2a7f8f0",
+    "name": "2d5e1915-c7ec-ab56-ac51-8931d2a7f8f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/dfb54ab1-bc96-5c0c-ac09-e73d1aec87e7",
+    "name": "dfb54ab1-bc96-5c0c-ac09-e73d1aec87e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Scale up or down issues",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/e48c14d2-1159-08ea-2d37-6f4d0e2d77f8",
+    "name": "e48c14d2-1159-08ea-2d37-6f4d0e2d77f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / Connectivity issues between cluster services or Pods",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/06532218-b73c-42b6-f60f-12bff8117918",
+    "name": "06532218-b73c-42b6-f60f-12bff8117918",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / I am facing Performance degradation",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/e7e05cf5-7475-ae2a-be98-85f59c61db1d",
+    "name": "e7e05cf5-7475-ae2a-be98-85f59c61db1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / I am unable to connect to my Cluster",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/3789e4e3-d720-e0bd-a1b0-b46b38fd27f1",
+    "name": "3789e4e3-d720-e0bd-a1b0-b46b38fd27f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / Load balancer related issues",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/aac930a5-76c3-92f0-2114-a3db8cc85d1c",
+    "name": "aac930a5-76c3-92f0-2114-a3db8cc85d1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/3e96986b-c829-3b28-1872-5b365b8dcf3b",
+    "name": "3e96986b-c829-3b28-1872-5b365b8dcf3b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / Network Policies related issues",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/08801bc3-09bc-dc5e-69c4-ce8fe62886f3",
+    "name": "08801bc3-09bc-dc5e-69c4-ce8fe62886f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / Problems connecting to external services from cluster",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/69c6d4ff-65ca-ee28-07b4-b877318b64c3",
+    "name": "69c6d4ff-65ca-ee28-07b4-b877318b64c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / Public IP address related issues and queries",
+    "id": "/providers/Microsoft.Support/services/8f1ddc5f-0c5e-50c7-9810-e01a8d1da925/problemClassifications/3131583b-22d8-ad66-89c7-ee6f69e08fea",
+    "name": "3131583b-22d8-ad66-89c7-ee6f69e08fea",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

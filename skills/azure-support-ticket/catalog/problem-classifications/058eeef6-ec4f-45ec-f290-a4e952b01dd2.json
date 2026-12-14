@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "Deployment issue / Custom location issue",
+    "id": "/providers/Microsoft.Support/services/058eeef6-ec4f-45ec-f290-a4e952b01dd2/problemClassifications/c0e11314-db65-70c6-bbb0-06b07f425d99",
+    "name": "c0e11314-db65-70c6-bbb0-06b07f425d99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment issue / Extension install and uninstall issue",
+    "id": "/providers/Microsoft.Support/services/058eeef6-ec4f-45ec-f290-a4e952b01dd2/problemClassifications/79e98f3d-8015-7865-2a60-fa8d67a988e7",
+    "name": "79e98f3d-8015-7865-2a60-fa8d67a988e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment issue / Managing and creating jsons",
+    "id": "/providers/Microsoft.Support/services/058eeef6-ec4f-45ec-f290-a4e952b01dd2/problemClassifications/d8bb01cf-d9d8-3e1a-01ac-20e2d95fabdd",
+    "name": "d8bb01cf-d9d8-3e1a-01ac-20e2d95fabdd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment issue / Onboarding scripts",
+    "id": "/providers/Microsoft.Support/services/058eeef6-ec4f-45ec-f290-a4e952b01dd2/problemClassifications/34086df5-44a3-b7a8-0ce7-1a201f5371a9",
+    "name": "34086df5-44a3-b7a8-0ce7-1a201f5371a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RBAC",
+    "id": "/providers/Microsoft.Support/services/058eeef6-ec4f-45ec-f290-a4e952b01dd2/problemClassifications/5db3ce4f-1bb9-90bc-84e2-fa4320f00238",
+    "name": "5db3ce4f-1bb9-90bc-84e2-fa4320f00238",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource management",
+    "id": "/providers/Microsoft.Support/services/058eeef6-ec4f-45ec-f290-a4e952b01dd2/problemClassifications/05f6257b-a56c-879b-5882-b68aa74464a5",
+    "name": "05f6257b-a56c-879b-5882-b68aa74464a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload Orchestration portal issues / Configure issues",
+    "id": "/providers/Microsoft.Support/services/058eeef6-ec4f-45ec-f290-a4e952b01dd2/problemClassifications/32821001-201a-d0f5-2870-9fe1a9bde47a",
+    "name": "32821001-201a-d0f5-2870-9fe1a9bde47a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload Orchestration portal issues / Deploy issues",
+    "id": "/providers/Microsoft.Support/services/058eeef6-ec4f-45ec-f290-a4e952b01dd2/problemClassifications/2a576d22-c5d3-db06-7df4-421587f8d20e",
+    "name": "2a576d22-c5d3-db06-7df4-421587f8d20e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload Orchestration portal issues / Monitor issues",
+    "id": "/providers/Microsoft.Support/services/058eeef6-ec4f-45ec-f290-a4e952b01dd2/problemClassifications/16f15a4a-0733-8d5e-7890-e33f15386997",
+    "name": "16f15a4a-0733-8d5e-7890-e33f15386997",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

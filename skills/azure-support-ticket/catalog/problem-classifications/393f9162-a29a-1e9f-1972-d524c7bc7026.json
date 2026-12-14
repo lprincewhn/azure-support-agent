@@ -1,0 +1,164 @@
+[
+  {
+    "displayName": "API and integration / Access tokens",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/0a09bfd2-ae7f-997d-4f68-fd222183807e",
+    "name": "0a09bfd2-ae7f-997d-4f68-fd222183807e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API and integration / How do I…",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/965285bd-9da7-f6da-ebbb-c399285bcd84",
+    "name": "965285bd-9da7-f6da-ebbb-c399285bcd84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API and integration / Receiving an error",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/3f68b8b4-d6cf-b099-b80a-7829b4e9fd6c",
+    "name": "3f68b8b4-d6cf-b099-b80a-7829b4e9fd6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API and integration / Widgets",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/86e3ac11-6009-319e-bffa-0445c53dc1ac",
+    "name": "86e3ac11-6009-319e-bffa-0445c53dc1ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ARM Account Management / Connect a classic account to ARM",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/8f2519d3-b038-39ca-91d8-5535f3f6b691",
+    "name": "8f2519d3-b038-39ca-91d8-5535f3f6b691",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ARM Account Management / Manage Account",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/9e789b6d-4d61-58d2-a782-e1170ecd2a6b",
+    "name": "9e789b6d-4d61-58d2-a782-e1170ecd2a6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ARM Account Management / Other issues",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/8d1aac7e-acfd-e800-5f50-e4d12754cd04",
+    "name": "8d1aac7e-acfd-e800-5f50-e4d12754cd04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ARM Account Management / Sign up and sign in",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/4224dfc9-3e6c-cc67-e405-8b02aeca50cf",
+    "name": "4224dfc9-3e6c-cc67-e405-8b02aeca50cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Account Management / Connect to Azure Media Services",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/c5e09f82-e517-428b-e12f-7e3cc5b639d4",
+    "name": "c5e09f82-e517-428b-e12f-7e3cc5b639d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Account Management / Other Issues",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/28f503a1-1dae-fbf9-c9f2-ef0212bcfee1",
+    "name": "28f503a1-1dae-fbf9-c9f2-ef0212bcfee1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Account Management / Pricing",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/622c9497-03f4-86c3-237a-87f6367d0a7d",
+    "name": "622c9497-03f4-86c3-237a-87f6367d0a7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Account Management / Sign up and sign in",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/fabfd0cc-e8fd-9fb2-d6e9-5d72761f1d79",
+    "name": "fabfd0cc-e8fd-9fb2-d6e9-5d72761f1d79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge or Arc extension / Authentication",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/8f26477f-4192-7928-a107-bcecb30f8b9e",
+    "name": "8f26477f-4192-7928-a107-bcecb30f8b9e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge or Arc extension / Configuration",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/f7e6138f-71f1-6dd3-84c2-92c94dfa081e",
+    "name": "f7e6138f-71f1-6dd3-84c2-92c94dfa081e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge or Arc extension / Performance and hardware requirements",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/2fa38077-201a-e110-31d0-70a5ff264bdc",
+    "name": "2fa38077-201a-e110-31d0-70a5ff264bdc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge or Arc extension / Playback",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/7401fcd8-f9a2-4a25-13ba-66d0ecb4d2ed",
+    "name": "7401fcd8-f9a2-4a25-13ba-66d0ecb4d2ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge or Arc extension / Responsible AI verification",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/3b44a501-8333-b29f-fe96-9aab50137d73",
+    "name": "3b44a501-8333-b29f-fe96-9aab50137d73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Edge or Arc extension / Setup and installation",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/e73f1b87-c059-b24e-20b8-a0966ed33ef5",
+    "name": "e73f1b87-c059-b24e-20b8-a0966ed33ef5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Insights / Audio and transcription",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/f23a93f8-05c2-2069-75fe-c6fe31599d8a",
+    "name": "f23a93f8-05c2-2069-75fe-c6fe31599d8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Insights / Custom models",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/a8b604b7-336c-eb37-5811-da99ebc882ef",
+    "name": "a8b604b7-336c-eb37-5811-da99ebc882ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Insights / Extracting insights",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/618ce0c1-a2d6-d11d-a1f9-03d0e859ddce",
+    "name": "618ce0c1-a2d6-d11d-a1f9-03d0e859ddce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Insights / Face identification",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/56b770fd-dc9b-a560-c8c9-c926cdd5f009",
+    "name": "56b770fd-dc9b-a560-c8c9-c926cdd5f009",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Insights / Other insights",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/30cc5807-bc78-6e61-e6d8-92a6333a5cfa",
+    "name": "30cc5807-bc78-6e61-e6d8-92a6333a5cfa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Videos / Indexing a video through API",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/bcacd635-4b22-46f9-2ed1-906748653e93",
+    "name": "bcacd635-4b22-46f9-2ed1-906748653e93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Videos / Indexing a video through the portal",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/72ab1fe2-34f8-6fe1-73f3-c784b39a7cf6",
+    "name": "72ab1fe2-34f8-6fe1-73f3-c784b39a7cf6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Videos / Playing a video",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/8da2e643-6a98-3563-feec-7e0fa7d82172",
+    "name": "8da2e643-6a98-3563-feec-7e0fa7d82172",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Videos / Time taken to process",
+    "id": "/providers/Microsoft.Support/services/393f9162-a29a-1e9f-1972-d524c7bc7026/problemClassifications/9b275d30-aa3f-c24a-5c7c-1272344196c4",
+    "name": "9b275d30-aa3f-c24a-5c7c-1272344196c4",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

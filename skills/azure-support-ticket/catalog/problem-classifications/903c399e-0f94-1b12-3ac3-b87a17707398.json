@@ -1,0 +1,80 @@
+[
+  {
+    "displayName": "Code Signing executable files and packages",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/63d4503a-1c02-cc05-9905-d4793805fa32",
+    "name": "63d4503a-1c02-cc05-9905-d4793805fa32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Individual / Email Verification",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/b867cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "b867cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Individual / In 'Action Required' state",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/c167cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "c167cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Individual / In 'In Progress' state more than 7 days",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/c667cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "c667cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Individual / Submitting Validation Request",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/bb67cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "bb67cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Individual / Validation Failed",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/cc67cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "cc67cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Organization / Email Verification",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/d067cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "d067cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Organization / In 'Action Required' state",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/d667cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "d667cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Organization / In 'In Progress' state more than 7 days",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/d967cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "d967cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Organization / Submitting Validation Request",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/d367cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "d367cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Validation - Organization / Validation Failed",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/dc67cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "name": "dc67cf04-6ad0-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Short Lived certificates",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/e5ec43e0-7754-a3de-18a1-2ec4403e6f6d",
+    "name": "e5ec43e0-7754-a3de-18a1-2ec4403e6f6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Topic Isn't Listed",
+    "id": "/providers/Microsoft.Support/services/903c399e-0f94-1b12-3ac3-b87a17707398/problemClassifications/6dc08fd4-1dbd-5823-c34d-42ff8f6692b8",
+    "name": "6dc08fd4-1dbd-5823-c34d-42ff8f6692b8",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,284 @@
+[
+  {
+    "displayName": "I am having problem with Billing or Usage reports / I am not sure how to start",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/bd0395f2-575f-8160-73c7-77859caf537f",
+    "name": "bd0395f2-575f-8160-73c7-77859caf537f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problem with Billing or Usage reports / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/aa53ef75-fe3f-3309-72a1-ef156a57129d",
+    "name": "aa53ef75-fe3f-3309-72a1-ef156a57129d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problem with Quotas / I am not sure how to start",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/575c4795-b003-2d22-ccfc-9afa2a92aa5c",
+    "name": "575c4795-b003-2d22-ccfc-9afa2a92aa5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problem with Quotas / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/22e98c3e-8fb0-8b60-6637-1647bd477f83",
+    "name": "22e98c3e-8fb0-8b60-6637-1647bd477f83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problems managing Capacity / Capacity information is missing, incomplete or inaccurate",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/af14d09c-586a-fd1c-002e-0746112d9575",
+    "name": "af14d09c-586a-fd1c-002e-0746112d9575",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problems managing Capacity / I am not sure how to start",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/6dba8803-423b-8b5d-7ef6-fa71b4fe7103",
+    "name": "6dba8803-423b-8b5d-7ef6-fa71b4fe7103",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problems managing Capacity / I have capacity alerts",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/e6616e46-1198-8e72-e0f7-6838de0a3643",
+    "name": "e6616e46-1198-8e72-e0f7-6838de0a3643",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problems managing Capacity / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/c25e0a46-c659-0065-118a-79f715370ea7",
+    "name": "c25e0a46-c659-0065-118a-79f715370ea7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problems managing Capacity / unable to modify capacity configuration",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/fe6b5858-274d-3466-9fc1-963ef4973634",
+    "name": "fe6b5858-274d-3466-9fc1-963ef4973634",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problems using Kubernetes Service (AKS) with ACR / AKS cannot authenticate with ACR",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/d25764f4-43d8-3fc0-137b-1ddacfa72c5e",
+    "name": "d25764f4-43d8-3fc0-137b-1ddacfa72c5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problems using Kubernetes Service (AKS) with ACR / AKS cannot pull images from ACR",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/df1a2a52-3bff-3b86-b292-273eb6f86f06",
+    "name": "df1a2a52-3bff-3b86-b292-273eb6f86f06",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having problems using Kubernetes Service (AKS) with ACR / My problem isn't listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/6449bf0d-de41-959d-74f0-c3b883c32aa2",
+    "name": "6449bf0d-de41-959d-74f0-c3b883c32aa2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't install Container Registry Service / I am having certificate problems",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/24afa3b2-1fbb-1294-484f-d3137da712fd",
+    "name": "24afa3b2-1fbb-1294-484f-d3137da712fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't install Container Registry Service / I am not sure how to start",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/b1a42c32-b4f3-04ae-da50-0f6ee0abede6",
+    "name": "b1a42c32-b4f3-04ae-da50-0f6ee0abede6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't install Container Registry Service / My installation has appears stalled",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/6fed625b-7b86-40cb-bd84-084002efc386",
+    "name": "6fed625b-7b86-40cb-bd84-084002efc386",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't install Container Registry Service / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/2bcd6174-3b13-502a-613a-3b2e3e12676b",
+    "name": "2bcd6174-3b13-502a-613a-3b2e3e12676b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see my tenant registry details / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/a67ee5d6-f07b-98c3-d6bc-6fc72fcbd9e5",
+    "name": "a67ee5d6-f07b-98c3-d6bc-6fc72fcbd9e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see my tenant registry details / No registries are listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/0fab671b-3ece-cc22-6d87-f1e237d725c9",
+    "name": "0fab671b-3ece-cc22-6d87-f1e237d725c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see my tenant registry details / Registry size details missing, incomplete or inaccurate",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/a6070b72-40d7-ce8e-51d6-f95832e118a9",
+    "name": "a6070b72-40d7-ce8e-51d6-f95832e118a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see my tenant registry details / Subscription id missing",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/e44b7eee-d3fa-d3a6-f32a-55fc4d9d6b91",
+    "name": "e44b7eee-d3fa-d3a6-f32a-55fc4d9d6b91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot change or view registry settings / I cannot create or delete",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/c1e6e4dd-1946-92c3-fb8f-6dc8124af0d1",
+    "name": "c1e6e4dd-1946-92c3-fb8f-6dc8124af0d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot change or view registry settings / I cannot modify webhook settings",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/cab263b5-9ea1-a147-896c-ce8e195857d6",
+    "name": "cab263b5-9ea1-a147-896c-ce8e195857d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot change or view registry settings / I need to enable anonymous (public) pull access",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/e85b2f8d-01cf-dcb8-0dba-4655ea494906",
+    "name": "e85b2f8d-01cf-dcb8-0dba-4655ea494906",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot change or view registry settings / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/fea3602f-781d-ca17-4628-27158cb325f1",
+    "name": "fea3602f-781d-ca17-4628-27158cb325f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot change or view registry settings / My listed amount of storage is incorrect",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/ec4c1d8b-5a26-9aae-919d-e7979eb8f53a",
+    "name": "ec4c1d8b-5a26-9aae-919d-e7979eb8f53a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot change or view registry settings / My repositories are not listed or are incorrect",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/306648e4-367c-4f89-9747-d6640f09220e",
+    "name": "306648e4-367c-4f89-9747-d6640f09220e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot login / I am receiving an error like 'Client.Timeout exceeded while awaiting headers'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/ba88657f-cd20-85e4-547e-2de0c5faa2d2",
+    "name": "ba88657f-cd20-85e4-547e-2de0c5faa2d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot login / I am receiving an error like 'Could not connect to the registry login server'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/5ab83154-d88c-0a49-7511-eaea76c250ea",
+    "name": "5ab83154-d88c-0a49-7511-eaea76c250ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot login / I am receiving an error like 'dial tcp: lookup myregistry.azsacr.<region>.<fqdn>'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/3b2efeca-98ae-f8db-c918-4ef7c56cf5fe",
+    "name": "3b2efeca-98ae-f8db-c918-4ef7c56cf5fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot login / I am receiving an error like 'unauthorized: authentication required'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/2e09dbc5-a0eb-0ade-336c-c8931b33ce7c",
+    "name": "2e09dbc5-a0eb-0ade-336c-c8931b33ce7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot login / My problem isn't listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/ceb0bdad-9dc4-250c-500a-e4ce6fd9e6de",
+    "name": "ceb0bdad-9dc4-250c-500a-e4ce6fd9e6de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot pull images / I am receiving an error like 'Client.Timeout exceeded while awaiting headers'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/bb988286-7eb7-2a63-8a4d-012feca4639d",
+    "name": "bb988286-7eb7-2a63-8a4d-012feca4639d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot pull images / I am receiving an error like 'Could not connect to the registry login server'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/dc3792ef-183a-b173-26a0-1b77dd85567e",
+    "name": "dc3792ef-183a-b173-26a0-1b77dd85567e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot pull images / I am receiving an error like 'dial tcp: lookup myregistry.azsacr.<region>.<fqdn>'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/190282f5-7bd0-84c6-f53f-03563a3fc10a",
+    "name": "190282f5-7bd0-84c6-f53f-03563a3fc10a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot pull images / I am receiving an error like 'manifest unknown'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/c7afd896-ecbc-f108-b6c0-de3e666763fa",
+    "name": "c7afd896-ecbc-f108-b6c0-de3e666763fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot pull images / I am receiving an error like 'unauthorized: authentication required'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/0df9a734-5db6-efeb-885a-0ce38a212e01",
+    "name": "0df9a734-5db6-efeb-885a-0ce38a212e01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot pull images / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/cb3f5a5c-5800-c716-19b1-53915676c70f",
+    "name": "cb3f5a5c-5800-c716-19b1-53915676c70f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot pull images / My pull is very slow",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/767f8c45-20f9-972c-2b55-67633bce07b1",
+    "name": "767f8c45-20f9-972c-2b55-67633bce07b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot push images / I am receiving an error like 'Client.Timeout exceeded while awaiting headers'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/64ec678f-d18f-3f85-42bb-88ce8caa78e5",
+    "name": "64ec678f-d18f-3f85-42bb-88ce8caa78e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot push images / I am receiving an error like 'Could not connect to the registry login server'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/d656b70f-3028-62f6-f57e-d11eed1b366c",
+    "name": "d656b70f-3028-62f6-f57e-d11eed1b366c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot push images / I am receiving an error like 'dial tcp: lookup myregistry.azsacr.<region>.<fqdn>'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/47c3f6f8-5822-31b6-b879-77c68f366b44",
+    "name": "47c3f6f8-5822-31b6-b879-77c68f366b44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot push images / I am receiving an error like 'unauthorized: authentication required'",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/6f5c1ce1-a4d0-e4f1-986f-71af2adf976e",
+    "name": "6f5c1ce1-a4d0-e4f1-986f-71af2adf976e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot push images / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/5366166b-9715-acd1-14f6-310f8f16d1b4",
+    "name": "5366166b-9715-acd1-14f6-310f8f16d1b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I cannot push images / My push is very slow",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/7ce93537-4931-c850-357e-e3968825014b",
+    "name": "7ce93537-4931-c850-357e-e3968825014b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My registry is slow / My performance issue isn’t listed.",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/84094f46-5815-82a2-b812-1046b704cba0",
+    "name": "84094f46-5815-82a2-b812-1046b704cba0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My registry is slow / My pulls are slow.",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/e56b7cf8-4330-b2df-9599-513755f87c4b",
+    "name": "e56b7cf8-4330-b2df-9599-513755f87c4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My registry is slow / My pushes are slow.",
+    "id": "/providers/Microsoft.Support/services/201a3899-cb54-d8ec-d02f-7b0a4fd0d67f/problemClassifications/fb33c504-1e18-8c59-9b45-6e336d233f17",
+    "name": "fb33c504-1e18-8c59-9b45-6e336d233f17",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

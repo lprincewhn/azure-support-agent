@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Microsoft Graph Connectors",
+    "id": "/providers/Microsoft.Support/services/50a1a89e-a735-61ed-fcf6-770df069182a/problemClassifications/862e4894-fb7d-c9b4-ff37-f59e867b6327",
+    "name": "862e4894-fb7d-c9b4-ff37-f59e867b6327",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Graph Data Connect (MGDC)",
+    "id": "/providers/Microsoft.Support/services/50a1a89e-a735-61ed-fcf6-770df069182a/problemClassifications/c0b38f3e-3ce9-dc62-dd0f-74bd0e10bab9",
+    "name": "c0b38f3e-3ce9-dc62-dd0f-74bd0e10bab9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Project Overland Park - Exchange",
+    "id": "/providers/Microsoft.Support/services/50a1a89e-a735-61ed-fcf6-770df069182a/problemClassifications/062f1dd8-274c-033c-8d2f-6891ff65cdb4",
+    "name": "062f1dd8-274c-033c-8d2f-6891ff65cdb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Project Overland Park - ODSP",
+    "id": "/providers/Microsoft.Support/services/50a1a89e-a735-61ed-fcf6-770df069182a/problemClassifications/6f80c4d2-13ba-2e7a-9407-636483179fae",
+    "name": "6f80c4d2-13ba-2e7a-9407-636483179fae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Teams Export API",
+    "id": "/providers/Microsoft.Support/services/50a1a89e-a735-61ed-fcf6-770df069182a/problemClassifications/b2e4dcbc-f4eb-a95f-73c3-6cd671973f7f",
+    "name": "b2e4dcbc-f4eb-a95f-73c3-6cd671973f7f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

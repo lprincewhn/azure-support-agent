@@ -1,0 +1,98 @@
+[
+  {
+    "displayName": "Configuration and setup / I'm facing issues with the web proxy settings",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/f1e3d708-2dcf-7609-aba0-93507980eba8",
+    "name": "f1e3d708-2dcf-7609-aba0-93507980eba8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to activate the device with the activation key",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/f39cae3a-bb89-8929-d778-7d657bc676dd",
+    "name": "f39cae3a-bb89-8929-d778-7d657bc676dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to configure bandwidth schedules",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/6578b875-e5f1-ab6d-0034-af364d71ca00",
+    "name": "6578b875-e5f1-ab6d-0034-af364d71ca00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to configure network settings",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/94d69788-5eff-247c-9992-a1e35c7785e5",
+    "name": "94d69788-5eff-247c-9992-a1e35c7785e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to connect to the local UI of my device",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/f29c57b2-591b-ff61-298f-97a90c5a31d1",
+    "name": "f29c57b2-591b-ff61-298f-97a90c5a31d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to create shares",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/61582bc1-8ae4-42fe-0afd-8061d654b634",
+    "name": "61582bc1-8ae4-42fe-0afd-8061d654b634",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to download or install updates",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/d9600321-42ab-55ad-6fa9-4e296c333867",
+    "name": "d9600321-42ab-55ad-6fa9-4e296c333867",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to manage users",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/af5ea0b6-7977-8eba-b6e2-b1d7d1794bff",
+    "name": "af5ea0b6-7977-8eba-b6e2-b1d7d1794bff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to move my resource to a different Azure subscription",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/a0deb530-802e-b02d-97bc-fdff26d7fd66",
+    "name": "a0deb530-802e-b02d-97bc-fdff26d7fd66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to provision the gateway in Hyper-V",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/63c8c809-c3bf-a649-0002-fe8aca451978",
+    "name": "63c8c809-c3bf-a649-0002-fe8aca451978",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / I'm unable to provision the gateway in VMWare",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/500d673f-e761-17ba-0306-388570230791",
+    "name": "500d673f-e761-17ba-0306-388570230791",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and performance / I'm experiencing slow performance while reading or writing data to shares",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/63698e3a-5b8c-a140-90ea-e1e03f91d379",
+    "name": "63698e3a-5b8c-a140-90ea-e1e03f91d379",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and performance / I'm unable to connect to the NFS share",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/4e25002a-b606-8372-614b-a8718feef47a",
+    "name": "4e25002a-b606-8372-614b-a8718feef47a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and performance / I'm unable to connect to the SMB share",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/f1dcbd17-672e-5d5a-6749-a0b5bb5789d7",
+    "name": "f1dcbd17-672e-5d5a-6749-a0b5bb5789d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and performance / I'm unable to see the status of the files which have been synced to the cloud",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/26f4d0e6-ccf1-e84b-7bef-ca537a8a85a2",
+    "name": "26f4d0e6-ccf1-e84b-7bef-ca537a8a85a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and performance / I've shutdown the device and unable to restart it",
+    "id": "/providers/Microsoft.Support/services/5d6f97e5-c9cf-e3c7-98e0-6011d194d84f/problemClassifications/416c761d-8ae9-2532-fbc6-f22db194a86f",
+    "name": "416c761d-8ae9-2532-fbc6-f22db194a86f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

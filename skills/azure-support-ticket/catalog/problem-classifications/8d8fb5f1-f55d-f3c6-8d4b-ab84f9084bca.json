@@ -1,0 +1,176 @@
+[
+  {
+    "displayName": "Azure Portal / Metrics, Logs or alerts",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/3be65db5-4b23-2335-2d02-8f5f45c92b49",
+    "name": "3be65db5-4b23-2335-2d02-8f5f45c92b49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Firewall Rules",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/4e043e56-ff32-5df0-724c-6d384ac3ddab",
+    "name": "4e043e56-ff32-5df0-724c-6d384ac3ddab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issues connecting from Studio to other endpoints",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/29c14a3c-0b34-d287-ae4b-492fa482d62f",
+    "name": "29c14a3c-0b34-d287-ae4b-492fa482d62f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issues connecting to Synapse Studio web app",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/35c191d1-89c6-22fc-d1b5-80063c7f87f7",
+    "name": "35c191d1-89c6-22fc-d1b5-80063c7f87f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Linked Service Configuration",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/f80fd5a5-889e-4107-4332-66dd079ed722",
+    "name": "f80fd5a5-889e-4107-4332-66dd079ed722",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Linked Service issues from Synapse Pipelines",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/06c625e6-ca66-8400-71bc-9de1a0261eae",
+    "name": "06c625e6-ca66-8400-71bc-9de1a0261eae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Private Link",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/36cd3ffc-08e4-9518-6867-360c0aa8755f",
+    "name": "36cd3ffc-08e4-9518-6867-360c0aa8755f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Private Link Hubs",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/bb0ff4a1-dbf7-3acc-72fc-bd880ba332a4",
+    "name": "bb0ff4a1-dbf7-3acc-72fc-bd880ba332a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Delete or Move and Deployments / Create or delete Apache Spark Pool",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/1a18463c-14b7-ee0a-5fa7-a8c189c75e64",
+    "name": "1a18463c-14b7-ee0a-5fa7-a8c189c75e64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Delete or Move and Deployments / Create or delete Dedicated SQL Pool",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/313ca71b-5469-d59b-2558-33318f2be58e",
+    "name": "313ca71b-5469-d59b-2558-33318f2be58e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Delete or Move and Deployments / Create or delete Workspace",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/14f372c5-edc7-3164-7682-011b46ed0a3f",
+    "name": "14f372c5-edc7-3164-7682-011b46ed0a3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Delete or Move and Deployments / Deployments using ARM templates, REST API, PowerShell or Azure CLI",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/35c5ce3b-c705-b5e6-0a7c-b7f9be7bb7af",
+    "name": "35c5ce3b-c705-b5e6-0a7c-b7f9be7bb7af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Delete or Move and Deployments / Moving resources",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/d31d41de-aef1-e559-9ea2-409dac64e79e",
+    "name": "d31d41de-aef1-e559-9ea2-409dac64e79e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Templates / Browse and explore database templates",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/1f9de862-33ee-3148-f2fe-ee65232fce8d",
+    "name": "1f9de862-33ee-3148-f2fe-ee65232fce8d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Templates / Create or customize a database",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/37455f3e-fed7-13d2-f286-ad64c9e401d6",
+    "name": "37455f3e-fed7-13d2-f286-ad64c9e401d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Templates / Data mapping",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/e682f50b-923f-636c-46ce-7dd89639ceb4",
+    "name": "e682f50b-923f-636c-46ce-7dd89639ceb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Machine Learning / Working with Azure Machine Learning",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/f2b27afe-b0d8-262f-e4aa-916eb26e4c0b",
+    "name": "f2b27afe-b0d8-262f-e4aa-916eb26e4c0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Machine Learning / Working with Cognitive services",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/9dfdae22-7e70-7b82-2722-310717c2139d",
+    "name": "9dfdae22-7e70-7b82-2722-310717c2139d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Purview / Browsing and editing assets",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/3066b0fe-a14c-8afc-a8d9-e7cb96711aee",
+    "name": "3066b0fe-a14c-8afc-a8d9-e7cb96711aee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Purview / Connecting Purview account",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/c52297d2-df17-7460-6c8c-2a57f7c215dd",
+    "name": "c52297d2-df17-7460-6c8c-2a57f7c215dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Access control or permissions",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/90d79e11-70af-7f51-c9ab-ec6b83c91342",
+    "name": "90d79e11-70af-7f51-c9ab-ec6b83c91342",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Customer Managed Keys",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/86baeec3-0e70-b444-6dde-333bc10aa998",
+    "name": "86baeec3-0e70-b444-6dde-333bc10aa998",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Data Exfiltration Protection",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/39614b6f-a9fd-cad4-a949-268bafd00343",
+    "name": "39614b6f-a9fd-cad4-a949-268bafd00343",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Studio / CI/CD issues",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/dad85e96-6c0e-2b30-596d-32867b3ab21f",
+    "name": "dad85e96-6c0e-2b30-596d-32867b3ab21f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Studio / Git integration or publishing issues",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/b869efe2-fd99-c48c-dc70-bfc4e5820f05",
+    "name": "b869efe2-fd99-c48c-dc70-bfc4e5820f05",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Studio / Monitoring",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/52259cb5-b89d-890d-1dcd-19fc7a42f0ca",
+    "name": "52259cb5-b89d-890d-1dcd-19fc7a42f0ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Studio / Notebook authoring",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/2ef329c8-a2f6-946d-83f7-5d47ae75d718",
+    "name": "2ef329c8-a2f6-946d-83f7-5d47ae75d718",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Studio / SQL Script authoring",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/13c1ddde-6947-9f8f-00e9-517ef4dcf98a",
+    "name": "13c1ddde-6947-9f8f-00e9-517ef4dcf98a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Studio / Synapse Studio UI issues",
+    "id": "/providers/Microsoft.Support/services/8d8fb5f1-f55d-f3c6-8d4b-ab84f9084bca/problemClassifications/3eb15145-1956-62d9-57a0-42456e449ac5",
+    "name": "3eb15145-1956-62d9-57a0-42456e449ac5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

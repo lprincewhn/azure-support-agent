@@ -1,0 +1,386 @@
+[
+  {
+    "displayName": "Advanced Hunting - Cloud Infrastructure / Cloud Process - Containers",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/28e7ae10-75c5-88e7-1586-2ab8d7d7b830",
+    "name": "28e7ae10-75c5-88e7-1586-2ab8d7d7b830",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advanced Hunting - Cloud Infrastructure / CloudAudit events - ARM and Containers",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/fb7c2402-4128-c19c-b922-c02d0608f435",
+    "name": "fb7c2402-4128-c19c-b922-c02d0608f435",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advanced Hunting - Cloud Infrastructure / CloudStorageAggregatedEvents - Storage",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/21f30822-0bfa-4b6a-f95b-b59be980acd5",
+    "name": "21f30822-0bfa-4b6a-f95b-b59be980acd5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Agentless container posture",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/c2c1e1ba-7a15-f616-06c5-7798ef60bf3a",
+    "name": "c2c1e1ba-7a15-f616-06c5-7798ef60bf3a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Agentless secrets scanning",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/70e911d6-ee03-4d85-c77a-03a0c3fb89d1",
+    "name": "70e911d6-ee03-4d85-c77a-03a0c3fb89d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / AI Security Posture Management (Recommendations)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/8cc091d7-72ba-2853-e1cf-6a15b6b6ac00",
+    "name": "8cc091d7-72ba-2853-e1cf-6a15b6b6ac00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Attack Path Analysis and Cloud Security Explorer",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/6d73c533-035a-5f35-8d8f-dcd0dcb6eb6f",
+    "name": "6d73c533-035a-5f35-8d8f-dcd0dcb6eb6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Defender CSPM enabling plan, pricing and settings",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/893d1ae6-314c-c789-c0a1-ff24b053d3fe",
+    "name": "893d1ae6-314c-c789-c0a1-ff24b053d3fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / DevOps security",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/3746e305-1c87-6c76-990d-dcd3c0c33f83",
+    "name": "3746e305-1c87-6c76-990d-dcd3c0c33f83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Endpoint protection detection (EDR) recommendations",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/7525aa63-f489-e87b-e861-936216906ff2",
+    "name": "7525aa63-f489-e87b-e861-936216906ff2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Governance rules and assignments",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/2c48004a-5ccf-b063-cf96-70cd092ab474",
+    "name": "2c48004a-5ccf-b063-cf96-70cd092ab474",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Networking related recommendations",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/9fc67dc1-8be2-a761-b156-8766a8045cdc",
+    "name": "9fc67dc1-8be2-a761-b156-8766a8045cdc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Permissions Management (CIEM) and Identity recommendations",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/0c64454a-0dcb-8891-fccf-0c7e58650966",
+    "name": "0c64454a-0dcb-8891-fccf-0c7e58650966",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Regulatory compliance assessments",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/d2ba53fe-96fe-1053-d978-58ee0278e16a",
+    "name": "d2ba53fe-96fe-1053-d978-58ee0278e16a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender CSPM plan / Serverless Security",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/47789620-c13d-f111-88b4-000d3a11f1f6",
+    "name": "47789620-c13d-f111-88b4-000d3a11f1f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for AI services / Threat protection for AI workloads (Alerts)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/c94cba57-3ac0-f011-bbd3-6045bdd4833d",
+    "name": "c94cba57-3ac0-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for APIs / Defender for APIs enabling plan, pricing and settings",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/e72fe43f-8193-df40-996c-add399d05652",
+    "name": "e72fe43f-8193-df40-996c-add399d05652",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for APIs / Defender for APIs posture management (Recommendations)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/8d4b878d-97a4-598d-2f27-65f415d0e416",
+    "name": "8d4b878d-97a4-598d-2f27-65f415d0e416",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for APIs / Defender for APIs threat protection",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/2676b32e-e8b5-1406-1b41-f86aa9e24f6c",
+    "name": "2676b32e-e8b5-1406-1b41-f86aa9e24f6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for App Service / App Service Security posture management (Recommendations)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/ad8c75b8-5728-adb7-4b83-75419423879a",
+    "name": "ad8c75b8-5728-adb7-4b83-75419423879a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for App Service / App Service Threat Protection (Alerts)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/e35661ca-5b9c-16bb-dbe7-d452fe474fee",
+    "name": "e35661ca-5b9c-16bb-dbe7-d452fe474fee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for App Service / Defender for App Service enabling plan, pricing and settings",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/48fc3cef-317e-8cb1-2e75-4cdeddc2a197",
+    "name": "48fc3cef-317e-8cb1-2e75-4cdeddc2a197",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Containers / Container security posture management (Recommendations)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/e04b4d7d-6930-e5fc-79b5-ccc189d7ebe2",
+    "name": "e04b4d7d-6930-e5fc-79b5-ccc189d7ebe2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Containers / Containers runtime Threat Protection (Alerts)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/76be6e4d-52e4-92b8-a65e-f9c519eef0dc",
+    "name": "76be6e4d-52e4-92b8-a65e-f9c519eef0dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Containers / Containers vulnerability assessment (VA)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/81b32e17-fc3a-fceb-88dd-1208df497444",
+    "name": "81b32e17-fc3a-fceb-88dd-1208df497444",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Containers / Defender for Cloud dashboard for AKS",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/3464795d-87b7-bf16-1f8f-96d12b52f9e7",
+    "name": "3464795d-87b7-bf16-1f8f-96d12b52f9e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Containers / Defender for Containers enabling plan, pricing and settings",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/a6ab8ef4-1eb4-16e2-34bf-405d31bee55d",
+    "name": "a6ab8ef4-1eb4-16e2-34bf-405d31bee55d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Containers / Defender Sensor - Kubernetes data plane hardening",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/70e9a316-923d-00df-e6ef-5604c5f09b02",
+    "name": "70e9a316-923d-00df-e6ef-5604c5f09b02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Databases / Databases Advanced Threat Protection (Alerts)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/fd21e5c9-f037-107f-98e5-6892da7eb709",
+    "name": "fd21e5c9-f037-107f-98e5-6892da7eb709",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Databases / Databases Posture Management (Recommendations)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/d6040118-de6b-ea63-a49f-b731aaf6b31c",
+    "name": "d6040118-de6b-ea63-a49f-b731aaf6b31c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Databases / Databases Vulnerability assessment",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/76d8d8ad-fa88-f14f-798c-6f8c51b2c421",
+    "name": "76d8d8ad-fa88-f14f-798c-6f8c51b2c421",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Databases / Defender for Databases enablement, pricing and settings",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/f05ff45a-b605-d8fa-1fad-2c8ce71db5c1",
+    "name": "f05ff45a-b605-d8fa-1fad-2c8ce71db5c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Key Vault / Defender for Key Vault Posture Management (Recommendations)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/12c0bafe-5765-8859-0dfe-1b41feb60b6b",
+    "name": "12c0bafe-5765-8859-0dfe-1b41feb60b6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Key Vault / Defender for Key Vault Threat Protection (Alerts)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/9617423a-5f96-c7a7-e219-c2630c32615a",
+    "name": "9617423a-5f96-c7a7-e219-c2630c32615a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Key Vault / Defender for Key Vaults enabling plan, pricing and settings",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/d9c9cd10-fc4d-fc60-6e79-887ca01ad8e2",
+    "name": "d9c9cd10-fc4d-fc60-6e79-887ca01ad8e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Resource Manager / Defender for Azure Resource Manager enabling plan, pricing and settings",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/1ec741b9-068d-8c1c-615f-4903cf58310d",
+    "name": "1ec741b9-068d-8c1c-615f-4903cf58310d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Resource Manager / Defender for Azure Resource Manager issues",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/e454a4b4-209e-f9b8-3c4f-882ed363a2bd",
+    "name": "e454a4b4-209e-f9b8-3c4f-882ed363a2bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for servers / Antimalware Threat Protection (Alerts)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/741f38e6-f2bc-75a1-ac33-cbdeb145b6d7",
+    "name": "741f38e6-f2bc-75a1-ac33-cbdeb145b6d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for servers / Defender for Servers enabling plan, pricing and settings",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/8603c30d-4fb9-8cd2-001a-2dc22f712089",
+    "name": "8603c30d-4fb9-8cd2-001a-2dc22f712089",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for servers / Encryption recommendations",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/d5b574dc-1f5d-3a84-4385-abf5cb4b4f7c",
+    "name": "d5b574dc-1f5d-3a84-4385-abf5cb4b4f7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for servers / File Integrity Monitoring (FIM)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/590d79e7-de46-e89b-b359-98ae611cc168",
+    "name": "590d79e7-de46-e89b-b359-98ae611cc168",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for servers / Integration with Microsoft Defender for Endpoint (MDE)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/8041d64e-804c-f69f-915e-91866f84e66b",
+    "name": "8041d64e-804c-f69f-915e-91866f84e66b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for servers / Just-in-time VM access for management ports (JIT)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/20633da1-5ff5-9e12-d705-462e1eeaa8ab",
+    "name": "20633da1-5ff5-9e12-d705-462e1eeaa8ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for servers / Security configurations (Baseline assessment)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/427481df-ad2d-157c-e58b-8d1ee45e8c86",
+    "name": "427481df-ad2d-157c-e58b-8d1ee45e8c86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for servers / Server vulnerability assessment (VA)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/1fa7f977-1c11-01e7-1498-2c49897c350b",
+    "name": "1fa7f977-1c11-01e7-1498-2c49897c350b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Storage / Defender for Storage Malware scanning",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/8ff15784-a022-fa95-dcf6-fca579a2774a",
+    "name": "8ff15784-a022-fa95-dcf6-fca579a2774a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Storage / Defender for Storage plan enablement, pricing, and settings",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/5ae0b2c3-210a-3911-d552-b2569017fe60",
+    "name": "5ae0b2c3-210a-3911-d552-b2569017fe60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Storage / Defender for Storage Sensitive data discovery",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/fbc42187-f7a7-8335-c3f4-8fecc835192d",
+    "name": "fbc42187-f7a7-8335-c3f4-8fecc835192d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Storage / Defender for Storage Threat Protection (Alerts)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/3fe798cc-c18d-bec4-71f2-536780dfaae4",
+    "name": "3fe798cc-c18d-bec4-71f2-536780dfaae4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Defender for Storage / Storage accounts Posture Management (Recommendations)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/ece35ea2-2e51-9176-a5c7-42eb0d8bf01e",
+    "name": "ece35ea2-2e51-9176-a5c7-42eb0d8bf01e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environment settings, onboarding and configurations / Continuous export",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/cbb4cc57-c34b-a99d-c1a8-34a42dfa69ec",
+    "name": "cbb4cc57-c34b-a99d-c1a8-34a42dfa69ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environment settings, onboarding and configurations / Cost Estimator, pricing and billing issues",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/97f3d8f2-7cfd-f011-8407-6045bdeb15f0",
+    "name": "97f3d8f2-7cfd-f011-8407-6045bdeb15f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environment settings, onboarding and configurations / Defender for Cloud Environment Integrations",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/b4bdc6ba-7cfd-f011-8407-6045bdeb15f0",
+    "name": "b4bdc6ba-7cfd-f011-8407-6045bdeb15f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environment settings, onboarding and configurations / Defender for Cloud Workbooks",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/a758f0b3-7cfd-f011-8407-6045bdeb15f0",
+    "name": "a758f0b3-7cfd-f011-8407-6045bdeb15f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environment settings, onboarding and configurations / Direct Onboarding",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/016dd5e5-7cfd-f011-8407-6045bdeb15f0",
+    "name": "016dd5e5-7cfd-f011-8407-6045bdeb15f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environment settings, onboarding and configurations / Email notifications",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/e995c7f3-f7a0-ddd1-dfbb-882361d77e66",
+    "name": "e995c7f3-f7a0-ddd1-dfbb-882361d77e66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environment settings, onboarding and configurations / Microsoft Defender XDR integration",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/0758cfc7-7cfd-f011-8407-6045bdeb15f0",
+    "name": "0758cfc7-7cfd-f011-8407-6045bdeb15f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environment settings, onboarding and configurations / Multi-cloud environments connectors (AWS, GCP)",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/98f335cf-3bb9-4378-8823-786b84b23fb4",
+    "name": "98f335cf-3bb9-4378-8823-786b84b23fb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Environment settings, onboarding and configurations / Workflow automation",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/b21ba89b-bb89-f50d-1fb7-b9c27aa39f0b",
+    "name": "b21ba89b-bb89-f50d-1fb7-b9c27aa39f0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Recommendations platform management / Cloud Secure Score calculation",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/f6e5f434-d3ea-f931-d89d-769d2c9a675d",
+    "name": "f6e5f434-d3ea-f931-d89d-769d2c9a675d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Recommendations platform management / Recommendations exemptions",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/e186f939-3fc3-8862-ce0b-4cc1eff34402",
+    "name": "e186f939-3fc3-8862-ce0b-4cc1eff34402",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Recommendations platform management / Security Policies assignments",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/97797ba1-b5c0-f011-bbd3-6045bded2ec3",
+    "name": "97797ba1-b5c0-f011-bbd3-6045bded2ec3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security Alerts management / Simulating Security Alerts",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/c0834790-9cc7-c2b7-4950-9864b1b578ba",
+    "name": "c0834790-9cc7-c2b7-4950-9864b1b578ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security Alerts management / Suppress a Security Alert",
+    "id": "/providers/Microsoft.Support/services/fb1b37f8-2716-86c2-c2e1-684b5292d401/problemClassifications/e559f488-0e5b-467a-1b8b-a9dc00230696",
+    "name": "e559f488-0e5b-467a-1b8b-a9dc00230696",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

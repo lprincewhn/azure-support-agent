@@ -1,0 +1,122 @@
+[
+  {
+    "displayName": "App Development Tools for Kubernetes",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/916fe681-bc93-cec7-f165-5d2960fcb4a0",
+    "name": "916fe681-bc93-cec7-f165-5d2960fcb4a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Active Directory RBAC issues / Authorization checks from the cluster not working",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/1152652b-372c-cb2d-93c0-f0ca9a41dddf",
+    "name": "1152652b-372c-cb2d-93c0-f0ca9a41dddf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Active Directory RBAC issues / Unable to set up AAD RBAC on cluster",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/d4d148b3-83b9-7f46-150c-aa50076898c3",
+    "name": "d4d148b3-83b9-7f46-150c-aa50076898c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster connect / az connectedk8s proxy command is failing",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/b5b7ad6e-e423-9791-0497-85cac9f53ad7",
+    "name": "b5b7ad6e-e423-9791-0497-85cac9f53ad7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster connect / Requests via cluster connect are not reaching cluster",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/f3a0e860-c4e2-da03-ce27-064dfd69c411",
+    "name": "f3a0e860-c4e2-da03-ce27-064dfd69c411",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster extension issues / ACR Connected Registry on Connected Cluster issue",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/62674f59-e29f-bf4c-e9eb-dbded06e8c3a",
+    "name": "62674f59-e29f-bf4c-e9eb-dbded06e8c3a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster extension issues / Extension install is failing on cluster",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/dca431b4-dbe2-e302-d226-85b61b506598",
+    "name": "dca431b4-dbe2-e302-d226-85b61b506598",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster extension issues / Extension version upgrade is not working as expected",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/06346430-d489-2993-24cd-20994623e634",
+    "name": "06346430-d489-2993-24cd-20994623e634",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Location / Not able to create custom location on the cluster",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/9d93c1a7-745c-d8e7-357a-64204c3b0102",
+    "name": "9d93c1a7-745c-d8e7-357a-64204c3b0102",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Location / Not able to create resources on top of the custom location",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/79fb9379-727c-e92c-1bbb-cc14ce8d45b3",
+    "name": "79fb9379-727c-e92c-1bbb-cc14ce8d45b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DAPR Extension issue",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/b32e3b33-27c5-e582-b0fd-96696d196d8e",
+    "name": "b32e3b33-27c5-e582-b0fd-96696d196d8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Issues associating Azure Arc-enabled Kubernetes to gateway",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/ead4a67c-577a-e38b-da70-9b456d29e16d",
+    "name": "ead4a67c-577a-e38b-da70-9b456d29e16d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Issues connecting the Azure Arc-enabled Kubernetes through gateway",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/7688c85e-45db-45c1-9cc5-ddc6cdf2395b",
+    "name": "7688c85e-45db-45c1-9cc5-ddc6cdf2395b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues applying cluster configurations using Azure policy",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/eddbaab6-371b-dd90-d10f-f00fe2bab9ff",
+    "name": "eddbaab6-371b-dd90-d10f-f00fe2bab9ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues onboarding clusters",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/c363867d-24a3-05c1-6c4f-2a829f1276fe",
+    "name": "c363867d-24a3-05c1-6c4f-2a829f1276fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues setting up source control configuration",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/46ecdd87-d877-ccf2-5bb9-f394c45f1af4",
+    "name": "46ecdd87-d877-ccf2-5bb9-f394c45f1af4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kubernetes Configuration / AKS GitOps Feature Registration issue",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/b5823a0c-7c7e-18bf-4729-e4a0f115856c",
+    "name": "b5823a0c-7c7e-18bf-4729-e4a0f115856c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kubernetes Configuration / Applying GitOps Configuration",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/c51b82a5-fb8d-2190-d54e-e8ed99321829",
+    "name": "c51b82a5-fb8d-2190-d54e-e8ed99321829",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kubernetes Configuration / GitOps Authentication",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/2ea47702-102f-f3c4-a17e-5ce1b79950e9",
+    "name": "2ea47702-102f-f3c4-a17e-5ce1b79950e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open Service Mesh",
+    "id": "/providers/Microsoft.Support/services/11689be9-43d7-ba72-5806-03ab87626a4a/problemClassifications/f83671be-c388-b768-2111-d19161810521",
+    "name": "f83671be-c388-b768-2111-d19161810521",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

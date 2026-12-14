@@ -1,0 +1,290 @@
+[
+  {
+    "displayName": "Automate / .NET SDK",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/966352d5-c60b-97ec-b5cb-de1267376c5c",
+    "name": "966352d5-c60b-97ec-b5cb-de1267376c5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automate / Azure Resource Manager template",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/ef68627e-b73d-f384-0e4d-9e4159677ee3",
+    "name": "ef68627e-b73d-f384-0e4d-9e4159677ee3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automate / PowerShell",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/b2ffebc8-b2bc-6baa-037b-be2e08b46305",
+    "name": "b2ffebc8-b2bc-6baa-037b-be2e08b46305",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automate / Visual Studio tools",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/849034e3-adce-12e8-fbed-66a57d4d4434",
+    "name": "849034e3-adce-12e8-fbed-66a57d4d4434",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing Questions",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/235fe738-67fb-70e2-37d4-f5fe2f7047d2",
+    "name": "235fe738-67fb-70e2-37d4-f5fe2f7047d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Configure job parameters",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/3101e3ba-f3f9-f932-ea80-b7288e8752ef",
+    "name": "3101e3ba-f3f9-f932-ea80-b7288e8752ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Create a Stream Analytics cluster",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/d7df8592-642a-b87a-3093-a1527705177a",
+    "name": "d7df8592-642a-b87a-3093-a1527705177a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Create a Stream Analytics job",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/37c4a8f0-4921-ad81-8085-b3498bfe59a6",
+    "name": "37c4a8f0-4921-ad81-8085-b3498bfe59a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Create private endpoints in cluster",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/588b5aab-2b3c-a7cb-1a2b-db40f07496bb",
+    "name": "588b5aab-2b3c-a7cb-1a2b-db40f07496bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Delete a Stream Analytics cluster",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/c4662117-6ab0-fa03-c142-7686cd1d594c",
+    "name": "c4662117-6ab0-fa03-c142-7686cd1d594c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Delete a Stream Analytics job",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/6a6a6f31-5b88-dc1e-fde6-669b56ed5ef1",
+    "name": "6a6a6f31-5b88-dc1e-fde6-669b56ed5ef1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Delete private endpoints in cluster",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/ce9b827a-be12-b5dd-00be-656128839c26",
+    "name": "ce9b827a-be12-b5dd-00be-656128839c26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Deploy as an IoT Edge module",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/90dd5029-055e-2ef6-3479-0b3f58afa4e0",
+    "name": "90dd5029-055e-2ef6-3479-0b3f58afa4e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Exceeded number of Event Hub receivers",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/0ff24c4e-7767-6a1e-7d58-1462cdef3463",
+    "name": "0ff24c4e-7767-6a1e-7d58-1462cdef3463",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Functions",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/9dd82c36-e13a-7208-628c-c45eb4ff0564",
+    "name": "9dd82c36-e13a-7208-628c-c45eb4ff0564",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Inputs",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/6c3ed969-cb1d-7d8c-5ac3-19ed77ea094d",
+    "name": "6c3ed969-cb1d-7d8c-5ac3-19ed77ea094d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Outputs",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/504d5ea1-0e6e-5e7b-551d-260872319d3d",
+    "name": "504d5ea1-0e6e-5e7b-551d-260872319d3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Query",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/e0adaef4-ecff-fc82-88f2-2a957986337d",
+    "name": "e0adaef4-ecff-fc82-88f2-2a957986337d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing and Configuring / Start Stream Analytics job",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/08a4ae4f-2b8e-eda0-7eed-b6499f4e71e9",
+    "name": "08a4ae4f-2b8e-eda0-7eed-b6499f4e71e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / Connect to inputs and outputs using private endpoints",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/cb4f503f-b481-9af1-2862-54f1b136f2fb",
+    "name": "cb4f503f-b481-9af1-2862-54f1b136f2fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / Create a Stream Analytics job Azure Resource Manger template",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/ef9c81b0-560d-3638-5ff5-22b89b1319c1",
+    "name": "ef9c81b0-560d-3638-5ff5-22b89b1319c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / Create a Stream Analytics job via Azure portal",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/e19cadea-28c1-85b8-fdf3-7b0795ba4702",
+    "name": "e19cadea-28c1-85b8-fdf3-7b0795ba4702",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / Create a Stream Analytics job via PowerShell",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/ce344ad5-81cf-e9f6-955a-3e7326b6cf70",
+    "name": "ce344ad5-81cf-e9f6-955a-3e7326b6cf70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / Get started using Azure Stream Analytics",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/85d0a066-ccad-e538-6f15-3884bd1256f7",
+    "name": "85d0a066-ccad-e538-6f15-3884bd1256f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / Get started with Stream Analytics cluster",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/c64b2e03-0785-403a-a370-b8bf170aa576",
+    "name": "c64b2e03-0785-403a-a370-b8bf170aa576",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / Scale Stream Analytics clusters",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/03cb252e-f923-364a-7e83-c8f49bbca157",
+    "name": "03cb252e-f923-364a-7e83-c8f49bbca157",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / Troubleshoot using diagnostic logs",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/fd0d3552-2a41-2bef-c29e-6f4030e94fcc",
+    "name": "fd0d3552-2a41-2bef-c29e-6f4030e94fcc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / View activity logs to audit actions on resources",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/78cd9b0b-9076-ed4b-f28c-804ec00c3fd9",
+    "name": "78cd9b0b-9076-ed4b-f28c-804ec00c3fd9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How to / Write and debug queries",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/8e8504e4-73c2-e905-cb55-710b7aaa0116",
+    "name": "8e8504e4-73c2-e905-cb55-710b7aaa0116",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/e8d43532-f6f5-31e1-5807-89d088508ce9",
+    "name": "e8d43532-f6f5-31e1-5807-89d088508ce9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal and monitoring / Alerts for Azure Stream Analytics jobs",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/86edfd97-5c26-3508-613f-337586900e14",
+    "name": "86edfd97-5c26-3508-613f-337586900e14",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal and monitoring / Error in portal",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/694df445-a408-3758-9294-6db4a56febec",
+    "name": "694df445-a408-3758-9294-6db4a56febec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal and monitoring / Job diagram",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/3126db97-21a2-b3b4-5fb5-9122c0bb6800",
+    "name": "3126db97-21a2-b3b4-5fb5-9122c0bb6800",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal and monitoring / Query testing in Azure portal",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/a0e53290-d39c-eed3-0321-7827addb70b8",
+    "name": "a0e53290-d39c-eed3-0321-7827addb70b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal and monitoring / Sample data",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/635518a2-40da-2e2a-b92f-ff2ac0c98d74",
+    "name": "635518a2-40da-2e2a-b92f-ff2ac0c98d74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal and monitoring / Test connection",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/46dac572-1e64-0a3b-afbd-771a8ec58907",
+    "name": "46dac572-1e64-0a3b-afbd-771a8ec58907",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal and monitoring / Troubleshoot by using metrics",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/d4c2ae78-69b9-2bd4-cb33-ffcfb9d7282a",
+    "name": "d4c2ae78-69b9-2bd4-cb33-ffcfb9d7282a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / Connectivity to input or output",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/3cb193b6-0067-7f40-ed12-bfaf7006278a",
+    "name": "3cb193b6-0067-7f40-ed12-bfaf7006278a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / Could not deserialize input events",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/0328b62b-a3ac-c2c2-1615-b4bf72537690",
+    "name": "0328b62b-a3ac-c2c2-1615-b4bf72537690",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / Debug a Stream Analytics job",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/afbc6c50-1580-5dd1-4763-10cb3e5b7cfe",
+    "name": "afbc6c50-1580-5dd1-4763-10cb3e5b7cfe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / Delayed output",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/231db8ac-313c-ca95-fcbd-06e29ac762ed",
+    "name": "231db8ac-313c-ca95-fcbd-06e29ac762ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / Dropped input events",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/6b2973bb-570a-67be-6141-d419a27f1c32",
+    "name": "6b2973bb-570a-67be-6141-d419a27f1c32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / Job status is 'degraded'",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/7991c2da-ddb7-9b63-3de9-2a0a79614776",
+    "name": "7991c2da-ddb7-9b63-3de9-2a0a79614776",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / No input",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/de984ea5-840a-e4c0-b440-a2a550e632aa",
+    "name": "de984ea5-840a-e4c0-b440-a2a550e632aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / No output",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/09a8ef22-f16b-c0b4-60ff-45c957492926",
+    "name": "09a8ef22-f16b-c0b4-60ff-45c957492926",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / Runtime error or warning",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/4a340487-ab36-2d86-0351-b08b2566dc9a",
+    "name": "4a340487-ab36-2d86-0351-b08b2566dc9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / Streaming units (SU) utilization",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/47a18dbb-6957-ecc9-3f95-77ff6d9fa284",
+    "name": "47a18dbb-6957-ecc9-3f95-77ff6d9fa284",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Running a Job / Unexpected output",
+    "id": "/providers/Microsoft.Support/services/30e73728-5d13-cbf4-5c57-3036ed1067fd/problemClassifications/cfaf60e0-1803-f2ec-4e44-15e2e266bd9a",
+    "name": "cfaf60e0-1803-f2ec-4e44-15e2e266bd9a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "displayName": "Client Applications and Tools / Excel",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/dfe796d1-7da5-f86f-0458-d2b2429413dc",
+    "name": "dfe796d1-7da5-f86f-0458-d2b2429413dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Applications and Tools / My application is not listed",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/bb3b31e7-3d1a-a547-c7c8-f6bceb2494d9",
+    "name": "bb3b31e7-3d1a-a547-c7c8-f6bceb2494d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Applications and Tools / Power BI",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/bdd13e33-c480-311a-2732-386781b82ba0",
+    "name": "bdd13e33-c480-311a-2732-386781b82ba0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Applications and Tools / SQL Server Management Studio",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/77409a46-a753-87bc-87eb-45b0146d3b9d",
+    "name": "77409a46-a753-87bc-87eb-45b0146d3b9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Applications and Tools / Visual Studio",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/987e2bc1-044c-c5a6-4bb0-dc3f18847a1e",
+    "name": "987e2bc1-044c-c5a6-4bb0-dc3f18847a1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / I cannot connect to my Azure AS server",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/95dfb609-f450-6479-f2a7-f9a72d213d48",
+    "name": "95dfb609-f450-6479-f2a7-f9a72d213d48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / I get timeout errors when connecting to the server",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/27c11c5c-3532-0a5a-9364-f5ee07cd4f02",
+    "name": "27c11c5c-3532-0a5a-9364-f5ee07cd4f02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / I have an issue when connecting to a data source",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/f4a4a5a5-5af3-68c0-27f2-d3e69d964bbd",
+    "name": "f4a4a5a5-5af3-68c0-27f2-d3e69d964bbd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / I need guidance with guest users (B2B)",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/86596d3d-7c1e-cc49-80a3-98b75bf2d32a",
+    "name": "86596d3d-7c1e-cc49-80a3-98b75bf2d32a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / I need guidance with service principals (SPN)",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/80913bc0-08ec-d169-2070-11b13f86c04b",
+    "name": "80913bc0-08ec-d169-2070-11b13f86c04b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / I need guidance with user permissions",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/07b032e6-9a1a-a0a8-ab4e-ac2450ddfae9",
+    "name": "07b032e6-9a1a-a0a8-ab4e-ac2450ddfae9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / My connectivity issue is not listed",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/f5e7bc02-6fc4-3116-b7b5-876daa32b590",
+    "name": "f5e7bc02-6fc4-3116-b7b5-876daa32b590",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data refresh / I need guidance with partitions",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/793e7450-a177-4100-42bb-0420672266ea",
+    "name": "793e7450-a177-4100-42bb-0420672266ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data refresh / My refresh fails with data source error",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/cfa91e9a-9da8-ac84-14ee-eeaf02873270",
+    "name": "cfa91e9a-9da8-ac84-14ee-eeaf02873270",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data refresh / My refresh fails with gateway error",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/c8e78b9b-41b9-d72a-2651-d996889f0675",
+    "name": "c8e78b9b-41b9-d72a-2651-d996889f0675",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data refresh / My refresh fails with memory error",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/65aab3ec-7f15-0368-df34-f644b08a8c94",
+    "name": "65aab3ec-7f15-0368-df34-f644b08a8c94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data refresh / My refresh fails with other error",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/f9cbc4fe-d409-ddc9-59c7-b94052f05494",
+    "name": "f9cbc4fe-d409-ddc9-59c7-b94052f05494",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data refresh / My refresh fails with timeout error",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/87d8cf82-0387-f7b4-0750-2e75107109fe",
+    "name": "87d8cf82-0387-f7b4-0750-2e75107109fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data refresh / My refresh is slow",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/3af15cd8-0ce4-b02e-1b18-50f49309786f",
+    "name": "3af15cd8-0ce4-b02e-1b18-50f49309786f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Azure Analysis Services to Power BI Migration",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/01b0d1da-9c3b-0262-b666-697d15d12a5a",
+    "name": "01b0d1da-9c3b-0262-b666-697d15d12a5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Azure Portal",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/bfb92303-7122-055b-398e-ef0bb88ceedb",
+    "name": "bfb92303-7122-055b-398e-ef0bb88ceedb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Backup and Restore",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/b84eddd1-10b9-ba39-bf09-dc13983510ac",
+    "name": "b84eddd1-10b9-ba39-bf09-dc13983510ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Changing service tiers (scaling up or down)",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/a157ee24-837d-f4e0-88f9-0d2345ddd152",
+    "name": "a157ee24-837d-f4e0-88f9-0d2345ddd152",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Configuring scale-out",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/bf6bb8dd-1dcf-d474-302a-ad27077af9ad",
+    "name": "bf6bb8dd-1dcf-d474-302a-ad27077af9ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Configuring the firewall",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/fce36885-c003-194b-80fa-f3a993b15e23",
+    "name": "fce36885-c003-194b-80fa-f3a993b15e23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Configuring the On-premises data gateway",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/b62d71c1-44d2-9f17-309e-20ec556664af",
+    "name": "b62d71c1-44d2-9f17-309e-20ec556664af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Create and delete server",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/f7bcb589-a540-cbf5-29ef-3700ef189f2c",
+    "name": "f7bcb589-a540-cbf5-29ef-3700ef189f2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Deploying a model",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/bdc40ec8-9f10-0111-70d1-691a17de43ef",
+    "name": "bdc40ec8-9f10-0111-70d1-691a17de43ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Diagnostic Logging and Monitoring the server",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/b2952654-2823-d09f-6290-0a8820f85566",
+    "name": "b2952654-2823-d09f-6290-0a8820f85566",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / My management and configuration issue is not listed",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/aa13791c-de91-6c64-b659-0d2c0f030bb0",
+    "name": "aa13791c-de91-6c64-b659-0d2c0f030bb0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Pause and resume server",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/972ee660-d223-61d1-a28f-dcf958ad71af",
+    "name": "972ee660-d223-61d1-a28f-dcf958ad71af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Resource health and availability",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/018b6de8-7d0d-66f1-2490-7b07e86db89f",
+    "name": "018b6de8-7d0d-66f1-2490-7b07e86db89f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management and Configuration / Synchronizing read replicas",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/bc361a05-c71d-7faf-0e46-a0f438179db1",
+    "name": "bc361a05-c71d-7faf-0e46-a0f438179db1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution / My queries are slow",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/21aee1ac-3d85-3469-0df6-40a0613731df",
+    "name": "21aee1ac-3d85-3469-0df6-40a0613731df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution / My queries fail",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/99d6b949-3bf6-8621-e785-28f34d8d1839",
+    "name": "99d6b949-3bf6-8621-e785-28f34d8d1839",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution / My queries return incorrect results",
+    "id": "/providers/Microsoft.Support/services/e8fe7c6f-d883-c57f-6576-cf801ca30653/problemClassifications/aeb27350-8575-16ef-8bab-a3c90f611033",
+    "name": "aeb27350-8575-16ef-8bab-a3c90f611033",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

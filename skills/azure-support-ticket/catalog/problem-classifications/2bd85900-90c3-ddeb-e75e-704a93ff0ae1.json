@@ -1,0 +1,194 @@
+[
+  {
+    "displayName": "Billing and usage / Issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/979e4eb7-fe4f-e98b-da35-398e8083c617",
+    "name": "979e4eb7-fe4f-e98b-da35-398e8083c617",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Integration / Certificates",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/490032ab-67e7-6f2f-63ce-fdeb5866c22b",
+    "name": "490032ab-67e7-6f2f-63ce-fdeb5866c22b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Integration / Deployment issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/30fc5d15-6951-3560-8598-035a297c74b5",
+    "name": "30fc5d15-6951-3560-8598-035a297c74b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Integration / Diagnostics",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/1e6e7a8c-d9e3-109c-a375-2ac417209691",
+    "name": "1e6e7a8c-d9e3-109c-a375-2ac417209691",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Integration / Identity and Federations",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/2d96affc-0e61-0a95-2fa7-b1e79b177f07",
+    "name": "2d96affc-0e61-0a95-2fa7-b1e79b177f07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Integration / Network",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/bd042625-3656-a8f3-30c1-abf1b1575295",
+    "name": "bd042625-3656-a8f3-30c1-abf1b1575295",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Integration / Registration",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/70127f53-fd88-1af1-e211-fb193eb1ee4d",
+    "name": "70127f53-fd88-1af1-e211-fb193eb1ee4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Integration / Scaling",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/50563c53-a95b-0bb4-0b23-53cd098aab21",
+    "name": "50563c53-a95b-0bb4-0b23-53cd098aab21",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Integration / Security",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/b9735e44-713f-52c5-2b88-2d0792cf7c81",
+    "name": "b9735e44-713f-52c5-2b88-2d0792cf7c81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Integration / Update",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/75992fe3-2566-46e6-6c20-b8f65adf9b3e",
+    "name": "75992fe3-2566-46e6-6c20-b8f65adf9b3e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostics and Monitoring / Appliance Health",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/81a7de10-d66c-e396-c63c-196288f0d13f",
+    "name": "81a7de10-d66c-e396-c63c-196288f0d13f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostics and Monitoring / HCI Monitoring",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/0e58a4fd-930e-98ff-fb44-4ca16c49ae81",
+    "name": "0e58a4fd-930e-98ff-fb44-4ca16c49ae81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostics and Monitoring / K8s Monitoring",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/8a37b4c1-f92f-3af3-7592-e95a1ddd8dcd",
+    "name": "8a37b4c1-f92f-3af3-7592-e95a1ddd8dcd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations and Management / Certificate Rotation",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/34fda4f5-e339-cb38-5172-e67acd03ff3c",
+    "name": "34fda4f5-e339-cb38-5172-e67acd03ff3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations and Management / Portal Issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/10d2ed79-1ae2-d194-6900-1f5fa92b420e",
+    "name": "10d2ed79-1ae2-d194-6900-1f5fa92b420e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations and Management / Product Updates",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/db0c0b31-e2b8-30b5-1e46-18483435e170",
+    "name": "db0c0b31-e2b8-30b5-1e46-18483435e170",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PS, CLI and API / Issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/74088685-2742-ab8c-900f-a508b7a2db3a",
+    "name": "74088685-2742-ab8c-900f-a508b7a2db3a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Azure Arc-Enabled Kubernetes with disconnected operations / Deployment issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/ec653ad2-1ab1-2e53-3b2b-170c874b6789",
+    "name": "ec653ad2-1ab1-2e53-3b2b-170c874b6789",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Azure Arc-Enabled Kubernetes with disconnected operations / Registration Issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/220cdbe7-add8-36df-e7a7-0a92ff351b52",
+    "name": "220cdbe7-add8-36df-e7a7-0a92ff351b52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Azure Arc-Enabled Kubernetes with disconnected operations / Workload Management",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/4ddb1815-e193-1ab2-f139-18284369694c",
+    "name": "4ddb1815-e193-1ab2-f139-18284369694c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Azure Arc-Enabled Servers with disconnected operations / Deployment issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/2d830cca-180e-501f-83e5-f03e48592e01",
+    "name": "2d830cca-180e-501f-83e5-f03e48592e01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Azure Arc-Enabled Servers with disconnected operations / Registration Issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/dc740600-3630-b468-41e8-1f0ebbe24567",
+    "name": "dc740600-3630-b468-41e8-1f0ebbe24567",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Azure Arc-Enabled Servers with disconnected operations / Workload Management",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/1ed926a7-5863-b35b-5e81-12dd3b114100",
+    "name": "1ed926a7-5863-b35b-5e81-12dd3b114100",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Azure Local managed by disconnected operations / Deployment issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/34049db2-d14a-7372-df73-4986e5313926",
+    "name": "34049db2-d14a-7372-df73-4986e5313926",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Azure Local managed by disconnected operations / Registration Issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/33254d81-2e1b-24f9-6dd7-f6e365e201ec",
+    "name": "33254d81-2e1b-24f9-6dd7-f6e365e201ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Azure Local managed by disconnected operations / Workload Management",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/e9e02d94-2b47-309d-3510-02a9583ff471",
+    "name": "e9e02d94-2b47-309d-3510-02a9583ff471",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Container Registry with disconnected operations / Deployment issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/6edf810c-d03f-00ab-34cf-65309f58c5b3",
+    "name": "6edf810c-d03f-00ab-34cf-65309f58c5b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Container Registry with disconnected operations / Registration Issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/a76aae5d-9cb6-99ae-a94f-30ee5c0e95a1",
+    "name": "a76aae5d-9cb6-99ae-a94f-30ee5c0e95a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Container Registry with disconnected operations / Workload Management",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/42b3dfd2-d16a-1d4c-8cd2-e4f2d9ba8847",
+    "name": "42b3dfd2-d16a-1d4c-8cd2-e4f2d9ba8847",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Virtual Machines with disconnected operations / Deployment issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/b2186931-6cd8-5161-c258-bff47bb43552",
+    "name": "b2186931-6cd8-5161-c258-bff47bb43552",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Virtual Machines with disconnected operations / Registration Issues",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/9ce9dd85-1d6c-0b9b-ab0b-52e991ced26d",
+    "name": "9ce9dd85-1d6c-0b9b-ab0b-52e991ced26d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workload - Virtual Machines with disconnected operations / Workload Management",
+    "id": "/providers/Microsoft.Support/services/2bd85900-90c3-ddeb-e75e-704a93ff0ae1/problemClassifications/e2674d6c-6f4a-8c20-e96b-1fdff9d53819",
+    "name": "e2674d6c-6f4a-8c20-e96b-1fdff9d53819",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

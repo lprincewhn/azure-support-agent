@@ -1,0 +1,482 @@
+[
+  {
+    "displayName": "Alerts or Unhealthy Service / Hadoop",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/7743f77b-1455-2015-ef81-2cfe5aba9a06",
+    "name": "7743f77b-1455-2015-ef81-2cfe5aba9a06",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts or Unhealthy Service / Hbase",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/1d9ea821-2c4e-421f-22df-0360cfeeb63e",
+    "name": "1d9ea821-2c4e-421f-22df-0360cfeeb63e",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts or Unhealthy Service / Hive or Interactive Query",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/d1da3f40-3ae3-c26a-afe8-c0db5bbe87a8",
+    "name": "d1da3f40-3ae3-c26a-afe8-c0db5bbe87a8",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts or Unhealthy Service / Kafka",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/75850825-febb-ece7-a8f2-9d8268f79a13",
+    "name": "75850825-febb-ece7-a8f2-9d8268f79a13",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts or Unhealthy Service / Spark",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/29e13a59-f798-2463-b94f-4b8753d52bcc",
+    "name": "29e13a59-f798-2463-b94f-4b8753d52bcc",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ambari UI is not loading",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/42f78762-e23c-1ccb-b181-cfb1f9784dc8",
+    "name": "42f78762-e23c-1ccb-b181-cfb1f9784dc8",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication failure / Ambari",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/d318b876-9ce8-dd94-c104-18ca4b6acf1c",
+    "name": "d318b876-9ce8-dd94-c104-18ca4b6acf1c",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication failure / Notebooks",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/d8a4d18d-8a21-37c2-6753-974eeea2d9bb",
+    "name": "d8a4d18d-8a21-37c2-6753-974eeea2d9bb",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication failure / ODBC or JDBC",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/41716d00-4f68-6ae5-2a65-b5c70841d180",
+    "name": "41716d00-4f68-6ae5-2a65-b5c70841d180",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client tool issue / Beeline",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/4d02d8aa-bb81-363a-c60f-b4c6f3644719",
+    "name": "4d02d8aa-bb81-363a-c60f-b4c6f3644719",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client tool issue / HDInsight SDK",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/3f2fb4e4-d752-70e7-9f91-b972e5dd6ec5",
+    "name": "3f2fb4e4-d752-70e7-9f91-b972e5dd6ec5",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client tool issue / Hive View",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/59943458-6c38-bb5f-3243-f1738c2995eb",
+    "name": "59943458-6c38-bb5f-3243-f1738c2995eb",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client tool issue / Notebooks",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/8d708f6f-341a-8893-6423-fe438f697032",
+    "name": "8d708f6f-341a-8893-6423-fe438f697032",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client tool issue / ODBC or JDBC",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/af01cbca-343c-6fc3-a5a0-19c281d81e92",
+    "name": "af01cbca-343c-6fc3-a5a0-19c281d81e92",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client tool issue / Tez View",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/39fcf31b-bfae-9ef7-f399-9bddc39a648f",
+    "name": "39fcf31b-bfae-9ef7-f399-9bddc39a648f",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create HDInsight cluster",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/c18ca0f9-2e03-d5e0-4c3a-f7c6819ab1c0",
+    "name": "c18ca0f9-2e03-d5e0-4c3a-f7c6819ab1c0",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Delete HDInsight cluster",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/a3a2f4e1-a81f-293a-d774-6b0a529f84da",
+    "name": "a3a2f4e1-a81f-293a-d774-6b0a529f84da",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "hdfs commands do not work",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/6ab612d9-629c-4985-91f4-e0780b491d64",
+    "name": "6ab612d9-629c-4985-91f4-e0780b491d64",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring Issues / Diagnostic Settings or Metrics - Metrics missing or inaccurate",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/44d6e2cc-f46b-6e6e-738b-7d6243e8917b",
+    "name": "44d6e2cc-f46b-6e6e-738b-7d6243e8917b",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring Issues / Installation or Uninstallation failing",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/39053c1b-6493-0f92-e84a-463dbbe94421",
+    "name": "39053c1b-6493-0f92-e84a-463dbbe94421",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring Issues / Logs - Default Queries Not working",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/f1e8f1c6-9bf9-6d5b-0446-73835dd9da27",
+    "name": "f1e8f1c6-9bf9-6d5b-0446-73835dd9da27",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring Issues / Logs - Missing or Inaccurate Data",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/bce916ea-f9a8-45b9-3214-2c372565bebd",
+    "name": "bce916ea-f9a8-45b9-3214-2c372565bebd",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance - queries or jobs running slower than before / Hbase",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/548480d6-1bf0-bb14-54cf-f70d01e8d8b3",
+    "name": "548480d6-1bf0-bb14-54cf-f70d01e8d8b3",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance - queries or jobs running slower than before / Hive or Interactive Query",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/a214c4a4-f06d-eb3b-537b-20f7292730a3",
+    "name": "a214c4a4-f06d-eb3b-537b-20f7292730a3",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance - queries or jobs running slower than before / Kafka",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/db564e7e-27c8-8556-370c-3bbacca567fc",
+    "name": "db564e7e-27c8-8556-370c-3bbacca567fc",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance - queries or jobs running slower than before / MapReduce, Pig, Sqoop or Oozie",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/87522725-801c-3a15-6e24-651ae27da661",
+    "name": "87522725-801c-3a15-6e24-651ae27da661",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance - queries or jobs running slower than before / Spark",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/08e2dd28-92a8-0c3e-1c67-2963bcb7397a",
+    "name": "08e2dd28-92a8-0c3e-1c67-2963bcb7397a",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query or Job Failure / Hbase",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/566cc30c-8a5b-992b-e261-932f5af4e404",
+    "name": "566cc30c-8a5b-992b-e261-932f5af4e404",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query or Job Failure / Hive or Interactive Query",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/c1f1b08a-434d-143d-97da-dae2a81cf802",
+    "name": "c1f1b08a-434d-143d-97da-dae2a81cf802",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query or Job Failure / Kafka",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/1904f02b-2744-9c0f-15e7-d2f7f7e48152",
+    "name": "1904f02b-2744-9c0f-15e7-d2f7f7e48152",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query or Job Failure / MapReduce, Pig, Sqoop or Oozie",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/ae941fa4-84b0-041f-e545-a38c30cde1a0",
+    "name": "ae941fa4-84b0-041f-e545-a38c30cde1a0",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query or Job Failure / Spark",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/ab0224d4-973b-6ce2-4e7f-2967f3ebe280",
+    "name": "ab0224d4-973b-6ce2-4e7f-2967f3ebe280",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ranger Authorization Failures",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/4781afdc-ae62-4fd0-84f0-049fb33ffca9",
+    "name": "4781afdc-ae62-4fd0-84f0-049fb33ffca9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scale HDInsight cluster",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/d42f23c1-424a-1b3f-adbd-774fd55b0a79",
+    "name": "d42f23c1-424a-1b3f-adbd-774fd55b0a79",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to reset Cluster or ssh password",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/8bf650e8-197a-7adb-4319-919954d63cde",
+    "name": "8bf650e8-197a-7adb-4319-919954d63cde",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unexpected result / Hbase",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/776d82ff-00d0-1036-a575-28af58b15592",
+    "name": "776d82ff-00d0-1036-a575-28af58b15592",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unexpected result / Hive or Interactive Query",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/c7372d00-fd95-e2e6-0fae-b23a1a16b06f",
+    "name": "c7372d00-fd95-e2e6-0fae-b23a1a16b06f",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unexpected result / Kafka",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/baa8fc15-2ad8-384d-e71f-de6dadea01cf",
+    "name": "baa8fc15-2ad8-384d-e71f-de6dadea01cf",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unexpected result / Spark",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/4433c436-31d0-def3-7060-a8050d49c682",
+    "name": "4433c436-31d0-def3-7060-a8050d49c682",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM or Node unhealthy",
+    "id": "/providers/Microsoft.Support/services/5ffad63a-3267-d6b7-2fa1-6d9134c1fa62/problemClassifications/3a31a733-2255-732f-1807-9d3508d6f370",
+    "name": "3a31a733-2255-732f-1807-9d3508d6f370",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow access to your HDInsights cluster and Ambari web interface.",
+        "type": "HDInsightConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

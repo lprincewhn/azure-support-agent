@@ -1,0 +1,770 @@
+[
+  {
+    "displayName": "Access issues to Networking Virtual Appliance resources",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/32487875-05d3-480c-82c8-dc5191847c71",
+    "name": "32487875-05d3-480c-82c8-dc5191847c71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Address Prefix Summarization",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/79b58634-e752-f111-bec6-70a8a541f152",
+    "name": "79b58634-e752-f111-bec6-70a8a541f152",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Cannot connect to a virtual machine in a peered Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/4e64607f-18a7-9c8b-f40a-4cdfd7207453",
+    "name": "4e64607f-18a7-9c8b-f40a-4cdfd7207453",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Cannot connect to another virtual machine in the same Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/7b09cf65-c15f-10d5-95b0-90d6e39efd66",
+    "name": "7b09cf65-c15f-10d5-95b0-90d6e39efd66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Cannot connect to or from on-premises",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/7b0dd9fa-6786-c03d-0686-accb3857dd2f",
+    "name": "7b0dd9fa-6786-c03d-0686-accb3857dd2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Cannot connect to or from the Internet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/9feb2c08-e17d-6834-5ea3-4151678c6720",
+    "name": "9feb2c08-e17d-6834-5ea3-4151678c6720",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/eba49f25-8a83-50c6-c54a-dd87868527b3",
+    "name": "eba49f25-8a83-50c6-c54a-dd87868527b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/9b549246-ab6f-77a3-4cc1-027934b4fbca",
+    "name": "9b549246-ab6f-77a3-4cc1-027934b4fbca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/219fdb9e-6dac-0e65-766e-aacb316bb546",
+    "name": "219fdb9e-6dac-0e65-766e-aacb316bb546",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Licensing or Azure Marketplace issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/b0095aac-5348-c4e5-e712-5806306be4ba",
+    "name": "b0095aac-5348-c4e5-e712-5806306be4ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / No connectivity to backend pool",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/c0d0ff36-8794-4119-5e63-be050767d5d9",
+    "name": "c0d0ff36-8794-4119-5e63-be050767d5d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/5ff1325a-b9f1-3e65-b1bd-0abfcd3927cb",
+    "name": "5ff1325a-b9f1-3e65-b1bd-0abfcd3927cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Performance issues - such as throughput, latency or packet drops",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/2e0b82fb-f7a9-8fc3-a24d-c8bf9d8da9a0",
+    "name": "2e0b82fb-f7a9-8fc3-a24d-c8bf9d8da9a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / Unable to connect to a port",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/7a9a86dd-513a-cc14-c6c4-f467b9caf8ea",
+    "name": "7a9a86dd-513a-cc14-c6c4-f467b9caf8ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Barracuda Networks / VPN connectivity issues",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/9f490b1f-f690-e038-d1d7-515999e5693b",
+    "name": "9f490b1f-f690-e038-d1d7-515999e5693b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Cannot connect to a virtual machine in a peered Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/0d96691b-7734-e7a2-b070-237a8e034f81",
+    "name": "0d96691b-7734-e7a2-b070-237a8e034f81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Cannot connect to another virtual machine in the same Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/0d8b3afe-125a-82c0-ece9-fac516ea3e84",
+    "name": "0d8b3afe-125a-82c0-ece9-fac516ea3e84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Cannot connect to or from on-premises",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/1adaa441-5b07-c780-afb6-10970d73a658",
+    "name": "1adaa441-5b07-c780-afb6-10970d73a658",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Cannot connect to or from the Internet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/abd17a5f-1d0f-2acd-fa66-c74661cdaf72",
+    "name": "abd17a5f-1d0f-2acd-fa66-c74661cdaf72",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/a96db2c6-dad4-205e-1efb-daf405f85647",
+    "name": "a96db2c6-dad4-205e-1efb-daf405f85647",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/a4e927fd-3e47-155a-ab95-516edabf522d",
+    "name": "a4e927fd-3e47-155a-ab95-516edabf522d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/6f5e882e-cf26-574a-1808-d5f0e3fcba31",
+    "name": "6f5e882e-cf26-574a-1808-d5f0e3fcba31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Licensing or Azure Marketplace issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/d298a090-6d36-0305-55aa-a52e9882b23e",
+    "name": "d298a090-6d36-0305-55aa-a52e9882b23e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / No connectivity to backend pool",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/18e9af9b-ab51-48b5-2d72-04a3ba6c28da",
+    "name": "18e9af9b-ab51-48b5-2d72-04a3ba6c28da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/dcccc145-db2e-1f70-7c0e-70c6a0e87a90",
+    "name": "dcccc145-db2e-1f70-7c0e-70c6a0e87a90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Performance issues - such as throughput, latency or packet drops",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/7ca3c624-b59c-9b91-97dd-12b77ace88b0",
+    "name": "7ca3c624-b59c-9b91-97dd-12b77ace88b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Setup and Configure Accelerated Connections",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/ab759401-5123-2832-5ac7-7e27a3b79c0e",
+    "name": "ab759401-5123-2832-5ac7-7e27a3b79c0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / Unable to connect to a port",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/ed70c23c-b0a3-8f34-3393-4b06330a2b02",
+    "name": "ed70c23c-b0a3-8f34-3393-4b06330a2b02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Check Point / VPN connectivity issues",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/b998290f-e436-0e12-e7ea-78da17ff9ffe",
+    "name": "b998290f-e436-0e12-e7ea-78da17ff9ffe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Cannot connect to a virtual machine in a peered Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/e87f1ba6-28d8-cb79-410f-95646d834db5",
+    "name": "e87f1ba6-28d8-cb79-410f-95646d834db5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Cannot connect to another virtual machine in the same Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/a3f33df5-8ec4-662b-14eb-b244aacd0502",
+    "name": "a3f33df5-8ec4-662b-14eb-b244aacd0502",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Cannot connect to or from on-premises",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/7da753f7-ea9f-ed7c-38e5-bf71e4b13804",
+    "name": "7da753f7-ea9f-ed7c-38e5-bf71e4b13804",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Cannot connect to or from the Internet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/08182b01-a3ad-ac12-80d7-817a481b0c3e",
+    "name": "08182b01-a3ad-ac12-80d7-817a481b0c3e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/bbcbf748-5d18-0ead-91c0-16778e2e03b6",
+    "name": "bbcbf748-5d18-0ead-91c0-16778e2e03b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/2b1b8743-f14c-e161-c79b-8408375479c0",
+    "name": "2b1b8743-f14c-e161-c79b-8408375479c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/b9f3779c-511e-86b8-3c09-250c34c26da6",
+    "name": "b9f3779c-511e-86b8-3c09-250c34c26da6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Licensing or Azure Marketplace issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/e8ecd81c-1af1-9498-5d87-4b45dd8fbd7a",
+    "name": "e8ecd81c-1af1-9498-5d87-4b45dd8fbd7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / No connectivity to backend pool",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/88364f40-77a2-2e6a-ac26-9e97102932a4",
+    "name": "88364f40-77a2-2e6a-ac26-9e97102932a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/0a935922-d20b-9182-cbef-364714c4778b",
+    "name": "0a935922-d20b-9182-cbef-364714c4778b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Performance issues - such as throughput, latency or packet drops",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/38188c07-0f9b-1c73-3565-88b683faa0c5",
+    "name": "38188c07-0f9b-1c73-3565-88b683faa0c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Setup and Configure Accelerated Connections",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/9eb6457f-175a-5d79-f103-23a42c5be80c",
+    "name": "9eb6457f-175a-5d79-f103-23a42c5be80c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / Unable to connect to a port",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/a865d234-1fb3-60a5-8990-ba4ebf263e62",
+    "name": "a865d234-1fb3-60a5-8990-ba4ebf263e62",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cisco Systems / VPN connectivity issues",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/9bac1471-8ce9-db20-c392-53a8aa1e9efe",
+    "name": "9bac1471-8ce9-db20-c392-53a8aa1e9efe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Cannot connect to a virtual machine in a peered Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/51fdd583-e4d9-ff24-9acf-1fa6a69a2111",
+    "name": "51fdd583-e4d9-ff24-9acf-1fa6a69a2111",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Cannot connect to another virtual machine in the same Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/2e3d4d4d-35e0-7600-8f56-9263f02452fb",
+    "name": "2e3d4d4d-35e0-7600-8f56-9263f02452fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Cannot connect to or from on-premises",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/a8ab1958-2805-6b4a-066f-ef751e517d22",
+    "name": "a8ab1958-2805-6b4a-066f-ef751e517d22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Cannot connect to or from the Internet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/baf81646-457e-ef79-d0a9-abd285714d40",
+    "name": "baf81646-457e-ef79-d0a9-abd285714d40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/db7b187b-f0a1-6cc9-faf2-c1c3f1615d99",
+    "name": "db7b187b-f0a1-6cc9-faf2-c1c3f1615d99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/10cbdda7-ab2d-1dbf-0c72-b272efe9dadb",
+    "name": "10cbdda7-ab2d-1dbf-0c72-b272efe9dadb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/d315741f-2f80-d508-3ebc-8437c7e122c1",
+    "name": "d315741f-2f80-d508-3ebc-8437c7e122c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Licensing or Azure Marketplace issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/f6afb218-2f2f-9916-4f19-0543375b8422",
+    "name": "f6afb218-2f2f-9916-4f19-0543375b8422",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / No connectivity to backend pool",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/0add51e9-037d-878d-cc53-75577722851b",
+    "name": "0add51e9-037d-878d-cc53-75577722851b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/1baea000-53ab-62b4-fa3c-7f3686800331",
+    "name": "1baea000-53ab-62b4-fa3c-7f3686800331",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Performance issues - such as throughput, latency or packet drops",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/258dedb9-235e-fa7b-9079-a07d0b850bfc",
+    "name": "258dedb9-235e-fa7b-9079-a07d0b850bfc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / Unable to connect to a port",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/4d6b7860-986a-0335-beb9-cdff86413568",
+    "name": "4d6b7860-986a-0335-beb9-cdff86413568",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Citrix Systems / VPN connectivity issues",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/2f23a2a9-8eba-ea72-d7a2-295e80fe2d94",
+    "name": "2f23a2a9-8eba-ea72-d7a2-295e80fe2d94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Cannot connect to a virtual machine in a peered Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/27a609ac-283c-81aa-89db-a98911cc50d3",
+    "name": "27a609ac-283c-81aa-89db-a98911cc50d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Cannot connect to another virtual machine in the same Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/f65edf03-b55f-2cc1-fe3c-a1bfd573a01f",
+    "name": "f65edf03-b55f-2cc1-fe3c-a1bfd573a01f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Cannot connect to or from on-premises",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/76b1840b-3ba6-fcda-839d-c4ce3d04a75d",
+    "name": "76b1840b-3ba6-fcda-839d-c4ce3d04a75d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Cannot connect to or from the Internet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/f069178d-1bc4-864e-1005-d37c89cfb95e",
+    "name": "f069178d-1bc4-864e-1005-d37c89cfb95e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/ac1219d6-df6b-5385-c2bc-e94c8ce606c9",
+    "name": "ac1219d6-df6b-5385-c2bc-e94c8ce606c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/cc0533aa-bfa4-8062-b6a1-3cba267ea300",
+    "name": "cc0533aa-bfa4-8062-b6a1-3cba267ea300",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/07c574cb-b35b-19c2-732b-e545fafc3ddb",
+    "name": "07c574cb-b35b-19c2-732b-e545fafc3ddb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Licensing or Azure Marketplace issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/8757ca3e-f352-9803-ce69-9fd52ba6af6e",
+    "name": "8757ca3e-f352-9803-ce69-9fd52ba6af6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / No connectivity to backend pool",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/0c422ecf-5772-a210-1137-79e760c083b0",
+    "name": "0c422ecf-5772-a210-1137-79e760c083b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/43607b58-ba3a-b0d0-0918-002b85e0b244",
+    "name": "43607b58-ba3a-b0d0-0918-002b85e0b244",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Performance issues - such as throughput, latency or packet drops",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/bb0e6068-94e5-3870-8ece-23997cc0c2f3",
+    "name": "bb0e6068-94e5-3870-8ece-23997cc0c2f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Setup and Configure Accelerated Connections",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/a87767ae-9a26-62f7-a448-12bbbb7c0c61",
+    "name": "a87767ae-9a26-62f7-a448-12bbbb7c0c61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / Unable to connect to a port",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/1e5bfe3c-0f98-e21f-0693-484eacf11b9e",
+    "name": "1e5bfe3c-0f98-e21f-0693-484eacf11b9e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "F5 Networks / VPN connectivity issues",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/4a6ed646-a63d-0fe4-9f1d-e2bd9aea36b7",
+    "name": "4a6ed646-a63d-0fe4-9f1d-e2bd9aea36b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Cannot connect to a virtual machine in a peered Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/b663582e-e1c3-f998-34fc-408a46358f12",
+    "name": "b663582e-e1c3-f998-34fc-408a46358f12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Cannot connect to another virtual machine in the same Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/a68497d3-1db4-5994-231b-24c14582142c",
+    "name": "a68497d3-1db4-5994-231b-24c14582142c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Cannot connect to or from on-premises",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/4864518a-17f8-75b8-2539-9072c43e7290",
+    "name": "4864518a-17f8-75b8-2539-9072c43e7290",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Cannot connect to or from the Internet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/2c60230e-08fc-6f7e-f439-a0f1f195c928",
+    "name": "2c60230e-08fc-6f7e-f439-a0f1f195c928",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/219d7143-fc60-8eb0-bcc6-79c8ab7fb06e",
+    "name": "219d7143-fc60-8eb0-bcc6-79c8ab7fb06e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/49b902b5-13f8-8a02-7c00-cc5c48e3abc4",
+    "name": "49b902b5-13f8-8a02-7c00-cc5c48e3abc4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/438f16e2-dfbb-2a48-d57e-b370f9d8be2d",
+    "name": "438f16e2-dfbb-2a48-d57e-b370f9d8be2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Licensing or Azure Marketplace issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/74f4467e-6dbb-d105-406f-04727cb166f1",
+    "name": "74f4467e-6dbb-d105-406f-04727cb166f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / No connectivity to backend pool",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/ca8e55f0-b5a9-4568-2553-56b99835443c",
+    "name": "ca8e55f0-b5a9-4568-2553-56b99835443c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/7fe89f43-febc-c8ec-036d-f2f905fbf1e7",
+    "name": "7fe89f43-febc-c8ec-036d-f2f905fbf1e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Performance issues - such as throughput, latency or packet drops",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/0424c25d-5e8a-2098-9e21-9178282164ee",
+    "name": "0424c25d-5e8a-2098-9e21-9178282164ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Setup and Configure Accelerated Connections",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/9805140b-cc22-b7ab-4f07-e35358e76e52",
+    "name": "9805140b-cc22-b7ab-4f07-e35358e76e52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / Unable to connect to a port",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/841e22e2-0ecc-5961-b26c-e37826f4dff0",
+    "name": "841e22e2-0ecc-5961-b26c-e37826f4dff0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fortinet / VPN connectivity issues",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/494b65a0-6b9f-fae2-9b57-3c5f551baadb",
+    "name": "494b65a0-6b9f-fae2-9b57-3c5f551baadb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Cannot connect to a virtual machine in a peered Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/f389cf3a-57f2-1c45-1d7a-4d6038f275b1",
+    "name": "f389cf3a-57f2-1c45-1d7a-4d6038f275b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Cannot connect to another virtual machine in the same Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/90d9330f-e99f-9363-0379-0bc62d8eb7fa",
+    "name": "90d9330f-e99f-9363-0379-0bc62d8eb7fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Cannot connect to or from on-premises",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/d4d7d0ad-24b3-109b-ad27-4a8fc4d641a9",
+    "name": "d4d7d0ad-24b3-109b-ad27-4a8fc4d641a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Cannot connect to or from the Internet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/a38eac08-e0fd-be0f-d9df-1c2c54c08733",
+    "name": "a38eac08-e0fd-be0f-d9df-1c2c54c08733",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/69fa37ad-66ce-a3f7-ff1f-2d23c2fee6fe",
+    "name": "69fa37ad-66ce-a3f7-ff1f-2d23c2fee6fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/f3e1e96f-4ad9-82c1-eb73-4fc92d4a682f",
+    "name": "f3e1e96f-4ad9-82c1-eb73-4fc92d4a682f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/9b6e8bda-e795-524d-627c-0f1d19f14b20",
+    "name": "9b6e8bda-e795-524d-627c-0f1d19f14b20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Licensing or Azure Marketplace issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/c021f6d5-6295-e64c-5b10-48757343112e",
+    "name": "c021f6d5-6295-e64c-5b10-48757343112e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / No connectivity to backend pool",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/0f4fe41d-3c94-27d7-03e6-0320797fd3a5",
+    "name": "0f4fe41d-3c94-27d7-03e6-0320797fd3a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/403c27dc-9015-a8aa-f7b2-3960cee253b2",
+    "name": "403c27dc-9015-a8aa-f7b2-3960cee253b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Performance issues - such as throughput, latency or packet drops",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/9c07ddd4-4f8e-d65c-9b11-3106a8319128",
+    "name": "9c07ddd4-4f8e-d65c-9b11-3106a8319128",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Setup and Configure Accelerated Connections",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/2796c863-b613-6ca7-371c-3c7864527288",
+    "name": "2796c863-b613-6ca7-371c-3c7864527288",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Unable to connect to a port",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/58a90737-c839-e6ce-bd94-4c7c58b2cb48",
+    "name": "58a90737-c839-e6ce-bd94-4c7c58b2cb48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / VPN connectivity issues",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/b4d4b7b8-130f-826f-35e6-f4f7ab169107",
+    "name": "b4d4b7b8-130f-826f-35e6-f4f7ab169107",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Cannot connect to a virtual machine in a peered Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/592e24f1-a735-e984-1ac6-044276e10aee",
+    "name": "592e24f1-a735-e984-1ac6-044276e10aee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Cannot connect to another virtual machine in the same Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/4578e2f6-5a4d-d3c7-b385-26c4a28976d2",
+    "name": "4578e2f6-5a4d-d3c7-b385-26c4a28976d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Cannot connect to or from on-premises",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/3bbd7859-7936-413c-2d11-3294e062405b",
+    "name": "3bbd7859-7936-413c-2d11-3294e062405b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Cannot connect to or from the Internet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/1142b0ac-c6bb-6209-ad29-ef20ab6b46ab",
+    "name": "1142b0ac-c6bb-6209-ad29-ef20ab6b46ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/f6cff7c7-032e-ef53-0d95-823f6a998885",
+    "name": "f6cff7c7-032e-ef53-0d95-823f6a998885",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/2a4eacbb-bed2-0cba-86d6-74bc24affce0",
+    "name": "2a4eacbb-bed2-0cba-86d6-74bc24affce0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/2193cbc6-3400-17e4-edcc-cc79fb1846d4",
+    "name": "2193cbc6-3400-17e4-edcc-cc79fb1846d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Licensing or Azure Marketplace issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/8bd5a5ad-be93-3882-dd24-580df64f9b80",
+    "name": "8bd5a5ad-be93-3882-dd24-580df64f9b80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / No connectivity to backend pool",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/b1a0f45d-5f3b-a7ab-64c6-737b086ec910",
+    "name": "b1a0f45d-5f3b-a7ab-64c6-737b086ec910",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/8990c92b-5ebc-60fc-0404-8c4ec11ba34b",
+    "name": "8990c92b-5ebc-60fc-0404-8c4ec11ba34b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Performance issues - such as throughput, latency or packet drops",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/2c68dcea-cb4f-404a-0190-3f85999aa1de",
+    "name": "2c68dcea-cb4f-404a-0190-3f85999aa1de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / Setup and Configure Accelerated Connections",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/bc8d6d28-f424-28ab-018a-960f7561894a",
+    "name": "bc8d6d28-f424-28ab-018a-960f7561894a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Palo Alto Networks / VPN connectivity issues",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/850bbd19-d1e6-16b5-e4bb-aba121b92115",
+    "name": "850bbd19-d1e6-16b5-e4bb-aba121b92115",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Cannot connect to a virtual machine in a peered Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/840e8d0b-3d45-e67f-b276-a25478f5d46e",
+    "name": "840e8d0b-3d45-e67f-b276-a25478f5d46e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Cannot connect to another virtual machine in the same Vnet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/e0cac4ec-6a80-0c86-e8f1-8c574e04bf00",
+    "name": "e0cac4ec-6a80-0c86-e8f1-8c574e04bf00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Cannot connect to or from on-premises",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/26fd9049-463b-84ce-1980-956a26f212e0",
+    "name": "26fd9049-463b-84ce-1980-956a26f212e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Cannot connect to or from the Internet",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/ec580e8c-ed03-1f04-70ad-abea15e4179f",
+    "name": "ec580e8c-ed03-1f04-70ad-abea15e4179f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/79ad3b28-7846-91f5-c1b5-ee91afd71dfc",
+    "name": "79ad3b28-7846-91f5-c1b5-ee91afd71dfc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/91e8fe7e-29bc-140d-d2a2-80f6ee50df87",
+    "name": "91e8fe7e-29bc-140d-d2a2-80f6ee50df87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/4c6300ee-e9c9-d3e2-63fb-2a05a719fbe6",
+    "name": "4c6300ee-e9c9-d3e2-63fb-2a05a719fbe6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Licensing or Azure Marketplace issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/1630974b-d994-b9b1-6d53-f1be786ce820",
+    "name": "1630974b-d994-b9b1-6d53-f1be786ce820",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / No connectivity to backend pool",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/3cae751b-e7bc-e183-d868-760a02deb393",
+    "name": "3cae751b-e7bc-e183-d868-760a02deb393",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/fb090ac0-2b57-0d87-34f4-db554cf1e75c",
+    "name": "fb090ac0-2b57-0d87-34f4-db554cf1e75c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Performance issues - such as throughput, latency or packet drops",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/1bd16df9-762e-c271-5712-ea0d33eaee13",
+    "name": "1bd16df9-762e-c271-5712-ea0d33eaee13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / Unable to connect to a port",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/3b62374a-6404-acb4-7432-b7aff5478e73",
+    "name": "3b62374a-6404-acb4-7432-b7aff5478e73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Riverbed Technology / VPN connectivity issues",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/752b4361-c0da-2e35-65e4-4855f35fe6fd",
+    "name": "752b4361-c0da-2e35-65e4-4855f35fe6fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Versa Networks / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/136ed167-3b61-d090-1a24-46dcf3eca1c3",
+    "name": "136ed167-3b61-d090-1a24-46dcf3eca1c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Versa Networks / Connection Failure",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/43e2364e-a389-97da-3228-2959324c13aa",
+    "name": "43e2364e-a389-97da-3228-2959324c13aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Versa Networks / Deployment issue",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/bf70765a-97cf-74f3-3782-49bd313e89b5",
+    "name": "bf70765a-97cf-74f3-3782-49bd313e89b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Versa Networks / Other",
+    "id": "/providers/Microsoft.Support/services/01c5defa-028b-c44f-cefa-e5d836887f2e/problemClassifications/8c70ad4a-236e-3bb6-b10b-49cf94a34b14",
+    "name": "8c70ad4a-236e-3bb6-b10b-49cf94a34b14",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "displayName": "Configuration and Setup / Availability Zones",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/f12d3674-fb17-0e78-dc32-0c1c072e9fe2",
+    "name": "f12d3674-fb17-0e78-dc32-0c1c072e9fe2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure NAT Gateway",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/c19b7d01-e1e2-5372-221d-b02bfcb565da",
+    "name": "c19b7d01-e1e2-5372-221d-b02bfcb565da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Default Outbound Access",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/d8a18bec-8a73-7671-a413-062616607e60",
+    "name": "d8a18bec-8a73-7671-a413-062616607e60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Integration with other Azure resources",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/9317bf80-c673-dbd2-d5b0-7942e05f9e15",
+    "name": "9317bf80-c673-dbd2-d5b0-7942e05f9e15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / SKU mismatch issues",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/5c029f87-af8a-54aa-0219-fb985107110f",
+    "name": "5c029f87-af8a-54aa-0219-fb985107110f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Intermittent or no outbound connectivity",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/46d5578c-6f9b-cdcb-ceb5-e6824b61d5ce",
+    "name": "46d5578c-6f9b-cdcb-ceb5-e6824b61d5ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / NAT Gateway not used to connect outbound",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/98b20de2-822b-9bf7-9425-5e52db30ecd0",
+    "name": "98b20de2-822b-9bf7-9425-5e52db30ecd0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / SNAT port usage",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/2e67fb77-d8bb-f487-c8e6-68e49029f583",
+    "name": "2e67fb77-d8bb-f487-c8e6-68e49029f583",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Feature request",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/3460539b-750a-6cca-47a7-992d4de909d8",
+    "name": "3460539b-750a-6cca-47a7-992d4de909d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cannot add or remove NAT Gateway",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/083a4b20-bec1-04f0-a6f7-2b1ab734eb21",
+    "name": "083a4b20-bec1-04f0-a6f7-2b1ab734eb21",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cannot add or remove public IPs",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/a5cbcf51-22d0-4b14-827f-774497954074",
+    "name": "a5cbcf51-22d0-4b14-827f-774497954074",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cannot add or remove subnet",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/f1c6350e-da7d-daf9-fae3-960b2c6c134c",
+    "name": "f1c6350e-da7d-daf9-fae3-960b2c6c134c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Metrics and alerts",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/d0298135-8c84-97f3-6ebf-cac485581bf8",
+    "name": "d0298135-8c84-97f3-6ebf-cac485581bf8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Migrating from Standard to Standard V2",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/d4546a15-03db-b5a4-b27d-839e32526467",
+    "name": "d4546a15-03db-b5a4-b27d-839e32526467",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / NAT Gateway in failed state",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/8331b303-1aea-fbce-6262-dbb1680c0305",
+    "name": "8331b303-1aea-fbce-6262-dbb1680c0305",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / NAT Gateway logs",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/05927bf5-3c29-3935-69d3-eb05cb0af56b",
+    "name": "05927bf5-3c29-3935-69d3-eb05cb0af56b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Network Insights",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/5fb41093-d797-2bd1-c846-99ce3d5ea3b3",
+    "name": "5fb41093-d797-2bd1-c846-99ce3d5ea3b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Resource Health Check",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/b01c7c89-f99d-6e77-8c2a-72e407f6ea42",
+    "name": "b01c7c89-f99d-6e77-8c2a-72e407f6ea42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Latency issues",
+    "id": "/providers/Microsoft.Support/services/e980d0ab-c6c3-894b-8a1d-74564e159e3b/problemClassifications/9102b714-03da-ef31-cab6-33e517cf10ad",
+    "name": "9102b714-03da-ef31-cab6-33e517cf10ad",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

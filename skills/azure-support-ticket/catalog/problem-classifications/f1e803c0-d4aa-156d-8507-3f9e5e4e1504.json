@@ -1,0 +1,140 @@
+[
+  {
+    "displayName": "Associating Azure Firewall Policy with Virtual Hub",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/f9a73fb3-4b95-0e0c-520c-9b548a988765",
+    "name": "f9a73fb3-4b95-0e0c-520c-9b548a988765",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Associating Azure Firewall Policy with Virtual Network",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/43e15444-6402-4931-83ee-44e166755acf",
+    "name": "43e15444-6402-4931-83ee-44e166755acf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Attract Traffic to secure virtual Hub (Routing)",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/91a76c9f-7b3f-a017-090f-655d99e72869",
+    "name": "91a76c9f-7b3f-a017-090f-655d99e72869",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure WAF Integration / Associating WAF policy with Azure Application Gateway",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/94701480-e9b0-6c15-eb09-19ee215a552d",
+    "name": "94701480-e9b0-6c15-eb09-19ee215a552d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure WAF Integration / Associating WAF policy with Azure Front Door",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/ed273852-5204-d91e-7064-847530c275ef",
+    "name": "ed273852-5204-d91e-7064-847530c275ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure WAF Integration / Issue with Azure Application Gateway or WAF Policy",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/8abf9f63-2b07-94f5-f374-6bf758d57c73",
+    "name": "8abf9f63-2b07-94f5-f374-6bf758d57c73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure WAF Integration / Issue with Azure Front Door or WAF Policy",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/882aea62-7280-e301-9325-ca9483820a61",
+    "name": "882aea62-7280-e301-9325-ca9483820a61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating a Hub Virtual Network",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/2bacd14a-981f-f7e9-84a8-125a6fc3f844",
+    "name": "2bacd14a-981f-f7e9-84a8-125a6fc3f844",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating a secured virtual Hub",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/c0087a64-81c0-9e7b-437a-b7cd27f6e624",
+    "name": "c0087a64-81c0-9e7b-437a-b7cd27f6e624",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating an Azure Firewall Policy",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/67764e9e-e682-ded8-eb50-1851e25acaa4",
+    "name": "67764e9e-e682-ded8-eb50-1851e25acaa4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Customer provided Public IP in a Secured Virtual Hub",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/09f74e9d-8faf-d5d5-ed6b-f48f4feff8c1",
+    "name": "09f74e9d-8faf-d5d5-ed6b-f48f4feff8c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS configuration",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/e099ea19-52bb-a307-4ed0-e8e5730ede2b",
+    "name": "e099ea19-52bb-a307-4ed0-e8e5730ede2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Explicit Proxy / Configure Explicit Proxy",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/377af85d-5381-b200-ef7c-331f21ce2efb",
+    "name": "377af85d-5381-b200-ef7c-331f21ce2efb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Explicit Proxy / Traffic via Explicit Proxy",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/07cf5e3b-9824-6d1a-6b9c-1ae3cca30b5f",
+    "name": "07cf5e3b-9824-6d1a-6b9c-1ae3cca30b5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policy Analytics",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/74cdcd55-1a5e-3a4d-375c-42f8b5313b19",
+    "name": "74cdcd55-1a5e-3a4d-375c-42f8b5313b19",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secure Virtual Hub Management",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/e2a6f0c0-5efe-0f07-212b-506f58665617",
+    "name": "e2a6f0c0-5efe-0f07-212b-506f58665617",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Securing an existing virtual WAN Hub",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/4b3459f7-fd9d-c86c-d58a-9c94cdb75564",
+    "name": "4b3459f7-fd9d-c86c-d58a-9c94cdb75564",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Network Security as a Service Integration",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/4802c53a-ae44-9d2a-0191-5ac258e33dcb",
+    "name": "4802c53a-ae44-9d2a-0191-5ac258e33dcb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Routing Intent / Internet Routing Policy",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/03be772b-b2a8-b038-cc7c-753acddb25fe",
+    "name": "03be772b-b2a8-b038-cc7c-753acddb25fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Routing Intent / Network Virtual Appliances",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/a34659e6-3eb3-2f3b-cf2c-58cc58976627",
+    "name": "a34659e6-3eb3-2f3b-cf2c-58cc58976627",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Routing Intent / Option not available",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/a8b4056d-2f8d-fb8f-82d4-dd45a38849b5",
+    "name": "a8b4056d-2f8d-fb8f-82d4-dd45a38849b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Routing Intent / Other",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/f17661f1-63df-bf28-7e10-50353d97e63e",
+    "name": "f17661f1-63df-bf28-7e10-50353d97e63e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Routing Intent / Private Routing Policy",
+    "id": "/providers/Microsoft.Support/services/f1e803c0-d4aa-156d-8507-3f9e5e4e1504/problemClassifications/409edeb5-c65b-8244-9de6-aa09a63fbcca",
+    "name": "409edeb5-c65b-8244-9de6-aa09a63fbcca",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

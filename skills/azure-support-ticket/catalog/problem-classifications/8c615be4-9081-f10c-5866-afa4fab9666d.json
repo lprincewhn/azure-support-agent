@@ -1,0 +1,254 @@
+[
+  {
+    "displayName": "Migration to Azure Cosmos DB / Connectivity and Network Errors",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/309b2e1f-ae62-f3ff-a5cd-79e1e4db62a5",
+    "name": "309b2e1f-ae62-f3ff-a5cd-79e1e4db62a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Cosmos DB / Execute migration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/03562e89-3515-8fd2-ecf2-1b84e8e77c1c",
+    "name": "03562e89-3515-8fd2-ecf2-1b84e8e77c1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Cosmos DB / Other Migration issues",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/a1d5343e-5aa4-582f-dbe8-89d87f584dac",
+    "name": "a1d5343e-5aa4-582f-dbe8-89d87f584dac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Cosmos DB / Post-migration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/95bedf1f-7487-a614-1bb0-c404c4adcba3",
+    "name": "95bedf1f-7487-a614-1bb0-c404c4adcba3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Cosmos DB / Pre-migration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/53923c67-e36d-5f67-0bdb-025e24ed4de3",
+    "name": "53923c67-e36d-5f67-0bdb-025e24ed4de3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Cosmos DB / Service management",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/b5a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "b5a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for MySQL / Connectivity and network errors",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/e80bf57a-c527-8ac2-4f88-0027c4229f61",
+    "name": "e80bf57a-c527-8ac2-4f88-0027c4229f61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for MySQL / Migration cutover",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/19e68e67-5a0c-9c87-37a5-aa6a7f4e499c",
+    "name": "19e68e67-5a0c-9c87-37a5-aa6a7f4e499c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for MySQL / Migration planning",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/2ff3f6eb-0f78-efb2-1b4a-b132f3433e1d",
+    "name": "2ff3f6eb-0f78-efb2-1b4a-b132f3433e1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for MySQL / Other Migration issues",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/c96e091f-5a95-7d12-2747-fade6e29a7b7",
+    "name": "c96e091f-5a95-7d12-2747-fade6e29a7b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for MySQL / Pre-migration configuration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/6dd1c950-10ad-3d64-9e74-092d732e16f5",
+    "name": "6dd1c950-10ad-3d64-9e74-092d732e16f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for PostgreSQL / Connectivity and network errors",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/0f7d7268-774a-8485-bace-ebaef41b28a6",
+    "name": "0f7d7268-774a-8485-bace-ebaef41b28a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for PostgreSQL / General PostgreSQL Migration Issues",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/cf6ae2dc-5ce0-d245-4bc7-edb9c9d93db8",
+    "name": "cf6ae2dc-5ce0-d245-4bc7-edb9c9d93db8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for PostgreSQL / Migration cutover",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/890493d0-ad1b-8f76-b620-de00a385ed0f",
+    "name": "890493d0-ad1b-8f76-b620-de00a385ed0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for PostgreSQL / Migration from Single to Flexible Server",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/4df6046a-fe33-8685-e6ad-cc130ec15426",
+    "name": "4df6046a-fe33-8685-e6ad-cc130ec15426",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for PostgreSQL / Migration planning",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/d3acccc9-7098-d3d9-60ef-1dbbe2354505",
+    "name": "d3acccc9-7098-d3d9-60ef-1dbbe2354505",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for PostgreSQL / Other Migration issues",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/54f37710-33f1-1f09-d43a-673694fe1a80",
+    "name": "54f37710-33f1-1f09-d43a-673694fe1a80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure Database for PostgreSQL / Pre-migration configuration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/291fba9e-5c58-208e-252f-507a7fd0353d",
+    "name": "291fba9e-5c58-208e-252f-507a7fd0353d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL DB / Client tool",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/bba28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "bba28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL DB / Connectivity errors",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/0bb66ca3-a655-c297-a4f6-168f7b568246",
+    "name": "0bb66ca3-a655-c297-a4f6-168f7b568246",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL DB / Migration cutover",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/3f503d48-1d9a-4c74-b7a1-1078c9453ce7",
+    "name": "3f503d48-1d9a-4c74-b7a1-1078c9453ce7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL DB / Other Migration issues",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/5a83c493-83e3-5f98-265a-45d54c27b15a",
+    "name": "5a83c493-83e3-5f98-265a-45d54c27b15a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL DB / Planning and configuration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/ff455836-fce9-a45b-f321-693aff985aa7",
+    "name": "ff455836-fce9-a45b-f321-693aff985aa7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL DB / Portal",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/b8a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "b8a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL DB / Post-migration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/c1a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "c1a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL DB / Service management",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/bea28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "bea28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Managed Instance / Client tool",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/c7a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "c7a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Managed Instance / Connectivity errors",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/9f9ea2aa-d120-bcb7-3c12-3c71cfd214b1",
+    "name": "9f9ea2aa-d120-bcb7-3c12-3c71cfd214b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Managed Instance / Migration cutover",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/22546a3d-5b17-2b1c-aaaa-00ab09dc4505",
+    "name": "22546a3d-5b17-2b1c-aaaa-00ab09dc4505",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Managed Instance / Other Migration issues",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/49e390f4-9c2a-fb58-0874-2dc8280a711e",
+    "name": "49e390f4-9c2a-fb58-0874-2dc8280a711e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Managed Instance / Planning and configuration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/47857765-82cf-2406-d09c-0703c722dc63",
+    "name": "47857765-82cf-2406-d09c-0703c722dc63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Managed Instance / Portal",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/c4a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "c4a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Managed Instance / Post-migration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/cda28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "cda28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Managed Instance / Service management",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/caa28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "caa28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Server VM / Client tool",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/d3a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "d3a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Server VM / Connectivity errors",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/3afb7d67-b4c7-e65f-c43c-2917c470c1a8",
+    "name": "3afb7d67-b4c7-e65f-c43c-2917c470c1a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Server VM / Migration cutover",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/452f2682-460a-5e56-858d-5df6ddccb7c9",
+    "name": "452f2682-460a-5e56-858d-5df6ddccb7c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Server VM / Other Migration issues",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/2586817e-8c3c-c510-ac16-ec14bcdea862",
+    "name": "2586817e-8c3c-c510-ac16-ec14bcdea862",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Server VM / Planning and configuration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/64dfdda9-2650-9ddb-b214-95ba3032e56c",
+    "name": "64dfdda9-2650-9ddb-b214-95ba3032e56c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Server VM / Portal",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/d0a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "d0a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Server VM / Post-migration",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/d9a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "d9a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration to Azure SQL Server VM / Service management",
+    "id": "/providers/Microsoft.Support/services/8c615be4-9081-f10c-5866-afa4fab9666d/problemClassifications/d6a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "name": "d6a28ab9-6cf5-f011-8407-7ced8d1824b3",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

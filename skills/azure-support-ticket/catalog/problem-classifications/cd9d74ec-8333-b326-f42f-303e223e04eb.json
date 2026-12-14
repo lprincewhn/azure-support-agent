@@ -1,0 +1,728 @@
+[
+  {
+    "displayName": "Artifacts / Package management",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/6b67fc5d-0efd-c5f6-d7fa-212b17b88873",
+    "name": "6b67fc5d-0efd-c5f6-d7fa-212b17b88873",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifacts / Restoring Artifacts (NuGet, NPM, Gradle, or Maven)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/1102235f-35fc-bcb1-1f3b-11801a6f146f",
+    "name": "1102235f-35fc-bcb1-1f3b-11801a6f146f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifacts / Setting up an Artifact Feed",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/5cbf3008-560f-8e3c-56ef-3fc584fa5231",
+    "name": "5cbf3008-560f-8e3c-56ef-3fc584fa5231",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifacts / User permissions, security",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/97b8b69d-26ea-5cd7-36d8-e2cab3c7cfd6",
+    "name": "97b8b69d-26ea-5cd7-36d8-e2cab3c7cfd6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifacts / Working with symbols",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/2b6c179e-2e9a-9fe1-c5e6-0cb7c3c2feea",
+    "name": "2b6c179e-2e9a-9fe1-c5e6-0cb7c3c2feea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Boards / Azure Boards - GitHub Integration",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/bbb58634-e752-f111-bec6-70a8a541f152",
+    "name": "bbb58634-e752-f111-bec6-70a8a541f152",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Boards / Backlogs",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/988ac8a6-feff-0d1a-df36-df6bfc7ab245",
+    "name": "988ac8a6-feff-0d1a-df36-df6bfc7ab245",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Boards / Kanban board",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/c9f5a7db-ad40-8565-8248-7b13d1d81fdd",
+    "name": "c9f5a7db-ad40-8565-8248-7b13d1d81fdd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Boards / Process customization",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/68b6dd35-b19e-36d8-a5e4-364de8faad47",
+    "name": "68b6dd35-b19e-36d8-a5e4-364de8faad47",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Boards / Queries",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/199979c4-9e0d-9de3-7893-0e06e183afb6",
+    "name": "199979c4-9e0d-9de3-7893-0e06e183afb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Boards / Sprints",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/b43b7e22-7ffd-7769-863f-21c5b0554237",
+    "name": "b43b7e22-7ffd-7769-863f-21c5b0554237",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Boards / User permissions, security",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/095c9737-487c-bee1-0ff5-e821a11bf110",
+    "name": "095c9737-487c-bee1-0ff5-e821a11bf110",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Boards / Work item search",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/de309a3f-9d4f-efd1-80b7-fddc2cd0d9c1",
+    "name": "de309a3f-9d4f-efd1-80b7-fddc2cd0d9c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Boards / Work items (create, update, delete, import, export)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/6ca0319c-497f-f877-7808-1ea91990f938",
+    "name": "6ca0319c-497f-f877-7808-1ea91990f938",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Connectivity / Microsoft Excel, Outlook, Project",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/ceb568a9-9a15-7b30-53bd-a65e0baf334f",
+    "name": "ceb568a9-9a15-7b30-53bd-a65e0baf334f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Connectivity / Visual Studio",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/40e0403d-2cb7-1560-66fc-904ed4611074",
+    "name": "40e0403d-2cb7-1560-66fc-904ed4611074",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Connectivity / Web browser and other clients",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/07d3041e-a87c-143a-18f5-26f741a96272",
+    "name": "07d3041e-a87c-143a-18f5-26f741a96272",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Connectivity / Workplace messaging apps (Microsoft Teams, Slack)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/d9b2bfd7-aff3-3e0a-9b10-c95177379977",
+    "name": "d9b2bfd7-aff3-3e0a-9b10-c95177379977",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Auditing",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/39842b53-fdd4-e6ed-e4ee-651bf6b0bbfa",
+    "name": "39842b53-fdd4-e6ed-e4ee-651bf6b0bbfa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Changing organization Owner",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/52be6b5f-08c7-167e-80b3-a23c990def7b",
+    "name": "52be6b5f-08c7-167e-80b3-a23c990def7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Changing organization region",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/97febbcc-2946-0278-230e-006913a1d199",
+    "name": "97febbcc-2946-0278-230e-006913a1d199",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Configuring with Microsoft Entra ID",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/59c00f36-0a61-12e3-9f09-87d3029668c7",
+    "name": "59c00f36-0a61-12e3-9f09-87d3029668c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Creating or deleting team projects",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/96b20b26-1cc8-0597-333e-a58b1e8ee0f2",
+    "name": "96b20b26-1cc8-0597-333e-a58b1e8ee0f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Data backup and recovery",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/af497a7c-19f8-832d-1dc9-0451607ab645",
+    "name": "af497a7c-19f8-832d-1dc9-0451607ab645",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Managing extensions",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/464b650c-5f48-aa7b-30e9-fac7368ca8af",
+    "name": "464b650c-5f48-aa7b-30e9-fac7368ca8af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Migrating from Azure DevOps Server or TFS",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/741c3cd4-373b-eb08-fe78-fbdd4cf76cbc",
+    "name": "741c3cd4-373b-eb08-fe78-fbdd4cf76cbc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Notifications",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/d8aaaf9c-02eb-a69c-0946-2303053e5825",
+    "name": "d8aaaf9c-02eb-a69c-0946-2303053e5825",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Set up Billing",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/5914526c-22b3-ffec-8ce6-ce10c60792de",
+    "name": "5914526c-22b3-ffec-8ce6-ce10c60792de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Signing up for an Azure DevOps organization",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/a7a2bf08-5c86-3379-79b8-e97d6459d3d1",
+    "name": "a7a2bf08-5c86-3379-79b8-e97d6459d3d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Azure DevOps Services / Usage analysis (TSTUs, Limits)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/f009bf26-51cc-4b0d-42ce-086caefc99bd",
+    "name": "f009bf26-51cc-4b0d-42ce-086caefc99bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dashboards and Reports / Analytics Service or Power BI",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/e1607f06-4712-4fde-9d83-12a46223201b",
+    "name": "e1607f06-4712-4fde-9d83-12a46223201b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dashboards and Reports / Team dashboards",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/4901d9c5-38e6-5a00-370d-b7437a04e97f",
+    "name": "4901d9c5-38e6-5a00-370d-b7437a04e97f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dashboards and Reports / Widgets",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/c0d68c25-3f64-492e-711b-c1c8ceafd959",
+    "name": "c0d68c25-3f64-492e-711b-c1c8ceafd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration and Extensibility / App registration",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/ae8a1e96-e03f-c68c-cd43-6ec3742a799a",
+    "name": "ae8a1e96-e03f-c68c-cd43-6ec3742a799a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration and Extensibility / Building Extensions",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/31e718b7-28df-b40d-e479-1a07cf5421a0",
+    "name": "31e718b7-28df-b40d-e479-1a07cf5421a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration and Extensibility / OAuth",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/fc26eac4-f183-1a42-5074-953d917bd487",
+    "name": "fc26eac4-f183-1a42-5074-953d917bd487",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration and Extensibility / Object model",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/8eacf30f-6ab6-340d-d946-13b9e69f073a",
+    "name": "8eacf30f-6ab6-340d-d946-13b9e69f073a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration and Extensibility / REST API",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/9d1b4757-5994-fe5d-5770-71af39265a44",
+    "name": "9d1b4757-5994-fe5d-5770-71af39265a44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration and Extensibility / Service hooks",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/52d52b7c-9db9-8d6d-246a-41558f78213d",
+    "name": "52d52b7c-9db9-8d6d-246a-41558f78213d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration and Extensibility / Using Managed Identities",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/7477b0aa-a463-ddfd-ebd9-5e7c7ef4f8d4",
+    "name": "7477b0aa-a463-ddfd-ebd9-5e7c7ef4f8d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing User Access / Changing organization Owner",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/a0491dc0-0a54-924c-4e05-857f954a3699",
+    "name": "a0491dc0-0a54-924c-4e05-857f954a3699",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing User Access / Configuring Managed Identities",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/f03d6255-998c-31a6-b8ce-68dafc60fdae",
+    "name": "f03d6255-998c-31a6-b8ce-68dafc60fdae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing User Access / Group Rules",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/beff4bd6-2622-f111-8341-000d3a1739a2",
+    "name": "beff4bd6-2622-f111-8341-000d3a1739a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing User Access / Inviting or removing users",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/5c4a230c-1440-b821-96e6-12ddfbd9875d",
+    "name": "5c4a230c-1440-b821-96e6-12ddfbd9875d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing User Access / Issues with Stakeholder, Basic, VS Subscriber, etc., access levels",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/e8a4bc4f-1108-13cd-0b41-511f6ac37e83",
+    "name": "e8a4bc4f-1108-13cd-0b41-511f6ac37e83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing User Access / Managing permissions",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/9fee950c-b269-76b6-219f-67ceb5db4fe8",
+    "name": "9fee950c-b269-76b6-219f-67ceb5db4fe8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manual and Automated Test and runs / Automated testing (tasks, results, code coverage)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/8818604c-48e3-7271-afb1-8dbfab8f2198",
+    "name": "8818604c-48e3-7271-afb1-8dbfab8f2198",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manual and Automated Test and runs / Test case management reporting",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/980b19e9-a376-8b89-c581-4706b604c38c",
+    "name": "980b19e9-a376-8b89-c581-4706b604c38c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manual and Automated Test and runs / Test Plans",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/b9d426d1-8770-7cd4-ba15-3610f8e5adc3",
+    "name": "b9d426d1-8770-7cd4-ba15-3610f8e5adc3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manual and Automated Test and runs / User permissions, security",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/9f82e2d9-bc78-36a9-ce2e-3251d9ad4bca",
+    "name": "9f82e2d9-bc78-36a9-ce2e-3251d9ad4bca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Agents and Pools / Environments, deployment groups",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/56f9707d-c05c-c6a9-7342-749aa0daf352",
+    "name": "56f9707d-c05c-c6a9-7342-749aa0daf352",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Agents and Pools / Managed DevOps Pools (MDP)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/365a09ac-d376-0dde-0c7c-e4b561323837",
+    "name": "365a09ac-d376-0dde-0c7c-e4b561323837",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Agents and Pools / Microsoft-hosted agent pool and images",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/ae8288f9-5381-f87a-f5fb-3b0baa918f4b",
+    "name": "ae8288f9-5381-f87a-f5fb-3b0baa918f4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Agents and Pools / Self-hosted agents",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/847a3a4e-cd27-32da-7aa2-f4c9e5b6bc95",
+    "name": "847a3a4e-cd27-32da-7aa2-f4c9e5b6bc95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Agents and Pools / Virtual machine scale set (VMSS) agent pool",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/a89c2e75-fe4d-8eb1-fb77-fcbd61338df6",
+    "name": "a89c2e75-fe4d-8eb1-fb77-fcbd61338df6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Building your application / Artifacts - Publish, download",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/43816774-d26c-9390-17c4-ceb457051f42",
+    "name": "43816774-d26c-9390-17c4-ceb457051f42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Building your application / Docker and containers",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/a4e0161d-ccc7-9d08-752d-2d98e9092e69",
+    "name": "a4e0161d-ccc7-9d08-752d-2d98e9092e69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Building your application / GitHub Advanced Security for Azure DevOps tasks",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/b6aa313e-62f5-3480-6c50-0e3872b94711",
+    "name": "b6aa313e-62f5-3480-6c50-0e3872b94711",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Building your application / Issues related to source control integration in Pipelines",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/09e20447-29b1-8b1b-81a9-bce95c3f820f",
+    "name": "09e20447-29b1-8b1b-81a9-bce95c3f820f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Building your application / Issues related to triggers in Pipelines",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/41bc185e-eecc-501a-266e-f337ad24d2aa",
+    "name": "41bc185e-eecc-501a-266e-f337ad24d2aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Building your application / MSBuild, Node, Java, Maven, Xcode builds",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/3d86248b-e615-8815-011f-3098637b3bb2",
+    "name": "3d86248b-e615-8815-011f-3098637b3bb2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Building your application / My pipelines are stuck waiting in queue",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/7d232fe1-7993-51e5-a484-76ad805e3858",
+    "name": "7d232fe1-7993-51e5-a484-76ad805e3858",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Building your application / NuGet, npm, package management",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/1a910f1e-b579-4dc6-cfde-e292f61fec8c",
+    "name": "1a910f1e-b579-4dc6-cfde-e292f61fec8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Building your application / PowerShell, CMD, Bash, SSH, Copy Files tasks",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/f9c998cc-43fd-3967-384c-97cc85a10439",
+    "name": "f9c998cc-43fd-3967-384c-97cc85a10439",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / Approvals, gates, checks, and manual intervention",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/38befe58-b695-fc05-8baa-c1419650d37e",
+    "name": "38befe58-b695-fc05-8baa-c1419650d37e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / Azure DevOps CLI, REST API, web hooks",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/32200e3b-8a51-328f-cf8b-fbf98dd9d583",
+    "name": "32200e3b-8a51-328f-cf8b-fbf98dd9d583",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / Extensions - Sonarqube, others",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/8b03ec03-59b6-01ab-23fd-e767a7a33852",
+    "name": "8b03ec03-59b6-01ab-23fd-e767a7a33852",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / Licensing, parallel jobs",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/84d95ac4-d2f4-fe7f-307c-3bf5322aeafe",
+    "name": "84d95ac4-d2f4-fe7f-307c-3bf5322aeafe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / My pipelines are stuck waiting in queue",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/5a39663c-0c1d-75e2-75e5-885c670bd61a",
+    "name": "5a39663c-0c1d-75e2-75e5-885c670bd61a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / Other",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/88a9a0f6-ff6c-a534-538c-5c343e2c5907",
+    "name": "88a9a0f6-ff6c-a534-538c-5c343e2c5907",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / Retention of pipelines",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/24827b4c-6450-0fb6-4e16-2f1ac6d96ad5",
+    "name": "24827b4c-6450-0fb6-4e16-2f1ac6d96ad5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / Task group or pipeline deployment user interface issues",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/53c3d75b-9b4a-c421-01dc-a69ae342f1e0",
+    "name": "53c3d75b-9b4a-c421-01dc-a69ae342f1e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / Timeouts in my pipeline",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/a23b3ff1-e8e3-3b79-7e21-48b1d648fe8f",
+    "name": "a23b3ff1-e8e3-3b79-7e21-48b1d648fe8f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / User permissions, security",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/aeba788f-7f7a-de0d-8b75-73030dcd325a",
+    "name": "aeba788f-7f7a-de0d-8b75-73030dcd325a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / Variables, parameters usage",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/062a3f6e-2c6e-ec3e-63ee-9bc14f53c28c",
+    "name": "062a3f6e-2c6e-ec3e-63ee-9bc14f53c28c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Configuring pipelines / YAML syntax, conditions, expressions",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/a21c98cc-5d48-c8c6-09b4-08fdfc8b9530",
+    "name": "a21c98cc-5d48-c8c6-09b4-08fdfc8b9530",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Azure Database deployment tasks and scripts",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/bac7a181-9c4c-26b4-4f54-c9e9cd6b59f8",
+    "name": "bac7a181-9c4c-26b4-4f54-c9e9cd6b59f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Azure File Copy task",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/bfde4060-137e-334d-3da7-e022ca120c00",
+    "name": "bfde4060-137e-334d-3da7-e022ca120c00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Azure Function Apps",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/7ff13ee1-341a-b1fe-6b64-e003d7e5a8aa",
+    "name": "7ff13ee1-341a-b1fe-6b64-e003d7e5a8aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Azure Key Vault task",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/bd9f2d96-03fb-84d8-cd33-946c20272632",
+    "name": "bd9f2d96-03fb-84d8-cd33-946c20272632",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Azure PowerShell, Azure CLI",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/4a9ec9dd-a24a-0e00-4467-b42aba8591f6",
+    "name": "4a9ec9dd-a24a-0e00-4467-b42aba8591f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Azure Resource Groups and ARM templates",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/0546626c-effe-5b2b-347d-a8e0c75e1d09",
+    "name": "0546626c-effe-5b2b-347d-a8e0c75e1d09",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Azure Service Fabric",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/4f815a40-5500-1b67-e44d-cb92df5e674c",
+    "name": "4f815a40-5500-1b67-e44d-cb92df5e674c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Azure Virtual Machines or Scale Sets tasks",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/5b278e70-dec2-b0d9-9a7a-ac46ef5864f2",
+    "name": "5b278e70-dec2-b0d9-9a7a-ac46ef5864f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Azure Web Apps or App Services",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/d9f9621f-30cf-1729-ca6c-5a5d7b60917a",
+    "name": "d9f9621f-30cf-1729-ca6c-5a5d7b60917a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Docker, Kubernetes, HELM, ACR deployments",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/5a45391a-024d-82aa-018c-8f8a9dce7188",
+    "name": "5a45391a-024d-82aa-018c-8f8a9dce7188",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Deploying applications to Azure services / Other Azure services",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/d17434a9-611e-c8f5-ba6c-2866c8a56250",
+    "name": "d17434a9-611e-c8f5-ba6c-2866c8a56250",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Service connection configuration and troubleshooting / Azure DevOps service connection",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/c1ff4bd6-2622-f111-8341-000d3a1739a2",
+    "name": "c1ff4bd6-2622-f111-8341-000d3a1739a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Service connection configuration and troubleshooting / Azure Resource Manager service connection",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/26c371cc-3b5a-5962-7630-9691e9c89873",
+    "name": "26c371cc-3b5a-5962-7630-9691e9c89873",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Service connection configuration and troubleshooting / Docker and Kubernetes service connections",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/cc9cdff5-b0b7-0c15-3a58-c8d9c74b85f1",
+    "name": "cc9cdff5-b0b7-0c15-3a58-c8d9c74b85f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Service connection configuration and troubleshooting / Issues related to Workload Identity federation (WIF)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/3741a572-9b5c-8af4-6a59-2ac93c818763",
+    "name": "3741a572-9b5c-8af4-6a59-2ac93c818763",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines - Service connection configuration and troubleshooting / Other connection types",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/77a43302-ac5f-8e6e-ec39-07cc53e0c245",
+    "name": "77a43302-ac5f-8e6e-ec39-07cc53e0c245",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchasing / Buying Azure Artifacts",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/193e1e68-1fdb-4006-32f5-5dcb2e85c5f6",
+    "name": "193e1e68-1fdb-4006-32f5-5dcb2e85c5f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchasing / Buying Basic or Basic plus Test Plans",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/dc72bced-c67b-a9ec-5293-5284525a1540",
+    "name": "dc72bced-c67b-a9ec-5293-5284525a1540",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchasing / Buying build and release pipelines",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/fb783fa2-e0f4-b0dd-9310-7c9b1559c7ec",
+    "name": "fb783fa2-e0f4-b0dd-9310-7c9b1559c7ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchasing / Buying marketplace extensions",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/34857ea1-b8fe-1808-ae88-85e1099275cd",
+    "name": "34857ea1-b8fe-1808-ae88-85e1099275cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote MCP Server",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/e07ad667-b52e-f111-88b4-7ced8d1a2372",
+    "name": "e07ad667-b52e-f111-88b4-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Advanced Security Code Scanning",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/0a9a34fa-e347-444b-4bdf-cf01d2d606b1",
+    "name": "0a9a34fa-e347-444b-4bdf-cf01d2d606b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Advanced Security Dependencies",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/c91be3a3-6ac1-b7a8-507e-4a7a3bf1c874",
+    "name": "c91be3a3-6ac1-b7a8-507e-4a7a3bf1c874",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Advanced Security Secrets",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/1b54dc35-544d-21ea-eede-904156596f29",
+    "name": "1b54dc35-544d-21ea-eede-904156596f29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Branch policies",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/c789c9c8-8388-2b84-46c6-7217aaf1a602",
+    "name": "c789c9c8-8388-2b84-46c6-7217aaf1a602",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Branching and merging",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/b86c0713-845e-7ccd-e0f0-2534a5ab0684",
+    "name": "b86c0713-845e-7ccd-e0f0-2534a5ab0684",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Code review",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/56d20f64-28c9-675f-27f4-bb4933c6ac99",
+    "name": "56d20f64-28c9-675f-27f4-bb4933c6ac99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Code search",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/e202e9d6-5137-0378-ca7a-57f39622ccb2",
+    "name": "e202e9d6-5137-0378-ca7a-57f39622ccb2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Configuring Advanced Security",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/8c39d523-153e-e941-2528-7c9d583c8fb1",
+    "name": "8c39d523-153e-e941-2528-7c9d583c8fb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Git",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/c4176132-7601-910b-90df-e80d8deaad87",
+    "name": "c4176132-7601-910b-90df-e80d8deaad87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Source code incorrect or missing",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/e9abce07-e71c-d3e6-2f7c-1e77b49a9e25",
+    "name": "e9abce07-e71c-d3e6-2f7c-1e77b49a9e25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Team Foundation Version Control",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/e6f91f9a-ebee-6a04-be50-a2dff9e55f5e",
+    "name": "e6f91f9a-ebee-6a04-be50-a2dff9e55f5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / User permissions, security",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/fbeca036-e8c3-77f7-a983-d0fc18cf6f1f",
+    "name": "fbeca036-e8c3-77f7-a983-d0fc18cf6f1f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Version Control best practices",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/79d020d1-2d59-e5a1-571b-c88689607d70",
+    "name": "79d020d1-2d59-e5a1-571b-c88689607d70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Version Control performance",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/2c9614f2-9d9b-34c7-373c-92fb80462ed7",
+    "name": "2c9614f2-9d9b-34c7-373c-92fb80462ed7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Version Control proxy",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/e7c2b9de-a93c-ea56-9c12-387f02389b94",
+    "name": "e7c2b9de-a93c-ea56-9c12-387f02389b94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Repos / Wikis",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/69490d8e-0a9b-b087-0b6e-4eba5cd10560",
+    "name": "69490d8e-0a9b-b087-0b6e-4eba5cd10560",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Issue / I believe my organization is impacted by a service-wide outage",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/0685dab9-818c-f192-c8ad-ba2be1783fc6",
+    "name": "0685dab9-818c-f192-c8ad-ba2be1783fc6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sign-in Issue / Managing My credentials (PAT, SSH, OAuth)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/2e8fe961-ccfa-aaf8-bf33-02368bd6e040",
+    "name": "2e8fe961-ccfa-aaf8-bf33-02368bd6e040",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sign-in Issue / Managing My profile",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/a27222d9-1671-9df5-1aeb-072d70336cb9",
+    "name": "a27222d9-1671-9df5-1aeb-072d70336cb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sign-in Issue / Not Authorized - Forbidden (401, 403, …)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/0aab17b0-e362-db8e-d611-5e0f2e79cb4d",
+    "name": "0aab17b0-e362-db8e-d611-5e0f2e79cb4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sign-in Issue / Other sign-in issues",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/a1c8b9c8-2a27-d6c5-9743-8a19998c360e",
+    "name": "a1c8b9c8-2a27-d6c5-9743-8a19998c360e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sign-in Issue / Redirected to sign-in page (looping sign-ins)",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/9e3a4772-e001-f2c1-3639-153b834ba668",
+    "name": "9e3a4772-e001-f2c1-3639-153b834ba668",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sign-in Issue / Sign-in account selection",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/5a410710-e9c8-c0fb-28c2-772f6821a1ca",
+    "name": "5a410710-e9c8-c0fb-28c2-772f6821a1ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sign-in Issue / Visual Studio subscription not recognized",
+    "id": "/providers/Microsoft.Support/services/cd9d74ec-8333-b326-f42f-303e223e04eb/problemClassifications/da8f5c5e-cbcd-b995-5539-7958b4be49f2",
+    "name": "da8f5c5e-cbcd-b995-5539-7958b4be49f2",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "displayName": "Hardware issues / Facing issues in configuring my hardware unit",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/e8855d2c-9829-d03b-96f7-65643e9f79d7",
+    "name": "e8855d2c-9829-d03b-96f7-65643e9f79d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware issues / Hardware unit is lost or damaged",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/5b62c785-2bfd-0098-360d-1aac58a956d0",
+    "name": "5b62c785-2bfd-0098-360d-1aac58a956d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware issues / Other hardware issues",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/0021b5dc-5888-169a-340a-81b883a50d6c",
+    "name": "0021b5dc-5888-169a-340a-81b883a50d6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ordering / Need to change shipping address on my order",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/fbb50dad-f13f-95d0-8bde-1a4d8d211293",
+    "name": "fbb50dad-f13f-95d0-8bde-1a4d8d211293",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ordering / Need to order multiple units of hardware",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/a3894d2a-63c8-7861-e194-55ec3ebd8549",
+    "name": "a3894d2a-63c8-7861-e194-55ec3ebd8549",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ordering / Need to ship hardware units to different locations",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/e1b36260-be98-5a9a-d9b7-0cd84a37b06b",
+    "name": "e1b36260-be98-5a9a-d9b7-0cd84a37b06b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ordering / Received incorrect hardware",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/9cfb2573-cca2-ac7b-f954-a746e9bbb44f",
+    "name": "9cfb2573-cca2-ac7b-f954-a746e9bbb44f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ordering / Track order status",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/e5819de7-022d-1f5a-b207-63ffb11010b6",
+    "name": "e5819de7-022d-1f5a-b207-63ffb11010b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ordering / Unable to place an order",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/89333dfc-ff8c-6025-c672-cab8324f24c1",
+    "name": "89333dfc-ff8c-6025-c672-cab8324f24c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Return and cancellation / Cancel my order",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/98f28ea8-d971-2213-ce70-9adba11d5230",
+    "name": "98f28ea8-d971-2213-ce70-9adba11d5230",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Return and cancellation / Return hardware",
+    "id": "/providers/Microsoft.Support/services/5b807b4a-60ff-3256-faf1-5934bd59b4b9/problemClassifications/07bbc663-26ce-d7ab-306e-786d803d48fb",
+    "name": "07bbc663-26ce-d7ab-306e-786d803d48fb",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

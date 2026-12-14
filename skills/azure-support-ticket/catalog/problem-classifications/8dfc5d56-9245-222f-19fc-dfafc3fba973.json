@@ -1,0 +1,236 @@
+[
+  {
+    "displayName": "Advanced Data Security Issues / Azure Sentinel",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/9735f79a-652b-b3fe-4314-fa0cc0a77a4c",
+    "name": "9735f79a-652b-b3fe-4314-fa0cc0a77a4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advanced Data Security Issues / Configuration or Setup",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/2eafeeb2-50ec-9b54-33ea-9b7b6c04abdf",
+    "name": "2eafeeb2-50ec-9b54-33ea-9b7b6c04abdf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advanced Data Security Issues / Security Anomalies or Threats",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/04af9052-4b67-03e4-f0e7-993b8d654585",
+    "name": "04af9052-4b67-03e4-f0e7-993b8d654585",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabled Server Connected Machine Agent Issues",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/7f260aa8-390f-3412-8d8d-0aa6e318b3d9",
+    "name": "7f260aa8-390f-3412-8d8d-0aa6e318b3d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / Other Non-SQL Engine service licensing and billing issues",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/6c29c5d8-2404-1e92-e922-2caf5f4200a6",
+    "name": "6c29c5d8-2404-1e92-e922-2caf5f4200a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / Other Non-SQL Engine service not appearing on portal",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/054f26a8-d676-4d8e-f502-2ee112042b84",
+    "name": "054f26a8-d676-4d8e-f502-2ee112042b84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / PBIRS Licensing and Billing Issues",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/57d8c84d-dfb9-e3c9-3de6-b51d4eeea395",
+    "name": "57d8c84d-dfb9-e3c9-3de6-b51d4eeea395",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / PBIRS not appearing on portal",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/87c399be-d2c2-c731-0dd1-f58a55dc84dd",
+    "name": "87c399be-d2c2-c731-0dd1-f58a55dc84dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / SSAS Licensing and Billing Issues",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/bbcbe9c4-a8ae-4081-5658-7e3268f7e1a9",
+    "name": "bbcbe9c4-a8ae-4081-5658-7e3268f7e1a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / SSAS not appearing on portal",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/cf8e9c2e-dfcb-9d25-40e4-5a7e70bfe930",
+    "name": "cf8e9c2e-dfcb-9d25-40e4-5a7e70bfe930",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / SSIS Licensing and Billing Issues",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/dc4e4a39-33ae-99b2-da2f-ee634a95fcab",
+    "name": "dc4e4a39-33ae-99b2-da2f-ee634a95fcab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / SSIS not appearing on portal",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/c69d551d-4695-1bf9-f422-6c2b5b52d5bf",
+    "name": "c69d551d-4695-1bf9-f422-6c2b5b52d5bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / SSRS Licensing and Billing Issues",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/7fffd9d8-d9a1-273d-173e-fc3049984905",
+    "name": "7fffd9d8-d9a1-273d-173e-fc3049984905",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc-enabling SSxS Services (SSAS, SSRS, SSIS, PBIRS, etc.) Issues / SSRS not appearing on portal",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/05933094-846a-033d-b784-e3eaff078629",
+    "name": "05933094-846a-033d-b784-e3eaff078629",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Licensing, Billing, or Disconnected Registration Issues / SQL Server  (ESU versions Only)",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/39275dec-5f54-ff8e-fc58-7f57eb561574",
+    "name": "39275dec-5f54-ff8e-fc58-7f57eb561574",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Licensing, Billing, or Disconnected Registration Issues / SQL Server  (Non-ESU versions Only)",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/83c0b74a-04c0-9f33-d013-9c848cdd2081",
+    "name": "83c0b74a-04c0-9f33-d013-9c848cdd2081",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Issues / Assess",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/15948f0c-51cf-ca98-9cf0-a082ee38ef7a",
+    "name": "15948f0c-51cf-ca98-9cf0-a082ee38ef7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Issues / LRS Data Migration",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/3f2717a7-01b5-5088-fac6-9fc4a0a5500b",
+    "name": "3f2717a7-01b5-5088-fac6-9fc4a0a5500b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Issues / MI Link Data Migration",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/034e9520-6032-2003-e9f4-d0018ca9caa8",
+    "name": "034e9520-6032-2003-e9f4-d0018ca9caa8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Issues / Monitoring and cutover",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/e7875db1-f003-a0a5-22a2-f724cb816623",
+    "name": "e7875db1-f003-a0a5-22a2-f724cb816623",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration Issues / Target Provisioning",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/ff45ae31-4d92-4960-4eac-30fcc8fc4d34",
+    "name": "ff45ae31-4d92-4960-4eac-30fcc8fc4d34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Linux) Issues / Register Azure Arc-enabled SQL Server Resource",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/91b0a916-7a98-48ef-dcab-62b6abff8527",
+    "name": "91b0a916-7a98-48ef-dcab-62b6abff8527",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Automated Backups",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/41d9bfe1-d5a4-ce5a-91be-1bfc282ba685",
+    "name": "41d9bfe1-d5a4-ce5a-91be-1bfc282ba685",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Automatic updates",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/84fe8d3d-1c69-0d6d-abf7-b24857bf9209",
+    "name": "84fe8d3d-1c69-0d6d-abf7-b24857bf9209",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Azure Arc SQL Extension and Resource Install,Deploy,Uninstall,Upgrade Only",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/89ddedcd-08ce-416c-bad8-2b44d206ac03",
+    "name": "89ddedcd-08ce-416c-bad8-2b44d206ac03",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Azure Arc SQL Extension Service (Start or Stop Issues, Extension Performance, Crashes, Dumps etc.)",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/5c8bf77e-cf75-e331-06d2-d8499c6e7b7d",
+    "name": "5c8bf77e-cf75-e331-06d2-d8499c6e7b7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Best Practices Assessment (BPA)",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/8e6302b8-a956-2662-ce9d-a8405250c277",
+    "name": "8e6302b8-a956-2662-ce9d-a8405250c277",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Client Connection Summary",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/897b65b3-2e44-d001-70f3-e070f2bad3ff",
+    "name": "897b65b3-2e44-d001-70f3-e070f2bad3ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Connectivity from On-Prem to Azure Arc (DPS, Telemetry, endpoints etc)",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/f0ecb261-cfc6-dee7-1c39-84bfd178aa21",
+    "name": "f0ecb261-cfc6-dee7-1c39-84bfd178aa21",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Databases or inventory not visible on portal",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/8a21b915-83de-f42c-2dc8-8e70a8da925b",
+    "name": "8a21b915-83de-f42c-2dc8-8e70a8da925b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Entra Auth Setup for SQL Server",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/9136570a-c20c-4312-339d-4e3f6b7f7121",
+    "name": "9136570a-c20c-4312-339d-4e3f6b7f7121",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Get SQL Installation Media",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/354327e8-45f2-8361-677c-9ef1ab4b791a",
+    "name": "354327e8-45f2-8361-677c-9ef1ab4b791a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Manage Always On Availability Group",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/1a77ecfa-0774-be82-1b02-c2c1175787fa",
+    "name": "1a77ecfa-0774-be82-1b02-c2c1175787fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Manage Always On Failover Cluster Instances (FCI)",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/d2c4fc01-a8fc-c6e9-8e34-d010836951f3",
+    "name": "d2c4fc01-a8fc-c6e9-8e34-d010836951f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Microsoft Purview Access Policies for SQL Server",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/517fb650-0383-07cf-97b6-a158d2298d9d",
+    "name": "517fb650-0383-07cf-97b6-a158d2298d9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Monitoring (Performance Dashboard Issues on Portal, Metrics not visible on portal, etc.)",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/bcfc8cf6-3949-707a-05e4-5e9d9ed81c9b",
+    "name": "bcfc8cf6-3949-707a-05e4-5e9d9ed81c9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Move Resource",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/157b2c00-6dfa-7fee-d423-2b0a10859a8e",
+    "name": "157b2c00-6dfa-7fee-d423-2b0a10859a8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Operate with  Least Privileges or other permission issues",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/85b48711-4255-208b-3614-45a32bb74953",
+    "name": "85b48711-4255-208b-3614-45a32bb74953",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server - Azure Arc Resource (Windows) Issues / Point in time restore issues",
+    "id": "/providers/Microsoft.Support/services/8dfc5d56-9245-222f-19fc-dfafc3fba973/problemClassifications/d5080063-ebad-84c5-549b-8e6387eef34f",
+    "name": "d5080063-ebad-84c5-549b-8e6387eef34f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

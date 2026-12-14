@@ -1,0 +1,482 @@
+[
+  {
+    "displayName": "Availability Set to VM Scale Set Migration Issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/7a77dda6-6721-f111-8341-000d3a11f1f6",
+    "name": "7a77dda6-6721-f111-8341-000d3a11f1f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Zones Issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/a9717332-d62f-af3b-62f4-db9b3fa49b13",
+    "name": "a9717332-d62f-af3b-62f4-db9b3fa49b13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Hybrid Use Benefit (HUB)",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/5ac83236-5ff2-aac1-514e-224d0f43940f",
+    "name": "5ac83236-5ff2-aac1-514e-224d0f43940f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Spot",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/1256a099-8d5f-2509-ab3b-70cf77a53723",
+    "name": "1256a099-8d5f-2509-ab3b-70cf77a53723",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Instance Mix Configuration",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/61f849de-36f1-e6c5-1cba-377c37fe028e",
+    "name": "61f849de-36f1-e6c5-1cba-377c37fe028e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Trusted Launch",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/ee1ed620-6a30-6d2d-bcce-0e048d4c8ec3",
+    "name": "ee1ed620-6a30-6d2d-bcce-0e048d4c8ec3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my instance / Failure to connect using RDP or SSH port",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/f42e531d-8908-d312-626b-c74ef16c53ca",
+    "name": "f42e531d-8908-d312-626b-c74ef16c53ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my instance / I have an issue with my public IP",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/732643c1-8280-128b-8f88-376c54927d1a",
+    "name": "732643c1-8280-128b-8f88-376c54927d1a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my instance / I need to reset my password",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/82ce9dff-9c13-1787-dc20-4f82073cfb10",
+    "name": "82ce9dff-9c13-1787-dc20-4f82073cfb10",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my instance / My configuration change impacted connectivity",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/44eb8616-48ab-587b-dfd5-38dca7ca2a56",
+    "name": "44eb8616-48ab-587b-dfd5-38dca7ca2a56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my instance / My instance is not booting",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/2cd5651a-7977-497c-bbc9-07a78233e63a",
+    "name": "2cd5651a-7977-497c-bbc9-07a78233e63a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my instance / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/d0e19ffb-72f3-3779-2044-670b33237406",
+    "name": "d0e19ffb-72f3-3779-2044-670b33237406",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my instance / Troubleshoot my instance firewall",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/24738a59-1ad8-a563-ed0c-2664f1848422",
+    "name": "24738a59-1ad8-a563-ed0c-2664f1848422",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my instance / Troubleshoot my network security group (NSG)",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/2a877768-4964-8fd3-acec-bbc5a8a199ee",
+    "name": "2a877768-4964-8fd3-acec-bbc5a8a199ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create new scale set / I am unable to deploy a captured or generalized image",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/53faf6dd-646b-71fd-7936-e0b58afb5bf0",
+    "name": "53faf6dd-646b-71fd-7936-e0b58afb5bf0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create new scale set / I need guidance preparing an image",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/437532d7-8287-1513-40dc-483b9f57fc50",
+    "name": "437532d7-8287-1513-40dc-483b9f57fc50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create new scale set / I received a provisioning or deployment timeout error",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/4196a8bf-8505-d865-a50e-1810d5d50f2b",
+    "name": "4196a8bf-8505-d865-a50e-1810d5d50f2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create new scale set / I received an allocation failure",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/3039b7a5-28ea-f202-d50e-4aea23a313a9",
+    "name": "3039b7a5-28ea-f202-d50e-4aea23a313a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create new scale set / Image deprecation",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/e9bca6c9-59ce-646a-a795-17c1b3651c59",
+    "name": "e9bca6c9-59ce-646a-a795-17c1b3651c59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create new scale set / My desired region or VMSS size is unavailable",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/fc467225-efc0-9920-c752-93def9bd3ff0",
+    "name": "fc467225-efc0-9920-c752-93def9bd3ff0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create new scale set / Size retirement",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/9adfe089-c041-2268-e690-2cfb9386b629",
+    "name": "9adfe089-c041-2268-e690-2cfb9386b629",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create new scale set / Troubleshoot marketplace image deployment failures",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/8db09ac1-76d4-45e1-7cdb-470890b22228",
+    "name": "8db09ac1-76d4-45e1-7cdb-470890b22228",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create new scale set / Troubleshoot my ARM template error",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/ebb6a13a-9231-f5b8-173d-31f43a3f36c0",
+    "name": "ebb6a13a-9231-f5b8-173d-31f43a3f36c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot delete my scaleset or instances",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/9d714baf-9703-1e2e-4dbf-f28613102dbf",
+    "name": "9d714baf-9703-1e2e-4dbf-f28613102dbf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my instances / I am unable to resize my scale set",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/0bb29dd2-faa1-4988-7551-52d4cf082843",
+    "name": "0bb29dd2-faa1-4988-7551-52d4cf082843",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my instances / I received a disk related error",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/4ee18ef7-4858-5166-25e0-e4b99044bb88",
+    "name": "4ee18ef7-4858-5166-25e0-e4b99044bb88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my instances / I received an allocation failure",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/a4eb70ac-df90-47d5-ad30-6dbdca3448fe",
+    "name": "a4eb70ac-df90-47d5-ad30-6dbdca3448fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my instances / My instance is not booting",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/fee8ecf8-15a8-b846-4c88-dfaf24112908",
+    "name": "fee8ecf8-15a8-b846-4c88-dfaf24112908",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my instances / My instance is stuck in updating state",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/ff11ec6d-e402-03d1-69a2-2ca229a268b5",
+    "name": "ff11ec6d-e402-03d1-69a2-2ca229a268b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my instances / My instance is unresponsive to start or stop operations",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/433958cc-89e1-422a-cd83-b8b1f24d6f6b",
+    "name": "433958cc-89e1-422a-cd83-b8b1f24d6f6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my instances / My scale set start or stop operation failed",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/8739dd2e-3f1c-a1a4-6240-590aebf9ed06",
+    "name": "8739dd2e-3f1c-a1a4-6240-590aebf9ed06",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot update my scale set / Cannot update my scale set model",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/218e397c-ecc6-5d2e-1352-9aadd85a4483",
+    "name": "218e397c-ecc6-5d2e-1352-9aadd85a4483",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot update my scale set / Instances in a failed state",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/48210b40-ee9a-1af7-4d78-6500540f59bd",
+    "name": "48210b40-ee9a-1af7-4d78-6500540f59bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot update my scale set / Issue with Automatic OS Upgrade",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/645e8157-b5eb-76db-fe10-d4e0cff2254b",
+    "name": "645e8157-b5eb-76db-fe10-d4e0cff2254b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot update my scale set / Issues using a custom image",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/7128c559-2312-dd9f-274f-d1417b4e7682",
+    "name": "7128c559-2312-dd9f-274f-d1417b4e7682",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot update my scale set / Migration from VMSS Regional to Zonal",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/d2459999-0c43-f111-88b4-000d3a14159b",
+    "name": "d2459999-0c43-f111-88b4-000d3a14159b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot update my scale set / My change is not applying to my instances",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/66f4002a-8297-3dc9-56a1-1dce307cc8ac",
+    "name": "66f4002a-8297-3dc9-56a1-1dce307cc8ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot update my scale set / My instance update is blocked due to an extension failure",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/c1f0fc5b-ec52-836c-947f-1cf14bbe4a30",
+    "name": "c1f0fc5b-ec52-836c-947f-1cf14bbe4a30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot update my scale set / VMSS is stuck in Updating State",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/7dd15940-edee-c5a3-3598-f88dd9c3e618",
+    "name": "7dd15940-edee-c5a3-3598-f88dd9c3e618",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute-VM (cores-vCPUs) subscription limit increases",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/9a95e3ee-5017-a531-f8bf-0313a62b9955",
+    "name": "9a95e3ee-5017-a531-f8bf-0313a62b9955",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring monitoring alerts",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/e53f61aa-bd8b-5b53-6482-165906f30a3c",
+    "name": "e53f61aa-bd8b-5b53-6482-165906f30a3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / 3rd Party (non-Microsoft) extension issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/18f32a81-0ccb-d495-d4f6-73a9a02ecf8c",
+    "name": "18f32a81-0ccb-d495-d4f6-73a9a02ecf8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / Azure Active Directory Login extension issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/d7d20be8-ebdf-d4b1-bafa-d635b1dc5743",
+    "name": "d7d20be8-ebdf-d4b1-bafa-d635b1dc5743",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / Azure Custom Script (CSE) extension issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/1dcbbf98-079f-07ef-3abd-52426e57774d",
+    "name": "1dcbbf98-079f-07ef-3abd-52426e57774d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / Azure Desired State Configuration (DSC) extension issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/dddc720f-ee38-73a0-b4b2-28ccf0a33350",
+    "name": "dddc720f-ee38-73a0-b4b2-28ccf0a33350",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / Azure Diagnostics Extension issue (VMSS)",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/b9ba19f0-0680-8825-f4d3-d7a0d1b31e44",
+    "name": "b9ba19f0-0680-8825-f4d3-d7a0d1b31e44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / Azure Disk Encryption (ADE) extension issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/21256832-d9fe-0b31-02ff-ab330cfb6ce8",
+    "name": "21256832-d9fe-0b31-02ff-ab330cfb6ce8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / Azure Monitor Agent (AMA) extension issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/38b75c38-01da-d507-dba9-930e661c40fd",
+    "name": "38b75c38-01da-d507-dba9-930e661c40fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / Microsoft Antimalware (security) extension issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/7c33ffc7-d9d6-163e-515f-3cb9db6f015f",
+    "name": "7c33ffc7-d9d6-163e-515f-3cb9db6f015f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / Run-Command extension issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/633e6485-8959-0a7f-e884-16aeb252dd53",
+    "name": "633e6485-8959-0a7f-e884-16aeb252dd53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / VM Access (enablevmaccess) extension issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/c1d8cef8-45a4-d7a7-afc7-3f372b6dcc45",
+    "name": "c1d8cef8-45a4-d7a7-afc7-3f372b6dcc45",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions not operating correctly / VM Guest Agent issue (crash, not upgrading, or not connecting)",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/de43c60e-41bc-b7f6-7f5e-33958b34752b",
+    "name": "de43c60e-41bc-b7f6-7f5e-33958b34752b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with automatic instance repairs",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/91bc0968-15ef-b89e-508e-23abc069d38f",
+    "name": "91bc0968-15ef-b89e-508e-23abc069d38f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Flexible Orchestration",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/7a976faf-d433-740c-50bf-f2660969a347",
+    "name": "7a976faf-d433-740c-50bf-f2660969a347",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load Balancer issues or questions / Assistance with health probes",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/49b038a0-7dd3-a90f-d60b-104bf28913b7",
+    "name": "49b038a0-7dd3-a90f-d60b-104bf28913b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load Balancer issues or questions / Help adding or removing a Load Balancer",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/d87bdb67-b9ed-7a9a-9fde-9192026f00fc",
+    "name": "d87bdb67-b9ed-7a9a-9fde-9192026f00fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load Balancer issues or questions / Help increasing my NAT pool",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/d18f8b23-c713-5285-d8f1-91fd8287f66e",
+    "name": "d18f8b23-c713-5285-d8f1-91fd8287f66e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load Balancer issues or questions / Issue with Public IP",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/9ed4b878-b6fe-32a8-10d7-4b9c1b371e3c",
+    "name": "9ed4b878-b6fe-32a8-10d7-4b9c1b371e3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My instance was restarted or stopped unexpectedly / Help diagnose my instance restart issue",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/eb888ccd-c709-1106-5c2e-a0078b55eaa0",
+    "name": "eb888ccd-c709-1106-5c2e-a0078b55eaa0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My instance was restarted or stopped unexpectedly / My guest OS is causing restarts",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/c07d8380-25b4-37d0-6f9c-57e893dfc6b2",
+    "name": "c07d8380-25b4-37d0-6f9c-57e893dfc6b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My instance was restarted or stopped unexpectedly / Request Root Cause Statement for recent availability impact",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/871816c7-0fd7-972c-6fed-fcdcded0d950",
+    "name": "871816c7-0fd7-972c-6fed-fcdcded0d950",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My instance was restarted or stopped unexpectedly / Troubleshoot Windows Update issues in my instance",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/e1099306-faeb-b279-8724-7bc71657ca16",
+    "name": "e1099306-faeb-b279-8724-7bc71657ca16",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance Issues / CPU usage is higher than expected",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/f8202a88-d33b-8470-e95c-466900032c50",
+    "name": "f8202a88-d33b-8470-e95c-466900032c50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance Issues / Disk throughput or IOPS are lower than expected",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/e5f93b37-f11e-885c-2078-313baa77d2c3",
+    "name": "e5f93b37-f11e-885c-2078-313baa77d2c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance Issues / Memory usage is higher than expected",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/9291db2e-5419-e045-2b70-808ecac7a1cd",
+    "name": "9291db2e-5419-e045-2b70-808ecac7a1cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance Issues / Network throughput is slower than expected",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/345af6b3-dbe0-f1d2-0e9b-8caf8a73df76",
+    "name": "345af6b3-dbe0-f1d2-0e9b-8caf8a73df76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure) / Questions on Azure-Maintenance-Control feature",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/5277a2d0-208b-a32a-da9c-54616df54b86",
+    "name": "5277a2d0-208b-a32a-da9c-54616df54b86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure) / Questions on Service Health Dashboard(Maintenance)",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/9f0cfea2-9560-ee65-ab81-86a12438e626",
+    "name": "9f0cfea2-9560-ee65-ab81-86a12438e626",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure) / Questions on VM Maintenance schedule(no TrackingID)",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/633fffda-0488-1c3d-5813-c01bc802fdcc",
+    "name": "633fffda-0488-1c3d-5813-c01bc802fdcc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure) / Questions on VMs Scheduled in Maintenance window",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/261e609a-8e4c-e8c3-dfb4-113786f77bf1",
+    "name": "261e609a-8e4c-e8c3-dfb4-113786f77bf1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scaling issue when using scale-in policy",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/88d00586-9517-3024-4f46-0b40fb1d9e86",
+    "name": "88d00586-9517-3024-4f46-0b40fb1d9e86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scaling issue with my scale set / My auto-scale trigger is not working as expected",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/d267816d-11ee-0723-a6ea-24ad07d1e6e8",
+    "name": "d267816d-11ee-0723-a6ea-24ad07d1e6e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scaling issue with my scale set / My issue is with scaling in",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/4823a11b-f32f-23da-1d94-00d26499fa62",
+    "name": "4823a11b-f32f-23da-1d94-00d26499fa62",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scaling issue with my scale set / My issue is with scaling out",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/06328c16-1b5b-1902-8dde-26c681f12051",
+    "name": "06328c16-1b5b-1902-8dde-26c681f12051",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scaling issue with my scale set / Need guidance with auto scaling",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/f55585ae-e8ec-325b-3e86-ebf4acdee88d",
+    "name": "f55585ae-e8ec-325b-3e86-ebf4acdee88d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Disk Management / Attaching or detaching virtual disks",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/8cba494a-731b-94d8-9024-5655f572d57b",
+    "name": "8cba494a-731b-94d8-9024-5655f572d57b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Disk Management / Creating or deleting virtual disk",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/9fd3152d-6587-c81f-b0a6-636bcd644ef2",
+    "name": "9fd3152d-6587-c81f-b0a6-636bcd644ef2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Disk Management / Issue with shared disks",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/c67665ac-d705-7c1c-2fdc-acaf2a58e179",
+    "name": "c67665ac-d705-7c1c-2fdc-acaf2a58e179",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Disk Management / My problem is not listed above",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/0c41ebbd-4f70-a0cb-c305-b037c5e8c4e2",
+    "name": "0c41ebbd-4f70-a0cb-c305-b037c5e8c4e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Disk Management / Resizing a virtual disk",
+    "id": "/providers/Microsoft.Support/services/e9e31931-21fa-d50a-e6e7-e37d5d784591/problemClassifications/094b604d-e7d1-5b3e-bf95-3cb7c5197621",
+    "name": "094b604d-e7d1-5b3e-bf95-3cb7c5197621",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

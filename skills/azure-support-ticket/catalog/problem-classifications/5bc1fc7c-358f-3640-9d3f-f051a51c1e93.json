@@ -1,0 +1,236 @@
+[
+  {
+    "displayName": "Authentication and Authorization / Azure AD sign-in issues and access management",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/38eb2c61-7bab-b837-f1c5-52a07b4ba696",
+    "name": "38eb2c61-7bab-b837-f1c5-52a07b4ba696",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Built-in authentication",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/247a7904-987c-c6bf-564b-21a5aa93200e",
+    "name": "247a7904-987c-c6bf-564b-21a5aa93200e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Developing apps with Azure AD or Microsoft identity platform",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/beb14f1f-9a20-9a7e-9ae4-faffb8c4f50c",
+    "name": "beb14f1f-9a20-9a7e-9ae4-faffb8c4f50c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Managed Identity Integration",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/86a2e0b5-502e-34b9-6bb0-67874b7fe26d",
+    "name": "86a2e0b5-502e-34b9-6bb0-67874b7fe26d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance issues / App down or reporting errors",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/89078458-1242-2c5c-bc68-036424b50731",
+    "name": "89078458-1242-2c5c-bc68-036424b50731",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance issues / App experiencing high CPU",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/43d8b2a7-0b58-f0fb-109a-df7e35b89984",
+    "name": "43d8b2a7-0b58-f0fb-109a-df7e35b89984",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance issues / App experiencing high memory usage",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/ffab82ee-db70-146c-969e-1695fea246ab",
+    "name": "ffab82ee-db70-146c-969e-1695fea246ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance issues / App slow",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/b912acba-8bf1-7f62-0536-5cd3bbc6ab30",
+    "name": "b912acba-8bf1-7f62-0536-5cd3bbc6ab30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance issues / Health probes",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/55cce06f-2069-42f2-141a-202bce0ae164",
+    "name": "55cce06f-2069-42f2-141a-202bce0ae164",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance issues / Outbound connections from my app are failing",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/22b59836-6150-3b65-806f-6ec33988175a",
+    "name": "22b59836-6150-3b65-806f-6ec33988175a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance issues / Resiliency",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/302db003-2f1b-d016-82f2-d2ed9bc8b931",
+    "name": "302db003-2f1b-d016-82f2-d2ed9bc8b931",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Deleting resources",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/2a096a04-ed2d-f111-88b4-0022482fb63b",
+    "name": "2a096a04-ed2d-f111-88b4-0022482fb63b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Ingress",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/cdaf280b-d112-8f15-b20a-bce707fc2cef",
+    "name": "cdaf280b-d112-8f15-b20a-bce707fc2cef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Revisions (view, activate, deactivate, use)",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/2b1f72cc-7808-4271-f19b-9b1000d1a7be",
+    "name": "2b1f72cc-7808-4271-f19b-9b1000d1a7be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Scaling",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/386e9cf1-c3bc-c855-94d9-da74a783e1c9",
+    "name": "386e9cf1-c3bc-c855-94d9-da74a783e1c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Secrets and environment variables",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/19afd47b-fb11-9c2a-0ce2-10e92117e9c0",
+    "name": "19afd47b-fb11-9c2a-0ce2-10e92117e9c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Storage mounts",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/2e096a04-ed2d-f111-88b4-0022482fb63b",
+    "name": "2e096a04-ed2d-f111-88b4-0022482fb63b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Container Apps on Arc / Container App on Arc Environment setup fails",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/e50a7a7b-57c2-aa62-a09b-1c125c4e43d3",
+    "name": "e50a7a7b-57c2-aa62-a09b-1c125c4e43d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Container Apps on Arc / Container App on Arc extension setup fails",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/bcb799db-1e06-867c-3f83-81e26b22eb1c",
+    "name": "bcb799db-1e06-867c-3f83-81e26b22eb1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / ARM template (creating Container Apps and Environments)",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/9309c893-c05c-50c4-5617-abf410deae3c",
+    "name": "9309c893-c05c-50c4-5617-abf410deae3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Azure CLI  (creating Container Apps and Environments)",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/0a28ef11-a97b-9433-3e40-860e4fd96136",
+    "name": "0a28ef11-a97b-9433-3e40-860e4fd96136",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Configure and pull containers",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/40b494ad-f5cc-26a9-de35-8ca7babdcf27",
+    "name": "40b494ad-f5cc-26a9-de35-8ca7babdcf27",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Creating Container Apps and Environments (via Azure Portal)",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/d6ea2668-f297-f145-cb24-2ff2accdf727",
+    "name": "d6ea2668-f297-f145-cb24-2ff2accdf727",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Deploying Container App Environment with VNET fails",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/2fe3e57c-f07e-612c-7862-f2c2e1ae3ae6",
+    "name": "2fe3e57c-f07e-612c-7862-f2c2e1ae3ae6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dynamic Sessions",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/8f8cc9e7-c048-72ca-e07d-4e5b70a223ea",
+    "name": "8f8cc9e7-c048-72ca-e07d-4e5b70a223ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Function App / Function App down or reporting errors",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/89cf4f85-7b29-e37a-b0cb-df852c4a0aea",
+    "name": "89cf4f85-7b29-e37a-b0cb-df852c4a0aea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Function App / Function failed to trigger",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/7a2c0416-8c06-7b12-ccc4-ec97561088bc",
+    "name": "7a2c0416-8c06-7b12-ccc4-ec97561088bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Function App / Functions processing latency",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/d14af79e-4748-7df2-c92c-e07e1375093f",
+    "name": "d14af79e-4748-7df2-c92c-e07e1375093f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Function App / Scaling",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/1a305924-aec6-20e7-4618-4e1ca13b65b1",
+    "name": "1a305924-aec6-20e7-4618-4e1ca13b65b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Web App for Containers",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/bb511941-e1a8-0479-9073-a4afed016165",
+    "name": "bb511941-e1a8-0479-9073-a4afed016165",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/5feccc3d-629a-704b-8f31-ed98974a89c2",
+    "name": "5feccc3d-629a-704b-8f31-ed98974a89c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring resources / Log Analytics",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/25e34dc0-e526-ea88-359d-ce1b43967c63",
+    "name": "25e34dc0-e526-ea88-359d-ce1b43967c63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring resources / Metrics are not available or are incorrect",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/e422ab68-33c6-38be-58c7-70f889ca62cb",
+    "name": "e422ab68-33c6-38be-58c7-70f889ca62cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Configuring Private Endpoints on Container Apps",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/d73aa56e-2f78-cff5-cf8a-43e43e6dc3e1",
+    "name": "d73aa56e-2f78-cff5-cf8a-43e43e6dc3e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Outbound connectivity to private or integrated network resources",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/e25efec3-06e8-dd92-2d96-ac02f5db84c2",
+    "name": "e25efec3-06e8-dd92-2d96-ac02f5db84c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / VNET Connectivity to Container App Environment not working",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/3e25f143-d5fd-0dae-a874-b3e1baeddede",
+    "name": "3e25f143-d5fd-0dae-a874-b3e1baeddede",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota request (Cores, Environment Count, Gpus)",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/ef5b1e3f-d2c2-1a20-e31d-fb4ccce3c60d",
+    "name": "ef5b1e3f-d2c2-1a20-e31d-fb4ccce3c60d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Unable to add or remove TLS or SSL binding",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/7448e653-150e-7bbe-0a46-fb6acc759be5",
+    "name": "7448e653-150e-7bbe-0a46-fb6acc759be5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Unable to configure Custom Domain",
+    "id": "/providers/Microsoft.Support/services/5bc1fc7c-358f-3640-9d3f-f051a51c1e93/problemClassifications/11e967e3-795c-0e68-2b9f-8eaa977831a1",
+    "name": "11e967e3-795c-0e68-2b9f-8eaa977831a1",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

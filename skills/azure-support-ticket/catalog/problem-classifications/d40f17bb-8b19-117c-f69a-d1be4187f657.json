@@ -1,0 +1,374 @@
+[
+  {
+    "displayName": "Application Code / .NET",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/b538c9c4-e601-79b8-a9fc-f851ed435d7c",
+    "name": "b538c9c4-e601-79b8-a9fc-f851ed435d7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code / Java SE",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/15f53463-7304-4e29-9c11-6fa372684c0d",
+    "name": "15f53463-7304-4e29-9c11-6fa372684c0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code / node.js",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/b02d880f-7085-2264-c303-ab217cb0b6c2",
+    "name": "b02d880f-7085-2264-c303-ab217cb0b6c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code / PHP",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/b5a5b208-00dd-0f1e-6919-2dcd86c6a8f0",
+    "name": "b5a5b208-00dd-0f1e-6919-2dcd86c6a8f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code / Python",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/249e5026-8e92-fa39-fc82-ecd2f24f57d6",
+    "name": "249e5026-8e92-fa39-fc82-ecd2f24f57d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code / Tomcat",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/21ad19cc-ffbc-9008-a50b-edee4266e1ed",
+    "name": "21ad19cc-ffbc-9008-a50b-edee4266e1ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code / WordPress",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/3bfe86ce-d5d9-d175-e090-04681ef1e7cc",
+    "name": "3bfe86ce-d5d9-d175-e090-04681ef1e7cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Application issues post deployment",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/ec702091-502c-38c0-cb65-49728514466e",
+    "name": "ec702091-502c-38c0-cb65-49728514466e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / ARM template",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/e1b78b74-c4c2-8940-8d2a-bca4b83f4f75",
+    "name": "e1b78b74-c4c2-8940-8d2a-bca4b83f4f75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Azure DevOps - Configuring Pipelines",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/d01f2e07-def8-c7fd-e0fa-4d8dea9a0ece",
+    "name": "d01f2e07-def8-c7fd-e0fa-4d8dea9a0ece",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Azure DevOps - Deploying Application Code",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/f3432830-40bd-5ce3-a1bc-be073755f92d",
+    "name": "f3432830-40bd-5ce3-a1bc-be073755f92d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Container Registry",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/4335cba6-2876-3d52-7807-7e2b16024499",
+    "name": "4335cba6-2876-3d52-7807-7e2b16024499",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Developer tools (Azure CLI, Visual Studio, VS Code, plugins, etc.)",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/f5161369-8242-a851-53f6-65e5aab5df56",
+    "name": "f5161369-8242-a851-53f6-65e5aab5df56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / FTP",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/e7011e0d-c90b-55b6-a13f-3c1e37e28ad7",
+    "name": "e7011e0d-c90b-55b6-a13f-3c1e37e28ad7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / GitHub, Bitbucket",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/aa716ce0-eded-5227-2856-c7ac10379635",
+    "name": "aa716ce0-eded-5227-2856-c7ac10379635",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Azure AD sign-in issues and access management",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/bbcc8f30-3f58-55cf-6372-b64b2ec4cd66",
+    "name": "bbcc8f30-3f58-55cf-6372-b64b2ec4cd66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Azure App Service built-in authentication",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/26a37dbd-8afa-c407-463a-e95780ab341e",
+    "name": "26a37dbd-8afa-c407-463a-e95780ab341e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Developing apps with Azure AD or Microsoft identity platform",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/71517846-0dfb-c8a3-3861-9798bb6e211c",
+    "name": "71517846-0dfb-c8a3-3861-9798bb6e211c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Managed Identity Integration",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/df420083-01a9-9efc-e93c-969f06d50f51",
+    "name": "df420083-01a9-9efc-e93c-969f06d50f51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / OpenID Connect provider",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/11c2914f-3791-d334-948a-c8127bebd05b",
+    "name": "11c2914f-3791-d334-948a-c8127bebd05b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability, Performance, and Application Issues / Outbound connections from my app are failing",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/78f0ae8b-baf8-3c40-bc17-69e8e650cab1",
+    "name": "78f0ae8b-baf8-3c40-bc17-69e8e650cab1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability, Performance, and Application Issues / Remote debugging",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/96163a10-a151-27b5-d106-6fa85df97786",
+    "name": "96163a10-a151-27b5-d106-6fa85df97786",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability, Performance, and Application Issues / Web app down or reporting errors",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/b1a28f6c-80ce-cc3a-67b1-0c9dbe6fbd41",
+    "name": "b1a28f6c-80ce-cc3a-67b1-0c9dbe6fbd41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability, Performance, and Application Issues / Web app experiencing high CPU",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/4e7d613c-0433-d2d0-b7c2-319d1a8cd5ff",
+    "name": "4e7d613c-0433-d2d0-b7c2-319d1a8cd5ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability, Performance, and Application Issues / Web app experiencing high memory usage",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/d4ae6b38-e966-eda1-2c59-e15185ab79cf",
+    "name": "d4ae6b38-e966-eda1-2c59-e15185ab79cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability, Performance, and Application Issues / Web app restarted",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/1644e943-dc7b-9f03-f09a-4fb143bd15fd",
+    "name": "1644e943-dc7b-9f03-f09a-4fb143bd15fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability, Performance, and Application Issues / Web app slow",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/073faf36-1459-83df-6c6e-dfbf8c8a7e19",
+    "name": "073faf36-1459-83df-6c6e-dfbf8c8a7e19",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Load Testing - managing or executing load test",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/64a54df8-9a17-41b6-87b0-eaf29ca76bd4",
+    "name": "64a54df8-9a17-41b6-87b0-eaf29ca76bd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Accessing app using SSH",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/07572175-b8cb-c4e4-f36c-9be9e16375fb",
+    "name": "07572175-b8cb-c4e4-f36c-9be9e16375fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Backup and Restore",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/4492138d-29cc-8eb9-a488-aff17ca7a47e",
+    "name": "4492138d-29cc-8eb9-a488-aff17ca7a47e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Bring your own storage",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/08b03779-5324-6042-011f-c014308c6015",
+    "name": "08b03779-5324-6042-011f-c014308c6015",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Configuring Cross-Origin Resource Sharing (CORS)",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/f7021401-8a6f-6f13-054a-2657b184a22a",
+    "name": "f7021401-8a6f-6f13-054a-2657b184a22a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Creating or deleting resources",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/142c617e-0c05-2a3a-f845-84f06dd5845f",
+    "name": "142c617e-0c05-2a3a-f845-84f06dd5845f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Deployment slots (create, swap, and so on)",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/3805081a-d54d-0ae4-0e44-00bc57955f88",
+    "name": "3805081a-d54d-0ae4-0e44-00bc57955f88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Moving resources",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/a37f93e3-898d-50e3-c317-adffd0cd59f6",
+    "name": "a37f93e3-898d-50e3-c317-adffd0cd59f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Scaling",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/f74bc6a9-9121-a60e-8838-3850012e124c",
+    "name": "f74bc6a9-9121-a60e-8838-3850012e124c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Docker Containers / Docker container continuous integration",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/608f625f-53a4-07f9-dccb-16d6acd1b29a",
+    "name": "608f625f-53a4-07f9-dccb-16d6acd1b29a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Docker Containers / Docker container startup and configuration",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/9a74ef7b-72cc-798d-11be-755e9b41aab1",
+    "name": "9a74ef7b-72cc-798d-11be-755e9b41aab1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Docker Containers / Multi-containers",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/2eeb4540-0d1d-9c27-0309-987d1a1c7284",
+    "name": "2eeb4540-0d1d-9c27-0309-987d1a1c7284",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring resources, using metrics, logs, and alerts / Alerts and Action Groups",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/739f6956-ddaf-bfc0-1ff3-30edd265f4af",
+    "name": "739f6956-ddaf-bfc0-1ff3-30edd265f4af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring resources, using metrics, logs, and alerts / Application Insights",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/a08648df-dd5a-4388-4f5a-273c572bf3c0",
+    "name": "a08648df-dd5a-4388-4f5a-273c572bf3c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring resources, using metrics, logs, and alerts / Log Analytics",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/e954b283-0d1c-6f64-5a01-359042ad45aa",
+    "name": "e954b283-0d1c-6f64-5a01-359042ad45aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring resources, using metrics, logs, and alerts / Metrics are not available or are incorrect",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/9808970c-f07a-4ec5-5f99-5110cb7c56dc",
+    "name": "9808970c-f07a-4ec5-5f99-5110cb7c56dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Configuring App Service with App Gateway, Front Door, or Traffic Manager",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/48ba162e-edba-77bc-7fc9-24b6e4a61598",
+    "name": "48ba162e-edba-77bc-7fc9-24b6e4a61598",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Configuring hybrid connections with App Service",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/a2d35187-82d3-d22f-d8d0-35426974b247",
+    "name": "a2d35187-82d3-d22f-d8d0-35426974b247",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Configuring Private Endpoints or Service Endpoints on App Service",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/37e4caa6-4c90-8314-0451-e75a8e3c58dd",
+    "name": "37e4caa6-4c90-8314-0451-e75a8e3c58dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Configuring VNET integration with App Service",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/2b508ce1-e160-1a35-6355-71172d0af5b0",
+    "name": "2b508ce1-e160-1a35-6355-71172d0af5b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Issues with inbound Access Restrictions",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/58f128e1-8460-4ef8-6d3e-2aa5e9a852bb",
+    "name": "58f128e1-8460-4ef8-6d3e-2aa5e9a852bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Outbound connectivity to private or integrated network resources",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/bafd9de9-bbe7-5366-efbd-3e845db6e1ae",
+    "name": "bafd9de9-bbe7-5366-efbd-3e845db6e1ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Questions about inbound and outbound IPs",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/21139788-ff13-65a1-47fa-47f26f2a736d",
+    "name": "21139788-ff13-65a1-47fa-47f26f2a736d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with WebJobs / Cannot create WebJobs",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/7639689b-b954-c405-d84f-6ea99f62af83",
+    "name": "7639689b-b954-c405-d84f-6ea99f62af83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with WebJobs / WebJobs is crashing, failing, or stopping",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/0f30f225-4fe0-78a8-ad26-f0dfea6f7d5f",
+    "name": "0f30f225-4fe0-78a8-ad26-f0dfea6f7d5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with WebJobs / WebJobs SDK",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/c5785e6e-b90a-b108-99d5-5147c5443f53",
+    "name": "c5785e6e-b90a-b108-99d5-5147c5443f53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Questions about App Service security",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/06da466c-7b74-6e3b-9db9-e654fb52a574",
+    "name": "06da466c-7b74-6e3b-9db9-e654fb52a574",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Connection issues with SSL or TLS",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/4a9c7d62-97b4-6786-64bd-2b2cbcf00436",
+    "name": "4a9c7d62-97b4-6786-64bd-2b2cbcf00436",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Issues importing Key Vault certificates",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/218ba32f-193e-1b26-aef2-261ee3325a36",
+    "name": "218ba32f-193e-1b26-aef2-261ee3325a36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Issues with App Service Certificates",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/84a6bb2f-6ee6-5955-3264-689232f3efd8",
+    "name": "84a6bb2f-6ee6-5955-3264-689232f3efd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Issues with App Service Domains",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/37a25e53-76eb-5a3e-e0a3-c78fc3edac4d",
+    "name": "37a25e53-76eb-5a3e-e0a3-c78fc3edac4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Issues with Managed Certificates",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/824eb50d-80b7-dbf7-21f6-d19615274180",
+    "name": "824eb50d-80b7-dbf7-21f6-d19615274180",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Issues with uploading certificates",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/ae22ff5e-0c0d-e67e-3636-8fdf5a38873f",
+    "name": "ae22ff5e-0c0d-e67e-3636-8fdf5a38873f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Unable to add or remove TLS or SSL binding",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/f5c91fd3-3ed6-2f46-263b-8b52541b8ba4",
+    "name": "f5c91fd3-3ed6-2f46-263b-8b52541b8ba4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL, Certificates and Domains / Unable to configure Custom Domain",
+    "id": "/providers/Microsoft.Support/services/d40f17bb-8b19-117c-f69a-d1be4187f657/problemClassifications/4de1702e-f1f6-4962-6616-65a6c53615d9",
+    "name": "4de1702e-f1f6-4962-6616-65a6c53615d9",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

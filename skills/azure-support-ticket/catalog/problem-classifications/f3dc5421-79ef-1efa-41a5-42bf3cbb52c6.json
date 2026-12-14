@@ -1,0 +1,314 @@
+[
+  {
+    "displayName": "Account Review / Account Review Team",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/1e414137-5532-aa1c-d48a-5a6b6a3d44a4",
+    "name": "1e414137-5532-aa1c-d48a-5a6b6a3d44a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Account Review / Proactive Review Team",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/b796eada-8245-722a-8ea1-e2841fd3913a",
+    "name": "b796eada-8245-722a-8ea1-e2841fd3913a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Account Review / Request for subscription limit exception",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/37df77d3-190c-0431-1b74-770366671358",
+    "name": "37df77d3-190c-0431-1b74-770366671358",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Account Review / Security Review Team",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/c90b746a-b8a5-8a7c-f3aa-03be372f2c11",
+    "name": "c90b746a-b8a5-8a7c-f3aa-03be372f2c11",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Benefits - Offers / Activation or extension request",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/5669bc09-f3a6-e210-c628-bf92dab0e8d3",
+    "name": "5669bc09-f3a6-e210-c628-bf92dab0e8d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Benefits - Offers / Entitlement check",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/5ff3df11-f08f-dd95-c415-f00522bb7bb1",
+    "name": "5ff3df11-f08f-dd95-c415-f00522bb7bb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Benefits - Offers / My Visual Studio subscription was cancelled",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/e9dae443-201f-44fe-5669-0be4e07a0f0b",
+    "name": "e9dae443-201f-44fe-5669-0be4e07a0f0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Benefits - Offers / Sponsorship request",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/fc98f53e-fccf-ef08-1bc3-62f9da00b628",
+    "name": "fc98f53e-fccf-ef08-1bc3-62f9da00b628",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Benefits - Offers / Transfer my Visual Studio benefit or subscription to another user",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/30f59486-4dac-c74e-4ffa-8c50e2d664c3",
+    "name": "30f59486-4dac-c74e-4ffa-8c50e2d664c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cancel or switch my subscription / Cancelled a subscription but still getting charged",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/9c4e502d-6214-e150-c39c-50ba9f623b29",
+    "name": "9c4e502d-6214-e150-c39c-50ba9f623b29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cancel or switch my subscription / Cancelled incorrect subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/793ec822-19e8-38a7-9148-d857bb287167",
+    "name": "793ec822-19e8-38a7-9148-d857bb287167",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cancel or switch my subscription / Help me delete my Azure tenant",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/4493e8a7-d4b4-e581-c6f6-ce53497345be",
+    "name": "4493e8a7-d4b4-e581-c6f6-ce53497345be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cancel or switch my subscription / Help me delete subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/cc6da2b2-943f-0ad0-05c7-d28f72091296",
+    "name": "cc6da2b2-943f-0ad0-05c7-d28f72091296",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cancel or switch my subscription / Switch to another subscription offer",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/a05c65a2-53e5-7286-258d-1350a577daca",
+    "name": "a05c65a2-53e5-7286-258d-1350a577daca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cancel or switch my subscription / Unable to cancel subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/b2907485-9054-e2c8-f427-a9f42103345b",
+    "name": "b2907485-9054-e2c8-f427-a9f42103345b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute-VM (cores-vCPUs) subscription limit increases",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/6ee98f39-39f2-5e8f-40ee-98df2895951e",
+    "name": "6ee98f39-39f2-5e8f-40ee-98df2895951e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or list Azure subscriptions via REST API",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/c743fb75-8cf4-0f4a-f1db-7b21c75d7bec",
+    "name": "c743fb75-8cf4-0f4a-f1db-7b21c75d7bec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace / Issues with accepting Marketplace private offer",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/d57ce3d9-73dc-81ee-5ddf-5b635a2b217d",
+    "name": "d57ce3d9-73dc-81ee-5ddf-5b635a2b217d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace / Issues with deployment and management of Marketplace resources",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/ace92fc6-ba3b-22e6-6292-1e8db4e8e492",
+    "name": "ace92fc6-ba3b-22e6-6292-1e8db4e8e492",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace / Issues with management of Private Azure Marketplace",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/bce59b3f-b360-10a0-0bfe-08c86c604a37",
+    "name": "bce59b3f-b360-10a0-0bfe-08c86c604a37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace / Issues with permissions and access for Marketplace resources",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/30c816a6-218a-b1d1-054d-3088aa7f30a4",
+    "name": "30c816a6-218a-b1d1-054d-3088aa7f30a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace / Unable to purchase Marketplace resource",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/1bcbdc14-4940-3ced-5964-6afefd23af70",
+    "name": "1bcbdc14-4940-3ced-5964-6afefd23af70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace / Unable to transfer Marketplace resource",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/dadfb106-6a01-9da6-3aac-b0963d36acae",
+    "name": "dadfb106-6a01-9da6-3aac-b0963d36acae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy and compliance requests for Subscriptions / Access Review",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/31f5c417-04c0-f011-bbd3-6045bdef3e02",
+    "name": "31f5c417-04c0-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy and compliance requests for Subscriptions / I have questions about Azure industry compliance accreditation",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/4218f7b5-d4e2-32d4-e955-bfd5d798988e",
+    "name": "4218f7b5-d4e2-32d4-e955-bfd5d798988e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy and compliance requests for Subscriptions / Privacy blade and GDPR requests",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/8263443d-97c5-8feb-d0ca-4174b5445521",
+    "name": "8263443d-97c5-8feb-d0ca-4174b5445521",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchase, sign up or upgrade issues / I'm encountering error when performing this action myself",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/896e666d-1432-800b-32f4-60424e6d4b63",
+    "name": "896e666d-1432-800b-32f4-60424e6d4b63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchase, sign up or upgrade issues / I'm encountering payment issues while signing-up",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/965a777d-95d4-b6dc-0cba-79929ebda972",
+    "name": "965a777d-95d4-b6dc-0cba-79929ebda972",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchase, sign up or upgrade issues / Unable to convert subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/f133872d-6d41-0316-17b8-538b0cd5a28b",
+    "name": "f133872d-6d41-0316-17b8-538b0cd5a28b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchase, sign up or upgrade issues / Unable to sign-up for subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/a98115a3-d476-7826-e009-811e3037b812",
+    "name": "a98115a3-d476-7826-e009-811e3037b812",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchase, sign up or upgrade issues / Unable to submit a support case",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/6e096ad8-9b89-ba5a-af3b-14da4fe27adf",
+    "name": "6e096ad8-9b89-ba5a-af3b-14da4fe27adf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Re-enable my subscription / Accidentally canceled or disabled",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/08b81a39-a102-8297-b95f-726a99492d7b",
+    "name": "08b81a39-a102-8297-b95f-726a99492d7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Re-enable my subscription / Could not reactivate by self-service",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/f8ab10e7-c35c-cabf-b342-932d29678b62",
+    "name": "f8ab10e7-c35c-cabf-b342-932d29678b62",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Re-enable my subscription / Help me upgrade my subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/02a12eb0-67ad-f3ab-0507-59f6afa167a5",
+    "name": "02a12eb0-67ad-f3ab-0507-59f6afa167a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Re-enable my subscription / My issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/62f2a151-0564-fc4e-264d-58defd24998e",
+    "name": "62f2a151-0564-fc4e-264d-58defd24998e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Re-enable my subscription / Need to make a payment to reactivate subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/895ee714-205d-8d1d-166c-5858482beb63",
+    "name": "895ee714-205d-8d1d-166c-5858482beb63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reserved instance requests / Add more people to view or manage my existing reservations",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/54c53f6c-69cd-1c4b-9356-4655b3ba29a3",
+    "name": "54c53f6c-69cd-1c4b-9356-4655b3ba29a3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reserved instance requests / Change reservation Owner or Tenant",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/8a45be32-e779-cf77-1a4a-21d570c174c4",
+    "name": "8a45be32-e779-cf77-1a4a-21d570c174c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reserved instance requests / How is a new reservation applied to existing resources?",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/dd2cac6b-d99a-aa60-c36e-aff6a772a433",
+    "name": "dd2cac6b-d99a-aa60-c36e-aff6a772a433",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reserved instance requests / I'm encountering system issues while purchasing or managing reservation",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/ffb0cf6f-406c-a1d5-5e08-15c027d764bc",
+    "name": "ffb0cf6f-406c-a1d5-5e08-15c027d764bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reserved instance requests / Reserved Instance API questions",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/c6ffd109-9876-9ee3-aff9-33bc633ef5b2",
+    "name": "c6ffd109-9876-9ee3-aff9-33bc633ef5b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Savings plan / Add others to view or manage savings plan",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/8f2c8a72-b5b4-eca4-4cf9-587b89bbb088",
+    "name": "8f2c8a72-b5b4-eca4-4cf9-587b89bbb088",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Savings plan / Change savings plan owner or tenant",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/a96c0e1b-7993-1591-c053-c406d609c229",
+    "name": "a96c0e1b-7993-1591-c053-c406d609c229",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Savings plan / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/a2f14135-a311-d47f-6770-4163b8f1cc83",
+    "name": "a2f14135-a311-d47f-6770-4163b8f1cc83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Savings plan / Transfer savings plan to another subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/d3a13e19-47f4-ee6d-6323-bf07522a3368",
+    "name": "d3a13e19-47f4-ee6d-6323-bf07522a3368",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Transfer ownership of my subscription / Billing owner or account admin unavailable to transfer subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/ecb232d4-5d8c-4152-2307-853a6f85e285",
+    "name": "ecb232d4-5d8c-4152-2307-853a6f85e285",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Transfer ownership of my subscription / Change subscription Azure Active Directory (AAD)",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/dc39d403-22f7-7e8f-7f93-12a25dcf74c2",
+    "name": "dc39d403-22f7-7e8f-7f93-12a25dcf74c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Transfer ownership of my subscription / I'm encountering error during self-serve transfer",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/fbd36fac-5a2f-c39f-af18-00891961a024",
+    "name": "fbd36fac-5a2f-c39f-af18-00891961a024",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Transfer ownership of my subscription / Questions about transferring a subscription",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/79ae3e87-58ac-47b9-1027-145eb052ed38",
+    "name": "79ae3e87-58ac-47b9-1027-145eb052ed38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to access my subscription / How to add and manage admins",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/be50debc-88e2-b4de-08c6-8dbc71a1aab6",
+    "name": "be50debc-88e2-b4de-08c6-8dbc71a1aab6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to access my subscription / Issues signing in or accessing my subscriptions",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/366bcc83-12f2-67b1-1041-2148b600cf60",
+    "name": "366bcc83-12f2-67b1-1041-2148b600cf60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to access my subscription / Unable to log in or access my subscription due to an MFA-related issue",
+    "id": "/providers/Microsoft.Support/services/f3dc5421-79ef-1efa-41a5-42bf3cbb52c6/problemClassifications/b68e63fe-1d2e-0a14-a2be-9112c2160ce2",
+    "name": "b68e63fe-1d2e-0a14-a2be-9112c2160ce2",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

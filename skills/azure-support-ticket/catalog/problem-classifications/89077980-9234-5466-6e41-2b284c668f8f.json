@@ -1,0 +1,14 @@
+[
+  {
+    "displayName": "Issue with Azure Copilot / Azure Copilot not functioning as expected",
+    "id": "/providers/Microsoft.Support/services/89077980-9234-5466-6e41-2b284c668f8f/problemClassifications/0bf93f0b-e508-5bc0-5c8f-0b79a5f04e5a",
+    "name": "0bf93f0b-e508-5bc0-5c8f-0b79a5f04e5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Azure Copilot / Unable to start or find Azure Copilot",
+    "id": "/providers/Microsoft.Support/services/89077980-9234-5466-6e41-2b284c668f8f/problemClassifications/b0d943a0-a88f-381e-3144-11da1ac15dc6",
+    "name": "b0d943a0-a88f-381e-3144-11da1ac15dc6",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

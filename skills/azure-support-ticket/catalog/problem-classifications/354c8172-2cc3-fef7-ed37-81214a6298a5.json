@@ -1,0 +1,158 @@
+[
+  {
+    "displayName": "Application Discovery / Application segments are incorrectly displayed in workbooks",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/d374da48-ac2a-9ed5-9939-0b6722b0819a",
+    "name": "d374da48-ac2a-9ed5-9939-0b6722b0819a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Discovery / Unable to onboard to Discovered Application Segments to workbooks",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/09d7be0b-ab02-0efe-7c04-df0ba104c5f0",
+    "name": "09d7be0b-ab02-0efe-7c04-df0ba104c5f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End-user Devices / Enable GSA client on mobile devices",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/c0578e5b-eca0-60f2-469f-2a063774bbca",
+    "name": "c0578e5b-eca0-60f2-469f-2a063774bbca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End-user Devices / GSA Client not working as expected on mobile devices",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/9ee41e6a-97c0-94e7-b2f2-ee9ba51b42f1",
+    "name": "9ee41e6a-97c0-94e7-b2f2-ee9ba51b42f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End-user Devices / GSA client shows disconnected status on Windows",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/3451ac41-24bb-21e9-1fc0-dc5b0a6ca08b",
+    "name": "3451ac41-24bb-21e9-1fc0-dc5b0a6ca08b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End-user Devices / GSA MacOS client issues",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/6b69aad5-a4d7-a7ff-fee4-dbc4c78294c9",
+    "name": "6b69aad5-a4d7-a7ff-fee4-dbc4c78294c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End-user Devices / GSA Windows client issues",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/d68647ea-6d68-d7ca-ad51-6ba41034f628",
+    "name": "d68647ea-6d68-d7ca-ad51-6ba41034f628",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "GSA Dashboard / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/95da7290-5c3b-d340-2b27-3eddc1b25aba",
+    "name": "95da7290-5c3b-d340-2b27-3eddc1b25aba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "GSA Dashboard / Issues with information on the dashboard",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/94ebcc22-4acb-6c5c-99a5-187655d29839",
+    "name": "94ebcc22-4acb-6c5c-99a5-187655d29839",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "GSA Logs / Unable to view Alerts or Traffic logs in portal",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/0292e049-1e5f-0df1-330a-27daa35e2bc0",
+    "name": "0292e049-1e5f-0df1-330a-27daa35e2bc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Internet or M365 access / Advanced Threat Protection policies",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/e22a22fa-86ee-6113-b355-1978356e50e3",
+    "name": "e22a22fa-86ee-6113-b355-1978356e50e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Internet or M365 access / Data Loss Prevention policies",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/91ac9e7b-c345-06d6-d4f8-559d2c3e3b71",
+    "name": "91ac9e7b-c345-06d6-d4f8-559d2c3e3b71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Internet or M365 access / Intermittent connectivity issues",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/786cc5e4-d612-b9f9-4678-bbbae822ad6a",
+    "name": "786cc5e4-d612-b9f9-4678-bbbae822ad6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Internet or M365 access / Manage TLS CA Certificate",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/6d02df2a-2035-df40-e770-d6d8bfae738d",
+    "name": "6d02df2a-2035-df40-e770-d6d8bfae738d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Internet or M365 access / Security profile configuration issue",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/3d0d0305-5162-4d03-4533-0d2a04779517",
+    "name": "3d0d0305-5162-4d03-4533-0d2a04779517",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Internet or M365 access / Threat Intelligence",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/c2650ba4-05f9-02de-04a9-2d4f0c1cc695",
+    "name": "c2650ba4-05f9-02de-04a9-2d4f0c1cc695",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Internet or M365 access / TLS Inspection policies",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/37810279-5006-e5f5-afeb-e3f7b55e715b",
+    "name": "37810279-5006-e5f5-afeb-e3f7b55e715b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Internet or M365 access / Unable to connect to applications or website",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/2528330d-7fc5-44f5-a392-c3a99bd34df1",
+    "name": "2528330d-7fc5-44f5-a392-c3a99bd34df1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Internet or M365 access / Web content filtering policies",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/58e3b469-e607-6ddb-f597-7444a723ef52",
+    "name": "58e3b469-e607-6ddb-f597-7444a723ef52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Access / Intermittent connectivity issues",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/62c52923-a130-04cc-c877-a9bef57b785f",
+    "name": "62c52923-a130-04cc-c877-a9bef57b785f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Access / Private access app configuration issue",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/dca55cf9-86db-719a-e086-f7369b7b165d",
+    "name": "dca55cf9-86db-719a-e086-f7369b7b165d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Access / Private DNS issues",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/cbc7050f-3198-7131-0e36-1403fd6515ce",
+    "name": "cbc7050f-3198-7131-0e36-1403fd6515ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Access / Private Network connector issues",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/6c84448f-1fe0-1df0-317a-24168dca8190",
+    "name": "6c84448f-1fe0-1df0-317a-24168dca8190",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Access / Unable to connect to On-premises Applications or Resource",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/662cc89b-5691-e5ae-ae68-356cb7b7e409",
+    "name": "662cc89b-5691-e5ae-ae68-356cb7b7e409",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Networks / Remote Network connectivity issues",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/b595b785-88c8-a5dc-dc15-08b8e4c8039f",
+    "name": "b595b785-88c8-a5dc-dc15-08b8e4c8039f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Networks / Setup Remote Network",
+    "id": "/providers/Microsoft.Support/services/354c8172-2cc3-fef7-ed37-81214a6298a5/problemClassifications/830a80ab-5b82-617d-a56a-a9aceaf00662",
+    "name": "830a80ab-5b82-617d-a56a-a9aceaf00662",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "displayName": "Alerts",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/a2014060-acb8-43ea-1dd0-d9fd86d1845f",
+    "name": "a2014060-acb8-43ea-1dd0-d9fd86d1845f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Monitor Agent (AMA) on Linux machine",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/2f9403e1-8960-b0dc-dc2e-68e174562120",
+    "name": "2f9403e1-8960-b0dc-dc2e-68e174562120",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Monitor Agent (AMA) on Windows machine",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/314d31e0-2bfe-54d3-fff5-4644edb9bb01",
+    "name": "314d31e0-2bfe-54d3-fff5-4644edb9bb01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Collecting Azure Activity logs, Diagnostics logs / Collect Azure Activity logs",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/0c4d6eb4-52ff-db0e-8c2e-34727f94829e",
+    "name": "0c4d6eb4-52ff-db0e-8c2e-34727f94829e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Collecting Azure Activity logs, Diagnostics logs / Collect Azure Diagnostics logs or Diagnostics Settings",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/7f712741-3f67-1484-6032-daf23ef0f957",
+    "name": "7f712741-3f67-1484-6032-daf23ef0f957",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Collecting custom logs from VMs and servers / Send data using DCR based custom logs API",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/e8190e04-9c74-cbfb-0bba-2121280193fd",
+    "name": "e8190e04-9c74-cbfb-0bba-2121280193fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Collecting custom logs from VMs and servers / Sending log data by using Data Collector API",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/f3435e37-7c49-7a6e-97e8-bcc0350fdc9c",
+    "name": "f3435e37-7c49-7a6e-97e8-bcc0350fdc9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage Log analytics tables / Configure and manage retention and archived",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/f3df4292-409e-6b1a-bf4b-2b3839688f61",
+    "name": "f3df4292-409e-6b1a-bf4b-2b3839688f61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage Log analytics tables / Configuring Log Analytics table data plan to Basics, Auxiliary, or Analytics",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/8d66adf0-c01c-a7d1-3988-68bb7f101dec",
+    "name": "8d66adf0-c01c-a7d1-3988-68bb7f101dec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage Log analytics tables / Create or delete tables",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/cf2cd64c-8f9f-34e0-d9b3-94a1308e5208",
+    "name": "cf2cd64c-8f9f-34e0-d9b3-94a1308e5208",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage Log analytics tables / Issues related to table transformations",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/3d314a9c-8844-1a4f-7b24-1af74a4d1a35",
+    "name": "3d314a9c-8844-1a4f-7b24-1af74a4d1a35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage Log analytics tables / Running search jobs and restoring archived logs operation",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/183695c6-a508-d26e-bfa8-01598194cee5",
+    "name": "183695c6-a508-d26e-bfa8-01598194cee5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Configure and manage private link scope",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/b1cb91b5-5724-8df8-c49d-ee9cd35ed339",
+    "name": "b1cb91b5-5724-8df8-c49d-ee9cd35ed339",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Configuring private endpoints and VNets",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/40c50275-dcb9-e048-427a-0ab8972081c9",
+    "name": "40c50275-dcb9-e048-427a-0ab8972081c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Create Log Analytics workspace",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/02a36e6a-8f38-3b77-184d-55b977bb0bd8",
+    "name": "02a36e6a-8f38-3b77-184d-55b977bb0bd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Customer managed key (CMK) and Dedicated clusters",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/fa751f6a-10f3-c7ae-1ae3-33dca5fcef52",
+    "name": "fa751f6a-10f3-c7ae-1ae3-33dca5fcef52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Delete Log Analytics workspace",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/cf89600e-3c72-4dcb-16eb-7a1ed0e798d6",
+    "name": "cf89600e-3c72-4dcb-16eb-7a1ed0e798d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Log Analytics data export to Storage Account or Event Hub",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/6042dbf8-8787-1233-3ac2-2b6e27ffe29e",
+    "name": "6042dbf8-8787-1233-3ac2-2b6e27ffe29e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Log Analytics summary rule",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/fb260904-eecf-b1af-1ea6-deefd25f6cda",
+    "name": "fb260904-eecf-b1af-1ea6-deefd25f6cda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Move workspace to a different subscription or resource group",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/eb4131a9-a4ec-e865-db56-6a74dc419b0b",
+    "name": "eb4131a9-a4ec-e865-db56-6a74dc419b0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Restore deleted workspace",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/aeb97539-7853-1596-e409-26507c873ebe",
+    "name": "aeb97539-7853-1596-e409-26507c873ebe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and manage Log Analytics workspaces / Setting permissions on a workspace or a table",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/9e8b2206-536b-6ed5-1220-4b0ffb6aa157",
+    "name": "9e8b2206-536b-6ed5-1220-4b0ffb6aa157",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and visualization / My query does not return any results",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/1e34ca9c-f240-d239-4ba5-08913a1dc7af",
+    "name": "1e34ca9c-f240-d239-4ba5-08913a1dc7af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and visualization / My query is slow or timing out",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/c6d2ee35-d81a-de56-258b-7e51e3e52e04",
+    "name": "c6d2ee35-d81a-de56-258b-7e51e3e52e04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and visualization / My query returns with error",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/5457385e-c3fd-237f-87f3-65212e347d44",
+    "name": "5457385e-c3fd-237f-87f3-65212e347d44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and visualization / Problem loading the LA portal",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/b38335b0-6c72-f78f-671f-a4002e517954",
+    "name": "b38335b0-6c72-f78f-671f-a4002e517954",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Solutions and Insights / A solution I use is being retired",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/1c057d1f-a9c2-b778-93aa-0f6cdb2aba00",
+    "name": "1c057d1f-a9c2-b778-93aa-0f6cdb2aba00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Solutions and Insights / Container insights (AzureMonitor for Containers)",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/2f1953a2-0707-4647-a2c3-262b024112b5",
+    "name": "2f1953a2-0707-4647-a2c3-262b024112b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Solutions and Insights / Network monitoring",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/4b6cc690-988d-72c1-7b50-4e5ed8597a9d",
+    "name": "4b6cc690-988d-72c1-7b50-4e5ed8597a9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Solutions and Insights / Update Compliance (Windows Analytics)",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/2c0b4df2-2497-9c34-488f-d0795d77a2c2",
+    "name": "2c0b4df2-2497-9c34-488f-d0795d77a2c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unexpected usage or volume, daily cap, and retention / Configure data retention",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/22de0d6a-f14b-2df9-7936-6908c3e1272f",
+    "name": "22de0d6a-f14b-2df9-7936-6908c3e1272f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unexpected usage or volume, daily cap, and retention / Control the data volume to your workspace and ingestion daily cap issues",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/30ddae08-4760-ee4b-4187-d11a1eaae8b3",
+    "name": "30ddae08-4760-ee4b-4187-d11a1eaae8b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unexpected usage or volume, daily cap, and retention / Protect myself from unexpected large data ingestion",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/f7e3263c-e4d3-b51a-b208-10578a8dea15",
+    "name": "f7e3263c-e4d3-b51a-b208-10578a8dea15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unexpected usage or volume, daily cap, and retention / Select the best pricing tier for me",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/a4cbf848-cc22-e020-4ac3-d09cca1d276c",
+    "name": "a4cbf848-cc22-e020-4ac3-d09cca1d276c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unexpected usage or volume, daily cap, and retention / Understand my workspace’s usage",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/ca7f2e16-4d40-8d40-df9c-381631368faf",
+    "name": "ca7f2e16-4d40-8d40-df9c-381631368faf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Replication",
+    "id": "/providers/Microsoft.Support/services/1bfb8072-ed96-9acc-b57c-34d716b5f674/problemClassifications/1556a69a-35e7-3885-de11-017288bf8797",
+    "name": "1556a69a-35e7-3885-de11-017288bf8797",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

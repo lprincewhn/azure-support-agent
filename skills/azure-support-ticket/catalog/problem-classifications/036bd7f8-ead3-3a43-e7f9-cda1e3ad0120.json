@@ -1,0 +1,110 @@
+[
+  {
+    "displayName": "Data copy at Azure / Data copy has failed or completed with errors",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/7a89b81e-78fa-ada0-7df6-45dd2b3c2af0",
+    "name": "7a89b81e-78fa-ada0-7df6-45dd2b3c2af0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data copy at Azure / Data copy is slow or halted",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/0f9bcd36-efbb-e931-9e56-eb1ed18b3675",
+    "name": "0f9bcd36-efbb-e931-9e56-eb1ed18b3675",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data copy at Azure / My shipment is delivered but job status doesn’t reflect the same",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/6effd45e-68c2-11c4-0263-27308eb9fb29",
+    "name": "6effd45e-68c2-11c4-0263-27308eb9fb29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Offline data migration using Azure Import-Export service / How should I move data from my on-prem source to Azure",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/0f8db398-879b-9072-73cf-27f4fe44f252",
+    "name": "0f8db398-879b-9072-73cf-27f4fe44f252",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Offline data migration using Azure Import-Export service / I want to move data from a Linux on-prem system to Azure",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/9d0a5f2e-b8ac-64a2-48ce-48f7c5b5c6a8",
+    "name": "9d0a5f2e-b8ac-64a2-48ce-48f7c5b5c6a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Offline data migration using Azure Import-Export service / Need help with Azure Backup service",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/44d24742-16b6-0d07-cd28-dc2b690cb05d",
+    "name": "44d24742-16b6-0d07-cd28-dc2b690cb05d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Offline data migration using Azure Import-Export service / Need help with PST migration",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/d270f686-90fe-8234-cf73-111ff182f636",
+    "name": "d270f686-90fe-8234-cf73-111ff182f636",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Offline data migration using Azure Import-Export service / Need help with SharePoint Online migration",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/ea1d7c67-a511-6834-7846-fdc9eec5350a",
+    "name": "ea1d7c67-a511-6834-7846-fdc9eec5350a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Order creation / I get a deployment error during order creation",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/b7707ea1-66a2-c90a-d51e-004629aa44c7",
+    "name": "b7707ea1-66a2-c90a-d51e-004629aa44c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Order creation / Is my Azure destination type supported",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/30e44cd8-e634-5085-2016-1690436378b4",
+    "name": "30e44cd8-e634-5085-2016-1690436378b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Order creation / Is my disk supported",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/5425a9ac-effd-acb3-2989-ebff01a4db06",
+    "name": "5425a9ac-effd-acb3-2989-ebff01a4db06",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Order creation / Upload of journal file fails due to large size",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/20da4dc3-cb28-bd0a-6081-fa4e9903e4c7",
+    "name": "20da4dc3-cb28-bd0a-6081-fa4e9903e4c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shipping queries / My carrier does not support international shipments for reverse shipping",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/68ba7083-55e0-0aee-7d72-9ad6e6802a0b",
+    "name": "68ba7083-55e0-0aee-7d72-9ad6e6802a0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shipping queries / My carrier is not listed in the list of supported carriers",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/2b4ef513-f74a-f370-e917-36131f9e304e",
+    "name": "2b4ef513-f74a-f370-e917-36131f9e304e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shipping queries / My job has completed import/export but disk is not shipped back to me",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/b2b3478a-eb83-1ac3-77c7-27be6e430be5",
+    "name": "b2b3478a-eb83-1ac3-77c7-27be6e430be5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shipping queries / My shipment is stuck in transit",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/93c5a71b-725d-3ae5-f736-1d9d5e0ef0b5",
+    "name": "93c5a71b-725d-3ae5-f736-1d9d5e0ef0b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "WAImportExportTool / I get errors when I run the WAImportExport tool",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/ebc24da9-4910-32dd-3d14-c99019dcc3d4",
+    "name": "ebc24da9-4910-32dd-3d14-c99019dcc3d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "WAImportExportTool / Tool appears unresponsive or copy not progressing",
+    "id": "/providers/Microsoft.Support/services/036bd7f8-ead3-3a43-e7f9-cda1e3ad0120/problemClassifications/210300bd-9083-fa96-9e97-e8166614ef3d",
+    "name": "210300bd-9083-fa96-9e97-e8166614ef3d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

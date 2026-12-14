@@ -1,0 +1,164 @@
+[
+  {
+    "displayName": "I am seeing agent performance issues / I am seeing high agent memory usage",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/20c2d0fb-3ad8-5a36-c04a-1610e44ad28d",
+    "name": "20c2d0fb-3ad8-5a36-c04a-1610e44ad28d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No Custom Metrics in Azure portal (metrics blade of VM)",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/fbbb6f60-0f70-c9c9-bc32-c0ae695a59d9",
+    "name": "fbbb6f60-0f70-c9c9-bc32-c0ae695a59d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No Event Logs in Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/9b8e735e-e3ff-fba7-be0a-11de22a83626",
+    "name": "9b8e735e-e3ff-fba7-be0a-11de22a83626",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No Heartbeat events in Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/9c43c95d-5a04-2203-1dba-14c7bd9e720b",
+    "name": "9c43c95d-5a04-2203-1dba-14c7bd9e720b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No Heartbeats data in Azure portal",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/c3e3c649-b9b5-55b7-261b-54d3c7c7bff7",
+    "name": "c3e3c649-b9b5-55b7-261b-54d3c7c7bff7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No IIS logs in Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/5f02f97d-baf6-8494-98be-b535eec226c0",
+    "name": "5f02f97d-baf6-8494-98be-b535eec226c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No JSON data in Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/69e60c5d-a61c-5c36-02e5-d47eec95a6af",
+    "name": "69e60c5d-a61c-5c36-02e5-d47eec95a6af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No Log Analytics Gateway events Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/45a948e6-d4a9-5930-bdef-1a9f72b508fb",
+    "name": "45a948e6-d4a9-5930-bdef-1a9f72b508fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No Security event logs in Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/d75a38fd-f5b0-9ce9-fa05-555ef5b7cacd",
+    "name": "d75a38fd-f5b0-9ce9-fa05-555ef5b7cacd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No Text custom logs in Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/531a60f1-f9b3-0c25-545e-d067ecd78d31",
+    "name": "531a60f1-f9b3-0c25-545e-d067ecd78d31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No Windows Firewall data in Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/7770b6a6-3621-d520-7033-da4533428047",
+    "name": "7770b6a6-3621-d520-7033-da4533428047",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I created a DCR but the data is not in the Log Analytics Workspace / No Windows Perf Counters in Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/7bd92083-5381-dc80-4749-eadc04ce02e6",
+    "name": "7bd92083-5381-dc80-4749-eadc04ce02e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information on the installed agent / I need the agent extension information",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/d4335e23-1be6-22ae-91cf-faa36b47151e",
+    "name": "d4335e23-1be6-22ae-91cf-faa36b47151e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information on the installed agent / I need the agent installation logs",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/6bf5510a-5982-0f1a-7f21-a9128e174f07",
+    "name": "6bf5510a-5982-0f1a-7f21-a9128e174f07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information on the installed agent / I need the agent security protocol",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/87ee4232-eb10-d69d-e020-581099efb419",
+    "name": "87ee4232-eb10-d69d-e020-581099efb419",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need information on the installed agent / I need the installed agent version",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/1ae8b5b0-3545-065f-e37d-926f5da27aa4",
+    "name": "1ae8b5b0-3545-065f-e37d-926f5da27aa4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need to confirm the agent or gateway are running / I want to check how many events Syslog is dropping",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/c71f9ad2-837d-32e4-7962-7faf65ad02ed",
+    "name": "c71f9ad2-837d-32e4-7962-7faf65ad02ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need to confirm the agent or gateway are running / I want to check the Log Analytics Gateway connection",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/a48f2e0d-9b21-5b5a-ed86-12ec21244dee",
+    "name": "a48f2e0d-9b21-5b5a-ed86-12ec21244dee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need to confirm the agent or gateway are running / I want to check the network connection",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/73b8eb4d-ee10-9c3c-a0a9-a75254ef4b60",
+    "name": "73b8eb4d-ee10-9c3c-a0a9-a75254ef4b60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need to confirm the agent or gateway are running / I want to check the SSL connection",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/59cf3f73-c0ae-dde9-db0d-7ed4bd280f7d",
+    "name": "59cf3f73-c0ae-dde9-db0d-7ed4bd280f7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues migrating to Azure Monitor Agent (AMA)",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/55049eb5-b7b7-b561-0015-996766ef36c5",
+    "name": "55049eb5-b7b7-b561-0015-996766ef36c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Azure Monitor Windows Client setup (preview)",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/4b4794d5-95a9-c2e9-924e-744bcba4f3f5",
+    "name": "4b4794d5-95a9-c2e9-924e-744bcba4f3f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to custom logs and IIS logs(preview)",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/ae914426-826d-c5dd-122e-2a6b8f7aa580",
+    "name": "ae914426-826d-c5dd-122e-2a6b8f7aa580",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Private Links and Data collection endpoints for AMA",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/301ae35f-c3df-0f99-b1c5-3143b0122037",
+    "name": "301ae35f-c3df-0f99-b1c5-3143b0122037",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "The agent is having startup or shutdown issues / Extension not installing on Arc enabled server",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/3a59c918-c5c6-0563-f2fd-b68b62605795",
+    "name": "3a59c918-c5c6-0563-f2fd-b68b62605795",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "The agent is having startup or shutdown issues / Windows Extension not installing",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/38bade3a-8847-acac-8db6-a0f4b059d886",
+    "name": "38bade3a-8847-acac-8db6-a0f4b059d886",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "The agent is not auto upgrading / Windows Extension not auto upgrading",
+    "id": "/providers/Microsoft.Support/services/bcde3183-494d-8e09-9658-0230519697f1/problemClassifications/de62d7d6-7cbf-e930-3bbf-90b2138e7486",
+    "name": "de62d7d6-7cbf-e930-3bbf-90b2138e7486",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

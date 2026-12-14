@@ -1,0 +1,434 @@
+[
+  {
+    "displayName": "API errors and exceptions / HTTP 400 Invalid Request",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/edbe43fc-b2b8-e7e4-63fd-fc14b49c302c",
+    "name": "edbe43fc-b2b8-e7e4-63fd-fc14b49c302c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 401 Authentication or key issues",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/a1654593-a28c-a1e4-1a31-363169017720",
+    "name": "a1654593-a28c-a1e4-1a31-363169017720",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 403 Quota Exceeded",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/5d6d317c-6ce5-5120-47c0-cff432017ae0",
+    "name": "5d6d317c-6ce5-5120-47c0-cff432017ae0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 404 Operation Not Found",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/511099b0-3414-5c48-e0ed-90d06f74cfc4",
+    "name": "511099b0-3414-5c48-e0ed-90d06f74cfc4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 408 Timeout errors",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/d168caba-8c6d-3ee4-9a8d-cdd18ec10e8a",
+    "name": "d168caba-8c6d-3ee4-9a8d-cdd18ec10e8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 429 Rate Limit Exceeded",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/d52fded4-6d10-83c6-af58-f416c8fc7085",
+    "name": "d52fded4-6d10-83c6-af58-f416c8fc7085",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 500 Internal Server Error",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/ae778380-6fe1-1d87-ef62-c2fff66bc9b8",
+    "name": "ae778380-6fe1-1d87-ef62-c2fff66bc9b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 503 Service Unavailable Error",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/6d52e06c-3367-40e5-bba8-15c5125ced3a",
+    "name": "6d52e06c-3367-40e5-bba8-15c5125ced3a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Poor performance",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/622b8550-b64c-d700-8e42-c87065acc827",
+    "name": "622b8550-b64c-d700-8e42-c87065acc827",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Problem related to a region",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/f390e057-5116-2799-be34-74a7f9657c36",
+    "name": "f390e057-5116-2799-be34-74a7f9657c36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Service unavailable",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/72e22801-7d25-8eb1-0c1b-82e280e58b2d",
+    "name": "72e22801-7d25-8eb1-0c1b-82e280e58b2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Custom named entity recognition",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/f0bcf3b7-890c-c028-4ee9-ff0e943524c6",
+    "name": "f0bcf3b7-890c-c028-4ee9-ff0e943524c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Custom text classification",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/20f79177-b895-677e-5f2e-3cf9a067b147",
+    "name": "20f79177-b895-677e-5f2e-3cf9a067b147",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Entity linking",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/5150e483-6797-b304-c695-3ceaaf62849b",
+    "name": "5150e483-6797-b304-c695-3ceaaf62849b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Key phrase extraction",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/7b86dcd7-6839-7620-a792-25112206e579",
+    "name": "7b86dcd7-6839-7620-a792-25112206e579",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Language detection",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/c78d0311-3d79-9a67-4c42-58b4706b7fa4",
+    "name": "c78d0311-3d79-9a67-4c42-58b4706b7fa4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Migrate from Text Analytics, QnA Maker, or Language Understanding (LUIS)",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/c0a9672f-6300-d38b-21a0-56d8c4f8ea8b",
+    "name": "c0a9672f-6300-d38b-21a0-56d8c4f8ea8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Named entity recognition",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/fcf52011-a32d-8d11-8903-c2d60efc8801",
+    "name": "fcf52011-a32d-8d11-8903-c2d60efc8801",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Personally identifiable information detection",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/a61b8eff-2a96-3761-bd12-69f423ffe148",
+    "name": "a61b8eff-2a96-3761-bd12-69f423ffe148",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Question Answering",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/60481c05-46f4-b0ec-a8af-cf2a7d1462bd",
+    "name": "60481c05-46f4-b0ec-a8af-cf2a7d1462bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Sentiment Analysis and opinion mining",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/1ddf02c0-feb5-7f28-4ab0-edbaa05b5bcc",
+    "name": "1ddf02c0-feb5-7f28-4ab0-edbaa05b5bcc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Summarization",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/e9b78d7b-1ea4-d8fe-f8bb-2ae315698bac",
+    "name": "e9b78d7b-1ea4-d8fe-f8bb-2ae315698bac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Language / Text Analytics for health",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/3af6ca71-7667-090e-eeb1-5b7e57084a32",
+    "name": "3af6ca71-7667-090e-eeb1-5b7e57084a32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Speech Services / Accuracy or Quality of results",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/530e7ccd-cd4c-578b-b7ca-73b59047452b",
+    "name": "530e7ccd-cd4c-578b-b7ca-73b59047452b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Speech Services / Batch Transcription",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/f644c9af-d7cb-9956-eb39-919200a7aba2",
+    "name": "f644c9af-d7cb-9956-eb39-919200a7aba2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Speech Services / Custom Speech",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/0fb56997-5418-7b71-4bf2-693b856e5dcf",
+    "name": "0fb56997-5418-7b71-4bf2-693b856e5dcf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Speech Services / Neural Voice",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/2a9d3d58-39a0-cd5b-dc19-39aadf3d1b9b",
+    "name": "2a9d3d58-39a0-cd5b-dc19-39aadf3d1b9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Speech Services / Speaker Recognition",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/e51d5c93-c9b8-3431-6ffd-d77201ed44cc",
+    "name": "e51d5c93-c9b8-3431-6ffd-d77201ed44cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Speech Services / Speech SDK",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/1a8e7efc-1cf2-680a-07ec-f257c77a13df",
+    "name": "1a8e7efc-1cf2-680a-07ec-f257c77a13df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Speech Services / Speech to Text Issues",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/dd50a9cb-6240-0b3f-19db-26de326a47a1",
+    "name": "dd50a9cb-6240-0b3f-19db-26de326a47a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Speech Services / Speech Translation",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/ef90595f-c997-f14d-ce0e-83a320dac353",
+    "name": "ef90595f-c997-f14d-ce0e-83a320dac353",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Speech Services / Text to Speech Issues",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/8f5b17ea-61fc-b44e-d396-be42342d926f",
+    "name": "8f5b17ea-61fc-b44e-d396-be42342d926f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Translator / Custom Translator",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/b7540065-c6db-e2ca-5aeb-cce3475eb71f",
+    "name": "b7540065-c6db-e2ca-5aeb-cce3475eb71f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Translator / Document Translation",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/1478c43b-53f7-3bcb-003b-d41b003e19b2",
+    "name": "1478c43b-53f7-3bcb-003b-d41b003e19b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Translator / Text Translation",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/e92f1b24-c101-86a7-b276-f335ecca3df7",
+    "name": "e92f1b24-c101-86a7-b276-f335ecca3df7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Vision / Face",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/32601112-ba23-7723-8570-d849ac1f4df5",
+    "name": "32601112-ba23-7723-8570-d849ac1f4df5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Vision / Image Analysis",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/31d43079-35da-64d0-da9c-706d9f8cfc8f",
+    "name": "31d43079-35da-64d0-da9c-706d9f8cfc8f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AI Vision / OCR Read API",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/af311126-1aa4-88a6-8407-b95b1b1c5991",
+    "name": "af311126-1aa4-88a6-8407-b95b1b1c5991",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Content Safety / Dissatisfied analysis result",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/2a039f6a-ce24-22d1-80ca-d2c6ef4d672e",
+    "name": "2a039f6a-ce24-22d1-80ca-d2c6ef4d672e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Content Safety / Migrating from Content Moderator",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/95b6e552-2b4f-3ec0-cfb0-fb0387b913bb",
+    "name": "95b6e552-2b4f-3ec0-cfb0-fb0387b913bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Content Safety / Prompt Shields, Blocklists, and Safeguard Features",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/34d5a75d-9270-a65e-4af7-98204ab7bc41",
+    "name": "34d5a75d-9270-a65e-4af7-98204ab7bc41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Content Safety / REST API Errors",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/5e1d8824-a606-d692-ac45-667d4318cc1f",
+    "name": "5e1d8824-a606-d692-ac45-667d4318cc1f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Content Understanding / Audio",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/44b82986-7a9a-487d-8c6d-bc13eac5460e",
+    "name": "44b82986-7a9a-487d-8c6d-bc13eac5460e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Content Understanding / Document",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/4cfcab3f-65f5-1c74-8bc4-91e7de14ba1d",
+    "name": "4cfcab3f-65f5-1c74-8bc4-91e7de14ba1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Content Understanding / Image",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/55acbf7a-645b-8c99-9d2e-7d91a3186963",
+    "name": "55acbf7a-645b-8c99-9d2e-7d91a3186963",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Content Understanding / Video",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/fec43f37-57f6-f404-1a5e-c47cdfc00b0d",
+    "name": "fec43f37-57f6-f404-1a5e-c47cdfc00b0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Document Intelligence / Can't access files for training",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/04cb3f56-460f-259c-4951-c7586d02f829",
+    "name": "04cb3f56-460f-259c-4951-c7586d02f829",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Document Intelligence / Fields are not extracted",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/b74435fd-c112-964d-a30f-b929d1144dbd",
+    "name": "b74435fd-c112-964d-a30f-b929d1144dbd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Document Intelligence / Getting started with training a custom model",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/2089378c-dceb-c333-3d1f-b154756f6050",
+    "name": "2089378c-dceb-c333-3d1f-b154756f6050",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Document Intelligence / Managing Models",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/f37b4b6d-bc8c-914f-743a-365d717f8fe1",
+    "name": "f37b4b6d-bc8c-914f-743a-365d717f8fe1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Document Intelligence / Setup and configuration of labelling project",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/10c6c50a-b023-6499-356e-bb02822020c8",
+    "name": "10c6c50a-b023-6499-356e-bb02822020c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Document Intelligence / Unable to read PDF",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/0b4e03b1-835d-9af7-5dd1-04aa339889d1",
+    "name": "0b4e03b1-835d-9af7-5dd1-04aa339889d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Open AI - Tools / Agents",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/1f1d9f62-6248-b354-f308-26a4f87e3a74",
+    "name": "1f1d9f62-6248-b354-f308-26a4f87e3a74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Open AI - Tools / Azure OpenAI Service Evaluation",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/ac057d48-d957-77f5-308f-92ef03a486e0",
+    "name": "ac057d48-d957-77f5-308f-92ef03a486e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Open AI - Tools / Batch API",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/a5365598-8d3b-2f8d-d581-b6b60937c5ce",
+    "name": "a5365598-8d3b-2f8d-d581-b6b60937c5ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Open AI - Tools / Fine Tuning",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/f3f83712-fe1e-8fc3-fc10-58cbd2299e4d",
+    "name": "f3f83712-fe1e-8fc3-fc10-58cbd2299e4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Open AI - Tools / Stored Completions",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/22134b27-cc00-6615-eaf8-0acf4fe9022f",
+    "name": "22134b27-cc00-6615-eaf8-0acf4fe9022f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure OpenAI - Limited Access Features",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/40238278-bce1-44ce-753a-f0fcd1aaf39e",
+    "name": "40238278-bce1-44ce-753a-f0fcd1aaf39e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open AI - Content Filtering / Applying for modified content filters and abuse monitoring",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/4d6af8f2-a191-1ac1-4a1e-f32cd3979181",
+    "name": "4d6af8f2-a191-1ac1-4a1e-f32cd3979181",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open AI - Content Filtering / Configuring content filters",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/56fe93bd-91d8-6206-9bfe-79e6493023c9",
+    "name": "56fe93bd-91d8-6206-9bfe-79e6493023c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open AI - Content Filtering / Content should be filtered",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/89b2904e-785a-cfe3-be6d-9384c702b57e",
+    "name": "89b2904e-785a-cfe3-be6d-9384c702b57e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open AI - Content Filtering / Content should not be filtered",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/3e1bb0ab-7156-705e-b3e2-6ee7dda79453",
+    "name": "3e1bb0ab-7156-705e-b3e2-6ee7dda79453",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open AI - Content Filtering / Latency Issues",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/67937a0d-8cc1-a099-bc90-34f9267102e7",
+    "name": "67937a0d-8cc1-a099-bc90-34f9267102e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open AI - Errors and Service Quality / Model Deployments",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/0b4a53b8-dca8-80b2-1aed-20e6aed0decb",
+    "name": "0b4a53b8-dca8-80b2-1aed-20e6aed0decb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open AI - Errors and Service Quality / Playground Issues",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/9d7ae6bc-baa1-1be6-9dca-7b1d561d6f64",
+    "name": "9d7ae6bc-baa1-1be6-9dca-7b1d561d6f64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open AI - Errors and Service Quality / Using your data",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/c82b88a9-1137-170d-d0a5-f07cbef38ddd",
+    "name": "c82b88a9-1137-170d-d0a5-f07cbef38ddd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / Deleting data, logs and models",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/f721121d-22ee-4a34-7d43-b846a633c27c",
+    "name": "f721121d-22ee-4a34-7d43-b846a633c27c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / GDPR compliance",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/c4b20c69-dce0-1244-f601-06cbe15caa46",
+    "name": "c4b20c69-dce0-1244-f601-06cbe15caa46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / ISO, HIPAA, PCI and other certification issues",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/182013ad-9941-cc15-b203-a33723836662",
+    "name": "182013ad-9941-cc15-b203-a33723836662",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or usage validation",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/2e35fbdc-fd52-c6fc-fd04-44e5a8d91537",
+    "name": "2e35fbdc-fd52-c6fc-fd04-44e5a8d91537",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Encrypting with my own keys",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/c26e53d4-bcf7-b953-20d4-ce32adb2be99",
+    "name": "c26e53d4-bcf7-b953-20d4-ce32adb2be99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Running behind a virtual network",
+    "id": "/providers/Microsoft.Support/services/87112f97-cf14-d714-03cb-28af2e422e31/problemClassifications/023084fb-1f92-1746-98c6-259484ec08d0",
+    "name": "023084fb-1f92-1746-98c6-259484ec08d0",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

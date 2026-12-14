@@ -1,0 +1,92 @@
+[
+  {
+    "displayName": "Data Share Account / Create Account",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/a3b740ab-2c2d-2466-71e9-220356e5cee0",
+    "name": "a3b740ab-2c2d-2466-71e9-220356e5cee0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Share Account / Delete Account",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/b23d7350-4084-012c-5968-e776431b2c33",
+    "name": "b23d7350-4084-012c-5968-e776431b2c33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Share Account / Move Account to other Resource Group or Subscription",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/8db75b0d-c846-79bc-18c9-fa383bd3459f",
+    "name": "8db75b0d-c846-79bc-18c9-fa383bd3459f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Share Account / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/bc7171a6-cec9-cf53-a4ed-5ceaaed63b05",
+    "name": "bc7171a6-cec9-cf53-a4ed-5ceaaed63b05",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataset / Azure Data Explorer",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/8035fbfd-156e-d6fe-9de7-cd834604b351",
+    "name": "8035fbfd-156e-d6fe-9de7-cd834604b351",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataset / Azure SQL DB or Synapse Analytics SQL pool",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/f06e3e06-34fb-46dc-abea-86b1322898d6",
+    "name": "f06e3e06-34fb-46dc-abea-86b1322898d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataset / Azure Storage",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/64832e38-c626-d58e-6ae1-0c469d959b52",
+    "name": "64832e38-c626-d58e-6ae1-0c469d959b52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataset / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/b001245b-6e26-929f-4547-d8092b46470d",
+    "name": "b001245b-6e26-929f-4547-d8092b46470d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Invitation / Cannot accept or reject invitation",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/8a6ebd89-9cfe-b62b-9a2d-1fc7972f19a0",
+    "name": "8a6ebd89-9cfe-b62b-9a2d-1fc7972f19a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Invitation / Missing invitation",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/8d85d86d-77f7-2bc0-c648-66e5f97b7772",
+    "name": "8d85d86d-77f7-2bc0-c648-66e5f97b7772",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Snapshot / Slow Performance",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/1ab603a7-cea4-c368-09c2-f6fba4e8ffd7",
+    "name": "1ab603a7-cea4-c368-09c2-f6fba4e8ffd7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Snapshot / Snapshot failure - Azure SQL DB or Synapse Analytics SQL pool",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/14edc0e2-98f6-6fef-24d2-e8980a3f90ec",
+    "name": "14edc0e2-98f6-6fef-24d2-e8980a3f90ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Snapshot / Snapshot failure - Azure Storage",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/8ba66e99-dc08-31da-ca9a-52fe67d072e5",
+    "name": "8ba66e99-dc08-31da-ca9a-52fe67d072e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Snapshot / Snapshot history missing or incorrect",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/a31e9692-00f8-5859-f036-f62edd01f9cc",
+    "name": "a31e9692-00f8-5859-f036-f62edd01f9cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Snapshot / Snapshot schedule",
+    "id": "/providers/Microsoft.Support/services/0c1a625e-85d1-f83b-7248-2367293c9d85/problemClassifications/221b1d91-5906-7f93-d9bd-fa304cfbd0ae",
+    "name": "221b1d91-5906-7f93-d9bd-fa304cfbd0ae",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

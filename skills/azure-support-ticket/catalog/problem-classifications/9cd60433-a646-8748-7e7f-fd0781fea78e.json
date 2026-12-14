@@ -1,0 +1,284 @@
+[
+  {
+    "displayName": "Adding or Removing Microsoft Sentinel and using RBAC / Adding Microsoft Sentinel",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/0841d719-92e3-4696-c2c7-454084c8fb58",
+    "name": "0841d719-92e3-4696-c2c7-454084c8fb58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding or Removing Microsoft Sentinel and using RBAC / Assigning permissions and using RBAC",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/0b2bfdd9-bc62-0320-3a5a-105274f860e3",
+    "name": "0b2bfdd9-bc62-0320-3a5a-105274f860e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding or Removing Microsoft Sentinel and using RBAC / Removing Microsoft Sentinel",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/fb90f17a-7d1b-7b2b-88aa-a4d7b1d8f54f",
+    "name": "fb90f17a-7d1b-7b2b-88aa-a4d7b1d8f54f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analytics rules / Active rule configuration",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/3975af4f-5e63-cede-a4fe-a44f79c65487",
+    "name": "3975af4f-5e63-cede-a4fe-a44f79c65487",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analytics rules / Analytics templates issues",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/b2f29847-7a0f-4c26-7c50-6d97ba821120",
+    "name": "b2f29847-7a0f-4c26-7c50-6d97ba821120",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analytics rules / Entities in scheduled alert rule",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/197809eb-0f07-f81a-7edc-4b3681efcacd",
+    "name": "197809eb-0f07-f81a-7edc-4b3681efcacd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation and Playbooks / Automation rule issues",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/e22cc307-e0f1-87c2-f618-e8ee743b0b0a",
+    "name": "e22cc307-e0f1-87c2-f618-e8ee743b0b0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation and Playbooks / Playbook configuration, deployment, and triggering failures",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/9077aeea-0253-5ec1-5bb5-590f292c3c49",
+    "name": "9077aeea-0253-5ec1-5bb5-590f292c3c49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blast radius Graph",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/11a436f8-3782-bcbc-79c8-91163a23d8bf",
+    "name": "11a436f8-3782-bcbc-79c8-91163a23d8bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business continuity data recovery (BCDR) / BCDR",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/57cff08f-68b3-cde7-0e36-139c823740a4",
+    "name": "57cff08f-68b3-cde7-0e36-139c823740a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Case management",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/e09f4729-c1fe-8f07-8d09-2cfc24ad9516",
+    "name": "e09f4729-c1fe-8f07-8d09-2cfc24ad9516",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Content Management / Migration to Sentinel",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/1db3cf68-5f14-8787-41af-70490363edb7",
+    "name": "1db3cf68-5f14-8787-41af-70490363edb7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Content Management / Need help with configuring or deploying content from Workspace Manager",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/12727426-9d76-96a3-2496-2f11b92a73f2",
+    "name": "12727426-9d76-96a3-2496-2f11b92a73f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Content Management / Need help with deploying a package (Solution)",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/155ae153-6969-5634-4213-bc5d503c7fe0",
+    "name": "155ae153-6969-5634-4213-bc5d503c7fe0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Content Management / Need help with deploying content from an external repository",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/e7664bde-f4ee-8bbf-60da-096860f2fd88",
+    "name": "e7664bde-f4ee-8bbf-60da-096860f2fd88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Connectors / Connectors based on Azure Monitoring Agent",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/8eaed2a8-7090-653b-ea83-c7defb984662",
+    "name": "8eaed2a8-7090-653b-ea83-c7defb984662",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Connectors / Connectors based on REST API, Azure Functions, CCF and Unified Connectors",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/288af9dd-36c6-f20d-ed5f-3053b4d078cf",
+    "name": "288af9dd-36c6-f20d-ed5f-3053b4d078cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Connectors / Connectors to Microsoft products",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/01904fa2-1f17-4584-21ee-8b8f73e958e5",
+    "name": "01904fa2-1f17-4584-21ee-8b8f73e958e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Connectors / Connectors to other cloud vendors",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/1fe56457-5adb-d184-2f17-6c414eb63ecb",
+    "name": "1fe56457-5adb-d184-2f17-6c414eb63ecb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Connectors / Creating Data connectors using the Connector wizard or Builder Agent",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/c8904953-ed22-f111-8341-000d3a11f1f6",
+    "name": "c8904953-ed22-f111-8341-000d3a11f1f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Connectors / Table Management",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/3bd5c2b1-851c-787f-b479-bd7660b70b8d",
+    "name": "3bd5c2b1-851c-787f-b479-bd7660b70b8d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Connectors / Threat Intelligence ingestion via data connectors (TAXII, TIP, STIX) or flat file",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/d6041bd5-e542-2055-efc1-7e75bfd770f7",
+    "name": "d6041bd5-e542-2055-efc1-7e75bfd770f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data lake exploration / Enabling data assets",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/7dc957e3-721e-b984-d7a6-876b39ef1528",
+    "name": "7dc957e3-721e-b984-d7a6-876b39ef1528",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data lake exploration / Ingestion Issues",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/3687254e-eb05-f111-8406-002248314d11",
+    "name": "3687254e-eb05-f111-8406-002248314d11",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data lake exploration / Scheduled Data lake Jobs",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/d3c0fa19-529c-ceb5-efe6-5b7e20c9f341",
+    "name": "d3c0fa19-529c-ceb5-efe6-5b7e20c9f341",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data lake exploration / Sentinel data federation",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/49ac7a3f-ba23-f111-8341-70a8a541f1c6",
+    "name": "49ac7a3f-ba23-f111-8341-70a8a541f1c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Entity Behavior / Enabling Entity Pages",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/39d10508-b5a4-8952-1209-674194233dbe",
+    "name": "39d10508-b5a4-8952-1209-674194233dbe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Entity Behavior / Enabling UEBA on specific data sources",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/bba76dd0-3d90-b110-304e-7b427498e7bf",
+    "name": "bba76dd0-3d90-b110-304e-7b427498e7bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Incidents and investigation / Incident auditing and reporting",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/502f0d89-f5bd-ccc8-d42b-34506727d3a4",
+    "name": "502f0d89-f5bd-ccc8-d42b-34506727d3a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Incidents and investigation / Using the investigation graph",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/c67a6d66-50d0-95db-d9ed-12c00ab32201",
+    "name": "c67a6d66-50d0-95db-d9ed-12c00ab32201",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Incidents and investigation / Viewing and handling incidents",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/034610b7-e093-dbd9-0f6f-21cc7829bd45",
+    "name": "034610b7-e093-dbd9-0f6f-21cc7829bd45",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Sentinel Graph",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/9ae99d49-83fd-580b-8a9d-363628ecaff4",
+    "name": "9ae99d49-83fd-580b-8a9d-363628ecaff4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi workspace",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/2bd1e52f-8047-4a66-bfbf-a6d919abfb9a",
+    "name": "2bd1e52f-8047-4a66-bfbf-a6d919abfb9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query execution and visualization (KQL) / ASIM (Normalization and the Advanced Security Information Model) parsing issues",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/1819011b-11bc-29f2-dceb-1d9aa4a1283c",
+    "name": "1819011b-11bc-29f2-dceb-1d9aa4a1283c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query execution and visualization (KQL) / KQL logic issues, timing out or returns with error",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/404b15ea-69a6-4677-2101-be64d272dcda",
+    "name": "404b15ea-69a6-4677-2101-be64d272dcda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sentinel Billing / Questions about costs and data usage",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/f8ff9222-66f7-e4ee-3923-5f689328cd32",
+    "name": "f8ff9222-66f7-e4ee-3923-5f689328cd32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sentinel custom graphs",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/594dc6ed-cbc0-f011-bbd3-6045bda975e0",
+    "name": "594dc6ed-cbc0-f011-bbd3-6045bda975e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sentinel MCP",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/ccb6e63a-b1aa-e302-16e2-64726ea11ad3",
+    "name": "ccb6e63a-b1aa-e302-16e2-64726ea11ad3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sentinel Scoping",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/dc122576-0214-f111-8406-0022482a9b11",
+    "name": "dc122576-0214-f111-8406-0022482a9b11",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SOC Optimization for Sentinel",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/0c75052c-d606-af81-6dd6-d3a623d0faac",
+    "name": "0c75052c-d606-af81-6dd6-d3a623d0faac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Summary rules",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/5c086752-9acd-1b31-d01e-92dbd8f77860",
+    "name": "5c086752-9acd-1b31-d01e-92dbd8f77860",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Threat Hunting, Search, Watchlist and Notebooks / Hunting or livestream query operations",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/2faba466-e937-63b9-a5d0-d58b305670b1",
+    "name": "2faba466-e937-63b9-a5d0-d58b305670b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Threat Hunting, Search, Watchlist and Notebooks / Notebook is not running as expected",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/0dfe6c24-6fb6-af46-99ff-674992ea715f",
+    "name": "0dfe6c24-6fb6-af46-99ff-674992ea715f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Threat Hunting, Search, Watchlist and Notebooks / Searching data sets and restoring logs",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/f78916c0-5440-3101-d18a-46ef1ce4d27d",
+    "name": "f78916c0-5440-3101-d18a-46ef1ce4d27d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Threat Hunting, Search, Watchlist and Notebooks / Watchlist operations",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/f884041c-db5d-d916-1792-e41ec610ffee",
+    "name": "f884041c-db5d-d916-1792-e41ec610ffee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workbooks / Workbooks loading data issues",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/64715b26-ce7e-1905-3752-06abc7773fd6",
+    "name": "64715b26-ce7e-1905-3752-06abc7773fd6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workbooks / Workbooks templates issues",
+    "id": "/providers/Microsoft.Support/services/9cd60433-a646-8748-7e7f-fd0781fea78e/problemClassifications/26960f73-f09b-b788-6e63-bc689c49475e",
+    "name": "26960f73-f09b-b788-6e63-bc689c49475e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

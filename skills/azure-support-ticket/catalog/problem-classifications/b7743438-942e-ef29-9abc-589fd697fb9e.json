@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Agent Setup and Configuration",
+    "id": "/providers/Microsoft.Support/services/b7743438-942e-ef29-9abc-589fd697fb9e/problemClassifications/60e1c04f-16a4-c56d-e4c9-47405911a320",
+    "name": "60e1c04f-16a4-c56d-e4c9-47405911a320",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Express Route Monitor",
+    "id": "/providers/Microsoft.Support/services/b7743438-942e-ef29-9abc-589fd697fb9e/problemClassifications/b08c013f-2c4c-ebb2-2977-911da177fa25",
+    "name": "b08c013f-2c4c-ebb2-2977-911da177fa25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance Monitor",
+    "id": "/providers/Microsoft.Support/services/b7743438-942e-ef29-9abc-589fd697fb9e/problemClassifications/5abbaf74-27ca-8f18-4c39-4942cfea5a8c",
+    "name": "5abbaf74-27ca-8f18-4c39-4942cfea5a8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Connectivity Monitor",
+    "id": "/providers/Microsoft.Support/services/b7743438-942e-ef29-9abc-589fd697fb9e/problemClassifications/1ef87141-f09c-bc2b-3056-c2bb0e7a60bd",
+    "name": "1ef87141-f09c-bc2b-3056-c2bb0e7a60bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Topology",
+    "id": "/providers/Microsoft.Support/services/b7743438-942e-ef29-9abc-589fd697fb9e/problemClassifications/660d5b58-72e3-2db2-4b45-a58ad040da68",
+    "name": "660d5b58-72e3-2db2-4b45-a58ad040da68",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

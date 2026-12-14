@@ -1,0 +1,314 @@
+[
+  {
+    "displayName": "Configuring the Service / Configuration change request - Increase Sensor limit",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/e6dfb3db-801a-f497-05e0-b76eea7833cb",
+    "name": "e6dfb3db-801a-f497-05e0-b76eea7833cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring the Service / Configuring email and syslog notifications",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/af0fec6b-8cda-b727-9ead-dd65a0e6ae6f",
+    "name": "af0fec6b-8cda-b727-9ead-dd65a0e6ae6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring the Service / Configuring event collection",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/e7c4dc8c-5b34-4cd2-f8d8-ae541f119b09",
+    "name": "e7c4dc8c-5b34-4cd2-f8d8-ae541f119b09",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring the Service / Configuring Exclusions",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/02daa438-4135-fd63-0ea3-1a312f104877",
+    "name": "02daa438-4135-fd63-0ea3-1a312f104877",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring the Service / Configuring reports",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/6b424050-0c5d-b493-a705-ca4080a9ec14",
+    "name": "6b424050-0c5d-b493-a705-ca4080a9ec14",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring the Service / Configuring SAM-R",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/015b3157-739f-d2fd-bcfb-473175ef1618",
+    "name": "015b3157-739f-d2fd-bcfb-473175ef1618",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring the Service / Configuring service account",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/400a4834-ae8a-5306-d114-faa145c5ac70",
+    "name": "400a4834-ae8a-5306-d114-faa145c5ac70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring the Service / Configuring VPN or Radius forwarding",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/25192a9e-da0f-62fa-aed0-a22a2a163f73",
+    "name": "25192a9e-da0f-62fa-aed0-a22a2a163f73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring the Service / Entity Tags Queries (Sensitive, HoneyToken, Exchange)",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/0ef31dbf-a919-725e-afd7-0ac658b85bf2",
+    "name": "0ef31dbf-a919-725e-afd7-0ac658b85bf2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring the Service / Manage Action Accounts Queries",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/cbdfc4a3-5a88-fd32-9f27-942e1a3857ef",
+    "name": "cbdfc4a3-5a88-fd32-9f27-942e1a3857ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Initial Setup / Not able to access or create the Instance",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/67cee420-039d-bdd2-0e44-f84388f2f7f3",
+    "name": "67cee420-039d-bdd2-0e44-f84388f2f7f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Initial Setup / Questions about licensing for AATP",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/6cc49ed6-e2f3-ee2d-2bc0-d9be37ef8518",
+    "name": "6cc49ed6-e2f3-ee2d-2bc0-d9be37ef8518",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating Alerts & Activities / Activities Issues",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/f7fa53f9-77cd-38f9-92aa-5bf9756edf6c",
+    "name": "f7fa53f9-77cd-38f9-92aa-5bf9756edf6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating Alerts & Activities / Activity not triggered a security alert",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/9cdcd596-f549-275f-db1b-d809093b3c9e",
+    "name": "9cdcd596-f549-275f-db1b-d809093b3c9e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating Alerts & Activities / Alert delays or Missing alerts",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/4ade984a-0085-80f8-d5ee-0470435d84c3",
+    "name": "4ade984a-0085-80f8-d5ee-0470435d84c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating Alerts & Activities / Health alert",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/41159b88-e709-6b6a-32c5-c7a779bca991",
+    "name": "41159b88-e709-6b6a-32c5-c7a779bca991",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating Alerts & Activities / Network Name Resolution (NNR) alerts",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/94bbacf8-5637-39a1-685d-f1cae1116d98",
+    "name": "94bbacf8-5637-39a1-685d-f1cae1116d98",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating Alerts & Activities / Potential false-positive alert",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/b12986af-682d-38f2-9baf-72667494f905",
+    "name": "b12986af-682d-38f2-9baf-72667494f905",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating Alerts & Activities / Security or suspicious activity alert",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/4ca9d70d-636a-bf51-3cde-2db5cf98a255",
+    "name": "4ca9d70d-636a-bf51-3cde-2db5cf98a255",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating identity security posture assessments / Assessment reports",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/27efded8-f5c6-f0c6-d108-3a509a23c712",
+    "name": "27efded8-f5c6-f0c6-d108-3a509a23c712",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating identity security posture assessments / How to remediate identity security posture findings",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/79243803-f999-7fde-f9e6-6a3bd61a9f1a",
+    "name": "79243803-f999-7fde-f9e6-6a3bd61a9f1a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Investigating identity security posture assessments / Security assessments Incorrect Content",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/8618db88-60eb-61c0-0125-492e8d620ca1",
+    "name": "8618db88-60eb-61c0-0125-492e8d620ca1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDI integrations / CyberArk Identity",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/0447a37b-f9cf-f011-bbd3-6045bdd8afef",
+    "name": "0447a37b-f9cf-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDI integrations / Okta",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/3ecfa733-0ca2-4660-777c-9dbec0558dd2",
+    "name": "3ecfa733-0ca2-4660-777c-9dbec0558dd2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDI integrations / PingOne",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/0147a37b-f9cf-f011-bbd3-6045bdd8afef",
+    "name": "0147a37b-f9cf-f011-bbd3-6045bdd8afef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDI integrations / Privilege Access Management (PAM) - BeyondTrust",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/88af801c-7961-1d3a-c41b-00a0494364b4",
+    "name": "88af801c-7961-1d3a-c41b-00a0494364b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDI integrations / Privilege Access Management (PAM) - Cyberark",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/67ee45dc-cf0f-65be-f0c0-03fda23ae6e2",
+    "name": "67ee45dc-cf0f-65be-f0c0-03fda23ae6e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDI integrations / Privilege Access Management (PAM) - Delinea",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/73730e0a-3e15-8e46-9def-337e1788c71d",
+    "name": "73730e0a-3e15-8e46-9def-337e1788c71d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDI integrations / Privilege Access Management (PAM) - EntraID",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/0441c9e8-2c52-a595-a753-8b3651815467",
+    "name": "0441c9e8-2c52-a595-a753-8b3651815467",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDI integrations / SailPoint Identity Security Cloud",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/caf88419-9e16-f111-8341-7c1e52690574",
+    "name": "caf88419-9e16-f111-8341-7c1e52690574",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDI integrations / Third party SIEM integration",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/043fde32-104a-e64f-48e6-d0f10af3004e",
+    "name": "043fde32-104a-e64f-48e6-d0f10af3004e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Alerts not Loading",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/ef8cdd5c-2eeb-b41d-a865-6b7408f439a0",
+    "name": "ef8cdd5c-2eeb-b41d-a865-6b7408f439a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Human and AD Service Accounts - Defender Risk Score",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/651a163c-622c-f111-88b4-000d3a189482",
+    "name": "651a163c-622c-f111-88b4-000d3a189482",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / ITDR dashboard issues",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/1af46736-54e4-de8d-e0f6-b49da38163ba",
+    "name": "1af46736-54e4-de8d-e0f6-b49da38163ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / ITDR General queries",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/fd53ea4a-7b17-8e06-8cfe-3703516f1f9b",
+    "name": "fd53ea4a-7b17-8e06-8cfe-3703516f1f9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Page Rendering issues",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/8cd084fb-655f-fde9-f91d-b8b5d10aa49e",
+    "name": "8cd084fb-655f-fde9-f91d-b8b5d10aa49e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Pages performance issues",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/29bdb69c-2763-ec68-fe66-06962d4986fa",
+    "name": "29bdb69c-2763-ec68-fe66-06962d4986fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / RBAC Configuration Questions",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/46dc4712-62b9-387a-359c-bcf35f7e9cec",
+    "name": "46dc4712-62b9-387a-359c-bcf35f7e9cec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Remediation Actions",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/209ad0d9-921c-4e26-7fc2-d8aea844ec22",
+    "name": "209ad0d9-921c-4e26-7fc2-d8aea844ec22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / REST API",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/70be5edc-0efc-c2a1-6a3f-44ae023a3e0a",
+    "name": "70be5edc-0efc-c2a1-6a3f-44ae023a3e0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Troubleshooting RBAC issues",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/6268735e-47de-40b8-f5bf-57cf682a2c4c",
+    "name": "6268735e-47de-40b8-f5bf-57cf682a2c4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Questions about Performance and Capacity / Network Utilization",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/2edbbe27-b1a1-da12-fc4c-f30dd06624fa",
+    "name": "2edbbe27-b1a1-da12-fc4c-f30dd06624fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Questions about Performance and Capacity / Sensor CPU and Memory usage",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/01afa720-e29e-8d52-1868-5d185a916ca7",
+    "name": "01afa720-e29e-8d52-1868-5d185a916ca7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Sensor issues / Npcap or winpcap",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/5daaafb8-a55c-3914-b704-25646b988214",
+    "name": "5daaafb8-a55c-3914-b704-25646b988214",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Sensor issues / Sensor fails to install",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/d7aad81b-0fab-66d3-162b-82d8e130e0fb",
+    "name": "d7aad81b-0fab-66d3-162b-82d8e130e0fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Sensor issues / Sensor making excessive network connections",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/d2a16891-95ca-40ad-01bd-e4ad0a983a5f",
+    "name": "d2a16891-95ca-40ad-01bd-e4ad0a983a5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting Sensor issues / Sensor service fails to start",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/b91d612a-be7b-5280-7c9d-d1bb300257ec",
+    "name": "b91d612a-be7b-5280-7c9d-d1bb300257ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unified Sensor / Identity Process not starting",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/d1a930e0-c81c-5e22-3395-518e8195bf2f",
+    "name": "d1a930e0-c81c-5e22-3395-518e8195bf2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unified Sensor / Offboarding",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/d349a9da-cc9a-c02c-182b-9cf61cc5e864",
+    "name": "d349a9da-cc9a-c02c-182b-9cf61cc5e864",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unified Sensor / Onboarding",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/4002a659-a7bb-d532-b480-814335fa98a8",
+    "name": "4002a659-a7bb-d532-b480-814335fa98a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unified Sensor / Sensor Performance Issues (SenseIdentity)",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/f49a7de2-75db-914d-84ce-7ae49856a41d",
+    "name": "f49a7de2-75db-914d-84ce-7ae49856a41d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unified Sensor / Unified Sensor Upload limit",
+    "id": "/providers/Microsoft.Support/services/809e8afe-489e-08b0-95f2-08f835a383e8/problemClassifications/b74308dc-4239-fe5c-ea40-6d560c57ee11",
+    "name": "b74308dc-4239-fe5c-ea40-6d560c57ee11",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

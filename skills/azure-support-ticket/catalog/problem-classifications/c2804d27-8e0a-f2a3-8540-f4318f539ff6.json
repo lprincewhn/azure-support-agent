@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Problem with custom roles",
+    "id": "/providers/Microsoft.Support/services/c2804d27-8e0a-f2a3-8540-f4318f539ff6/problemClassifications/ab7f80a6-b84b-af96-18c9-c5a3e6c03fb1",
+    "name": "ab7f80a6-b84b-af96-18c9-c5a3e6c03fb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with RBAC role assignments",
+    "id": "/providers/Microsoft.Support/services/c2804d27-8e0a-f2a3-8540-f4318f539ff6/problemClassifications/149f350b-ec67-1d49-ea9f-b0bcde639e4d",
+    "name": "149f350b-ec67-1d49-ea9f-b0bcde639e4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with service admins or co-admins",
+    "id": "/providers/Microsoft.Support/services/c2804d27-8e0a-f2a3-8540-f4318f539ff6/problemClassifications/e68ea527-f36e-9811-75b9-c89a174208da",
+    "name": "e68ea527-f36e-9811-75b9-c89a174208da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with Privileged Identity Management (PIM)",
+    "id": "/providers/Microsoft.Support/services/c2804d27-8e0a-f2a3-8540-f4318f539ff6/problemClassifications/62c7f31c-4a78-84f7-495e-c9b14feffd30",
+    "name": "62c7f31c-4a78-84f7-495e-c9b14feffd30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Recover RBAC when subscriptions are moved between directories",
+    "id": "/providers/Microsoft.Support/services/c2804d27-8e0a-f2a3-8540-f4318f539ff6/problemClassifications/2c0953c5-fc8d-ecb6-f67f-289e9940a5b2",
+    "name": "2c0953c5-fc8d-ecb6-f67f-289e9940a5b2",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

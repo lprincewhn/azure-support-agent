@@ -1,0 +1,182 @@
+[
+  {
+    "displayName": "Application / Connectivity",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/dc9d0e4d-977e-8771-35c2-568c3f61be38",
+    "name": "dc9d0e4d-977e-8771-35c2-568c3f61be38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Deployment",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/cf839562-fa09-3f94-d39c-8e04d35f3dc8",
+    "name": "cf839562-fa09-3f94-d39c-8e04d35f3dc8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Diagnostics and metrics",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/fa65c196-5ed2-feeb-f5f7-2061fc942fab",
+    "name": "fa65c196-5ed2-feeb-f5f7-2061fc942fab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Errors or exceptions",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/846a5a9f-7de6-9b57-1f83-77a3e5f250a9",
+    "name": "846a5a9f-7de6-9b57-1f83-77a3e5f250a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Other",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/137c0ba6-4901-4bf1-1ac0-77a86ebba07d",
+    "name": "137c0ba6-4901-4bf1-1ac0-77a86ebba07d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Performance",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/2e8dcce7-6679-141c-82f6-836e660764bd",
+    "name": "2e8dcce7-6679-141c-82f6-836e660764bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Upgrades",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/7940ebff-eeec-c1d3-d2ce-a111cc3bb161",
+    "name": "7940ebff-eeec-c1d3-d2ce-a111cc3bb161",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster / Cluster creation",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/bed27791-d480-2a14-c209-b4582bf41338",
+    "name": "bed27791-d480-2a14-c209-b4582bf41338",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster / Cluster deletion",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/90bb1c10-f32b-5f2e-6324-8efba6145cf6",
+    "name": "90bb1c10-f32b-5f2e-6324-8efba6145cf6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster / Cluster services",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/8a8d540b-adc5-67ac-b4fe-16fc419307f7",
+    "name": "8a8d540b-adc5-67ac-b4fe-16fc419307f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster / Diagnostics and metrics",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/216d16d0-0b73-d42c-3926-854d76451edb",
+    "name": "216d16d0-0b73-d42c-3926-854d76451edb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster / Other",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/fbbbda14-7987-5cac-ab9c-e8fffb0f4b5f",
+    "name": "fbbbda14-7987-5cac-ab9c-e8fffb0f4b5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster / Performance",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/ffabc4c6-9f20-6d4e-3769-b90e264f74ad",
+    "name": "ffabc4c6-9f20-6d4e-3769-b90e264f74ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster / Scale sets",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/d3d38ba0-510c-59e9-c9cf-8e8f33c16823",
+    "name": "d3d38ba0-510c-59e9-c9cf-8e8f33c16823",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster / Security",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/6e8e2a20-d50e-ceb2-e9f2-8fe367d054f4",
+    "name": "6e8e2a20-d50e-ceb2-e9f2-8fe367d054f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster / Virtual machines",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/a9fae581-dbe8-05b9-0416-2540208ff41f",
+    "name": "a9fae581-dbe8-05b9-0416-2540208ff41f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Containers",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/36aa44ca-7e6a-631e-f4fc-b6a6111353b6",
+    "name": "36aa44ca-7e6a-631e-f4fc-b6a6111353b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / .Net Core",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/2c9ea4d6-51a2-2a63-3a0a-bbbba00df921",
+    "name": "2c9ea4d6-51a2-2a63-3a0a-bbbba00df921",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Advisory",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/bcd0f0e1-0142-2c6a-6a6c-50b6e9e54fba",
+    "name": "bcd0f0e1-0142-2c6a-6a6c-50b6e9e54fba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Eclipse with SF plug-in",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/c43833c0-7f5b-6515-5c17-9ef72b23ae37",
+    "name": "c43833c0-7f5b-6515-5c17-9ef72b23ae37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Errors and exceptions",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/b43be53d-4ea2-bbd8-a9d0-cef5d3229858",
+    "name": "b43be53d-4ea2-bbd8-a9d0-cef5d3229858",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / How-to",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/99a9c211-9f31-f64b-978b-1277dd8415ad",
+    "name": "99a9c211-9f31-f64b-978b-1277dd8415ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Java",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/94725a02-a779-77e0-feb9-70365c7f783d",
+    "name": "94725a02-a779-77e0-feb9-70365c7f783d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Third-party components or language",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/8938a9cd-1ca7-aaf2-9f47-d901ecd6b939",
+    "name": "8938a9cd-1ca7-aaf2-9f47-d901ecd6b939",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Vagrant",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/ea0eeaf5-41a0-2744-eca6-c96212894eb3",
+    "name": "ea0eeaf5-41a0-2744-eca6-c96212894eb3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure Platform)",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/eabf020a-4b61-92d3-7726-dad51d01e92a",
+    "name": "eabf020a-4b61-92d3-7726-dad51d01e92a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tools / Azure Portal",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/55f8fd84-a586-4a5f-4906-bd55e5e3d786",
+    "name": "55f8fd84-a586-4a5f-4906-bd55e5e3d786",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tools / CLI",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/dbc66d0d-c62f-c3d0-f5ec-a4f8b7b8bedd",
+    "name": "dbc66d0d-c62f-c3d0-f5ec-a4f8b7b8bedd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tools / Gradle",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/9f7effd6-2ad2-220e-d506-793356b4dc80",
+    "name": "9f7effd6-2ad2-220e-d506-793356b4dc80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tools / Service Fabric Explorer",
+    "id": "/providers/Microsoft.Support/services/a76b7230-2d2f-b294-8189-319db5e5d116/problemClassifications/67842ad9-d2f9-3bab-f925-bc104e1bd785",
+    "name": "67842ad9-d2f9-3bab-f925-bc104e1bd785",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "displayName": "Configuration and setup / Need help adding or removing resources to DDoS individual Public IP protection plan",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/e473a147-129f-ca73-d217-2e41d21f31f5",
+    "name": "e473a147-129f-ca73-d217-2e41d21f31f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Need help adding or removing resources to DDoS Network protection plan",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/c5ed5680-4a2b-d532-3f7a-b68e3580a7fc",
+    "name": "c5ed5680-4a2b-d532-3f7a-b68e3580a7fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Need help configuring alerts",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/ebdc8e60-3d8c-c435-0f46-fcb3245e6375",
+    "name": "ebdc8e60-3d8c-c435-0f46-fcb3245e6375",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Need help configuring diagnostic logging",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/99eb39a4-f4b9-8f93-3897-f0462c39e4e1",
+    "name": "99eb39a4-f4b9-8f93-3897-f0462c39e4e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Need help configuring metrics",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/bbae76f1-048c-8dd5-d8c7-ea05c68ba46e",
+    "name": "bbae76f1-048c-8dd5-d8c7-ea05c68ba46e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/1aa5d9ed-50f8-54c8-81b0-5dff4fc9d583",
+    "name": "1aa5d9ed-50f8-54c8-81b0-5dff4fc9d583",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm under attack - Individual IP Plan",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/924af16d-0683-cdb4-0d56-6d66943e7941",
+    "name": "924af16d-0683-cdb4-0d56-6d66943e7941",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm under attack - Network Protection Plan",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/fe44e692-0dc7-0386-c48b-0b3ba9d57e20",
+    "name": "fe44e692-0dc7-0386-c48b-0b3ba9d57e20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Need help verifying if resources are protected",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/84cdb15b-c600-8280-f673-48f49d51660b",
+    "name": "84cdb15b-c600-8280-f673-48f49d51660b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to delete DDoS protection plan",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/7b94d8b6-24e2-09a4-e22f-064018df00cd",
+    "name": "7b94d8b6-24e2-09a4-e22f-064018df00cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Validating and testing DDoS protection",
+    "id": "/providers/Microsoft.Support/services/d22650a0-c129-647b-967c-fb18c83584c6/problemClassifications/d73bdaa3-17f2-6d27-b6c4-a7bee00e30ea",
+    "name": "d73bdaa3-17f2-6d27-b6c4-a7bee00e30ea",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "displayName": "Issues related to Apache Airflow on Astro Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/14b8bf64-ed2e-3ba4-2a0b-bc5a8a1b109e",
+    "name": "14b8bf64-ed2e-3ba4-2a0b-bc5a8a1b109e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Confluent Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/b4239c45-2368-776e-6a72-eb8df7aa4afc",
+    "name": "b4239c45-2368-776e-6a72-eb8df7aa4afc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Datadog Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/68e11879-b62d-c8fe-8c0a-ab2c8fbc2b8c",
+    "name": "68e11879-b62d-c8fe-8c0a-ab2c8fbc2b8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Dell Powerscale",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/5aa4b852-497d-f882-37af-019158508c80",
+    "name": "5aa4b852-497d-f882-37af-019158508c80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Dynatrace Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/3c601ae0-e320-646f-2f8f-733289a22d74",
+    "name": "3c601ae0-e320-646f-2f8f-733289a22d74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Elastic Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/49431360-ed88-2def-30fc-1b0f42a47e6c",
+    "name": "49431360-ed88-2def-30fc-1b0f42a47e6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Informatica Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/419b6e3c-019e-27df-85d2-37d1e10f6c56",
+    "name": "419b6e3c-019e-27df-85d2-37d1e10f6c56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to MongoDB Atlas Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/234594f2-fc70-6923-9a26-c17af67ba010",
+    "name": "234594f2-fc70-6923-9a26-c17af67ba010",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Neon Serverless Postgres integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/ad356f84-fe38-4a9a-4e87-0915aec3f4a7",
+    "name": "ad356f84-fe38-4a9a-4e87-0915aec3f4a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to New Relic Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/2466c03b-e792-c4f6-54eb-c7f12108ce04",
+    "name": "2466c03b-e792-c4f6-54eb-c7f12108ce04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Nginx Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/b61d157e-2a36-67c8-bc50-56f09f43936e",
+    "name": "b61d157e-2a36-67c8-bc50-56f09f43936e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to other native integrations",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/1361ccc5-d78d-ae99-e3c7-033de107d588",
+    "name": "1361ccc5-d78d-ae99-e3c7-033de107d588",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Palo Alto Cloud Next-Generation Firewall Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/e4b7933c-2acd-45a3-bc14-5588adc0aa4c",
+    "name": "e4b7933c-2acd-45a3-bc14-5588adc0aa4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Pure Storage Cloud",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/0099cf5f-13c6-c325-d778-de85beb29a09",
+    "name": "0099cf5f-13c6-c325-d778-de85beb29a09",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to Qumulo Integration",
+    "id": "/providers/Microsoft.Support/services/3e5e1bc3-2000-2473-a9cd-35edf7ae7f5f/problemClassifications/4c834578-8db5-cf50-d7f7-dca076f6191d",
+    "name": "4c834578-8db5-cf50-d7f7-dca076f6191d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

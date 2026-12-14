@@ -1,0 +1,80 @@
+[
+  {
+    "displayName": "Azure Monitor Dashboards with Grafana",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/4d9d36a9-ee18-6934-d332-a6e4de62b846",
+    "name": "4d9d36a9-ee18-6934-d332-a6e4de62b846",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Grafana workspaces / Cannot add users to a Grafana workspace",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/1fb38d1b-8765-c9ef-ae01-0d5d3598f5ac",
+    "name": "1fb38d1b-8765-c9ef-ae01-0d5d3598f5ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Grafana workspaces / Cannot create a Grafana workspace",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/b5cf04cb-2b82-c3ff-aa2b-42544cd5e8ba",
+    "name": "b5cf04cb-2b82-c3ff-aa2b-42544cd5e8ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Grafana workspaces / Seeing a \"not enough access right\" message during workspace creation",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/a8678df0-7bb2-9685-53f0-81ccf98970ca",
+    "name": "a8678df0-7bb2-9685-53f0-81ccf98970ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues using Grafana / Cannot add Grafana data source",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/bbecd710-b59f-4ef9-b482-9b6e80e2814f",
+    "name": "bbecd710-b59f-4ef9-b482-9b6e80e2814f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues using Grafana / Cannot connect to Azure Data Explorer",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/f4192541-5ece-5e6c-9fdc-ff746335049b",
+    "name": "f4192541-5ece-5e6c-9fdc-ff746335049b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues using Grafana / Cannot connect to Azure Monitor",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/f6a3ee95-b199-899c-42ff-713799bb6d36",
+    "name": "f6a3ee95-b199-899c-42ff-713799bb6d36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues using Grafana / Cannot find or use a Grafana feature",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/9412539e-b553-a898-7332-6a69144067e5",
+    "name": "9412539e-b553-a898-7332-6a69144067e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues using Grafana / Cannot import a Grafana dashboard",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/d53f6efe-4f22-685f-6fbe-9c9ecba96a95",
+    "name": "d53f6efe-4f22-685f-6fbe-9c9ecba96a95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues using Grafana / Cannot log into a Grafana workspace",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/3ec2ec1d-60f2-c34c-19d2-baa9ebd64ea5",
+    "name": "3ec2ec1d-60f2-c34c-19d2-baa9ebd64ea5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues using Grafana / Cannot retrieve Azure Monitor data",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/01cb8607-dc2e-a0ba-f316-2a254ad39b14",
+    "name": "01cb8607-dc2e-a0ba-f316-2a254ad39b14",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues using Grafana / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/29e20d31-42fd-ffa4-2fd5-84b88fea92e8",
+    "name": "29e20d31-42fd-ffa4-2fd5-84b88fea92e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues using Grafana / Seeing \"No data\" message in a dashboard panel",
+    "id": "/providers/Microsoft.Support/services/07112d69-b92c-27dd-4864-ff0d63e503fd/problemClassifications/ab05854a-f89d-43ec-c0cf-fdaadaaba93c",
+    "name": "ab05854a-f89d-43ec-c0cf-fdaadaaba93c",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

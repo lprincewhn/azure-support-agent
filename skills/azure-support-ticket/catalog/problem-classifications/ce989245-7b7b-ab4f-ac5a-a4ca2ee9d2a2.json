@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Authentication",
+    "id": "/providers/Microsoft.Support/services/ce989245-7b7b-ab4f-ac5a-a4ca2ee9d2a2/problemClassifications/63d3fd31-6658-1765-007b-da03b9f9806d",
+    "name": "63d3fd31-6658-1765-007b-da03b9f9806d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Circuit Management",
+    "id": "/providers/Microsoft.Support/services/ce989245-7b7b-ab4f-ac5a-a4ca2ee9d2a2/problemClassifications/22d56532-5608-73df-014c-4e87e532447c",
+    "name": "22d56532-5608-73df-014c-4e87e532447c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Issues with BGP session between Microsoft and provider",
+    "id": "/providers/Microsoft.Support/services/ce989245-7b7b-ab4f-ac5a-a4ca2ee9d2a2/problemClassifications/61f9ceb6-b89b-ba8f-c81c-8fda7a3ad6f2",
+    "name": "61f9ceb6-b89b-ba8f-c81c-8fda7a3ad6f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Layer-2 ARP failure",
+    "id": "/providers/Microsoft.Support/services/ce989245-7b7b-ab4f-ac5a-a4ca2ee9d2a2/problemClassifications/ef2c7705-affc-8e80-d50b-868a2fce1f2c",
+    "name": "ef2c7705-affc-8e80-d50b-868a2fce1f2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Physical interface issues",
+    "id": "/providers/Microsoft.Support/services/ce989245-7b7b-ab4f-ac5a-a4ca2ee9d2a2/problemClassifications/015ee855-3ffa-686d-38e0-dae9f71b107a",
+    "name": "015ee855-3ffa-686d-38e0-dae9f71b107a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other",
+    "id": "/providers/Microsoft.Support/services/ce989245-7b7b-ab4f-ac5a-a4ca2ee9d2a2/problemClassifications/0690eafa-eec1-1af6-59e3-6092bfb76dd9",
+    "name": "0690eafa-eec1-1af6-59e3-6092bfb76dd9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Report outage or maintenance",
+    "id": "/providers/Microsoft.Support/services/ce989245-7b7b-ab4f-ac5a-a4ca2ee9d2a2/problemClassifications/ac8653ec-ca4b-6d84-0615-f0eb7e741754",
+    "name": "ac8653ec-ca4b-6d84-0615-f0eb7e741754",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Request layer-1 test",
+    "id": "/providers/Microsoft.Support/services/ce989245-7b7b-ab4f-ac5a-a4ca2ee9d2a2/problemClassifications/30fdb9f9-fdd5-fc3d-2f4c-24f3298dd95c",
+    "name": "30fdb9f9-fdd5-fc3d-2f4c-24f3298dd95c",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

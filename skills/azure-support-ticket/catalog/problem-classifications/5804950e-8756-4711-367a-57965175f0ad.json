@@ -1,0 +1,662 @@
+[
+  {
+    "displayName": "Arc VM management / Arc-enabled VM extensions (Domain Join, Azure Monitor, etc.)",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/212171da-23ec-7804-ae59-ac7749362339",
+    "name": "212171da-23ec-7804-ae59-ac7749362339",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Arc-enabled VM infrastructure health on Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/9527e17e-6822-cbdd-0190-22910d98ff97",
+    "name": "9527e17e-6822-cbdd-0190-22910d98ff97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Arc-enabled VM network (lnet, vnic, etc.)",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/ec5fcd39-d67c-bcb4-7e58-1c91262b2fe9",
+    "name": "ec5fcd39-d67c-bcb4-7e58-1c91262b2fe9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Arc-enabled VM operations (start, stop, connect, etc.)",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/5cf2fc70-6811-d5c0-91cb-bfa0a2e5f4cc",
+    "name": "5cf2fc70-6811-d5c0-91cb-bfa0a2e5f4cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Arc-enabled VM storage",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/5b19fdaa-ed9b-0acd-e485-29407cb12d65",
+    "name": "5b19fdaa-ed9b-0acd-e485-29407cb12d65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Azure Verification for Arc-enabled VMs",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/0a535420-7c3d-84a8-4ad6-d144989b2b9f",
+    "name": "0a535420-7c3d-84a8-4ad6-d144989b2b9f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Cannot create Arc-enabled VMs",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/8b337f73-2c11-7003-a0a5-0c86ac6c7f92",
+    "name": "8b337f73-2c11-7003-a0a5-0c86ac6c7f92",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Cannot delete Arc-enabled VMs",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/994b2333-e732-55bd-dc57-d38f4a289884",
+    "name": "994b2333-e732-55bd-dc57-d38f4a289884",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Cannot deploy AVD workload on Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/f8006ce2-cca0-07fc-677c-7a023f96bfff",
+    "name": "f8006ce2-cca0-07fc-677c-7a023f96bfff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Cannot enable guest management for Arc-enabled VMs",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/6f9a6a19-6715-0c3d-c05b-26a5372ec27f",
+    "name": "6f9a6a19-6715-0c3d-c05b-26a5372ec27f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Role Based Access Control (RBAC)",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/a71c5add-ffaa-ba6c-64d8-d307ccdf92a4",
+    "name": "a71c5add-ffaa-ba6c-64d8-d307ccdf92a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / Trusted Launch VM",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/d3531582-a0d8-b856-07d8-96bc6132ac33",
+    "name": "d3531582-a0d8-b856-07d8-96bc6132ac33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc VM management / VM Images on Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/95e92dcf-b199-24aa-9832-b34476f9eeba",
+    "name": "95e92dcf-b199-24aa-9832-b34476f9eeba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Benefits for Azure Local / Benefits Status: Expired",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/ad4b4b74-543e-ad70-6f36-d1f55d878119",
+    "name": "ad4b4b74-543e-ad70-6f36-d1f55d878119",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Benefits for Azure Local / Benefits Status: Unknown or Inactive",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/e75dd6b8-6b89-2dde-75e6-1b8197c9fad1",
+    "name": "e75dd6b8-6b89-2dde-75e6-1b8197c9fad1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Arc Extensions / Admin Center Extension",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/32ca986b-1ba5-0791-0795-825f01328b6a",
+    "name": "32ca986b-1ba5-0791-0795-825f01328b6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Arc Extensions / ASR Extension",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/bf2796be-81d7-d1a0-64ca-4cd7cbac6225",
+    "name": "bf2796be-81d7-d1a0-64ca-4cd7cbac6225",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Arc Extensions / Azure Monitor Windows Agent",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/550a6b13-b9c3-9e20-9e4b-5cd28e6420bf",
+    "name": "550a6b13-b9c3-9e20-9e4b-5cd28e6420bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Arc Extensions / Edge Device Management",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/8a8f90f1-2ae4-81cc-2ba1-3f1be0bb4ffe",
+    "name": "8a8f90f1-2ae4-81cc-2ba1-3f1be0bb4ffe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Arc Extensions / General Azure Local Arc Extension Issue",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/5ef8444c-7f7f-fb68-7ec3-65b12e4a1c1b",
+    "name": "5ef8444c-7f7f-fb68-7ec3-65b12e4a1c1b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Arc Extensions / Lifecycle Manager",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/a5174910-460e-4b04-eeab-09a09071b51b",
+    "name": "a5174910-460e-4b04-eeab-09a09071b51b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Arc Extensions / Remote Support Extension",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/85cdf907-ca16-d2ef-c762-3be7e49b502a",
+    "name": "85cdf907-ca16-d2ef-c762-3be7e49b502a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Arc Extensions / Telemetry And Diagnostic",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/d0926a2a-396d-c2b5-d1ae-881054f0dcba",
+    "name": "d0926a2a-396d-c2b5-d1ae-881054f0dcba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Monitoring / Azure Local Insights and Log Alerts",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/cb4f9dbd-24d1-a38b-26f7-57ae81e697f8",
+    "name": "cb4f9dbd-24d1-a38b-26f7-57ae81e697f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Monitoring / Health Alerts",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/d6a49a75-0975-8395-89cb-6a4f09752c70",
+    "name": "d6a49a75-0975-8395-89cb-6a4f09752c70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Monitoring / Metrics, Metric Alerts and Recommended Alerts",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/fecfdbfd-ca87-f10f-ca47-6139868f42e2",
+    "name": "fecfdbfd-ca87-f10f-ca47-6139868f42e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Local Monitoring / Other Alerts",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/24a9a3e3-2507-a31d-3a11-e0699dbc60f9",
+    "name": "24a9a3e3-2507-a31d-3a11-e0699dbc60f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Azure Hybrid Benefit for Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/8960a16c-992f-4195-d37a-953de1b0cfed",
+    "name": "8960a16c-992f-4195-d37a-953de1b0cfed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Feature update question",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/63fc8d78-b7a9-f4c0-02b8-9c72811e68bc",
+    "name": "63fc8d78-b7a9-f4c0-02b8-9c72811e68bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Inquires or errors deploying Azure Local from ARM template",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/0b2824b5-c6fa-6bef-bf63-4878784b5b30",
+    "name": "0b2824b5-c6fa-6bef-bf63-4878784b5b30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Inquires or errors deploying Azure Local from Azure portal",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/3ea0caaa-9826-12b7-5443-3d27cd22f497",
+    "name": "3ea0caaa-9826-12b7-5443-3d27cd22f497",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Inquiries or errors during validation",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/ad72088c-481f-22a6-334b-7faa63652495",
+    "name": "ad72088c-481f-22a6-334b-7faa63652495",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Prepare Active Directory for Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/0d339bf9-0e3a-dcc5-d167-5aed4abbe83b",
+    "name": "0d339bf9-0e3a-dcc5-d167-5aed4abbe83b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Sconfig",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/a0779eb4-db90-1fec-4dec-1f987d0d78be",
+    "name": "a0779eb4-db90-1fec-4dec-1f987d0d78be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Security Defaults for Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/ea67a7b0-5d76-51cc-086b-f54fcadbf31e",
+    "name": "ea67a7b0-5d76-51cc-086b-f54fcadbf31e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Using local identity with Azure Key Vault",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/6b34cd04-3b98-1f25-75ab-b297ec49a920",
+    "name": "6b34cd04-3b98-1f25-75ab-b297ec49a920",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure Local / Windows Defender Application Control (WDAC) for Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/fae5c6ed-a46c-e4db-793f-c50fc08d6bc6",
+    "name": "fae5c6ed-a46c-e4db-793f-c50fc08d6bc6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failover Cluster / Cluster Shared Volume (CSV)",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/50a1e43d-be9a-d742-9242-c298dafaa1de",
+    "name": "50a1e43d-be9a-d742-9242-c298dafaa1de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failover Cluster / Configuring Fault Domains",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/5d205ec9-9d16-81ff-e8b9-d3ae900def37",
+    "name": "5d205ec9-9d16-81ff-e8b9-d3ae900def37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failover Cluster / Configuring Sites",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/c91d9fed-5edb-0d8e-e5ed-f7799bbc4498",
+    "name": "c91d9fed-5edb-0d8e-e5ed-f7799bbc4498",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failover Cluster / Configuring Witness Resource",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/424d016d-3da4-0148-40e3-f366edc428e4",
+    "name": "424d016d-3da4-0148-40e3-f366edc428e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failover Cluster / Errors when running the Validation Wizard",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/e1097955-4ab4-7ceb-d706-713eeb703e22",
+    "name": "e1097955-4ab4-7ceb-d706-713eeb703e22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failover Cluster / Node removed from cluster",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/73236daf-d7db-e5fa-0f2a-8190b10d5766",
+    "name": "73236daf-d7db-e5fa-0f2a-8190b10d5766",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failover Cluster / Resource Failure",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/de36b7c0-d9e8-d41d-6b8e-c299d8bf2290",
+    "name": "de36b7c0-d9e8-d41d-6b8e-c299d8bf2290",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General Guidance or Advisory / General guidance",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/a638e033-6a0d-50d1-0d88-745b84ea8424",
+    "name": "a638e033-6a0d-50d1-0d88-745b84ea8424",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General Guidance or Advisory / Kernel Soft Reboot in Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/f168b757-8c9b-258e-c5d2-045a5b99f650",
+    "name": "f168b757-8c9b-258e-c5d2-045a5b99f650",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware / Blue screen, system crash or unexpected restart",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/7e741602-3448-cf9c-1098-761e7a965226",
+    "name": "7e741602-3448-cf9c-1098-761e7a965226",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware / GPU DDA/GPU-P in Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/5ca4308c-f658-307b-f7e2-e3c2edc4f6db",
+    "name": "5ca4308c-f658-307b-f7e2-e3c2edc4f6db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware / Hardware Failure alerts",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/71362483-2404-151d-2fd7-85ff54cb8c29",
+    "name": "71362483-2404-151d-2fd7-85ff54cb8c29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware / Low capacity (memory, storage)",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/361583ed-d6ab-54c9-9d1e-aa58ddb2071d",
+    "name": "361583ed-d6ab-54c9-9d1e-aa58ddb2071d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware / Node is offline",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/b8f10b51-b3ca-c87a-ab4f-fe7e3ff529d1",
+    "name": "b8f10b51-b3ca-c87a-ab4f-fe7e3ff529d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware / Physical Disks",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/01064064-b819-7e38-2cb4-227e9c926a90",
+    "name": "01064064-b819-7e38-2cb4-227e9c926a90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Azure Local with Windows Admin Center / Credssp error in Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/98c9aced-e17b-c24e-d35f-8075753e66bd",
+    "name": "98c9aced-e17b-c24e-d35f-8075753e66bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Azure Local with Windows Admin Center / Host attestation in Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/25334633-cfea-0d44-ff8b-e683aec7067b",
+    "name": "25334633-cfea-0d44-ff8b-e683aec7067b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Azure Local with Windows Admin Center / Manage Azure Local with WAC",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/e83d4186-a174-8799-535e-7adb30516181",
+    "name": "e83d4186-a174-8799-535e-7adb30516181",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Connectivity between Virtual Machines",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/1739b177-80b6-466a-5150-234682dd1f70",
+    "name": "1739b177-80b6-466a-5150-234682dd1f70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Datacenter Networking Devices",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/40d1e8d3-7996-505b-6d12-cb96723d6649",
+    "name": "40d1e8d3-7996-505b-6d12-cb96723d6649",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Firewall",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/76a06c2a-b5e4-c995-a5de-e771683852ac",
+    "name": "76a06c2a-b5e4-c995-a5de-e771683852ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Load Balancers",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/0ab4ec15-a434-81f9-0ddf-d40ee2862c59",
+    "name": "0ab4ec15-a434-81f9-0ddf-d40ee2862c59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Network ATC on Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/ff3137a2-39e5-c31c-44db-98609de4e173",
+    "name": "ff3137a2-39e5-c31c-44db-98609de4e173",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Network Controller (SDN)",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/501d93c9-05ea-f4b0-1395-4e28bc3c6b2a",
+    "name": "501d93c9-05ea-f4b0-1395-4e28bc3c6b2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Network Performance or Packet loss",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/3cfa6934-c0b8-6c7d-4156-8e510846121d",
+    "name": "3cfa6934-c0b8-6c7d-4156-8e510846121d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / RDMA",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/35a47e5c-caf8-8d18-d729-e52e15fe617a",
+    "name": "35a47e5c-caf8-8d18-d729-e52e15fe617a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Switch Embedded Teaming (SET)",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/cda740e8-5ccf-cfba-4589-55320c963024",
+    "name": "cda740e8-5ccf-cfba-4589-55320c963024",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Virtual Networks",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/2529adaa-7de6-2f42-061a-562d08ee4590",
+    "name": "2529adaa-7de6-2f42-061a-562d08ee4590",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / vNIC operations",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/c0b990d9-d9bd-d5ab-a0c0-6d49f3b59555",
+    "name": "c0b990d9-d9bd-d5ab-a0c0-6d49f3b59555",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / VPN",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/fd939025-0377-08b3-7564-d0c9b869371a",
+    "name": "fd939025-0377-08b3-7564-d0c9b869371a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Azure Local Update Failures",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/6836bb69-1d61-7710-bf4c-861bb3c21949",
+    "name": "6836bb69-1d61-7710-bf4c-861bb3c21949",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Azure Local Update Manager",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/0ac24884-cfd1-b3af-3251-7492b17ff732",
+    "name": "0ac24884-cfd1-b3af-3251-7492b17ff732",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Patch management questions",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/7a889648-267b-c3f9-cb38-d2a69edd9e45",
+    "name": "7a889648-267b-c3f9-cb38-d2a69edd9e45",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Update not progressing",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/e78173e1-7da8-665c-fa43-78416968bf82",
+    "name": "e78173e1-7da8-665c-fa43-78416968bf82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Update of OEM drivers and firmware issues",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/74d1f956-fcdb-45f4-3471-118b209dd32f",
+    "name": "74d1f956-fcdb-45f4-3471-118b209dd32f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Update package not recognized",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/4cb00e7c-822d-5aaf-e89c-d208253247c1",
+    "name": "4cb00e7c-822d-5aaf-e89c-d208253247c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Updates not displayed",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/1ca69a5d-1ddf-11a3-07e9-8e91d0b9a3a6",
+    "name": "1ca69a5d-1ddf-11a3-07e9-8e91d0b9a3a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public Preview Support / Issues in Preview",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/a135a482-ffb8-fdbd-155a-4970e1d90661",
+    "name": "a135a482-ffb8-fdbd-155a-4970e1d90661",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Register Azure Local with Azure / Azure Arc status: Not installed",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/c20b0123-dda5-65d8-ffaf-0190dd3abc63",
+    "name": "c20b0123-dda5-65d8-ffaf-0190dd3abc63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Register Azure Local with Azure / Out Of Policy",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/f8b8c3c0-17ee-f376-c2d0-19ebfa0b2739",
+    "name": "f8b8c3c0-17ee-f376-c2d0-19ebfa0b2739",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Register Azure Local with Azure / RegisterSucceededButArcFailed",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/933e5caf-3c00-1b71-f0f5-eed76a26b117",
+    "name": "933e5caf-3c00-1b71-f0f5-eed76a26b117",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Register Azure Local with Azure / Registration error in Configurator App for Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/f9b57d93-adf1-3d1b-3ac2-50cbee870d18",
+    "name": "f9b57d93-adf1-3d1b-3ac2-50cbee870d18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Register Azure Local with Azure / Registration error in PowerShell",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/bb1fa667-39ed-81d1-f592-612e7da97b47",
+    "name": "bb1fa667-39ed-81d1-f592-612e7da97b47",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Register Azure Local with Azure / Registration error in Windows Admin Center",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/b7653d65-e2c0-8aba-62f1-ca56ebb72951",
+    "name": "b7653d65-e2c0-8aba-62f1-ca56ebb72951",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Single-node Azure Local cluster / Add a server to a single-node clusters",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/c01d8424-7996-7dbf-a5ce-6e4bf09c97ec",
+    "name": "c01d8424-7996-7dbf-a5ce-6e4bf09c97ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Single-node Azure Local cluster / Deploy single-node cluster",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/fa184c24-8d77-48fa-8b35-d7c3ab5f02e1",
+    "name": "fa184c24-8d77-48fa-8b35-d7c3ab5f02e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Single-node Azure Local cluster / Questions for single-node clusters",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/fc82ce93-c9d2-79dc-5bc9-4873b7eb2f9a",
+    "name": "fc82ce93-c9d2-79dc-5bc9-4873b7eb2f9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Replica / Create a new partnership",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/1897c357-aa81-89df-c90c-6658c723f01a",
+    "name": "1897c357-aa81-89df-c90c-6658c723f01a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Replica / Modify existing partnership",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/46b9c2cb-6988-58b8-55ac-e0d49148716e",
+    "name": "46b9c2cb-6988-58b8-55ac-e0d49148716e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Replica / Performance",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/7bdec6c4-92aa-d3b3-1b45-3a6440019760",
+    "name": "7bdec6c4-92aa-d3b3-1b45-3a6440019760",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Replica / Test-SRTopology",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/bb8b7b17-ae68-8a53-9e68-e30b05b2f580",
+    "name": "bb8b7b17-ae68-8a53-9e68-e30b05b2f580",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Spaces Direct (S2D) / Degraded",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/ba705ec9-9f47-7bce-547d-e6bd697c1d6d",
+    "name": "ba705ec9-9f47-7bce-547d-e6bd697c1d6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Spaces Direct (S2D) / Detached",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/8a0691b6-0cc6-e344-3a61-4ecf8a325851",
+    "name": "8a0691b6-0cc6-e344-3a61-4ecf8a325851",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Spaces Direct (S2D) / No Redundancy",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/c7d6b473-913f-4f0e-f633-a4ad3aa6cefe",
+    "name": "c7d6b473-913f-4f0e-f633-a4ad3aa6cefe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Spaces Direct (S2D) / Storage Latency",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/3de70df2-7243-39ac-c3b9-f7162657debc",
+    "name": "3de70df2-7243-39ac-c3b9-f7162657debc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Spaces Direct (S2D) / Stuck Repair",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/dd9f79c9-574d-4d58-6717-6e1a9565a93d",
+    "name": "dd9f79c9-574d-4d58-6717-6e1a9565a93d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Spaces Direct (S2D) / Thin provisioning in Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/a754b1bc-9209-359e-8dd8-eaa3a99d7b3c",
+    "name": "a754b1bc-9209-359e-8dd8-eaa3a99d7b3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Cannot connect to my VM",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/26a35dcd-652a-9a37-addc-6e9117dc13d8",
+    "name": "26a35dcd-652a-9a37-addc-6e9117dc13d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Cannot create or delete a VM",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/22f9296d-f161-5170-7b0d-7c78e751c7a6",
+    "name": "22f9296d-f161-5170-7b0d-7c78e751c7a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Cannot start or stop my VM",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/caea05cc-6e24-41c7-bc4c-e7b15df24a50",
+    "name": "caea05cc-6e24-41c7-bc4c-e7b15df24a50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Checkpoints",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/162377bf-d567-bbb5-7ac6-3f999308971e",
+    "name": "162377bf-d567-bbb5-7ac6-3f999308971e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/29f1503a-fd8e-ce14-2c48-d82521f25948",
+    "name": "29f1503a-fd8e-ce14-2c48-d82521f25948",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Guest license activation on Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/e28c9788-ad0f-b0d8-fa29-f8b8014c095f",
+    "name": "e28c9788-ad0f-b0d8-fa29-f8b8014c095f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Issues with managing disks",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/e902ba01-d6ae-0a0c-573d-605c2305eb7e",
+    "name": "e902ba01-d6ae-0a0c-573d-605c2305eb7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Issues with VM monitoring and diagnostics",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/550e1445-a792-9f8b-4917-e4ec773ec1db",
+    "name": "550e1445-a792-9f8b-4917-e4ec773ec1db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Live Migration",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/3a99b4e9-11ad-faeb-4285-8ed5d7c9b46c",
+    "name": "3a99b4e9-11ad-faeb-4285-8ed5d7c9b46c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Migrating Hyper-V VMs to Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/20025a32-f47f-a02f-92a9-0da4f24b72fb",
+    "name": "20025a32-f47f-a02f-92a9-0da4f24b72fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Migrating VMWare VMs to Azure Local",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/0a247be3-392f-346b-2a6e-b3a4757d0dd7",
+    "name": "0a247be3-392f-346b-2a6e-b3a4757d0dd7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Not attested, not licensed or non-genuine",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/64b8ad60-4eb1-b217-4eaa-73e66c06563d",
+    "name": "64b8ad60-4eb1-b217-4eaa-73e66c06563d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / SMB over QUIC in Local guest VM",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/21e0e4b0-725c-9b40-3d74-d7b583ae97ce",
+    "name": "21e0e4b0-725c-9b40-3d74-d7b583ae97ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / Suspected Malware, Safety Bulletins, and Security Bulletins",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/f6d785b7-fca1-e179-a6ac-a02d1542d37b",
+    "name": "f6d785b7-fca1-e179-a6ac-a02d1542d37b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / VM Performance",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/51436530-be0b-7ffd-1eca-84e197ff422e",
+    "name": "51436530-be0b-7ffd-1eca-84e197ff422e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual machines running on Azure Local / VM restarted or stopped unexpectedly",
+    "id": "/providers/Microsoft.Support/services/5804950e-8756-4711-367a-57965175f0ad/problemClassifications/503d5d88-a3a1-3adf-2eb1-e80879601244",
+    "name": "503d5d88-a3a1-3adf-2eb1-e80879601244",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

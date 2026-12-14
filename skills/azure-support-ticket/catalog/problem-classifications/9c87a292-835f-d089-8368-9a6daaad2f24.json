@@ -1,0 +1,332 @@
+[
+  {
+    "displayName": "Automation / Problem creating a new lab",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/211225bd-3728-ac85-993c-58b6d13a4b9f",
+    "name": "211225bd-3728-ac85-993c-58b6d13a4b9f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation / Problem with a lab schedule",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/b63ef93a-b83b-3b79-b8b4-506f0be3578f",
+    "name": "b63ef93a-b83b-3b79-b8b4-506f0be3578f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation / Problem with lab quota",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/cdc37ff6-7a19-5340-45fa-a02a0cb091f6",
+    "name": "cdc37ff6-7a19-5340-45fa-a02a0cb091f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation / Problem with user management",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/4db56988-14b7-cb35-1f60-7b0a5fe6480d",
+    "name": "4db56988-14b7-cb35-1f60-7b0a5fe6480d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation / Problem working with a lab plan",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/7f6a1932-946d-a6da-f543-a14097437a85",
+    "name": "7f6a1932-946d-a6da-f543-a14097437a85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation / Service retirement",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/a0a95157-daab-ab8b-1c6b-22857081d134",
+    "name": "a0a95157-daab-ab8b-1c6b-22857081d134",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Problem creating a lab plan",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/98148197-aa5e-2a99-a6d1-a45527c289ba",
+    "name": "98148197-aa5e-2a99-a6d1-a45527c289ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Problem deleting a lab plan or associated labs",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/37310c2b-87e5-33a4-4c94-3d8a0e8a86c5",
+    "name": "37310c2b-87e5-33a4-4c94-3d8a0e8a86c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Problem using Azure compute gallery",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/44634253-5525-4f3d-6407-0ef52ea211f7",
+    "name": "44634253-5525-4f3d-6407-0ef52ea211f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Problem using LMS settings",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/82e84360-f30a-4892-d64e-a97d3446a01d",
+    "name": "82e84360-f30a-4892-d64e-a97d3446a01d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Problem with managing labs",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/4d94a852-aa4d-faa6-5cf8-73c622bd7e67",
+    "name": "4d94a852-aa4d-faa6-5cf8-73c622bd7e67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Problem with Marketplace images",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/3b360b7f-821f-0242-01f4-7456d9f76bba",
+    "name": "3b360b7f-821f-0242-01f4-7456d9f76bba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Problem with pricing or billing",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/16aca32f-1a4c-36c5-e921-75e5dbef58dd",
+    "name": "16aca32f-1a4c-36c5-e921-75e5dbef58dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Problem with subscription limits",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/1cd188da-d191-8838-1fc6-8ab3b2cd81fa",
+    "name": "1cd188da-d191-8838-1fc6-8ab3b2cd81fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Problem with user access management",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/b4745e65-dd7b-fee2-6ccf-c272b66987c6",
+    "name": "b4745e65-dd7b-fee2-6ccf-c272b66987c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Service retirement",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/c2956418-9a83-197e-8348-2913f741f20d",
+    "name": "c2956418-9a83-197e-8348-2913f741f20d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem adding Azure Lab Services",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/ba1095e2-0440-da85-6a76-813dc0f1937b",
+    "name": "ba1095e2-0440-da85-6a76-813dc0f1937b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem connecting to a VM",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/7124e78c-a05b-a36b-ea1e-90897e4b14ca",
+    "name": "7124e78c-a05b-a36b-ea1e-90897e4b14ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem creating a new lab",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/4678be5d-fc53-df5c-370b-d36fed0236ef",
+    "name": "4678be5d-fc53-df5c-370b-d36fed0236ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem using Azure compute gallery",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/9f563fd5-9175-a58f-2530-2189de3605f6",
+    "name": "9f563fd5-9175-a58f-2530-2189de3605f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem with a lab schedule",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/272e57e0-2122-2c28-5b4c-3e4481ac65ff",
+    "name": "272e57e0-2122-2c28-5b4c-3e4481ac65ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem with auto-shutdown settings",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/5b048fd8-5451-0915-bdfd-bbbdd95df6ec",
+    "name": "5b048fd8-5451-0915-bdfd-bbbdd95df6ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem with lab quota",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/0508d4f1-bf4c-d35d-06d0-3f9743b0f23a",
+    "name": "0508d4f1-bf4c-d35d-06d0-3f9743b0f23a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem with lab registration",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/cffc0cbe-fabe-d4e9-c765-bdb1c5b37067",
+    "name": "cffc0cbe-fabe-d4e9-c765-bdb1c5b37067",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem with Template VM",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/e811b60d-a681-8b39-37cf-916f4fd5b8bd",
+    "name": "e811b60d-a681-8b39-37cf-916f4fd5b8bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem with Templateless lab",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/6c85d582-8fec-0e9a-800b-ef7b055e8551",
+    "name": "6c85d582-8fec-0e9a-800b-ef7b055e8551",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem with user management",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/2ef3b982-a43e-d0f5-abac-1c0c9eb2fe13",
+    "name": "2ef3b982-a43e-d0f5-abac-1c0c9eb2fe13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Problem with VM pool management",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/53b92d3e-da4e-aa53-8981-3e723bf04bff",
+    "name": "53b92d3e-da4e-aa53-8981-3e723bf04bff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Canvas LMS / Service retirement",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/f26a8c8f-dd8e-fce3-fdbe-eb2899b3028e",
+    "name": "f26a8c8f-dd8e-fce3-fdbe-eb2899b3028e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem connecting to a VM",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/1247d63a-f241-da2f-b448-2a5e12e31c1f",
+    "name": "1247d63a-f241-da2f-b448-2a5e12e31c1f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem creating a new lab",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/8ea0f603-f1b6-e8a0-756c-5d8c82339f3d",
+    "name": "8ea0f603-f1b6-e8a0-756c-5d8c82339f3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem using Azure compute gallery",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/541284b5-6f44-9755-d62a-a47e62d6f87d",
+    "name": "541284b5-6f44-9755-d62a-a47e62d6f87d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem with a lab schedule",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/42a3e0ca-e19f-e740-71c8-9ec5a1770dae",
+    "name": "42a3e0ca-e19f-e740-71c8-9ec5a1770dae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem with auto-shutdown settings",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/918f4a96-1d40-af1b-0e56-788e096f3e1d",
+    "name": "918f4a96-1d40-af1b-0e56-788e096f3e1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem with lab quota",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/59d4c5b5-4fff-9f17-bfc8-6cb354a9836d",
+    "name": "59d4c5b5-4fff-9f17-bfc8-6cb354a9836d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem with lab registration",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/3978b9d9-768c-3b39-6fbb-f954d5d0ecdf",
+    "name": "3978b9d9-768c-3b39-6fbb-f954d5d0ecdf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem with migration",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/53751aed-c7d7-a566-ee66-a7cf99efb3df",
+    "name": "53751aed-c7d7-a566-ee66-a7cf99efb3df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem with Template VM",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/31811f3e-d37d-fde6-bdac-986fad67cc13",
+    "name": "31811f3e-d37d-fde6-bdac-986fad67cc13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem with Templateless lab",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/22308b58-0475-5172-6fa2-0a81445f34fd",
+    "name": "22308b58-0475-5172-6fa2-0a81445f34fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem with user management",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/3a7f2cf4-a643-2ba2-a401-fa1c9f1ede58",
+    "name": "3a7f2cf4-a643-2ba2-a401-fa1c9f1ede58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Problem with VM pool management",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/d344827f-eebd-e04f-b2b8-7725d69c9eac",
+    "name": "d344827f-eebd-e04f-b2b8-7725d69c9eac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Labs Portal (labs.azure.com) / Service retirement",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/94064fa3-b4a6-68f1-6d93-db3adb957493",
+    "name": "94064fa3-b4a6-68f1-6d93-db3adb957493",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem adding Azure Lab Services",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/1601b241-cfe3-e542-26d9-e3ea56146f7e",
+    "name": "1601b241-cfe3-e542-26d9-e3ea56146f7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem connecting to a VM",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/4e4e429f-4dc6-f8ed-e652-29ae3aef7235",
+    "name": "4e4e429f-4dc6-f8ed-e652-29ae3aef7235",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem creating a new lab",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/cd73e9ac-3dbe-2960-242a-8fb5c405961a",
+    "name": "cd73e9ac-3dbe-2960-242a-8fb5c405961a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem using Azure compute gallery",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/57e3f289-f4ac-c5cb-07bd-842dd78f3256",
+    "name": "57e3f289-f4ac-c5cb-07bd-842dd78f3256",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem with a lab schedule",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/869777ef-0091-f6a0-704e-1af062d0c602",
+    "name": "869777ef-0091-f6a0-704e-1af062d0c602",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem with auto-shutdown settings",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/4cad8d5b-90d6-6df1-e694-a6dd4fe0af96",
+    "name": "4cad8d5b-90d6-6df1-e694-a6dd4fe0af96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem with lab quota",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/e94527e2-6a27-ba05-73ea-ef6249337a84",
+    "name": "e94527e2-6a27-ba05-73ea-ef6249337a84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem with lab registration",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/5ba9cf72-075d-a1af-fe3e-3c4ad97b0f73",
+    "name": "5ba9cf72-075d-a1af-fe3e-3c4ad97b0f73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem with Template VM",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/b7cf5fcb-690d-2019-7a1c-4e99deecff8d",
+    "name": "b7cf5fcb-690d-2019-7a1c-4e99deecff8d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem with Templateless lab",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/f7bd8d9b-9ff9-c16a-6429-31a7713da9cf",
+    "name": "f7bd8d9b-9ff9-c16a-6429-31a7713da9cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem with user management",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/7b90f695-863a-5420-8ae2-4e615a49ee3e",
+    "name": "7b90f695-863a-5420-8ae2-4e615a49ee3e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Problem with VM pool management",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/8d992366-5d2a-71f1-42e9-73d448a2dcb0",
+    "name": "8d992366-5d2a-71f1-42e9-73d448a2dcb0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Teams / Service retirement",
+    "id": "/providers/Microsoft.Support/services/9c87a292-835f-d089-8368-9a6daaad2f24/problemClassifications/e2cc71a7-1cb7-07cd-425d-0a86793518a7",
+    "name": "e2cc71a7-1cb7-07cd-425d-0a86793518a7",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "displayName": "EA Sponsorship / EA Sponsorship question",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/260b5f44-0347-3732-7e0e-7e9e3bc8ba6a",
+    "name": "260b5f44-0347-3732-7e0e-7e9e3bc8ba6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Invoicing / Credit requests",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/b69f0d3a-af00-01d8-b341-a4e6a0242901",
+    "name": "b69f0d3a-af00-01d8-b341-a4e6a0242901",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Invoicing / Help me change PO number for overage invoice",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/a5d16ad2-550f-a131-52d2-91c4b650ea96",
+    "name": "a5d16ad2-550f-a131-52d2-91c4b650ea96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Invoicing / Marketplace charges",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/49e93a7e-d146-9e1c-21fb-86460ba6ef0e",
+    "name": "49e93a7e-d146-9e1c-21fb-86460ba6ef0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Invoicing / Need assistance with Billing and Invoice issues",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/474d44c5-cf42-e814-5ee6-1e8e7b927b95",
+    "name": "474d44c5-cf42-e814-5ee6-1e8e7b927b95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Invoicing / Overage Invoice",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/0e318915-f1cd-97d8-6c7e-fde49b6bdcb2",
+    "name": "0e318915-f1cd-97d8-6c7e-fde49b6bdcb2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Termination",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/f58f353d-9342-a7d0-e450-bff5f0a81d02",
+    "name": "f58f353d-9342-a7d0-e450-bff5f0a81d02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Transfers / Assistance with change of account owner",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/a2b80f3e-d32f-ed84-3d74-e5e5ce84c2ad",
+    "name": "a2b80f3e-d32f-ed84-3d74-e5e5ce84c2ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Transfers / Convert PAYG to EA Offering",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/824332d9-0143-aecd-9ef9-272cb60373c9",
+    "name": "824332d9-0143-aecd-9ef9-272cb60373c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Transfers / Help me transfer an enterprise account to a new enrollment",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/226c6d13-140e-a5f9-38f5-4ee221877ef3",
+    "name": "226c6d13-140e-a5f9-38f5-4ee221877ef3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment Transfers / Help me transfer an enterprise enrollment to a new enrollment",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/1c0e9b40-92c8-ce4e-4944-d21168e8fae2",
+    "name": "1c0e9b40-92c8-ce4e-4944-d21168e8fae2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Agreement Questions / Azure prepayment not added to enrollment",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/f012baa8-0e05-7893-097b-5dd7e732b2b0",
+    "name": "f012baa8-0e05-7893-097b-5dd7e732b2b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Agreement Questions / Enterprise agreement pricing & terms",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/5f30de53-1536-ed47-5d09-eae08006d29c",
+    "name": "5f30de53-1536-ed47-5d09-eae08006d29c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Agreement Questions / Support offer not provisioned",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/a00f08f8-33a1-97f8-c326-1443a7d684ee",
+    "name": "a00f08f8-33a1-97f8-c326-1443a7d684ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Usage and APIs / Enterprise Agreement APIs",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/ba960fe3-c0de-235c-60b1-1591efb28a7d",
+    "name": "ba960fe3-c0de-235c-60b1-1591efb28a7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Usage and APIs / Monetary commitment and unbilled usage",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/6068c769-b440-21e8-502c-5d4c74a28db5",
+    "name": "6068c769-b440-21e8-502c-5d4c74a28db5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Usage and APIs / Request Detailed Usage information",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/35321549-35ac-9498-2035-87a30a685767",
+    "name": "35321549-35ac-9498-2035-87a30a685767",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Administration / Enterprise functionality on Azure Portal",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/f2704d19-9f1f-5b7c-b07a-24748c4358d6",
+    "name": "f2704d19-9f1f-5b7c-b07a-24748c4358d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Administration / Help me update notification settings",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/8c2bdff7-9b5f-9c2a-0ae4-83944dc7ff25",
+    "name": "8c2bdff7-9b5f-9c2a-0ae4-83944dc7ff25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Administration / I'm facing issues accessing the portal",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/b8b5c9b7-0f05-148f-9aee-00703d7171a0",
+    "name": "b8b5c9b7-0f05-148f-9aee-00703d7171a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Administration / Manage users",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/e538fab2-a793-330e-b5e3-7c51e6c8638f",
+    "name": "e538fab2-a793-330e-b5e3-7c51e6c8638f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Administration / No activation email received",
+    "id": "/providers/Microsoft.Support/services/a79c6645-e39b-3410-6e3c-24c6b96b616b/problemClassifications/084bb960-5e55-6c92-ef44-08dfbd5fff7f",
+    "name": "084bb960-5e55-6c92-ef44-08dfbd5fff7f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

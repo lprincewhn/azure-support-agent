@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Agent not working as expected / Chat",
+    "id": "/providers/Microsoft.Support/services/7e2f2a70-f0ea-d9a0-c7d8-9ac7f150082a/problemClassifications/19a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "name": "19a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agent not working as expected / Incident management",
+    "id": "/providers/Microsoft.Support/services/7e2f2a70-f0ea-d9a0-c7d8-9ac7f150082a/problemClassifications/22a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "name": "22a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agent not working as expected / Resource mapping and daily reports",
+    "id": "/providers/Microsoft.Support/services/7e2f2a70-f0ea-d9a0-c7d8-9ac7f150082a/problemClassifications/28a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "name": "28a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agent not working as expected / Scheduled task",
+    "id": "/providers/Microsoft.Support/services/7e2f2a70-f0ea-d9a0-c7d8-9ac7f150082a/problemClassifications/2ea7df79-b6c3-f011-bbd3-6045bda975e0",
+    "name": "2ea7df79-b6c3-f011-bbd3-6045bda975e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Access roles and permissions",
+    "id": "/providers/Microsoft.Support/services/7e2f2a70-f0ea-d9a0-c7d8-9ac7f150082a/problemClassifications/08a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "name": "08a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Configuring connection to code repository",
+    "id": "/providers/Microsoft.Support/services/7e2f2a70-f0ea-d9a0-c7d8-9ac7f150082a/problemClassifications/0ba7df79-b6c3-f011-bbd3-6045bda975e0",
+    "name": "0ba7df79-b6c3-f011-bbd3-6045bda975e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Configuring connection to Incident Management",
+    "id": "/providers/Microsoft.Support/services/7e2f2a70-f0ea-d9a0-c7d8-9ac7f150082a/problemClassifications/0ea7df79-b6c3-f011-bbd3-6045bda975e0",
+    "name": "0ea7df79-b6c3-f011-bbd3-6045bda975e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Create or delete",
+    "id": "/providers/Microsoft.Support/services/7e2f2a70-f0ea-d9a0-c7d8-9ac7f150082a/problemClassifications/14a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "name": "14a7df79-b6c3-f011-bbd3-6045bda975e0",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

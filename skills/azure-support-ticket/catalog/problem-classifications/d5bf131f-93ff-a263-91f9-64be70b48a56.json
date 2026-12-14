@@ -1,0 +1,8 @@
+[
+  {
+    "displayName": "Sovereign Landing Zone (SLZ Deployment Only)",
+    "id": "/providers/Microsoft.Support/services/d5bf131f-93ff-a263-91f9-64be70b48a56/problemClassifications/e469b827-018e-daf1-bb30-734b0dcb37a8",
+    "name": "e469b827-018e-daf1-bb30-734b0dcb37a8",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "displayName": "Collection Management / Collection configuration (Mosaic, Render, Tile settings, Queryables)",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/cc8ca09d-5ed2-988c-8650-a61a582802b4",
+    "name": "cc8ca09d-5ed2-988c-8650-a61a582802b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Collection Management / Create/edit/delete collection(s)",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/eb1a9963-20b4-d83c-258d-ec2f93aa038d",
+    "name": "eb1a9963-20b4-d83c-258d-ec2f93aa038d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Collection Management / Create/edit/delete item(s)",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/c63fb051-2002-eb1c-a63f-ea48937beef8",
+    "name": "c63fb051-2002-eb1c-a63f-ea48937beef8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Collection Management / Slow creation or deletion of Collection(s)",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/f3e89d88-fd5c-1104-5fba-80865d451c60",
+    "name": "f3e89d88-fd5c-1104-5fba-80865d451c60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Collection Management / Slow creation or deletion of Item(s)",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/ec2e947e-5331-7827-5bca-285068169365",
+    "name": "ec2e947e-5331-7827-5bca-285068169365",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Collection Management / STAC API",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/f89eafd5-44e1-af84-d417-9ff4238148fc",
+    "name": "f89eafd5-44e1-af84-d417-9ff4238148fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Authentication / API authentication errors with Access/Bearer token",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/f55c0651-6d47-2438-bb38-c20243b152c4",
+    "name": "f55c0651-6d47-2438-bb38-c20243b152c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Authentication / Connection timeouts",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/fc25de44-b282-ca46-fc62-fc03c529412b",
+    "name": "fc25de44-b282-ca46-fc62-fc03c529412b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Authentication / Login failed or resource not found (error 404)",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/9bab8bb3-9de5-d5b5-c773-04f63cc24795",
+    "name": "9bab8bb3-9de5-d5b5-c773-04f63cc24795",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Authentication / Other connectivity errors",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/b699bd26-eba0-b907-5b07-6a0e19ff8b6b",
+    "name": "b699bd26-eba0-b907-5b07-6a0e19ff8b6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and Authentication / SAS API",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/09f57a36-4bf6-6370-13fe-04e4219a4c0f",
+    "name": "09f57a36-4bf6-6370-13fe-04e4219a4c0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Drop GeoCatalog Resource / Delete resource",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/298bccf0-06d4-7e08-d3f8-9e95d2bdfa6b",
+    "name": "298bccf0-06d4-7e08-d3f8-9e95d2bdfa6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Drop GeoCatalog Resource / Deploy resource via Azure portal Template Spec or ARM template",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/e639d7ea-6ed6-c904-9fd5-659f702a09c7",
+    "name": "e639d7ea-6ed6-c904-9fd5-659f702a09c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Drop GeoCatalog Resource / Deploy resource via Azure Rest API",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/3073830d-f7f2-fc37-16c7-775d1bb28fa1",
+    "name": "3073830d-f7f2-fc37-16c7-775d1bb28fa1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Drop GeoCatalog Resource / Deploy resource via Portal UI",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/2576e9c3-4fdd-cf02-1faa-c912a869bf7e",
+    "name": "2576e9c3-4fdd-cf02-1faa-c912a869bf7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Drop GeoCatalog Resource / Slow creation or deletion of GeoCatalog resource",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/8cd461c5-9d98-3960-7487-a1142563eb55",
+    "name": "8cd461c5-9d98-3960-7487-a1142563eb55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion & Migration / Bulk ingestion of existing STAC Collection(s)",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/ee1b569b-a92c-2e42-2ba1-bc6af5c7e9ef",
+    "name": "ee1b569b-a92c-2e42-2ba1-bc6af5c7e9ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion & Migration / Bulk ingestion of geospatial assets",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/f86c525f-6cea-7e84-39ce-eecbecb14207",
+    "name": "f86c525f-6cea-7e84-39ce-eecbecb14207",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion & Migration / Data type support",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/89bab2f1-7525-4b8d-d9d2-5eaabaf589e0",
+    "name": "89bab2f1-7525-4b8d-d9d2-5eaabaf589e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion & Migration / Ingestion settings & Ingestion sources",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/3612ad0f-f551-7781-08c5-44c6925292b7",
+    "name": "3612ad0f-f551-7781-08c5-44c6925292b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion & Migration / Single item(s) ingestion",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/6acd5d80-95e1-fc15-5bf4-527530923de7",
+    "name": "6acd5d80-95e1-fc15-5bf4-527530923de7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion & Migration / Slow data ingestion",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/318f951c-3cb4-ea49-e8d9-1c048e852880",
+    "name": "318f951c-3cb4-ea49-e8d9-1c048e852880",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Explorer and Rendering / Basemap",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/781b4ca0-b7e3-6256-2808-84847872f455",
+    "name": "781b4ca0-b7e3-6256-2808-84847872f455",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Explorer and Rendering / Dataset selection",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/3d983e4b-5cf3-aca4-0d7a-427cdd372d49",
+    "name": "3d983e4b-5cf3-aca4-0d7a-427cdd372d49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Explorer and Rendering / Slow rendering of STAC items in Explorer",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/7ff56205-1e2d-c145-3301-adbf6ad079ae",
+    "name": "7ff56205-1e2d-c145-3301-adbf6ad079ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Explorer and Rendering / Tiler API",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/ac73669d-85e7-f435-b394-5cc6ef1717e8",
+    "name": "ac73669d-85e7-f435-b394-5cc6ef1717e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Explorer and Rendering / View Items",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/8a4efcc7-a02c-bee1-9954-da95a727abae",
+    "name": "8a4efcc7-a02c-bee1-9954-da95a727abae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring: Metrics, Alerts, Logging and Tracing / Azure Monitor",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/92a8c7a2-5713-94c7-78be-ddfcdbcfb413",
+    "name": "92a8c7a2-5713-94c7-78be-ddfcdbcfb413",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring: Metrics, Alerts, Logging and Tracing / Understanding and using metrics emitted for your GeoCatalog resource",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/c5efc6dc-9ef6-e143-565a-7f80c51d4d5d",
+    "name": "c5efc6dc-9ef6-e143-565a-7f80c51d4d5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Privacy and Compliance / Entra ID authentication",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/b2d3a1ef-998c-7535-5461-750765632a10",
+    "name": "b2d3a1ef-998c-7535-5461-750765632a10",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Privacy and Compliance / Information and questions about compliance",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/a73f6101-9ed8-3757-988c-dfd35313e400",
+    "name": "a73f6101-9ed8-3757-988c-dfd35313e400",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Privacy and Compliance / Information and questions about encryption",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/d94fa629-e23b-d40a-310c-fcc00fa8ddc2",
+    "name": "d94fa629-e23b-d40a-310c-fcc00fa8ddc2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Privacy and Compliance / Permissions and Access Control - IAM configuration",
+    "id": "/providers/Microsoft.Support/services/aa5cd68b-2d4c-0e10-4db3-9c0338ce3b56/problemClassifications/99277910-c65f-d21d-c8f7-590a915a72cf",
+    "name": "99277910-c65f-d21d-c8f7-590a915a72cf",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "displayName": "Change Tracking and Inventory with AMA",
+    "id": "/providers/Microsoft.Support/services/c508dfe2-0a4d-06b0-67a2-28cef284d243/problemClassifications/ff1785cc-2e1b-c2e6-9a66-3ab60b3a71cc",
+    "name": "ff1785cc-2e1b-c2e6-9a66-3ab60b3a71cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Change Tracking and Inventory with Azure Automation",
+    "id": "/providers/Microsoft.Support/services/c508dfe2-0a4d-06b0-67a2-28cef284d243/problemClassifications/1af4bbfd-b9ae-b10c-0033-e16244ea90ce",
+    "name": "1af4bbfd-b9ae-b10c-0033-e16244ea90ce",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

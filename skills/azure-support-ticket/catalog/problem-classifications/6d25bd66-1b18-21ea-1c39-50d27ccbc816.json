@@ -1,0 +1,182 @@
+[
+  {
+    "displayName": "Community Gallery / Issue sharing Community Shared Gallery images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/243e9b1d-af70-3d8d-9e98-dbae4a20326f",
+    "name": "243e9b1d-af70-3d8d-9e98-dbae4a20326f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Community Gallery / Issue with Community Shared Gallery preview features",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/8b1b048a-31b2-c170-592e-d721b0146f48",
+    "name": "8b1b048a-31b2-c170-592e-d721b0146f48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Community Gallery / Issue with encrypted images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/6a483770-6ce7-8472-80a3-7c9cd00a51e1",
+    "name": "6a483770-6ce7-8472-80a3-7c9cd00a51e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Community Gallery / Issues with Community Shared Gallery Image Definition",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/85ff001c-29be-59e7-feb8-cac1f703b82d",
+    "name": "85ff001c-29be-59e7-feb8-cac1f703b82d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Community Gallery / Issues with Community Shared Gallery Image Version",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/9b45614f-5f8d-b787-952d-1bb9b4ccf04f",
+    "name": "9b45614f-5f8d-b787-952d-1bb9b4ccf04f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Community Gallery / Permission issue with Community Shared Gallery",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/7161cc9e-19b9-e2e2-a81b-127e029e7666",
+    "name": "7161cc9e-19b9-e2e2-a81b-127e029e7666",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Community Gallery / Recovery of Soft Deleted Images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/786d8545-5a33-b7ba-ead5-53d223287d48",
+    "name": "786d8545-5a33-b7ba-ead5-53d223287d48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Community Gallery / Unable to create Community Shared Gallery",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/59455f88-1766-6ee4-1c37-d3d1ee58058b",
+    "name": "59455f88-1766-6ee4-1c37-d3d1ee58058b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Shared Gallery / Image Version - copying, moving, or sharing images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/f0e64b57-7274-8782-bfe8-9cbf505c0362",
+    "name": "f0e64b57-7274-8782-bfe8-9cbf505c0362",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Shared Gallery / Issue sharing Direct Shared Gallery",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/55c007bb-9322-3bd5-cf5c-db6afaea556e",
+    "name": "55c007bb-9322-3bd5-cf5c-db6afaea556e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Shared Gallery / Issue with Direct Shared Gallery preview features",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/7cec6a5d-85ed-29f3-b886-d41fbb54d413",
+    "name": "7cec6a5d-85ed-29f3-b886-d41fbb54d413",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Shared Gallery / Issue with encrypted images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/9f1df94f-063a-9584-4208-832136e2e13f",
+    "name": "9f1df94f-063a-9584-4208-832136e2e13f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Shared Gallery / Issues with Direct Shared Gallery Image Definition",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/2bcf7a99-ee50-7fbd-a9a8-f4e91221e95c",
+    "name": "2bcf7a99-ee50-7fbd-a9a8-f4e91221e95c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Shared Gallery / Issues with Direct Shared Gallery Image Version",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/fcec3dad-db54-f5a9-3dab-ecd77c47803f",
+    "name": "fcec3dad-db54-f5a9-3dab-ecd77c47803f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Shared Gallery / Permission issue with Direct Shared Gallery",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/04d8fba9-8b8f-14aa-c3a7-90df6c570b93",
+    "name": "04d8fba9-8b8f-14aa-c3a7-90df6c570b93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Shared Gallery / Recovery of Soft Deleted Images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/255f9b29-d766-a755-7fd1-79b4c4ae1e97",
+    "name": "255f9b29-d766-a755-7fd1-79b4c4ae1e97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Shared Gallery / Unable to create Direct Shared Gallery",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/17cf369f-1834-467d-3807-9b1868f67944",
+    "name": "17cf369f-1834-467d-3807-9b1868f67944",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Increase max Azure Compute Gallery limits / Increase max gallery limit",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/e4886502-70bb-d30f-71f9-e2f024159ba8",
+    "name": "e4886502-70bb-d30f-71f9-e2f024159ba8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Increase max Azure Compute Gallery limits / Increase max image definition limit",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/47edeab2-5007-9d41-d598-854abe9804d8",
+    "name": "47edeab2-5007-9d41-d598-854abe9804d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Increase max Azure Compute Gallery limits / Increase max image version limit",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/fdc5a979-24fb-1227-5b06-7de699558e87",
+    "name": "fdc5a979-24fb-1227-5b06-7de699558e87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Gallery / Image Version - copying, moving, or sharing images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/6942b311-3318-f2dd-c7e8-c32a4d20c8e1",
+    "name": "6942b311-3318-f2dd-c7e8-c32a4d20c8e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Gallery / Issue sharing Private Gallery Images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/fc450878-be5e-2d1d-fa69-67f29b2b709a",
+    "name": "fc450878-be5e-2d1d-fa69-67f29b2b709a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Gallery / Issue with encrypted images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/a41b6e56-1142-9fba-8b8c-3a8679e57560",
+    "name": "a41b6e56-1142-9fba-8b8c-3a8679e57560",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Gallery / Issue with Private Gallery preview features",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/a15729a8-9f23-1fa7-7a0e-169a415abf82",
+    "name": "a15729a8-9f23-1fa7-7a0e-169a415abf82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Gallery / Issues with Private Gallery Image Definition",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/492330e7-6850-fdb1-410f-f1f562dea252",
+    "name": "492330e7-6850-fdb1-410f-f1f562dea252",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Gallery / Issues with Private Gallery Image Version",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/c9461b6d-ff1c-0d7b-0dcd-9880f977e842",
+    "name": "c9461b6d-ff1c-0d7b-0dcd-9880f977e842",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Gallery / Permission issue with Private Gallery",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/109cd069-4f2e-eed8-2cad-e716d258b373",
+    "name": "109cd069-4f2e-eed8-2cad-e716d258b373",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Gallery / Recovery of Soft Deleted Images",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/3066e535-b126-626f-8a91-179c8b55583d",
+    "name": "3066e535-b126-626f-8a91-179c8b55583d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Gallery / Unable to create Private Gallery",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/77d3a805-8486-5c39-7639-671e50c9414a",
+    "name": "77d3a805-8486-5c39-7639-671e50c9414a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM applications",
+    "id": "/providers/Microsoft.Support/services/6d25bd66-1b18-21ea-1c39-50d27ccbc816/problemClassifications/4f388c41-98da-839a-ecc1-b34f751c4ee7",
+    "name": "4f388c41-98da-839a-ecc1-b34f751c4ee7",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

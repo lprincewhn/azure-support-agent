@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "Azure AD Domain Services / Configuration, management and integration issues",
+    "id": "/providers/Microsoft.Support/services/a69d6bc1-d1db-61e6-2668-451ae3784f86/problemClassifications/86d57c6c-df7d-9808-dfcb-9dd1bfe44cff",
+    "name": "86d57c6c-df7d-9808-dfcb-9dd1bfe44cff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AD Domain Services / Enabling and disabling Azure AD Domain Services",
+    "id": "/providers/Microsoft.Support/services/a69d6bc1-d1db-61e6-2668-451ae3784f86/problemClassifications/e01a4157-a967-70d1-e1a3-e237c5752106",
+    "name": "e01a4157-a967-70d1-e1a3-e237c5752106",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AD Domain Services / Issues configuring LDAPS",
+    "id": "/providers/Microsoft.Support/services/a69d6bc1-d1db-61e6-2668-451ae3784f86/problemClassifications/ba15b13e-5174-0b04-0c0f-3da5b3c4d99f",
+    "name": "ba15b13e-5174-0b04-0c0f-3da5b3c4d99f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AD Domain Services / Other questions regarding Microsoft Entra Domain Services",
+    "id": "/providers/Microsoft.Support/services/a69d6bc1-d1db-61e6-2668-451ae3784f86/problemClassifications/b437f1a6-38fe-550d-9b87-85c69d33faa7",
+    "name": "b437f1a6-38fe-550d-9b87-85c69d33faa7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AD Domain Services / User sign-in-domain join issues",
+    "id": "/providers/Microsoft.Support/services/a69d6bc1-d1db-61e6-2668-451ae3784f86/problemClassifications/48bcd955-932e-1581-811f-c8fbcbaf724e",
+    "name": "48bcd955-932e-1581-811f-c8fbcbaf724e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AD Domain Services / Virtual Network selection and configuration issues",
+    "id": "/providers/Microsoft.Support/services/a69d6bc1-d1db-61e6-2668-451ae3784f86/problemClassifications/6de8b3ec-c22b-fc31-dba0-45ab1e98485b",
+    "name": "6de8b3ec-c22b-fc31-dba0-45ab1e98485b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

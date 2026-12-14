@@ -1,0 +1,86 @@
+[
+  {
+    "displayName": "Automation (CLI) / Create or delete Environments",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/ca61912b-54cf-bc1d-2250-f57cc2c085b2",
+    "name": "ca61912b-54cf-bc1d-2250-f57cc2c085b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation (CLI) / View or deploy Environments",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/eb3fed6d-ac72-07fa-ebf2-c30678e290f8",
+    "name": "eb3fed6d-ac72-07fa-ebf2-c30678e290f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Configure Catalog Items",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/df1ed3a2-d206-21d8-dc00-7eedf7ce70bb",
+    "name": "df1ed3a2-d206-21d8-dc00-7eedf7ce70bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Configure DevCenter Catalogs",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/407d520a-76e3-9fe0-e9b3-76a8124fe7b2",
+    "name": "407d520a-76e3-9fe0-e9b3-76a8124fe7b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Configure DevCenter Managed Identities",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/c8fb6238-abc4-176e-e1ac-42b7f9f53861",
+    "name": "c8fb6238-abc4-176e-e1ac-42b7f9f53861",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Configure Project Environment Types",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/30e7c63f-a45a-77f7-4815-321082ec9e98",
+    "name": "30e7c63f-a45a-77f7-4815-321082ec9e98",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Manage DevCenter Environment Types",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/8f7ba4b9-2881-9a56-571e-c4d1e84d68bd",
+    "name": "8f7ba4b9-2881-9a56-571e-c4d1e84d68bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Manage DevCenters",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/a447e5c4-f42c-7157-cf1a-efaadf006b4d",
+    "name": "a447e5c4-f42c-7157-cf1a-efaadf006b4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Manage Projects",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/5148a459-6808-0a39-7286-d51857894bdb",
+    "name": "5148a459-6808-0a39-7286-d51857894bdb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal (portal.azure.com) / Role Assignments",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/db019a7e-1d5a-bfda-eb54-e5d8ad0b7056",
+    "name": "db019a7e-1d5a-bfda-eb54-e5d8ad0b7056",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer Portal (devportal.microsoft.com) / Create Environment",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/5248a6dc-8657-3464-51b0-381cab446f48",
+    "name": "5248a6dc-8657-3464-51b0-381cab446f48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer Portal (devportal.microsoft.com) / Delete Environment",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/6d87c416-7af7-faea-2b2f-e4d65116575c",
+    "name": "6d87c416-7af7-faea-2b2f-e4d65116575c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer Portal (devportal.microsoft.com) / Portal Access",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/40b76cde-8922-de27-558d-7d43132007eb",
+    "name": "40b76cde-8922-de27-558d-7d43132007eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer Portal (devportal.microsoft.com) / Redeploy Environment",
+    "id": "/providers/Microsoft.Support/services/cd1e630f-be69-dde7-f0ee-899b33e765d6/problemClassifications/5515764b-6955-b196-59ab-89e7d1a67ddd",
+    "name": "5515764b-6955-b196-59ab-89e7d1a67ddd",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

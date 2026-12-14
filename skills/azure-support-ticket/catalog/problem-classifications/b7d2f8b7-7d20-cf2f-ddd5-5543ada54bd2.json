@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Purchasing Domain",
+    "id": "/providers/Microsoft.Support/services/b7d2f8b7-7d20-cf2f-ddd5-5543ada54bd2/problemClassifications/2e0fee7a-50d4-86cf-64d7-8164358a0fe5",
+    "name": "2e0fee7a-50d4-86cf-64d7-8164358a0fe5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Renewing or Removing Domain",
+    "id": "/providers/Microsoft.Support/services/b7d2f8b7-7d20-cf2f-ddd5-5543ada54bd2/problemClassifications/39036f1c-b74e-f26d-ed94-bb9e7f542e3e",
+    "name": "39036f1c-b74e-f26d-ed94-bb9e7f542e3e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Restoring an Accidently Deleted Domain",
+    "id": "/providers/Microsoft.Support/services/b7d2f8b7-7d20-cf2f-ddd5-5543ada54bd2/problemClassifications/2a970c41-16e7-3b38-2ba1-48e2437ff2a1",
+    "name": "2a970c41-16e7-3b38-2ba1-48e2437ff2a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Transfer Domains",
+    "id": "/providers/Microsoft.Support/services/b7d2f8b7-7d20-cf2f-ddd5-5543ada54bd2/problemClassifications/4dad03ca-787f-fdc6-bbd7-640e141e23e5",
+    "name": "4dad03ca-787f-fdc6-bbd7-640e141e23e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to configure Custom Domain on an app",
+    "id": "/providers/Microsoft.Support/services/b7d2f8b7-7d20-cf2f-ddd5-5543ada54bd2/problemClassifications/c5e19494-966c-4213-481b-0c436c768ed8",
+    "name": "c5e19494-966c-4213-481b-0c436c768ed8",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

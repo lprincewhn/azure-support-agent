@@ -1,0 +1,98 @@
+[
+  {
+    "displayName": "Backup and Restore / How-to",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/a29024f1-97ca-cc71-886c-b0839f549ce1",
+    "name": "a29024f1-97ca-cc71-886c-b0839f549ce1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Restore / Restore a cluster",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/ccdf6f46-eafb-c4d1-9df6-0323e692967f",
+    "name": "ccdf6f46-eafb-c4d1-9df6-0323e692967f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cassandra Configuration / How-to",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/abc5e141-34e0-3ace-6813-ba454c68652d",
+    "name": "abc5e141-34e0-3ace-6813-ba454c68652d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cassandra Configuration / Hybrid Configuration",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/1912c23c-3fa8-f066-8cc2-58bd73e9bcc9",
+    "name": "1912c23c-3fa8-f066-8cc2-58bd73e9bcc9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Configuration / Client drivers",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/178dbf3e-e94b-0ff9-3946-18ace6f31f8b",
+    "name": "178dbf3e-e94b-0ff9-3946-18ace6f31f8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Configuration / Connection timeouts",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/56b510f5-2b1e-3f5c-6c44-8799cd8a9157",
+    "name": "56b510f5-2b1e-3f5c-6c44-8799cd8a9157",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Configuration / How-to",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/e5584e90-92cc-eaeb-6663-71fc6b925e59",
+    "name": "e5584e90-92cc-eaeb-6663-71fc6b925e59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Configuration / Reset a password or renew certificate",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/6376061c-7ebe-2591-86e8-da677fe797f7",
+    "name": "6376061c-7ebe-2591-86e8-da677fe797f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Configuration / Virtual network or subnet configuration",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/6d4087a2-ebf3-c7a0-c0de-3fe47cc0bcb5",
+    "name": "6d4087a2-ebf3-c7a0-c0de-3fe47cc0bcb5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Drop Resources / ARM template issues",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/6f98d90f-a160-3fa8-4845-f4e03d7a5b38",
+    "name": "6f98d90f-a160-3fa8-4845-f4e03d7a5b38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Drop Resources / Datacenter and Cluster",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/72491956-6528-782e-f76d-c7c947ff7c56",
+    "name": "72491956-6528-782e-f76d-c7c947ff7c56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Drop Resources / How-to",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/6a19db77-b366-db1e-a003-cb0bb7a77725",
+    "name": "6a19db77-b366-db1e-a003-cb0bb7a77725",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing Features",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/d44e59c0-1de5-3e19-4283-b735b3d11de9",
+    "name": "d44e59c0-1de5-3e19-4283-b735b3d11de9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Azure Metrics, Alerts, Logging and Tracing",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/75630281-35db-43ef-534a-a1618eceeb1b",
+    "name": "75630281-35db-43ef-534a-a1618eceeb1b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Prometheus",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/123d9662-5968-6e2e-0df3-5ea072dad9d0",
+    "name": "123d9662-5968-6e2e-0df3-5ea072dad9d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal",
+    "id": "/providers/Microsoft.Support/services/c6054aa4-96df-3b22-b4bf-1c5b16912def/problemClassifications/74ef6121-6d32-38ca-a7af-cd6377374f2d",
+    "name": "74ef6121-6d32-38ca-a7af-cd6377374f2d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

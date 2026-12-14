@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/66fff2d6-c34e-ac9b-d1ba-6631ab20989e/problemClassifications/ffee9853-f827-d644-aea5-ca9b5a3f30ec",
+    "name": "ffee9853-f827-d644-aea5-ca9b5a3f30ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Endpoint Monitoring",
+    "id": "/providers/Microsoft.Support/services/66fff2d6-c34e-ac9b-d1ba-6631ab20989e/problemClassifications/84afba0e-bd4a-6f63-423c-addb0783f5bb",
+    "name": "84afba0e-bd4a-6f63-423c-addb0783f5bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance Issues",
+    "id": "/providers/Microsoft.Support/services/66fff2d6-c34e-ac9b-d1ba-6631ab20989e/problemClassifications/0a457716-7920-c032-557b-588ed06e6f1d",
+    "name": "0a457716-7920-c032-557b-588ed06e6f1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Real User Measurements",
+    "id": "/providers/Microsoft.Support/services/66fff2d6-c34e-ac9b-d1ba-6631ab20989e/problemClassifications/b69255c8-ffc6-90ed-0178-4fb7f45cb96e",
+    "name": "b69255c8-ffc6-90ed-0178-4fb7f45cb96e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Routing",
+    "id": "/providers/Microsoft.Support/services/66fff2d6-c34e-ac9b-d1ba-6631ab20989e/problemClassifications/4e3c79ed-9d06-b9a7-7cf9-753a6caa01dc",
+    "name": "4e3c79ed-9d06-b9a7-7cf9-753a6caa01dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic View",
+    "id": "/providers/Microsoft.Support/services/66fff2d6-c34e-ac9b-d1ba-6631ab20989e/problemClassifications/30c3efaf-d530-004e-21b4-79c88cb2cb41",
+    "name": "30c3efaf-d530-004e-21b4-79c88cb2cb41",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

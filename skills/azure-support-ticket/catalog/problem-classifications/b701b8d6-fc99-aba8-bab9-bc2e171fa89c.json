@@ -1,0 +1,146 @@
+[
+  {
+    "displayName": "Cluster Management / API Server Issues",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/be25c183-e472-06e7-f356-b80f25d9c022",
+    "name": "be25c183-e472-06e7-f356-b80f25d9c022",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Authentication/RBAC",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/c28844cc-b42f-9d05-d010-2486ee294a87",
+    "name": "c28844cc-b42f-9d05-d010-2486ee294a87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Confidential Containers",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/fc92243e-2849-e51c-8825-013d83a19f6e",
+    "name": "fc92243e-2849-e51c-8825-013d83a19f6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Node Issues",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/0d7efea6-0db4-1ea9-8e31-4a1e2b258bed",
+    "name": "0d7efea6-0db4-1ea9-8e31-4a1e2b258bed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Scale up/down",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/64e60e05-d622-9cbf-394a-29c1705b6fc0",
+    "name": "64e60e05-d622-9cbf-394a-29c1705b6fc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Storage",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/eb56483c-29bd-22f8-92d7-2a7d6106dfab",
+    "name": "eb56483c-29bd-22f8-92d7-2a7d6106dfab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Operators / Operator Hub",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/2e22c87e-868d-bb7c-e9c3-88bdb4201e2a",
+    "name": "2e22c87e-868d-bb7c-e9c3-88bdb4201e2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Operators / System",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/2882749a-67e8-f036-b430-47837e2590bc",
+    "name": "2882749a-67e8-f036-b430-47837e2590bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Operators / Third-Party",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/1c0233b2-ec02-3852-16e7-d0844d0ecc33",
+    "name": "1c0233b2-ec02-3852-16e7-d0844d0ecc33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Operators / Virtualization",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/58031687-2116-4ec0-0f4d-9f0ab09c6ac5",
+    "name": "58031687-2116-4ec0-0f4d-9f0ab09c6ac5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Create Issues",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/387b9006-877a-a79e-97f9-f93f08c057fb",
+    "name": "387b9006-877a-a79e-97f9-f93f08c057fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Delete Issues",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/d8955480-1eaf-479f-f693-27d8fbcbf8eb",
+    "name": "d8955480-1eaf-479f-f693-27d8fbcbf8eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Managed Identity/Workload Identity",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/c56f2a1d-aee3-b159-7461-0dd9d14be833",
+    "name": "c56f2a1d-aee3-b159-7461-0dd9d14be833",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Other",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/2b30a8eb-feb0-5ad0-5aed-c925604ea334",
+    "name": "2b30a8eb-feb0-5ad0-5aed-c925604ea334",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Quota Issues",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/17beb0d9-b548-b6be-4d26-9cd55a563669",
+    "name": "17beb0d9-b548-b6be-4d26-9cd55a563669",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Deployment / Upgrade Issues",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/7ab47adb-2a18-3f67-d41a-efcacaf45f4b",
+    "name": "7ab47adb-2a18-3f67-d41a-efcacaf45f4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Connection Failures",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/ba89709d-a8a5-1e3b-c818-2654b172b28a",
+    "name": "ba89709d-a8a5-1e3b-c818-2654b172b28a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / DNS",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/ae5dd402-26d9-6b76-01c1-b3a19ccaf7f3",
+    "name": "ae5dd402-26d9-6b76-01c1-b3a19ccaf7f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Load Balancing",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/8c2bbe2e-bbc5-20a6-c820-48f6e8710688",
+    "name": "8c2bbe2e-bbc5-20a6-c820-48f6e8710688",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Routers",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/b582f97c-c516-49d7-f4d9-5433c2ff05d8",
+    "name": "b582f97c-c516-49d7-f4d9-5433c2ff05d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Slow Network Speed",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/314a8cc7-6a34-a54f-2cec-d75ac16ea4bb",
+    "name": "314a8cc7-6a34-a54f-2cec-d75ac16ea4bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Master performance",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/89ab3fdc-f27b-a917-602b-4fce2ee38b3d",
+    "name": "89ab3fdc-f27b-a917-602b-4fce2ee38b3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Node performance",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/a12a7aac-74f4-3a52-51d5-9e3725b192ee",
+    "name": "a12a7aac-74f4-3a52-51d5-9e3725b192ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Pod performance",
+    "id": "/providers/Microsoft.Support/services/b701b8d6-fc99-aba8-bab9-bc2e171fa89c/problemClassifications/81f20a83-4fa1-fd16-38a0-757cd4b1c439",
+    "name": "81f20a83-4fa1-fd16-38a0-757cd4b1c439",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

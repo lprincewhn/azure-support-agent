@@ -1,0 +1,104 @@
+[
+  {
+    "displayName": "I am having trouble enabling monitoring / I am having trouble getting the agents onto my on-prem Azure Local Nodes",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/abaf4483-531d-ced6-46ae-49ca22de80fb",
+    "name": "abaf4483-531d-ced6-46ae-49ca22de80fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having trouble enabling monitoring / I am having trouble sending data from my on-prem Azure Local nodes into Azure",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/acf451b8-42ff-589a-17c5-b3f498274164",
+    "name": "acf451b8-42ff-589a-17c5-b3f498274164",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having trouble enabling monitoring / I can't figure out how to enable Cluster health",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/aa5543ef-b56f-a79a-a058-b091f9a251fe",
+    "name": "aa5543ef-b56f-a79a-a058-b091f9a251fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having trouble enabling monitoring / I can't get the extensions to install onto my Azure Local resource",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/10332c15-3cbc-ed08-7051-2605152449ad",
+    "name": "10332c15-3cbc-ed08-7051-2605152449ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having trouble enabling monitoring / I can’t get my workspace configured",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/d14ad7e1-c6d3-3775-5de1-e1aba78438f2",
+    "name": "d14ad7e1-c6d3-3775-5de1-e1aba78438f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having trouble enabling monitoring / The health view is blank or shows partial data",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/873e62d6-772a-1503-a449-b9adcf4b8626",
+    "name": "873e62d6-772a-1503-a449-b9adcf4b8626",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having trouble enabling monitoring / The performance view is blank or shows partial data",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/094554ef-06ad-602b-ec5b-f8a93dd85721",
+    "name": "094554ef-06ad-602b-ec5b-f8a93dd85721",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't interpret the data, or the data isn't shown / I don't understand a specific log",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/b66e93b3-b1e7-9495-339d-efb2017b35a4",
+    "name": "b66e93b3-b1e7-9495-339d-efb2017b35a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't interpret the data, or the data isn't shown / I don't understand the health status values",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/0f6b72f8-5845-4b23-12ab-f73c87cfe496",
+    "name": "0f6b72f8-5845-4b23-12ab-f73c87cfe496",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't interpret the data, or the data isn't shown / I don't understand the time granularity of logs",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/eded7331-d993-2623-0588-f6a28cc97c43",
+    "name": "eded7331-d993-2623-0588-f6a28cc97c43",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't interpret the data, or the data isn't shown / Pinning to dashboard doesn't save the time range",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/d03c40e3-3afe-7908-4a46-56b49e4ce5f3",
+    "name": "d03c40e3-3afe-7908-4a46-56b49e4ce5f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have a problem with customizing insights / I can't customize the health thresholds for my Clusters",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/d66edff3-07bf-aff1-46f6-3aaecf92d44a",
+    "name": "d66edff3-07bf-aff1-46f6-3aaecf92d44a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have a problem with customizing insights / I can't find some of my cluster logs in logs explorer",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/39558251-2faf-a680-a0aa-06b0bcbe5c0b",
+    "name": "39558251-2faf-a680-a0aa-06b0bcbe5c0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I receive an error message / I see a message that monitoring data being collected, but the data is never displayed",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/af7dff03-2223-85fb-5e02-ea6e1846a3bb",
+    "name": "af7dff03-2223-85fb-5e02-ea6e1846a3bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I receive an error message / I see a message that my operating system may not be supported",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/22da1f2c-77a1-136c-767d-4b609dfa5f35",
+    "name": "22da1f2c-77a1-136c-767d-4b609dfa5f35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I receive an error message / I see a message that my workspace region is not supported",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/60cb06ca-d2cb-e794-f43a-35fedbd9f81c",
+    "name": "60cb06ca-d2cb-e794-f43a-35fedbd9f81c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I receive an error message / I see a message that the Azure agent needs to be updated",
+    "id": "/providers/Microsoft.Support/services/9f7ef27e-7bdb-0570-4e15-f50c870f03aa/problemClassifications/e45e08b4-904a-0a18-10e9-0dcfab38aa77",
+    "name": "e45e08b4-904a-0a18-10e9-0dcfab38aa77",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

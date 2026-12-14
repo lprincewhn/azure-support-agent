@@ -1,0 +1,608 @@
+[
+  {
+    "displayName": "AD domain-joined Seamless SSO with PTA or PHS / Deploy AD domain-joined Seamless SSO with PTA or PHS",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/a3fc0c3f-86f9-30b9-7fdf-55b97e9e88c2",
+    "name": "a3fc0c3f-86f9-30b9-7fdf-55b97e9e88c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD domain-joined Seamless SSO with PTA or PHS / Disable Seamless Single Sign-on (S-SSO)",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/88a03212-8716-18fa-6975-8677db36dbb4",
+    "name": "88a03212-8716-18fa-6975-8677db36dbb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD domain-joined Seamless SSO with PTA or PHS / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/451f202f-127d-5999-6821-3d4a144402cb",
+    "name": "451f202f-127d-5999-6821-3d4a144402cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD domain-joined Seamless SSO with PTA or PHS / Roll over Kerberos decryption keys",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/2a866e83-536d-8339-ad3e-a0a9b0a74225",
+    "name": "2a866e83-536d-8339-ad3e-a0a9b0a74225",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD domain-joined Seamless SSO with PTA or PHS / Staged Rollout",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/23a32401-980f-39c5-b3bc-93c312ffd7f8",
+    "name": "23a32401-980f-39c5-b3bc-93c312ffd7f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD domain-joined Seamless SSO with PTA or PHS / Troubleshoot AD domain-joined Seamless SSO with PTA or PHS",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/30b346c8-ba52-fbdc-2714-d0d2dbeaeb89",
+    "name": "30b346c8-ba52-fbdc-2714-d0d2dbeaeb89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Help configuring AD FS with Azure AD for the first time",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/58fdc5d8-0f86-edea-0d2c-935b176c18db",
+    "name": "58fdc5d8-0f86-edea-0d2c-935b176c18db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Help configuring an application with Oauth, OIDC WS-Fed, or SAML.",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/a7f81e5c-aa33-5e9a-9d5d-2171f20a78c8",
+    "name": "a7f81e5c-aa33-5e9a-9d5d-2171f20a78c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Help configuring other ADFS features (i.e. Claims Issuance policies, Web Customization, CP Trust)",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/9f156991-7738-0aa5-8eb6-2a8b808df34b",
+    "name": "9f156991-7738-0aa5-8eb6-2a8b808df34b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Help preparing AD FS SAML apps for migration to Microsoft Entra ID",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/9e33cdd5-8a01-b88d-16ab-f1ee19a2291c",
+    "name": "9e33cdd5-8a01-b88d-16ab-f1ee19a2291c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Help regarding a deployment or upgrade of AD FS.",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/69bcedd3-a11a-3b77-bca0-fafc38e1587a",
+    "name": "69bcedd3-a11a-3b77-bca0-fafc38e1587a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Help with a Connect Health alert for AD FS",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/8a7ddd2a-c89b-183c-e65f-82d72c639d69",
+    "name": "8a7ddd2a-c89b-183c-e65f-82d72c639d69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Help with AD FS SSL or Token Signing Certificates",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/19da896a-c82e-00de-e342-5d0b6e1e4017",
+    "name": "19da896a-c82e-00de-e342-5d0b6e1e4017",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/18d4d58d-6efd-13cd-0996-52a045ff996f",
+    "name": "18d4d58d-6efd-13cd-0996-52a045ff996f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Problem with ADFS extranet lockouts or AD FS lockout policies",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/c6e12c58-0cec-db3c-f5ce-4f1fd88c2b6c",
+    "name": "c6e12c58-0cec-db3c-f5ce-4f1fd88c2b6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Problem with authentication ONLY from the extranet",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/2b627192-808e-8f44-ff80-75c8831c8f7d",
+    "name": "2b627192-808e-8f44-ff80-75c8831c8f7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Problem with authentication to previously functioning apps",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/a341cb35-6259-14bf-5b0a-eee3f0a3f2e5",
+    "name": "a341cb35-6259-14bf-5b0a-eee3f0a3f2e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AD FS (Active Directory Federation Services) / Problem with one or more Web Application Proxy servers.",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/fe50cc52-70c6-39db-888d-3b18dfb329fe",
+    "name": "fe50cc52-70c6-39db-888d-3b18dfb329fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Agent Identities",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/6b562add-e8b8-f011-bbd3-7c1e52670273",
+    "name": "6b562add-e8b8-f011-bbd3-7c1e52670273",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Assign users or cloud applications to Conditional Access policies",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/4ee487f4-f677-ecc1-5357-bf696cc37b08",
+    "name": "4ee487f4-f677-ecc1-5357-bf696cc37b08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Block Legacy Authentication",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/2b5d5837-02d0-642f-1e85-cbfe1995e733",
+    "name": "2b5d5837-02d0-642f-1e85-cbfe1995e733",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Configuring new or existing policy settings",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/ed228605-ddb7-d2c3-626d-dae69939a1a6",
+    "name": "ed228605-ddb7-d2c3-626d-dae69939a1a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Grant or block access",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/e8e59dfd-f3bb-6939-cd36-cd9c9f485a22",
+    "name": "e8e59dfd-f3bb-6939-cd36-cd9c9f485a22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Location-based policies and named locations",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/a72428f9-6d23-947b-754e-4e3e68249e05",
+    "name": "a72428f9-6d23-947b-754e-4e3e68249e05",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Microsoft Managed",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/e185ddb7-7e54-e362-fca4-cfe27f184f89",
+    "name": "e185ddb7-7e54-e362-fca4-cfe27f184f89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Risk Remediation",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/5f3b0518-2ca5-a3ad-97a1-b4966ad504f1",
+    "name": "5f3b0518-2ca5-a3ad-97a1-b4966ad504f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Security Copilot - Conditional Access Optimization Agent",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/e064e1a7-c37a-8847-8532-a774f8101daa",
+    "name": "e064e1a7-c37a-8847-8532-a774f8101daa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Service principals",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/e02309fb-de79-f59a-25da-a1ecc84329e8",
+    "name": "e02309fb-de79-f59a-25da-a1ecc84329e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Session Controls",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/3a289175-139c-66d3-7f0a-56ad30767a09",
+    "name": "3a289175-139c-66d3-7f0a-56ad30767a09",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Tenant Lockout",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/69dd9c47-24e2-1951-b5f3-68ad6d7df6f5",
+    "name": "69dd9c47-24e2-1951-b5f3-68ad6d7df6f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Troubleshooting Device State",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/8c6ef00b-fe3b-f192-08e3-14ce79e065c4",
+    "name": "8c6ef00b-fe3b-f192-08e3-14ce79e065c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access / Troubleshooting resultant set of policy",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/ddac735b-f798-4302-b470-2d62c74f4342",
+    "name": "ddac735b-f798-4302-b470-2d62c74f4342",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Protection / Agent Identities",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/c901d9f3-ebc3-f011-bbd3-7c1e52470a12",
+    "name": "c901d9f3-ebc3-f011-bbd3-7c1e52470a12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Protection / Configure risk policies",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/fc160541-3775-bd33-3a5f-7230baae1238",
+    "name": "fc160541-3775-bd33-3a5f-7230baae1238",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Protection / ID Secure Score",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/866af4c0-2f66-10f4-3238-5f75346bb3fa",
+    "name": "866af4c0-2f66-10f4-3238-5f75346bb3fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Protection / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/1422c072-e655-df04-a835-f872f0b86e08",
+    "name": "1422c072-e655-df04-a835-f872f0b86e08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Protection / Risk investigation (such as alerts, risks, and reporting)",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/dc7e31cc-9bef-5fad-4aed-fd1bfdb56949",
+    "name": "dc7e31cc-9bef-5fad-4aed-fd1bfdb56949",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Protection / Risk Management Agent",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/cc5efe55-bed6-f011-8544-6045bdeb14f7",
+    "name": "cc5efe55-bed6-f011-8544-6045bdeb14f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Protection / Risk mitigation (such as password reset and dismissal)",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/0a42e576-a2fe-f4c1-014f-f5ae3d9a40e1",
+    "name": "0a42e576-a2fe-f4c1-014f-f5ae3d9a40e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Protection / Risk notifications",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/94aaf500-cf97-720f-cf22-6a9e9427bfe2",
+    "name": "94aaf500-cf97-720f-cf22-6a9e9427bfe2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Native Certificate Based Authentication / Certificate Authorities",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/3397cd70-6f3e-ec73-ac94-a05b95d1ca87",
+    "name": "3397cd70-6f3e-ec73-ac94-a05b95d1ca87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Native Certificate Based Authentication / Private Key Infrastructure",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/cd57c1df-b949-616f-33b9-5872ea2a9055",
+    "name": "cd57c1df-b949-616f-33b9-5872ea2a9055",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Native Certificate Based Authentication / Problems configuring Native Certificate Based Authentication",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/44cd45c9-c450-0374-5de5-ee541adcf32e",
+    "name": "44cd45c9-c450-0374-5de5-ee541adcf32e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Native Certificate Based Authentication / Problems signing in with Native Certificate Based Authentication",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/3412f946-6c52-d5e7-e23e-2cf632910b9c",
+    "name": "3412f946-6c52-d5e7-e23e-2cf632910b9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Authentication methods - Authenticator App",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/d6f4e41d-1f1a-0b8a-018f-5f461d51c7b9",
+    "name": "d6f4e41d-1f1a-0b8a-018f-5f461d51c7b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Authentication methods - Hardware OATH token",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/05365176-22ff-1bb3-7d9f-2baadda15983",
+    "name": "05365176-22ff-1bb3-7d9f-2baadda15983",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Authentication methods - Other",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/82dcee55-9583-282d-051c-7d8d5ed99b29",
+    "name": "82dcee55-9583-282d-051c-7d8d5ed99b29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Authentication methods - Phone, SMS",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/cb7e67a1-742e-0dbd-c5d4-5eb6d296fcc8",
+    "name": "cb7e67a1-742e-0dbd-c5d4-5eb6d296fcc8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Configure a new NPS extension deployment",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/6b64f092-01d1-441d-1563-396f81bcf127",
+    "name": "6b64f092-01d1-441d-1563-396f81bcf127",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / External MFA",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/42c1659b-cba9-cd62-5c55-bdc0bab845b9",
+    "name": "42c1659b-cba9-cd62-5c55-bdc0bab845b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/c6072421-1b39-4572-0784-3ada04028c8b",
+    "name": "c6072421-1b39-4572-0784-3ada04028c8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / MFA is failing for the NPS extension",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/c06c9a32-88a1-e73a-7829-a9db5c1109bd",
+    "name": "c06c9a32-88a1-e73a-7829-a9db5c1109bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / MFA Licensing options",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/dedeb286-c8a1-cd08-3224-1b09e6b8d622",
+    "name": "dedeb286-c8a1-cd08-3224-1b09e6b8d622",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / MFA Registration",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/3ac88a67-b0a4-fe12-772f-8d9886ee3e66",
+    "name": "3ac88a67-b0a4-fe12-772f-8d9886ee3e66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / MFA Usage, reports and logs",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/1d33a8e8-72a2-490d-b947-1479512b6694",
+    "name": "1d33a8e8-72a2-490d-b947-1479512b6694",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Plan and manage your MFA deployment",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/fed213ea-5608-4331-7ac8-ea3f0a8c59a9",
+    "name": "fed213ea-5608-4331-7ac8-ea3f0a8c59a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Security Defaults",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/bb5f0cd3-6664-fdb2-4902-30f1e34dfa69",
+    "name": "bb5f0cd3-6664-fdb2-4902-30f1e34dfa69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Unable to sign-in to an application due to MFA",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/705e2b62-ce0a-c8e0-e3f4-da8937b204cf",
+    "name": "705e2b62-ce0a-c8e0-e3f4-da8937b204cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-Factor Authentication (MFA) / Unexpected MFA prompt",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/d5ed0f1b-b3e3-0d28-4ff7-bacf1ea7f9cc",
+    "name": "d5ed0f1b-b3e3-0d28-4ff7-bacf1ea7f9cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Passwordless Sign-In Methods / Deploy Authenticator app (Passwordless phone sign-in)",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/68f828bd-0365-69e6-fe40-23573ba1a087",
+    "name": "68f828bd-0365-69e6-fe40-23573ba1a087",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Passwordless Sign-In Methods / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/afb12da2-ba0d-e8e5-4e32-3204924befc2",
+    "name": "afb12da2-ba0d-e8e5-4e32-3204924befc2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Passwordless Sign-In Methods / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/da52ae42-28ec-95ba-ff98-17ab6cb306c9",
+    "name": "da52ae42-28ec-95ba-ff98-17ab6cb306c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Passwordless Sign-In Methods / Temporary Access Pass (TAP)",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/d6b5cb61-9bd0-8c87-3a6e-45d94c4e78d8",
+    "name": "d6b5cb61-9bd0-8c87-3a6e-45d94c4e78d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Passwordless Sign-In Methods / Troubleshoot Authenticator app (Passwordless phone sign-in)",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/0dfa725f-72a1-1529-2660-e7329c4a4235",
+    "name": "0dfa725f-72a1-1529-2660-e7329c4a4235",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pass-through Authentication (Passthrough/PTA) / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/b4e5e004-1c55-d43c-0e56-cb5dc0a8186e",
+    "name": "b4e5e004-1c55-d43c-0e56-cb5dc0a8186e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pass-through Authentication (Passthrough/PTA) / Issues with Pass-through login",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/4def4477-455a-e284-e463-dc65043d70a0",
+    "name": "4def4477-455a-e284-e463-dc65043d70a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pass-through Authentication (Passthrough/PTA) / Migrate to and enable Pass-through Authentication",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/86902158-0870-cf45-2bc5-965e55d6ff95",
+    "name": "86902158-0870-cf45-2bc5-965e55d6ff95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pass-through Authentication (Passthrough/PTA) / My Pass-through Authentication issue is not listed",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/8bf447c9-08be-fe22-eee5-b7c83d0e7f36",
+    "name": "8bf447c9-08be-fe22-eee5-b7c83d0e7f36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pass-through Authentication (Passthrough/PTA) / Pass-through Authentication Agent issues",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/81259da7-71bb-3dca-e224-3eea611edd78",
+    "name": "81259da7-71bb-3dca-e224-3eea611edd78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passkey / Authenticator app Sign-in issues",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/778e2a2b-a870-4ccd-b510-79d2834eef99",
+    "name": "778e2a2b-a870-4ccd-b510-79d2834eef99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passkey / Deploy Authenticator app",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/1a3f9620-5686-1d2d-c067-bc2a711055c9",
+    "name": "1a3f9620-5686-1d2d-c067-bc2a711055c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passkey / Manage Passkey (FIDO2) Authentication Method Policy",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/1d87d577-7599-e4ca-0771-cc50605fa948",
+    "name": "1d87d577-7599-e4ca-0771-cc50605fa948",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passkey / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/def0b53f-30df-b9b7-624a-d5a96cf555c2",
+    "name": "def0b53f-30df-b9b7-624a-d5a96cf555c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passkey / Registration issues",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/c001d9f3-ebc3-f011-bbd3-7c1e52470a12",
+    "name": "c001d9f3-ebc3-f011-bbd3-7c1e52470a12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passkey / Security Copilot - Passkey Adoption Campaign",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/9e6d6a87-214a-00a0-4d42-2e76ad19a23a",
+    "name": "9e6d6a87-214a-00a0-4d42-2e76ad19a23a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passkey / Sign-in issues",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/c301d9f3-ebc3-f011-bbd3-7c1e52470a12",
+    "name": "c301d9f3-ebc3-f011-bbd3-7c1e52470a12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passkey / Troubleshoot Entra Passkey on Windows",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/66dba47e-baea-c457-7db2-fc32da5d121e",
+    "name": "66dba47e-baea-c457-7db2-fc32da5d121e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Password Hash Sync / Enabling Password Hash sync authentication",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/2da3e32d-7f19-0acc-5174-f680ac441863",
+    "name": "2da3e32d-7f19-0acc-5174-f680ac441863",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Password Hash Sync / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/372cf03f-e704-28af-2af4-5bfae56864bb",
+    "name": "372cf03f-e704-28af-2af4-5bfae56864bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Password Hash Sync / Issues with Password Hash sync login",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/f61f03f5-b93d-bfdd-5a7a-6b2acc30f507",
+    "name": "f61f03f5-b93d-bfdd-5a7a-6b2acc30f507",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Password Hash Sync / Problems with Password Synchronization",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/9f4a09a2-be11-953a-e3e8-6758264ed813",
+    "name": "9f4a09a2-be11-953a-e3e8-6758264ed813",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Configure custom banned passwords",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/c6a1908b-503e-a225-3442-d34acb04076c",
+    "name": "c6a1908b-503e-a225-3442-d34acb04076c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Configure self-service password reset",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/a8cbac0e-1040-67f7-971d-32f291e99dc0",
+    "name": "a8cbac0e-1040-67f7-971d-32f291e99dc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Customize Azure AD password policy",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/8899ddae-2a21-2cfe-1d1c-d6b3b70c8052",
+    "name": "8899ddae-2a21-2cfe-1d1c-d6b3b70c8052",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/e65ce1de-ccea-2894-a7d8-2e29e6b29a50",
+    "name": "e65ce1de-ccea-2894-a7d8-2e29e6b29a50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Other questions regarding password reset or change",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/9d9ab527-f5bd-ddf3-733d-377a4693cc2a",
+    "name": "9d9ab527-f5bd-ddf3-733d-377a4693cc2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Password writeback",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/85c7300d-3230-03d2-bf27-6a9668d7f854",
+    "name": "85c7300d-3230-03d2-bf27-6a9668d7f854",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Problem with a user resetting or changing their password",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/fe15ae63-0dc8-3581-9a2d-8b7ae5c101c3",
+    "name": "fe15ae63-0dc8-3581-9a2d-8b7ae5c101c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Problem with an admin resetting a user's password",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/778d1beb-2942-8e08-b723-be5b3dc463e0",
+    "name": "778d1beb-2942-8e08-b723-be5b3dc463e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Self-service password reset registration",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/4858079d-1f79-6a42-c5c8-dea24bb6fc45",
+    "name": "4858079d-1f79-6a42-c5c8-dea24bb6fc45",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Smart Lockout",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/f1be11a2-d1dd-71b0-842b-f725c56f9d73",
+    "name": "f1be11a2-d1dd-71b0-842b-f725c56f9d73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Stay Signed In (Keep Me Signed In - KMSI)",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/73119cc7-b3f6-8d4b-4fdc-7fb8b9c0b895",
+    "name": "73119cc7-b3f6-8d4b-4fdc-7fb8b9c0b895",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Passwords / Troubleshoot on-premises Azure AD Password Protection",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/67c9c2fc-2ed1-efc5-dc4c-73074b8c16ff",
+    "name": "67c9c2fc-2ed1-efc5-dc4c-73074b8c16ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PRISM (track only)",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/b4c907e9-d947-f111-bec6-7ced8dcb602f",
+    "name": "b4c907e9-d947-f111-bec6-7ced8dcb602f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Hello for Business / Deploy Cert Trust",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/d03a7d46-0de0-c653-d253-4821f522601d",
+    "name": "d03a7d46-0de0-c653-d253-4821f522601d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Hello for Business / Deploy Cloud Trust",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/45604bcc-f6ca-baba-feb6-85f901c8d96f",
+    "name": "45604bcc-f6ca-baba-feb6-85f901c8d96f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Hello for Business / Deploy Key Trust",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/437b0c25-bd5b-c631-9330-952edac9234c",
+    "name": "437b0c25-bd5b-c631-9330-952edac9234c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Hello for Business / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/554bb133-3398-ab3f-16c1-2278200d5df4",
+    "name": "554bb133-3398-ab3f-16c1-2278200d5df4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Hello for Business / Troubleshoot Cert Trust",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/b9b37c03-14c5-46d0-8b72-410bc1e7836b",
+    "name": "b9b37c03-14c5-46d0-8b72-410bc1e7836b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Hello for Business / Troubleshoot Cloud Trust",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/10c71aa7-52fa-93e0-41f2-76435a3a1742",
+    "name": "10c71aa7-52fa-93e0-41f2-76435a3a1742",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Hello for Business / Troubleshoot Key Trust",
+    "id": "/providers/Microsoft.Support/services/516fe906-3a1a-2878-02fd-8dd37ea207de/problemClassifications/d00b82f2-3d92-1937-1766-b897145471b0",
+    "name": "d00b82f2-3d92-1937-1766-b897145471b0",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

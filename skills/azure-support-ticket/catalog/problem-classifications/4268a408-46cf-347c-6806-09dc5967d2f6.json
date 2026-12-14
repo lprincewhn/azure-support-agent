@@ -1,0 +1,92 @@
+[
+  {
+    "displayName": "A solution I use is being retired / Map and Dependency Agent retirement",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/85253d3f-b399-2229-3dc1-8f7b04459a8e",
+    "name": "85253d3f-b399-2229-3dc1-8f7b04459a8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "A solution I use is being retired / Service Map Retirement",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/f56895ed-44a3-2f57-c2d5-6501bd4aaafb",
+    "name": "f56895ed-44a3-2f57-c2d5-6501bd4aaafb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having trouble enabling VM insights / I am having trouble enabling VM insights through the Azure portal",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/709f7961-a4ca-aafa-378b-5cb265790901",
+    "name": "709f7961-a4ca-aafa-378b-5cb265790901",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having trouble enabling VM insights / I can't get the extensions to install onto my Azure resource",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/914c3f81-750a-5468-2015-a2162f11af8c",
+    "name": "914c3f81-750a-5468-2015-a2162f11af8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am having trouble enabling VM insights / I'm having trouble enabling VM insights using ARM templates, Policy or PowerShell",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/3d2209a2-77e7-6bbb-47f7-1d3821c3a5a1",
+    "name": "3d2209a2-77e7-6bbb-47f7-1d3821c3a5a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't interpret the data, or the data isn't shown / I don't understand a specific metric",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/1aa5bfd7-6ddf-2484-d224-9f32ae1a1960",
+    "name": "1aa5bfd7-6ddf-2484-d224-9f32ae1a1960",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't interpret the data, or the data isn't shown / I don't understand how to analyze VM insights data",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/151e270c-c28a-d1c1-77b8-0c58b5987fff",
+    "name": "151e270c-c28a-d1c1-77b8-0c58b5987fff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't interpret the data, or the data isn't shown / Pinning to dashboard doesn't save the time range",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/0f1d5bcf-2320-207e-a006-ce283eb7ad41",
+    "name": "0f1d5bcf-2320-207e-a006-ce283eb7ad41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't interpret the data, or the data isn't shown / The map view is blank or shows partial data",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/41427dec-d10e-e707-cb39-f5f023ab477b",
+    "name": "41427dec-d10e-e707-cb39-f5f023ab477b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't interpret the data, or the data isn't shown / The performance view is blank or shows partial data",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/8dee0812-0483-2b9f-2775-7e0767dd1e0f",
+    "name": "8dee0812-0483-2b9f-2775-7e0767dd1e0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have a problem with customizing insights / I can't create alert rules for my VM",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/60ddb6ed-2544-c475-b6f8-02a5ba0353c8",
+    "name": "60ddb6ed-2544-c475-b6f8-02a5ba0353c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have a problem with customizing insights / I can't find some of my VM metrics in metrics explorer",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/d228a8f0-14da-5924-ce4f-116ddbc6177c",
+    "name": "d228a8f0-14da-5924-ce4f-116ddbc6177c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I receive an error message / I see a message that monitoring data being collected, but the data is never displayed",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/ce6544a1-2a54-1877-6dfa-4d695fa1ef61",
+    "name": "ce6544a1-2a54-1877-6dfa-4d695fa1ef61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I receive an error message / I see a message that my operating system may not be supported",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/bb103b3c-3320-5264-529c-e9cac504db8c",
+    "name": "bb103b3c-3320-5264-529c-e9cac504db8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue configuring VM Insights using Azure Monitor Agent(AMA)",
+    "id": "/providers/Microsoft.Support/services/4268a408-46cf-347c-6806-09dc5967d2f6/problemClassifications/fc56f5ed-1a93-35be-62d8-a816e964d78d",
+    "name": "fc56f5ed-1a93-35be-62d8-a816e964d78d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

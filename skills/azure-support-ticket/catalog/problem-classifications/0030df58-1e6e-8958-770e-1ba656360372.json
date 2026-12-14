@@ -1,0 +1,116 @@
+[
+  {
+    "displayName": "Configuration and setup / Adding Vnets to network group",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/e4d54694-4e90-1c00-e2cc-7618a5c5fd07",
+    "name": "e4d54694-4e90-1c00-e2cc-7618a5c5fd07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure dynamic membership",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/2514c3e8-cced-902b-994a-f5d8ffc0bffa",
+    "name": "2514c3e8-cced-902b-994a-f5d8ffc0bffa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Create an admin rule",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/3c7b5ed9-f184-e979-ad02-5231c99fc3f1",
+    "name": "3c7b5ed9-f184-e979-ad02-5231c99fc3f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Deployment of ANM",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/6ca041f5-c821-16e0-2fdf-249858921424",
+    "name": "6ca041f5-c821-16e0-2fdf-249858921424",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Removing a Vnet",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/c3a5d049-c0e0-a25e-e609-78009f70a2b4",
+    "name": "c3a5d049-c0e0-a25e-e609-78009f70a2b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Virtual WAN Connection Policy",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/c7b58634-e752-f111-bec6-70a8a541f152",
+    "name": "c7b58634-e752-f111-bec6-70a8a541f152",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Create a hub and spoke topology",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/848cf451-eb2e-6ea7-660e-98dbbe6a8c37",
+    "name": "848cf451-eb2e-6ea7-660e-98dbbe6a8c37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Create a mesh topology",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/dfff0b5a-474c-3cc6-bcb7-13acf9590dc5",
+    "name": "dfff0b5a-474c-3cc6-bcb7-13acf9590dc5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Deploy to different regions",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/ca5c3976-0152-571e-74b0-60d912101618",
+    "name": "ca5c3976-0152-571e-74b0-60d912101618",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Deployment of configurations",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/2a520dfe-4d72-648d-1938-d70f9ce1ed7f",
+    "name": "2a520dfe-4d72-648d-1938-d70f9ce1ed7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Remove the configurations",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/6b654b66-24d5-9b4d-6c65-6ea5f086e809",
+    "name": "6b654b66-24d5-9b4d-6c65-6ea5f086e809",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IP Address Management / Allocate IPs from a pool via child pool creation",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/547664c3-63d5-8c40-0792-982be7256897",
+    "name": "547664c3-63d5-8c40-0792-982be7256897",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IP Address Management / Allocate IPs from a pool via existing resource association",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/75c03ee2-22e8-fd40-04ff-0469cb088087",
+    "name": "75c03ee2-22e8-fd40-04ff-0469cb088087",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IP Address Management / Allocate IPs from a pool via static CIDR reservation",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/59f34b8d-d718-b6eb-0129-9e47d55d3f58",
+    "name": "59f34b8d-d718-b6eb-0129-9e47d55d3f58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IP Address Management / Create a VNet from an IP address pool",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/6eb90ac9-1e2d-1743-ba06-b13137b2a984",
+    "name": "6eb90ac9-1e2d-1743-ba06-b13137b2a984",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IP Address Management / Create and delegate an IP address pool",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/fb7f4621-c8f4-b442-af03-5a86a5a96954",
+    "name": "fb7f4621-c8f4-b442-af03-5a86a5a96954",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Verify resource reachability / Create an analysis intent Azure Virtual Network",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/0efda7e4-75e0-477e-de72-e129810ebde1",
+    "name": "0efda7e4-75e0-477e-de72-e129810ebde1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Verify resource reachability / Create and delegate a verifier workspace",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/c4b8e4fb-250b-434f-0594-5dedda041d8e",
+    "name": "c4b8e4fb-250b-434f-0594-5dedda041d8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Verify resource reachability / Run an analysis",
+    "id": "/providers/Microsoft.Support/services/0030df58-1e6e-8958-770e-1ba656360372/problemClassifications/c1d45de7-61c5-ee83-c8aa-4515e2bef8c2",
+    "name": "c1d45de7-61c5-ee83-c8aa-4515e2bef8c2",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

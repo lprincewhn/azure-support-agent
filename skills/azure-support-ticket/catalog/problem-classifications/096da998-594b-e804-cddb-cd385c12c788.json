@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Configuration Issues",
+    "id": "/providers/Microsoft.Support/services/096da998-594b-e804-cddb-cd385c12c788/problemClassifications/6bd303f4-4a18-5eb1-e11b-1fdab4a6e502",
+    "name": "6bd303f4-4a18-5eb1-e11b-1fdab4a6e502",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment Issues",
+    "id": "/providers/Microsoft.Support/services/096da998-594b-e804-cddb-cd385c12c788/problemClassifications/c47fe428-414e-5064-d5b3-06a809300e7e",
+    "name": "c47fe428-414e-5064-d5b3-06a809300e7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Issues",
+    "id": "/providers/Microsoft.Support/services/096da998-594b-e804-cddb-cd385c12c788/problemClassifications/e05695f1-8700-9328-fd2b-6cf150ebaca1",
+    "name": "e05695f1-8700-9328-fd2b-6cf150ebaca1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance Issues",
+    "id": "/providers/Microsoft.Support/services/096da998-594b-e804-cddb-cd385c12c788/problemClassifications/554bfd0c-890a-736c-47d3-906a526ed3a2",
+    "name": "554bfd0c-890a-736c-47d3-906a526ed3a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scaling Issues",
+    "id": "/providers/Microsoft.Support/services/096da998-594b-e804-cddb-cd385c12c788/problemClassifications/ae2b0930-eb6a-bbdc-09a4-cf2211f8748a",
+    "name": "ae2b0930-eb6a-bbdc-09a4-cf2211f8748a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

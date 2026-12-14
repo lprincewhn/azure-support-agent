@@ -1,0 +1,26 @@
+[
+  {
+    "displayName": "Connectivity / Unable to connect to Oracle Database VM cluster from On-premise",
+    "id": "/providers/Microsoft.Support/services/9b3c3bfb-dd53-97dc-1879-90567cfe2a7c/problemClassifications/a7b93e29-ee03-bcdf-c229-c00778d1bded",
+    "name": "a7b93e29-ee03-bcdf-c229-c00778d1bded",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Unable to connect to Oracle Databases from Applications running in Azure",
+    "id": "/providers/Microsoft.Support/services/9b3c3bfb-dd53-97dc-1879-90567cfe2a7c/problemClassifications/63946fd3-c993-1825-3f12-a50a4c9f3f2a",
+    "name": "63946fd3-c993-1825-3f12-a50a4c9f3f2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Issues is not listed here",
+    "id": "/providers/Microsoft.Support/services/9b3c3bfb-dd53-97dc-1879-90567cfe2a7c/problemClassifications/4588dcf2-dce2-8654-c346-16895c4649c4",
+    "name": "4588dcf2-dce2-8654-c346-16895c4649c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create Oracle Database VM cluster due to network/NIC provisioning issues",
+    "id": "/providers/Microsoft.Support/services/9b3c3bfb-dd53-97dc-1879-90567cfe2a7c/problemClassifications/8dc816e2-da85-9079-5c94-06603b2e90b3",
+    "name": "8dc816e2-da85-9079-5c94-06603b2e90b3",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "displayName": "Automation Account / I am trying to delete or unlink an Automation Account",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/e2fce0ad-40dd-1b35-d9ce-a575b521526e",
+    "name": "e2fce0ad-40dd-1b35-d9ce-a575b521526e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation Account / I need help creating an Automation Account",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/32d054de-879b-ac15-60d9-5569476bacac",
+    "name": "32d054de-879b-ac15-60d9-5569476bacac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation Account / I need help with Azure Automation Private Link",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/b88b5b98-cdd2-7cd0-0755-75d0c3e226d4",
+    "name": "b88b5b98-cdd2-7cd0-0755-75d0c3e226d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation Account / I need help with Source Control",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/f9b99fd1-f749-19d7-a933-e5e7511e1ae5",
+    "name": "f9b99fd1-f749-19d7-a933-e5e7511e1ae5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation Account / I want to migrate to another subscription",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/25a05dcd-e43b-4071-b7f4-71673a7a223c",
+    "name": "25a05dcd-e43b-4071-b7f4-71673a7a223c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have queries related to Managed Identities based authentication / I am facing unexpected errors while configuring Managed Identities",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/f04cb997-7a8c-8c48-5f9f-17af7e830457",
+    "name": "f04cb997-7a8c-8c48-5f9f-17af7e830457",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have queries related to Managed Identities based authentication / I want details on system-assigned and user-assigned managed identities",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/46bb2366-3d35-5f06-4914-633f469b6595",
+    "name": "46bb2366-3d35-5f06-4914-633f469b6595",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have queries related to Managed Identities based authentication / I want to disable Managed Identities from my Automation Account",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/66fa28ab-75a3-7a7d-9042-c60ed3e0105e",
+    "name": "66fa28ab-75a3-7a7d-9042-c60ed3e0105e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have queries related to Managed Identities based authentication / I want to enable Managed Identities on my Automation Account",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/94ca7fdb-ed4a-8047-b1fa-c7a5dcfa95c5",
+    "name": "94ca7fdb-ed4a-8047-b1fa-c7a5dcfa95c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help updating or importing a module / Importing modules",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/3b069b67-5c7c-6658-188a-6a90e322678a",
+    "name": "3b069b67-5c7c-6658-188a-6a90e322678a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help updating or importing a module / Update Azure modules",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/78a828dd-1403-42e5-1521-08db5a519a14",
+    "name": "78a828dd-1403-42e5-1521-08db5a519a14",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with ARM Template deployment / Getting errors when deploying an ARM Template",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/1ad33a0f-27de-0e7f-5f3c-9580c7201db2",
+    "name": "1ad33a0f-27de-0e7f-5f3c-9580c7201db2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with ARM Template deployment / Need help or have questions regarding ARM Template",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/94240eb5-ccc1-96ee-e7c7-a25bfab55df0",
+    "name": "94240eb5-ccc1-96ee-e7c7-a25bfab55df0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with Hybrid Runbook Worker / I need help migrating Agent-based to Extension-based Hybrid Worker",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/42477aed-ee42-a756-0422-133e3d371e78",
+    "name": "42477aed-ee42-a756-0422-133e3d371e78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with Hybrid Runbook Worker / Installation or Removal of Hybrid Runbook Worker v1 (Agent based)",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/9f1170fa-83f6-3d76-57a3-04c93186de18",
+    "name": "9f1170fa-83f6-3d76-57a3-04c93186de18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with Hybrid Runbook Worker / Installation or Removal of Hybrid Runbook Worker v2 (Extension based)",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/78ad5006-fb11-9ff8-91b7-e12586409355",
+    "name": "78ad5006-fb11-9ff8-91b7-e12586409355",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with Hybrid Runbook Worker / Runbook failed, or failed to start on Hybrid Runbook Worker",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/c264c2fc-418a-0c10-8996-c0fe733cff14",
+    "name": "c264c2fc-418a-0c10-8996-c0fe733cff14",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / Cmdlet not working",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/eff56b78-ccc3-1b8a-77fd-f8ca0a40674e",
+    "name": "eff56b78-ccc3-1b8a-77fd-f8ca0a40674e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / Error running Powershell Runbook",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/afb637cd-11e0-edeb-2c90-47bdfbabbb23",
+    "name": "afb637cd-11e0-edeb-2c90-47bdfbabbb23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / Error running Python Runbook",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/5a7276da-e0d8-27d2-6a2f-56aba8e597ec",
+    "name": "5a7276da-e0d8-27d2-6a2f-56aba8e597ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / Job did not start as expected",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/9203eab7-5691-6a55-ea49-64e690e6ba00",
+    "name": "9203eab7-5691-6a55-ea49-64e690e6ba00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / Job Failed",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/42d1c295-3060-8135-d5d1-0fb9c594e187",
+    "name": "42d1c295-3060-8135-d5d1-0fb9c594e187",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / Job Suspended",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/08b4e137-674e-0d35-3be5-3ae21408af75",
+    "name": "08b4e137-674e-0d35-3be5-3ae21408af75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / My hybrid worker job isn't working properly",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/f436c389-505a-b386-9010-5e551b43c390",
+    "name": "f436c389-505a-b386-9010-5e551b43c390",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / My job is stuck in the running state and can't be stopped",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/2eeda1d1-ab94-6d7f-fe20-7971e26c9b72",
+    "name": "2eeda1d1-ab94-6d7f-fe20-7971e26c9b72",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / My runbook isn't working with managed identity",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/3d82f9ae-99da-cd74-6d8d-01b5e92b70c6",
+    "name": "3d82f9ae-99da-cd74-6d8d-01b5e92b70c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / My runbook works locally but not in Automation",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/e9bc5014-bb63-acf1-8e22-c3bd28bfb75d",
+    "name": "e9bc5014-bb63-acf1-8e22-c3bd28bfb75d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runbook not working as expected / Runbook to start or stop VMs",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/7819409e-7c7c-790a-2ed8-78678592a5a1",
+    "name": "7819409e-7c7c-790a-2ed8-78678592a5a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime environment / I need help creating Runtime environment",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/d430346c-01b0-2c45-c53b-d5a1c433f1a6",
+    "name": "d430346c-01b0-2c45-c53b-d5a1c433f1a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime environment / I need help linking runbooks to Runtime environment",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/d34123df-0c7d-d19b-3239-8eadd514f661",
+    "name": "d34123df-0c7d-d19b-3239-8eadd514f661",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime environment / I need help managing Runtime environment",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/cddd35eb-479e-25c4-5112-816e0bab4565",
+    "name": "cddd35eb-479e-25c4-5112-816e0bab4565",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "State Configuration (DSC) / DSC Extension Retirement",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/d6f46fb9-3c72-dd77-7a3a-8a5ddb56ed2d",
+    "name": "d6f46fb9-3c72-dd77-7a3a-8a5ddb56ed2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "State Configuration (DSC) / Migrating Automation DSC to Guest Configuration",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/ecad2250-90d7-c65b-13a3-7276b14f4288",
+    "name": "ecad2250-90d7-c65b-13a3-7276b14f4288",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "State Configuration (DSC) / My template did not deploy",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/e9c94082-ccfd-c15e-3ddd-ea3fae6c0bc6",
+    "name": "e9c94082-ccfd-c15e-3ddd-ea3fae6c0bc6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "State Configuration (DSC) / Node configuration fails",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/7a01c701-3bc4-e6b5-d0ed-329cb214125a",
+    "name": "7a01c701-3bc4-e6b5-d0ed-329cb214125a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "State Configuration (DSC) / Problem compiling a configuration",
+    "id": "/providers/Microsoft.Support/services/90426252-f966-63ea-cbda-cab5ceaa865d/problemClassifications/2cafedd7-7821-9cbd-55fc-d4fa659542fb",
+    "name": "2cafedd7-7821-9cbd-55fc-d4fa659542fb",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

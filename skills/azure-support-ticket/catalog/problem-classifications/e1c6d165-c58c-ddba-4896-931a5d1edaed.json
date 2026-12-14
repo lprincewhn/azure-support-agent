@@ -1,0 +1,20 @@
+[
+  {
+    "displayName": "Unable to access workspace",
+    "id": "/providers/Microsoft.Support/services/e1c6d165-c58c-ddba-4896-931a5d1edaed/problemClassifications/eb76ec4b-adcf-f011-bbd2-7c1e525bda50",
+    "name": "eb76ec4b-adcf-f011-bbd2-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to grant access to workspace",
+    "id": "/providers/Microsoft.Support/services/e1c6d165-c58c-ddba-4896-931a5d1edaed/problemClassifications/e876ec4b-adcf-f011-bbd2-7c1e525bda50",
+    "name": "e876ec4b-adcf-f011-bbd2-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Creation",
+    "id": "/providers/Microsoft.Support/services/e1c6d165-c58c-ddba-4896-931a5d1edaed/problemClassifications/e576ec4b-adcf-f011-bbd2-7c1e525bda50",
+    "name": "e576ec4b-adcf-f011-bbd2-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

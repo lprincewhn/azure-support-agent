@@ -1,0 +1,224 @@
+[
+  {
+    "displayName": "API errors and exceptions / HTTP 400 Invalid Request",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/e328eb9a-c0e2-de79-a9da-245aca96f276",
+    "name": "e328eb9a-c0e2-de79-a9da-245aca96f276",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 401 Authentication or key issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/a152574c-b0b0-1b6d-be9b-c086a26a326b",
+    "name": "a152574c-b0b0-1b6d-be9b-c086a26a326b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 403 Forbidden",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/7cf17a92-0989-3b89-b18a-3900f1eca824",
+    "name": "7cf17a92-0989-3b89-b18a-3900f1eca824",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 404 Operation Not Found",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/a198dc29-b45e-79b4-967b-0cf394260888",
+    "name": "a198dc29-b45e-79b4-967b-0cf394260888",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 408 Timeout errors",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/5cdfa2f6-646d-c5d3-e60a-e78080b9f142",
+    "name": "5cdfa2f6-646d-c5d3-e60a-e78080b9f142",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 429 Rate Limit Exceeded",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/7153b8b0-ccd6-8dc4-9c3c-37e99aaa1084",
+    "name": "7153b8b0-ccd6-8dc4-9c3c-37e99aaa1084",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 500 Internal Server Error",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/e3141b75-79b1-2abf-351b-24e7540f34ec",
+    "name": "e3141b75-79b1-2abf-351b-24e7540f34ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 503 Service Unavailable Error",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/9401b7d3-b2d9-3ebc-2b59-cefa54725e9b",
+    "name": "9401b7d3-b2d9-3ebc-2b59-cefa54725e9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Poor performance",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/7483c81e-f443-d9ee-546a-246afcdc6bf1",
+    "name": "7483c81e-f443-d9ee-546a-246afcdc6bf1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Problem related to a region",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/f028ca9e-b430-f2d8-9d78-88e12e3457df",
+    "name": "f028ca9e-b430-f2d8-9d78-88e12e3457df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Service unavailable",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/98fa89d2-d5e0-98b6-8b97-b5d1325bdcc0",
+    "name": "98fa89d2-d5e0-98b6-8b97-b5d1325bdcc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Unable to create a Face Resource",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/b1b85631-4104-7732-87e8-936e62a295f9",
+    "name": "b1b85631-4104-7732-87e8-936e62a295f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face detection / Accuracy or quality of results",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/42a36357-5ce8-a85c-8a60-790fb640d226",
+    "name": "42a36357-5ce8-a85c-8a60-790fb640d226",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face detection / Client issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/c0b0505d-7912-caed-d1f3-fe629656a9a7",
+    "name": "c0b0505d-7912-caed-d1f3-fe629656a9a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face detection / Containers issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/1e444b55-1724-07ae-b6cc-98ff3c056059",
+    "name": "1e444b55-1724-07ae-b6cc-98ff3c056059",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face detection / Detection model selection",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/7495941b-389e-f183-16e0-f75ee0a3cf34",
+    "name": "7495941b-389e-f183-16e0-f75ee0a3cf34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face detection / Detection outputs (bounding box, confidence scores, etc)",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/ae2d4160-6c7e-1af0-91dd-1fbcb0da9177",
+    "name": "ae2d4160-6c7e-1af0-91dd-1fbcb0da9177",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face detection / Face attributes (age, gender, etc)",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/0c5268de-8740-4237-84c8-62b6c868c624",
+    "name": "0c5268de-8740-4237-84c8-62b6c868c624",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face detection / Input data issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/4e7cbb60-71e9-9372-2a57-ad9e70e2bce0",
+    "name": "4e7cbb60-71e9-9372-2a57-ad9e70e2bce0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face liveness detection / Accuracy or quality of results",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/959e6393-30b0-12bf-8cca-e04dcb597d6a",
+    "name": "959e6393-30b0-12bf-8cca-e04dcb597d6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face liveness detection / Client issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/b2afb964-5bfc-499f-687c-d1595bb73576",
+    "name": "b2afb964-5bfc-499f-687c-d1595bb73576",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face recognition / Accuracy or quality of results",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/f545a6d7-9583-da1e-d04a-00aef58407de",
+    "name": "f545a6d7-9583-da1e-d04a-00aef58407de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face recognition / Adding or removing persons",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/af44f02c-ee81-3164-b409-9123951d1226",
+    "name": "af44f02c-ee81-3164-b409-9123951d1226",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face recognition / Client issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/1edce43e-0a1d-5cae-d64a-97bbefabd6a1",
+    "name": "1edce43e-0a1d-5cae-d64a-97bbefabd6a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face recognition / Containers issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/2603ea6a-a5f2-c028-bcd2-e66fa3ba7a1b",
+    "name": "2603ea6a-a5f2-c028-bcd2-e66fa3ba7a1b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face recognition / FaceList and LargeFaceList",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/71911bc9-76e0-7a53-980d-0531de0ddde4",
+    "name": "71911bc9-76e0-7a53-980d-0531de0ddde4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face recognition / Input data issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/8a19a0f9-9a14-e77d-9ef4-5d2d005f421c",
+    "name": "8a19a0f9-9a14-e77d-9ef4-5d2d005f421c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face recognition / PersonGroup and LargePersonGroup",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/47c7a021-b1fd-9b89-fa77-07198bfe3e91",
+    "name": "47c7a021-b1fd-9b89-fa77-07198bfe3e91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Face recognition / Recognition model selection",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/be3c19d1-44ca-46c6-f3dd-0cef58c17764",
+    "name": "be3c19d1-44ca-46c6-f3dd-0cef58c17764",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / GDPR compliance",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/54d69669-24d4-5e44-41c1-52e83299d630",
+    "name": "54d69669-24d4-5e44-41c1-52e83299d630",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / ISO, HIPAA, PCI and other certification issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/6f6d2d8f-777a-e424-bc85-7bd96b340097",
+    "name": "6f6d2d8f-777a-e424-bc85-7bd96b340097",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/d4a3afcf-574d-dacc-ab12-c20a13ff2cd9",
+    "name": "d4a3afcf-574d-dacc-ab12-c20a13ff2cd9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / Responsible AI, ethical issues",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/61f96a4d-0188-f847-70e1-4a6874b8f9b8",
+    "name": "61f96a4d-0188-f847-70e1-4a6874b8f9b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Subscription issues / Quota or transactions per second (TPS) increase",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/121562af-cc4b-b092-b464-b84b81ee9cbf",
+    "name": "121562af-cc4b-b092-b464-b84b81ee9cbf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Subscription issues / Quota or usage validation",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/ada95421-2ac5-bd43-ea8c-125f9f129210",
+    "name": "ada95421-2ac5-bd43-ea8c-125f9f129210",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Customer Managed Keys",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/0348437e-a920-96a2-04d1-ce8494f32596",
+    "name": "0348437e-a920-96a2-04d1-ce8494f32596",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Virtual Network",
+    "id": "/providers/Microsoft.Support/services/01cde781-0618-be89-60ce-14ca8e939c7d/problemClassifications/f4bf9848-c56a-1fd9-392e-3a655f94bd18",
+    "name": "f4bf9848-c56a-1fd9-392e-3a655f94bd18",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

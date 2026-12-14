@@ -1,0 +1,446 @@
+[
+  {
+    "displayName": "Backup, Restore and Business Continuity / Automated backups",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/a2a0d949-849f-fa80-204e-c1e99635812f",
+    "name": "a2a0d949-849f-fa80-204e-c1e99635812f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup, Restore and Business Continuity / Geo-restore and geo-redundant backups",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/d5732109-4c20-ff1a-3174-79c65e7c0675",
+    "name": "d5732109-4c20-ff1a-3174-79c65e7c0675",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup, Restore and Business Continuity / Long term backup retention",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/ab1c9d85-60b5-84a2-bd38-8af3bb56b007",
+    "name": "ab1c9d85-60b5-84a2-bd38-8af3bb56b007",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup, Restore and Business Continuity / Manual Backup or Restore",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/c0154622-d769-4cb9-4e34-a103d6c4d5c2",
+    "name": "c0154622-d769-4cb9-4e34-a103d6c4d5c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup, Restore and Business Continuity / Point in time restore",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/50b219d6-76f7-3a34-bc62-c2562c8ff904",
+    "name": "50b219d6-76f7-3a34-bc62-c2562c8ff904",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup, Restore and Business Continuity / Recover a dropped resource",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/80bee406-4ab8-a4c5-ea4e-a823bfc61788",
+    "name": "80bee406-4ab8-a4c5-ea4e-a823bfc61788",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity, Limits and Quotas",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/6db43115-dd3a-2f61-b32c-f04c17fb25cd",
+    "name": "6db43115-dd3a-2f61-b32c-f04c17fb25cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Initial Configuration and How to questions. / Client related issue (Workbench, mysql, etc)",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/353f66e5-701f-09a6-c793-70dc7ff86794",
+    "name": "353f66e5-701f-09a6-c793-70dc7ff86794",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Initial Configuration and How to questions. / Configure or use Microsoft Entra ID",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/0172c6e4-3fb0-320c-51b9-a2f66f23c030",
+    "name": "0172c6e4-3fb0-320c-51b9-a2f66f23c030",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Initial Configuration and How to questions. / Issues with connecting to private link server",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/4f58cff7-0d4a-0d4c-85ba-9864ba08591c",
+    "name": "4f58cff7-0d4a-0d4c-85ba-9864ba08591c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Initial Configuration and How to questions. / Issues with connecting to public server",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/05323d80-97f1-1d70-46b0-7d42b5832784",
+    "name": "05323d80-97f1-1d70-46b0-7d42b5832784",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Initial Configuration and How to questions. / SSL or TLS connection errors",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/1dd591ba-56fa-466d-7624-9c82d5f67287",
+    "name": "1dd591ba-56fa-466d-7624-9c82d5f67287",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Initial Configuration and How to questions. / Unable to connect to VNet Integrated server",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/3a63c732-9fe2-4d85-e309-c25873840a2d",
+    "name": "3a63c732-9fe2-4d85-e309-c25873840a2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot DB Availability and Connection Errors / Connection Pooling",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/b5afee1e-ed57-5e91-18e6-7909824c80c7",
+    "name": "b5afee1e-ed57-5e91-18e6-7909824c80c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot DB Availability and Connection Errors / ERROR 1040 (08004): Too many connections",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/2ba62e3e-62fd-e487-98bc-4f15528971bb",
+    "name": "2ba62e3e-62fd-e487-98bc-4f15528971bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot DB Availability and Connection Errors / Established connection is dropped or terminated",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/257604b4-67be-5187-075b-7a7cf2181425",
+    "name": "257604b4-67be-5187-075b-7a7cf2181425",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot DB Availability and Connection Errors / Handling transient errors",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/af57bf53-3114-ae94-54c2-2a98e9230d5f",
+    "name": "af57bf53-3114-ae94-54c2-2a98e9230d5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot DB Availability and Connection Errors / MySQL server has gone away",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/5d514c67-3ac2-1ac8-bf4a-70dafec6a257",
+    "name": "5d514c67-3ac2-1ac8-bf4a-70dafec6a257",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot DB Availability and Connection Errors / Other connection Issues",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/beca5dbc-121c-9be5-e4e6-b3e67348a253",
+    "name": "beca5dbc-121c-9be5-e4e6-b3e67348a253",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot DB Availability and Connection Errors / Server hit maximum connection limit (connection error)",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/cd475ccb-9e2a-59f2-6856-8cb86415adce",
+    "name": "cd475ccb-9e2a-59f2-6856-8cb86415adce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot DB Availability and Connection Errors / The last packet sent successfully to the server was X milliseconds ago. The driver has not received any packets from the server",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/a1e8a0b6-38b7-ddbe-c458-f926b084f756",
+    "name": "a1e8a0b6-38b7-ddbe-c458-f926b084f756",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot DB Availability and Connection Errors / Timeout errors",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/d88409b3-6f4e-6dc1-7267-bc9093e27106",
+    "name": "d88409b3-6f4e-6dc1-7267-bc9093e27106",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / ARM template issues",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/7d5cd84d-c15c-9f98-fb1c-49907cc76ffd",
+    "name": "7d5cd84d-c15c-9f98-fb1c-49907cc76ffd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / Databases",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/52a688c7-6a97-5217-898e-10072a7e5d57",
+    "name": "52a688c7-6a97-5217-898e-10072a7e5d57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / Networking (Firewall rules, Private Link or VNETs)",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/b6e4a25e-ddb5-a9c3-5466-099795d6af99",
+    "name": "b6e4a25e-ddb5-a9c3-5466-099795d6af99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Update and Drop Resources / Server",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/8cc035fe-1d8c-f2d2-97b9-1c6b315d7b7c",
+    "name": "8cc035fe-1d8c-f2d2-97b9-1c6b315d7b7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Scheduled Maintenance and Version Upgrade / Major database version upgrade",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/e9aea783-bb70-c9b3-c59f-0273bcc05f1c",
+    "name": "e9aea783-bb70-c9b3-c59f-0273bcc05f1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Scheduled Maintenance and Version Upgrade / Minor Database Version Upgrade",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/15451421-8ac6-6231-be99-0d10e67fefda",
+    "name": "15451421-8ac6-6231-be99-0d10e67fefda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Scheduled Maintenance and Version Upgrade / Scheduled Maintenance",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/c1db606d-6d3d-135a-dcae-69fc84069de3",
+    "name": "c1db606d-6d3d-135a-dcae-69fc84069de3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "High Availability / Connections to HA enabled servers failing",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/7462627e-cce5-f0ec-fb1a-9e1826781620",
+    "name": "7462627e-cce5-f0ec-fb1a-9e1826781620",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "High Availability / Creating of HA enabled servers",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/b73ceac8-75e3-8aaa-1d2c-be1ee05684c8",
+    "name": "b73ceac8-75e3-8aaa-1d2c-be1ee05684c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "High Availability / Issues with automatic or Forced failover",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/f1a73e31-fbf2-f82b-b5b4-fca14f4e9663",
+    "name": "f1a73e31-fbf2-f82b-b5b4-fca14f4e9663",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration / Database Migration Service issues",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/966f0d93-f6cb-866a-03cb-46bf81b3be24",
+    "name": "966f0d93-f6cb-866a-03cb-46bf81b3be24",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration / Migrating to Azure MySQL flexible server",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/51f0265e-2bb5-be13-97f9-0d0661ccabf0",
+    "name": "51f0265e-2bb5-be13-97f9-0d0661ccabf0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration / Restoring from mysql dump",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/0f9c8aa1-16e6-5fed-c8c0-79dfb18d3dba",
+    "name": "0f9c8aa1-16e6-5fed-c8c0-79dfb18d3dba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Audit logs",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/0cc4cbc1-6dd5-f8ca-53af-e9cc77da3eef",
+    "name": "0cc4cbc1-6dd5-f8ca-53af-e9cc77da3eef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Metric values",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/7b48b124-4e00-f8e9-b7c5-35b9c6bb006a",
+    "name": "7b48b124-4e00-f8e9-b7c5-35b9c6bb006a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Setting up monitoring and alerts",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/cf1aa863-54e9-f22b-f026-8218b1adb314",
+    "name": "cf1aa863-54e9-f22b-f026-8218b1adb314",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Slow query logs",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/cba9040b-a2a7-ba78-50bf-9c03359c58f3",
+    "name": "cba9040b-a2a7-ba78-50bf-9c03359c58f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / High \"select 1\" latency",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/be6c3317-d30f-bd40-9e6b-fa4213e64c26",
+    "name": "be6c3317-d30f-bd40-9e6b-fa4213e64c26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / High login latency",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/20053aec-087a-cb44-309a-3174fe79da18",
+    "name": "20053aec-087a-cb44-309a-3174fe79da18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Query exceptions and unexpected behavior",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/b2afe2dc-47f4-ecbf-cce8-9593df0b1d31",
+    "name": "b2afe2dc-47f4-ecbf-cce8-9593df0b1d31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Query timeout",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/1b312719-f289-105d-b358-ce67e6aa3a58",
+    "name": "1b312719-f289-105d-b358-ce67e6aa3a58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Slow query performance",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/27c474de-fd23-5006-07db-6c13df64dc2b",
+    "name": "27c474de-fd23-5006-07db-6c13df64dc2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Unexpected increase in CPU",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/b2d07588-d06e-fe7a-da8b-5ba1072d26d0",
+    "name": "b2d07588-d06e-fe7a-da8b-5ba1072d26d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Unexpected increase in I/O",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/a247f584-f884-60dc-109d-57b24d14543b",
+    "name": "a247f584-f884-60dc-109d-57b24d14543b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Unexpected increase in Memory",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/5339bc7b-8336-7324-0ec1-74683ec002c8",
+    "name": "5339bc7b-8336-7324-0ec1-74683ec002c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal, Client Tools and APIs / Azure CLI",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/5f50ec6d-6917-8888-4062-8d8b3eb70f9f",
+    "name": "5f50ec6d-6917-8888-4062-8d8b3eb70f9f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal, Client Tools and APIs / Azure Portal",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/7e4045e8-2e56-6335-afdd-6f743264fcba",
+    "name": "7e4045e8-2e56-6335-afdd-6f743264fcba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal, Client Tools and APIs / Client drivers and API’s",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/ec3ccada-b583-77c1-4b49-2768775aafbc",
+    "name": "ec3ccada-b583-77c1-4b49-2768775aafbc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal, Client Tools and APIs / PowerShell",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/7d88e3c1-c04e-8e7b-f9a7-bdaa64f7aae8",
+    "name": "7d88e3c1-c04e-8e7b-f9a7-bdaa64f7aae8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal, Client Tools and APIs / Rest API",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/75427fdf-6130-9edb-4b23-a1aa518d9cc7",
+    "name": "75427fdf-6130-9edb-4b23-a1aa518d9cc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal, Client Tools and APIs / Self Heal",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/c036a83d-4271-6445-9736-7c18c19cc74e",
+    "name": "c036a83d-4271-6445-9736-7c18c19cc74e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private access configuration / Connecting to MySQL server using Private access",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/376edd5a-6c50-9d09-88b6-a021f5792e5e",
+    "name": "376edd5a-6c50-9d09-88b6-a021f5792e5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private access configuration / DNS issues",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/6eaaaff3-60b7-f35c-89c0-cd36ade3600c",
+    "name": "6eaaaff3-60b7-f35c-89c0-cd36ade3600c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private access configuration / Unable to connect from specific VM or onprem server",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/95307505-47e2-0ec0-b90f-ad7dd929c165",
+    "name": "95307505-47e2-0ec0-b90f-ad7dd929c165",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication / High replication lag",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/c196cddc-4680-18d6-389c-871d190aebc1",
+    "name": "c196cddc-4680-18d6-389c-871d190aebc1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication / Issues using read replicas",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/e413ea7d-6550-536b-8110-93f5554cb804",
+    "name": "e413ea7d-6550-536b-8110-93f5554cb804",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication / Issues with data-in replication",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/dbe20788-985b-7684-a9d4-bc83a3231fb6",
+    "name": "dbe20788-985b-7684-a9d4-bc83a3231fb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scaling a resource / Errors scaling a resource",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/c43fe300-0651-3380-0711-3ddff3319cb4",
+    "name": "c43fe300-0651-3380-0711-3ddff3319cb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scaling a resource / Questions about scaling a resource",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/e257254b-de7a-5c8c-b195-4769d5efa0a6",
+    "name": "e257254b-de7a-5c8c-b195-4769d5efa0a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Advanced Threat Protection",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/86a8c76f-8cbb-52e4-c511-dc248b48a72f",
+    "name": "86a8c76f-8cbb-52e4-c511-dc248b48a72f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Auditing",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/299b02a1-deba-bd5e-b6a3-8c1038a9f7d7",
+    "name": "299b02a1-deba-bd5e-b6a3-8c1038a9f7d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Certificates",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/948f5e59-ffd9-fbf9-252e-5fbd972f6f57",
+    "name": "948f5e59-ffd9-fbf9-252e-5fbd972f6f57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Data Encryption",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/0f1113b2-d9c5-60c9-f769-19aea38923e2",
+    "name": "0f1113b2-d9c5-60c9-f769-19aea38923e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / I need superuser access",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/c1ce3a5b-06b0-68f0-886c-28453e33d8ec",
+    "name": "c1ce3a5b-06b0-68f0-886c-28453e33d8ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server is or was unavailable (All connections are failing) / Maintenance completed but server is down",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/7f81705b-644d-ccd5-b179-977b18d1a311",
+    "name": "7f81705b-644d-ccd5-b179-977b18d1a311",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server is or was unavailable (All connections are failing) / RCA",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/48737237-52fd-8c86-4fd6-d73419495915",
+    "name": "48737237-52fd-8c86-4fd6-d73419495915",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server is or was unavailable (All connections are failing) / Server stuck in restart, startup",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/23880859-6285-0629-dfc9-23d634d5f05c",
+    "name": "23880859-6285-0629-dfc9-23d634d5f05c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server is or was unavailable (All connections are failing) / Server stuck in restore",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/b456f2cc-5bdf-31bc-851f-17c3ba38e012",
+    "name": "b456f2cc-5bdf-31bc-851f-17c3ba38e012",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server is or was unavailable (All connections are failing) / Server stuck in stop",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/2d90804f-a126-0ea1-7799-b6a4a108eb44",
+    "name": "2d90804f-a126-0ea1-7799-b6a4a108eb44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server Parameters / Issues while modifying server parameters",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/52d5aab4-e601-dff6-a277-2628172ebdd1",
+    "name": "52d5aab4-e601-dff6-a277-2628172ebdd1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server Parameters / MySQL Plugins",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/50e863a3-216f-73a6-f265-3aa22e483bb9",
+    "name": "50e863a3-216f-73a6-f265-3aa22e483bb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Server Parameters / Server parameter grayed out",
+    "id": "/providers/Microsoft.Support/services/7ef8ab5c-3c21-c342-8eed-2b5a8fc7fba3/problemClassifications/bf963d19-f062-3655-64ec-7fa4ed8125a5",
+    "name": "bf963d19-f062-3655-64ec-7fa4ed8125a5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

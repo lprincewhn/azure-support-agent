@@ -1,0 +1,44 @@
+[
+  {
+    "displayName": "Issue viewing an Arc resource gateway",
+    "id": "/providers/Microsoft.Support/services/4454e11c-5aee-eb5b-f5c9-f3cd976a6bd3/problemClassifications/693d9fb1-5ddb-4626-5859-16349f961f8a",
+    "name": "693d9fb1-5ddb-4626-5859-16349f961f8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues associating existing resources to a gateway / Issues associating  Azure Arc enabled servers to a gateway",
+    "id": "/providers/Microsoft.Support/services/4454e11c-5aee-eb5b-f5c9-f3cd976a6bd3/problemClassifications/4370b4f5-8ae5-6d03-56fa-1546c0f75b86",
+    "name": "4370b4f5-8ae5-6d03-56fa-1546c0f75b86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues associating existing resources to a gateway / Issues associating Azure Local to a gateway",
+    "id": "/providers/Microsoft.Support/services/4454e11c-5aee-eb5b-f5c9-f3cd976a6bd3/problemClassifications/2c43b612-a915-7b5b-1137-16137e117518",
+    "name": "2c43b612-a915-7b5b-1137-16137e117518",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues connecting a resource through a gateway / Issues connecting the Azure Arc enabled servers through a gateway",
+    "id": "/providers/Microsoft.Support/services/4454e11c-5aee-eb5b-f5c9-f3cd976a6bd3/problemClassifications/d8f0ec7f-8b21-9971-8f9f-77a6239e448e",
+    "name": "d8f0ec7f-8b21-9971-8f9f-77a6239e448e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues connecting a resource through a gateway / Issues connecting the Azure Local through a gateway",
+    "id": "/providers/Microsoft.Support/services/4454e11c-5aee-eb5b-f5c9-f3cd976a6bd3/problemClassifications/b1b48749-972c-b94d-3b02-f7a559821069",
+    "name": "b1b48749-972c-b94d-3b02-f7a559821069",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a new Arc Gateway resource",
+    "id": "/providers/Microsoft.Support/services/4454e11c-5aee-eb5b-f5c9-f3cd976a6bd3/problemClassifications/c1c0c601-b699-1101-6ebd-cebdcade2bb9",
+    "name": "c1c0c601-b699-1101-6ebd-cebdcade2bb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues deleting an Arc Gateway resource",
+    "id": "/providers/Microsoft.Support/services/4454e11c-5aee-eb5b-f5c9-f3cd976a6bd3/problemClassifications/953c3dd8-1fc8-4e74-00c9-91286e79d7ac",
+    "name": "953c3dd8-1fc8-4e74-00c9-91286e79d7ac",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "displayName": "Adding or Configuring Assets / Assets are not being created",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/5d08d23f-1c0a-4f8b-4960-096222b70c6b",
+    "name": "5d08d23f-1c0a-4f8b-4960-096222b70c6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding or Configuring Assets / Cannot make changes to assets",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/d6a7b753-a45a-cd07-b3eb-a26e85230f49",
+    "name": "d6a7b753-a45a-cd07-b3eb-a26e85230f49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding or Configuring Assets / Issues with OPC UA Broker configuration",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/7a22d372-985e-8e74-6639-01ade409ca28",
+    "name": "7a22d372-985e-8e74-6639-01ade409ca28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding or Configuring Assets / Unable to add workloads",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/6cec92d1-f589-cc26-8c5c-4a5e83396b8c",
+    "name": "6cec92d1-f589-cc26-8c5c-4a5e83396b8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding or Configuring Assets / Unable to delete assets",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/6814cf5d-7da6-bd2c-b988-ec13f32ae121",
+    "name": "6814cf5d-7da6-bd2c-b988-ec13f32ae121",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AIO Web Portal / Cannot reach https%3A%2F%2Fiotoperations.azure.com",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/828b004a-7874-0b29-c5b7-7aa9fab6b1df",
+    "name": "828b004a-7874-0b29-c5b7-7aa9fab6b1df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AIO Web Portal / Cannot subscribe to events",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/e1f77cdf-79aa-88d4-6125-d2ab10daae1c",
+    "name": "e1f77cdf-79aa-88d4-6125-d2ab10daae1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AIO Web Portal / Cannot view AIO clusters",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/4bec6de0-b41c-ec03-dab9-1b7e244bc539",
+    "name": "4bec6de0-b41c-ec03-dab9-1b7e244bc539",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AIO Web Portal / Errors when creating Data pipelines",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/b7c774e9-b05d-e4ae-ddc9-33911765bc6b",
+    "name": "b7c774e9-b05d-e4ae-ddc9-33911765bc6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AIO Web Portal / Trouble subscribing to tags",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/5dee4eb0-8995-a090-f670-15ab445ac936",
+    "name": "5dee4eb0-8995-a090-f670-15ab445ac936",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AIO Web Portal / Unable to create assets",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/e385007a-a211-f581-1c67-75754c96c436",
+    "name": "e385007a-a211-f581-1c67-75754c96c436",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AIO Web Portal / Webapp Authentication Errors/Issues",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/44cae9e2-5208-1b0a-8a35-0d7cd99f333a",
+    "name": "44cae9e2-5208-1b0a-8a35-0d7cd99f333a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Development / Issues creating applications/workloads",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/ab5b9d68-2b70-4ebe-6310-4fd966493150",
+    "name": "ab5b9d68-2b70-4ebe-6310-4fd966493150",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Development / Issues deploying applications/workloads",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/7a398640-6bf4-2df2-2390-c4e0180f099b",
+    "name": "7a398640-6bf4-2df2-2390-c4e0180f099b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Development / Issues deploying Dapr runtime",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/e978c09e-547e-31a6-f6f6-f8bae0ae67dc",
+    "name": "e978c09e-547e-31a6-f6f6-f8bae0ae67dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Development / Issues using Dapr pub/sub and state store components",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/367e765e-ed45-17f9-1c9d-ea9c769e230f",
+    "name": "367e765e-ed45-17f9-1c9d-ea9c769e230f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Asset Discovery / Agent or Discovery Handler is not running properly",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/397ea051-0418-3668-d090-a2d9c22776de",
+    "name": "397ea051-0418-3668-d090-a2d9c22776de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Asset Discovery / Created assets don't appear in the edge",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/2f730914-2a35-8754-f3b8-9f80f7eeb8ff",
+    "name": "2f730914-2a35-8754-f3b8-9f80f7eeb8ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Asset Discovery / Having issues detecting OPC UA assets with Akri",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/8c7efe4a-9c07-7a78-0211-828ce153096f",
+    "name": "8c7efe4a-9c07-7a78-0211-828ce153096f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Asset Discovery / Issues with OPC UA Akri detection",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/a3b7478b-8673-0afe-cf8b-dd038aa1bc70",
+    "name": "a3b7478b-8673-0afe-cf8b-dd038aa1bc70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Scaling / Cannot configure IoT MQ for High Availability",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/c2b02023-a17e-9069-7d6a-91e1be52f680",
+    "name": "c2b02023-a17e-9069-7d6a-91e1be52f680",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Scaling / Cannot configure IoT MQ for horizontal scaling",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/851a5431-22dd-658f-0a9d-92d8fa099f98",
+    "name": "851a5431-22dd-658f-0a9d-92d8fa099f98",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Scaling / Cannot configure scaling settings for IoT MQ",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/cc900bc3-2d4f-9f67-c1ad-37b7f5416abe",
+    "name": "cc900bc3-2d4f-9f67-c1ad-37b7f5416abe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Scaling / Could not configure scaling settings for Layered Network Management",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/93cc1026-54f5-5222-23ab-0faf468440ca",
+    "name": "93cc1026-54f5-5222-23ab-0faf468440ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Scaling / Issue with failure handling/recovery",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/9a0b5655-3eed-b7c3-ea59-2b413e9784ec",
+    "name": "9a0b5655-3eed-b7c3-ea59-2b413e9784ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Scaling / Poor Performance",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/55cfa967-20d5-72d6-ab2d-cc42bd335d52",
+    "name": "55cfa967-20d5-72d6-ab2d-cc42bd335d52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Scaling / Service Unavailable",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/14d9a81e-681d-d999-0d4a-8359254a76c9",
+    "name": "14d9a81e-681d-d999-0d4a-8359254a76c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Device Registry",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/441ebafc-c8b5-f011-bbd2-6045bdd4833d",
+    "name": "441ebafc-c8b5-f011-bbd2-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Management / Changes made in the cloud are not synced to the Edge",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/a0ac46ca-1064-830a-522e-7bea8bbf1341",
+    "name": "a0ac46ca-1064-830a-522e-7bea8bbf1341",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Management / Issue using custom connector",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/029d79ff-61af-7345-2c43-27541ad38ec1",
+    "name": "029d79ff-61af-7345-2c43-27541ad38ec1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Management / Issue with data lake connector",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/7e5aaff5-75ed-6d1a-44be-ef822968f3a7",
+    "name": "7e5aaff5-75ed-6d1a-44be-ef822968f3a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Management / Issue with Event Hub or Kafka connector",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/5e62efc5-0750-f7a5-27d6-d87fd51cb0f6",
+    "name": "5e62efc5-0750-f7a5-27d6-d87fd51cb0f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Management / Issue with MQTT bridge for Event Grid cloud broker",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/6eae7874-c5c2-b7a4-552c-a8a4512aec99",
+    "name": "6eae7874-c5c2-b7a4-552c-a8a4512aec99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity/Networking / Asset connectivity status is \"not available\"",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/55de4d32-800d-f32e-d4e3-a7ef2fbfffc1",
+    "name": "55de4d32-800d-f32e-d4e3-a7ef2fbfffc1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity/Networking / Clients cannot publish or subscribe to a topic",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/0088c253-3a16-cea7-05fe-69493fc28dbe",
+    "name": "0088c253-3a16-cea7-05fe-69493fc28dbe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity/Networking / Could not connect to the broker using TLS",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/58222c3a-e3cb-5eb3-9271-0a2383fb12cf",
+    "name": "58222c3a-e3cb-5eb3-9271-0a2383fb12cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity/Networking / Issues with isolated network installation",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/bd234998-fc95-9199-f665-faf78700c8f9",
+    "name": "bd234998-fc95-9199-f665-faf78700c8f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity/Networking / Issues with OPC UA Server connectivity",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/e442e4bb-4ceb-eacf-23c3-42d4c54d2f90",
+    "name": "e442e4bb-4ceb-eacf-23c3-42d4c54d2f90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataflows / Cannot create data pipelines",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/ed0ef91c-f6e4-30a4-fbe5-be70c195e0c0",
+    "name": "ed0ef91c-f6e4-30a4-fbe5-be70c195e0c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataflows / Cannot save edits to data pipelines",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/9de32bc6-7969-dcea-9a70-4b57ed658f64",
+    "name": "9de32bc6-7969-dcea-9a70-4b57ed658f64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataflows / Data is not being enriched with reference data",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/01dd8bfa-8702-3b53-d374-70ab45c3178a",
+    "name": "01dd8bfa-8702-3b53-d374-70ab45c3178a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataflows / Data/Messages is missing from destination",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/b1e84960-4569-6395-a86d-a6e92573b9ac",
+    "name": "b1e84960-4569-6395-a86d-a6e92573b9ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataflows / No data is being written to destination",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/5cdce002-be4b-180f-9aca-618c695add29",
+    "name": "5cdce002-be4b-180f-9aca-618c695add29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dataflows / Pipeline edits are not being applied to messages",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/13548f33-708f-1c37-805c-1634bdf5acf3",
+    "name": "13548f33-708f-1c37-805c-1634bdf5acf3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I? / Connect to the cloud",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/28610533-354e-55b1-dad0-f1b4a1a995c0",
+    "name": "28610533-354e-55b1-dad0-f1b4a1a995c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I? / Manage devices and assets",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/13b88960-43d7-87ae-515d-760685a9fc30",
+    "name": "13b88960-43d7-87ae-515d-760685a9fc30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I? / Monitor service and asset health",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/2a030d6b-9d32-dd88-68dd-8a406da5f186",
+    "name": "2a030d6b-9d32-dd88-68dd-8a406da5f186",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I? / Visualize and analyze telemetry",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/d7973617-613b-bd47-60b2-2d184e37a400",
+    "name": "d7973617-613b-bd47-60b2-2d184e37a400",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Connection to IoT MQ broker fails due to authentication Issue",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/4766356e-f20a-e88f-c1e5-5eb06940701a",
+    "name": "4766356e-f20a-e88f-c1e5-5eb06940701a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Unable to authenticate clients",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/de3038d7-fc30-363f-68d1-8fbb2828b158",
+    "name": "de3038d7-fc30-363f-68d1-8fbb2828b158",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Unable to authorize clients",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/b2f8ccf0-1b7c-26f4-decb-1ea2b83b2d9d",
+    "name": "b2f8ccf0-1b7c-26f4-decb-1ea2b83b2d9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Unable to configure broker authorization for a client",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/e75d2f40-c56e-8bce-49ef-d2a43946f298",
+    "name": "e75d2f40-c56e-8bce-49ef-d2a43946f298",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Unable to create custom or pluggable authentication service",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/ba025a2a-7d67-3a31-7574-0c7d4a4b6c8e",
+    "name": "ba025a2a-7d67-3a31-7574-0c7d4a4b6c8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation / Cannot install Layered Network Management",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/c75ccbee-069d-7d3f-a45e-d87b63226dbd",
+    "name": "c75ccbee-069d-7d3f-a45e-d87b63226dbd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation / IoT MQ broker won't start",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/695e16de-2bd2-a8aa-2a2a-071e5b6a3218",
+    "name": "695e16de-2bd2-a8aa-2a2a-071e5b6a3218",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation / Issue with upgrading IoT MQ",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/c300dabd-cce3-af8b-7929-7244609eaf35",
+    "name": "c300dabd-cce3-af8b-7929-7244609eaf35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring/Logging",
+    "id": "/providers/Microsoft.Support/services/b9bf9f58-bbd4-16a0-a6cc-85b5ead295fe/problemClassifications/b5189fd9-bd0e-a5d4-ba85-ad84aa739f5f",
+    "name": "b5189fd9-bd0e-a5d4-ba85-ad84aa739f5f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

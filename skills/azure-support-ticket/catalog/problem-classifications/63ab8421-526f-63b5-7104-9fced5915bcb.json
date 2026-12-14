@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Deployment issues / Language model issues",
+    "id": "/providers/Microsoft.Support/services/63ab8421-526f-63b5-7104-9fced5915bcb/problemClassifications/956ff212-30b5-ff58-904c-dd2280ad3e60",
+    "name": "956ff212-30b5-ff58-904c-dd2280ad3e60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment issues / Microsoft.arc.rag extension install and upgrade issues",
+    "id": "/providers/Microsoft.Support/services/63ab8421-526f-63b5-7104-9fced5915bcb/problemClassifications/dcfc19a7-c758-9dfe-a8ec-02d6b78172ad",
+    "name": "dcfc19a7-c758-9dfe-a8ec-02d6b78172ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment issues / Microsoft.arc.rag extension uninstall issues",
+    "id": "/providers/Microsoft.Support/services/63ab8421-526f-63b5-7104-9fced5915bcb/problemClassifications/c60fa225-739e-e27c-d61f-ba350df9ef97",
+    "name": "c60fa225-739e-e27c-d61f-ba350df9ef97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "GPU setup and configuration for RAG issues",
+    "id": "/providers/Microsoft.Support/services/63ab8421-526f-63b5-7104-9fced5915bcb/problemClassifications/f3c7db27-456c-193f-9211-24c6ab556dca",
+    "name": "f3c7db27-456c-193f-9211-24c6ab556dca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing RAG data / Adding or removing RAG data source",
+    "id": "/providers/Microsoft.Support/services/63ab8421-526f-63b5-7104-9fced5915bcb/problemClassifications/9ac1f7e3-1a4e-ce04-da64-255f709ec7c2",
+    "name": "9ac1f7e3-1a4e-ce04-da64-255f709ec7c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing RAG data / Deleting RAG data",
+    "id": "/providers/Microsoft.Support/services/63ab8421-526f-63b5-7104-9fced5915bcb/problemClassifications/3ba18866-067d-f703-4e85-b8f2d2924e69",
+    "name": "3ba18866-067d-f703-4e85-b8f2d2924e69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing RAG data / RAG data query issues",
+    "id": "/providers/Microsoft.Support/services/63ab8421-526f-63b5-7104-9fced5915bcb/problemClassifications/1b601d9b-69c9-916f-7ae5-0a457ab9dab4",
+    "name": "1b601d9b-69c9-916f-7ae5-0a457ab9dab4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NFS setup and configuration for RAG issues",
+    "id": "/providers/Microsoft.Support/services/63ab8421-526f-63b5-7104-9fced5915bcb/problemClassifications/0b0bfa0a-9ed6-e9c1-e9a6-557c64ab395d",
+    "name": "0b0bfa0a-9ed6-e9c1-e9a6-557c64ab395d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

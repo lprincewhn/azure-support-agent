@@ -1,0 +1,242 @@
+[
+  {
+    "displayName": "App Registrations / App Lifecycle Management Agent",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/c601d9f3-ebc3-f011-bbd3-7c1e52470a12",
+    "name": "c601d9f3-ebc3-f011-bbd3-7c1e52470a12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Registrations / App Roles, users & groups Assignment",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/ae637367-1710-3256-8fcc-5833b7f7af67",
+    "name": "ae637367-1710-3256-8fcc-5833b7f7af67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Registrations / APPID URI Management in App Registrations",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/32f2a4de-1032-c889-5e7e-f799c7b6c0d1",
+    "name": "32f2a4de-1032-c889-5e7e-f799c7b6c0d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Registrations / Certificates, Secrets and Federated Credentials",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/c58af24e-6a11-0948-3b12-4141feb7c050",
+    "name": "c58af24e-6a11-0948-3b12-4141feb7c050",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Registrations / Creating new App registration",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/915b277b-a848-e1e6-94b6-9dbf0a71c50f",
+    "name": "915b277b-a848-e1e6-94b6-9dbf0a71c50f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Registrations / Managing API permissions & Admin Consent",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/c0820b05-55c3-8d4d-29b6-bce63e1f4ddd",
+    "name": "c0820b05-55c3-8d4d-29b6-bce63e1f4ddd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Registrations / Optional Claim & Group Claim configuration in App Registration",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/f6a4f4ff-095e-083e-83b6-19b2f992acb8",
+    "name": "f6a4f4ff-095e-083e-83b6-19b2f992acb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Registrations / Owners Management in App registration",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/a399714a-9e06-05e2-7035-bfa9e93c735a",
+    "name": "a399714a-9e06-05e2-7035-bfa9e93c735a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Registrations / Publisher Verification and Publisher Domain",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/d4941a18-d103-0dc8-8635-f98dce271e76",
+    "name": "d4941a18-d103-0dc8-8635-f98dce271e76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Registrations / Redirect URI Mismatch in app registration",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/c6f73133-819e-2195-b20c-3c7c35523e68",
+    "name": "c6f73133-819e-2195-b20c-3c7c35523e68",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application proxy (all app proxy issues) / Configuring Azure AD Application Proxy apps",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/0a4f8aa9-e4f7-5e49-79f5-8a0e5aa631ee",
+    "name": "0a4f8aa9-e4f7-5e49-79f5-8a0e5aa631ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application proxy (all app proxy issues) / Connector related Issues (configuration and connectivity)",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/11764913-bdd0-3ff9-8bf6-f002d231c121",
+    "name": "11764913-bdd0-3ff9-8bf6-f002d231c121",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application proxy (all app proxy issues) / My Application Proxy issue is not listed",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/95fdae3a-87e9-77cb-bafe-f467cf62813b",
+    "name": "95fdae3a-87e9-77cb-bafe-f467cf62813b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing or Registering apps with Microsoft identity platform / Acquiring a token using the Authenticator App or Company Portal (Brokers)",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/c9ff7e6d-bf18-3c54-eba8-cab96d9c5ce1",
+    "name": "c9ff7e6d-bf18-3c54-eba8-cab96d9c5ce1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing or Registering apps with Microsoft identity platform / Acquiring tokens for a B2C tenant",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/85ac10fa-808b-8c64-79cb-576b3be68f53",
+    "name": "85ac10fa-808b-8c64-79cb-576b3be68f53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing or Registering apps with Microsoft identity platform / Acquiring tokens using MSAL or ADAL libraries",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/cc3a85f8-ead8-4216-b0b2-a30ec9f4693a",
+    "name": "cc3a85f8-ead8-4216-b0b2-a30ec9f4693a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing or Registering apps with Microsoft identity platform / Using Microsoft.IdentityModel (asp.net and asp.net core)",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/18b3c349-81b6-b583-ce6a-25177a3cc689",
+    "name": "18b3c349-81b6-b583-ce6a-25177a3cc689",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing or Registering apps with Microsoft identity platform / Using the Azure Identity SDK",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/8852e092-bbcb-3b1d-eb20-315e9594c98a",
+    "name": "8852e092-bbcb-3b1d-eb20-315e9594c98a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / Access Management(Users, Groups, Owners, App-Roles and Self-Service)",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/11da0948-3618-68b5-1844-2e2fd25f0433",
+    "name": "11da0948-3618-68b5-1844-2e2fd25f0433",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / Access Panel (MyApps portal)",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/1bf06db7-821d-060f-21db-37587812399a",
+    "name": "1bf06db7-821d-060f-21db-37587812399a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / Activity Logs (audit/sign-in logs/usage insights)",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/838e5b2e-46c6-7862-e6d8-33c96da45f10",
+    "name": "838e5b2e-46c6-7862-e6d8-33c96da45f10",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / ADFS to Microsoft Entra ID SAML application migration",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/006244e1-e7cd-1e3b-cd55-5972e211e827",
+    "name": "006244e1-e7cd-1e3b-cd55-5972e211e827",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / Assigning Administrative Roles (Azure AD RBAC) for Enterprise Apps",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/58a19ef4-e1fe-f9c2-c97c-89403a929f79",
+    "name": "58a19ef4-e1fe-f9c2-c97c-89403a929f79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / Automatic user provisioning to SaaS applications",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/f8a0c3f3-3a9c-9452-4c69-c5ff94823386",
+    "name": "f8a0c3f3-3a9c-9452-4c69-c5ff94823386",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / Deleting & Recovering Enterprise Applications",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/25ae503b-849c-914f-2dac-0b4bcb8ec823",
+    "name": "25ae503b-849c-914f-2dac-0b4bcb8ec823",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / Managing Admin & User Consent including Admin Consent Workflow in Enterprise Applications",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/ccf5a013-75fa-4ba6-e408-14e78e2a3497",
+    "name": "ccf5a013-75fa-4ba6-e408-14e78e2a3497",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / SAML Token Signing and Encryption certificate",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/86a38ec3-6754-cfdd-314f-1acf933b69db",
+    "name": "86a38ec3-6754-cfdd-314f-1acf933b69db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise Applications / SSO configuration including Claims & URI config",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/024d5027-ea18-7615-29e4-9b1de0b8ae7b",
+    "name": "024d5027-ea18-7615-29e4-9b1de0b8ae7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues Signing In to Applications / Applications developed by my company",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/783d486e-2932-b5f3-a49b-66b6ea352ff0",
+    "name": "783d486e-2932-b5f3-a49b-66b6ea352ff0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues Signing In to Applications / AWS CLI integration app",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/a25e5860-390d-bd86-05c5-f220dd4de499",
+    "name": "a25e5860-390d-bd86-05c5-f220dd4de499",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues Signing In to Applications / Gallery + \"bring your own\" applications",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/c07cb7bb-2e79-a0ff-6dc4-348163d863a8",
+    "name": "c07cb7bb-2e79-a0ff-6dc4-348163d863a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues Signing In to Applications / Microsoft applications",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/dbf3a20b-4b7d-38ab-a5a1-2adca7684739",
+    "name": "dbf3a20b-4b7d-38ab-a5a1-2adca7684739",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues Signing In to Applications / Tenant Restrictions",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/db441869-a9b9-7a90-b59d-484e4382b7d5",
+    "name": "db441869-a9b9-7a90-b59d-484e4382b7d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MyApps (Portal) / Issues with Collections of apps",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/612fe40f-8f7b-382c-bc88-ccec584e5d28",
+    "name": "612fe40f-8f7b-382c-bc88-ccec584e5d28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MyApps (Portal) / Issues with Hidden apps",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/60f0c082-74b0-c6f7-ad44-a131c8d867e4",
+    "name": "60f0c082-74b0-c6f7-ad44-a131c8d867e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MyApps (Portal) / Issues with Making apps visible",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/c877eb8d-e316-cdb3-2b21-6a7b2bc3c9c2",
+    "name": "c877eb8d-e316-cdb3-2b21-6a7b2bc3c9c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MyApps (Portal) / Issues with Popular apps",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/f316f912-0718-eb9f-d1f7-3f7c81f80c68",
+    "name": "f316f912-0718-eb9f-d1f7-3f7c81f80c68",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MyApps (Portal) / Issues with Recently used apps",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/06e8ae0f-6116-c0fb-ced7-7ec1d4b7a85b",
+    "name": "06e8ae0f-6116-c0fb-ced7-7ec1d4b7a85b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MyApps (Portal) / Issues with the Ordering of apps",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/c736e1e8-3edd-1d3a-9376-bb79d2a8cc07",
+    "name": "c736e1e8-3edd-1d3a-9376-bb79d2a8cc07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Assigned Managed Identity For Azure Resources",
+    "id": "/providers/Microsoft.Support/services/7505036e-a364-8354-e894-56d394dd4a61/problemClassifications/d8162b91-ce69-c341-f705-1402966a91a2",
+    "name": "d8162b91-ce69-c341-f705-1402966a91a2",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

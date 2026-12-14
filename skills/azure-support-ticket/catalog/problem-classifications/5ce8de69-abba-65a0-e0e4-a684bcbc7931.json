@@ -1,0 +1,350 @@
+[
+  {
+    "displayName": "Adding Functions to a Function App / Creating functions from scratch",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/4f8d17e0-3152-3cb9-bcd6-34d8545a2890",
+    "name": "4f8d17e0-3152-3cb9-bcd6-34d8545a2890",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding Functions to a Function App / Creating functions from source control",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/63161f76-fb17-5dc9-279d-608e54550fb9",
+    "name": "63161f76-fb17-5dc9-279d-608e54550fb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Application issues post deployment",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/d30d70b2-569a-fa27-6a4a-83b4b5df3c69",
+    "name": "d30d70b2-569a-fa27-6a4a-83b4b5df3c69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / ARM Template",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/5070791a-85ff-1a46-c410-749dc12e0c2d",
+    "name": "5070791a-85ff-1a46-c410-749dc12e0c2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Azure DevOps - Configuring Pipelines",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/52bb07d9-5d6d-f2a3-16da-189adc83d9a8",
+    "name": "52bb07d9-5d6d-f2a3-16da-189adc83d9a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Azure DevOps - Deploying Application Code",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/b59fc7aa-659d-5dad-b92f-b5bc0cecd61c",
+    "name": "b59fc7aa-659d-5dad-b92f-b5bc0cecd61c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Developer Tools (Visual Studio, Visual Studio Code, Functions Core Tools, Azure CLI etc)",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/470aa7d5-0949-2215-e34e-4ff97213e8ae",
+    "name": "470aa7d5-0949-2215-e34e-4ff97213e8ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Code Deployment / Github Actions",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/20351853-609e-c34a-8242-3b31dd789425",
+    "name": "20351853-609e-c34a-8242-3b31dd789425",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Azure AD sign-in issues and access management",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/21c1b213-6656-8aa9-94cd-eb24ed895796",
+    "name": "21c1b213-6656-8aa9-94cd-eb24ed895796",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Azure App Service built-in authentication",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/2d06d180-1e70-ab54-3ee4-07f906b166a9",
+    "name": "2d06d180-1e70-ab54-3ee4-07f906b166a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Developing apps with Azure AD or Microsoft identity platform",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/2ca632a4-ff72-aed9-5b12-e0a92a84f79c",
+    "name": "2ca632a4-ff72-aed9-5b12-e0a92a84f79c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Managed Identity Integration",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/f0d9e0ea-dc5d-ff25-a171-6a4634f9de87",
+    "name": "f0d9e0ea-dc5d-ff25-a171-6a4634f9de87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / OpenID Connect provider",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/0a4a9fd6-dbf8-fa06-1606-d9feca9df32e",
+    "name": "0a4a9fd6-dbf8-fa06-1606-d9feca9df32e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Function App down or reporting errors",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/7351a5f2-8de5-a1fe-69ad-871f144d5989",
+    "name": "7351a5f2-8de5-a1fe-69ad-871f144d5989",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Function App restarted",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/4c18573f-7575-db73-7dbf-29053803b6f3",
+    "name": "4c18573f-7575-db73-7dbf-29053803b6f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Messaging function failed to trigger",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/5451bd65-0af8-324a-7485-b06551559b61",
+    "name": "5451bd65-0af8-324a-7485-b06551559b61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Outbound network connections from my app are failing",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/cb645a11-5af3-4ab1-b163-9b016266bda0",
+    "name": "cb645a11-5af3-4ab1-b163-9b016266bda0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Timer trigger function failed to trigger",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/d1047dee-404c-e411-cb0c-f352cb19a7e3",
+    "name": "d1047dee-404c-e411-cb0c-f352cb19a7e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Load Testing - managing or executing load test",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/36b68768-22e9-fb92-651b-f932f9eed568",
+    "name": "36b68768-22e9-fb92-651b-f932f9eed568",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and Managing Function Apps / Configuring API metadata",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/5c50efc8-be16-a844-783e-9234847cb656",
+    "name": "5c50efc8-be16-a844-783e-9234847cb656",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and Managing Function Apps / Configuring Cross-Origin Resource Sharing (CORS)",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/4c5aab64-10a3-e711-0a6e-2629185483e3",
+    "name": "4c5aab64-10a3-e711-0a6e-2629185483e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and Managing Function Apps / Configuring triggers, inputs, and outputs",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/cee0c746-fc69-d03e-c4cd-788438f33078",
+    "name": "cee0c746-fc69-d03e-c4cd-788438f33078",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and Managing Function Apps / Custom Domain",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/85819d4d-e7e1-0e42-7753-f1f8581e3e01",
+    "name": "85819d4d-e7e1-0e42-7753-f1f8581e3e01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and Managing Function Apps / Deployment Slots",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/d4f2e767-8c6a-3147-3170-69cd4632b07c",
+    "name": "d4f2e767-8c6a-3147-3170-69cd4632b07c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and Managing Function Apps / Moving a Function App",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/98701440-6ae7-cbe6-3bca-916622369cfc",
+    "name": "98701440-6ae7-cbe6-3bca-916622369cfc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and Managing Function Apps / SSL",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/12a6a67d-b1b8-6ac4-e62c-706e2d11de2d",
+    "name": "12a6a67d-b1b8-6ac4-e62c-706e2d11de2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and Managing Function Apps / Updating Function App Language Version",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/0c3cf3ff-0490-c7c9-e612-b94855f1e902",
+    "name": "0c3cf3ff-0490-c7c9-e612-b94855f1e902",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating or Deleting Function Apps",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/67aca529-93eb-ebfc-0f64-c82f988f6b4b",
+    "name": "67aca529-93eb-ebfc-0f64-c82f988f6b4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing Functions / Coding with Bindings or Triggers",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/d8f31c46-abf9-b6a8-32a5-3b1beddfe552",
+    "name": "d8f31c46-abf9-b6a8-32a5-3b1beddfe552",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing Functions / Command Line",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/31d3d4c6-e2c2-a77b-bc3d-9bdf42db4a35",
+    "name": "31d3d4c6-e2c2-a77b-bc3d-9bdf42db4a35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing Functions / Creating Custom Containers",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/bb4ca9d8-8b25-1618-047f-07ea76e1ea6e",
+    "name": "bb4ca9d8-8b25-1618-047f-07ea76e1ea6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing Functions / Custom Handlers",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/78f2fded-5ee3-af39-5815-77afdb3b33bd",
+    "name": "78f2fded-5ee3-af39-5815-77afdb3b33bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing Functions / Dependency Injection",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/11e749e2-325b-3a39-894e-9499e258516d",
+    "name": "11e749e2-325b-3a39-894e-9499e258516d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing Functions / Visual Studio",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/6e0cb4b4-667a-481c-299b-49734d13a310",
+    "name": "6e0cb4b4-667a-481c-299b-49734d13a310",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing Functions / Visual Studio Code",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/2b4c7dfd-0855-4be2-a33d-96f877ee2352",
+    "name": "2b4c7dfd-0855-4be2-a33d-96f877ee2352",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Durable Functions / Creation",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/5b7ed31c-076b-2793-08cc-77c665fdfadc",
+    "name": "5b7ed31c-076b-2793-08cc-77c665fdfadc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Durable Functions / Monitoring",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/811ba027-3f90-4e09-54c7-b50555da2c63",
+    "name": "811ba027-3f90-4e09-54c7-b50555da2c63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Durable Functions / Performance",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/5ed052d1-09d8-101c-33fa-a7f01dee8e65",
+    "name": "5ed052d1-09d8-101c-33fa-a7f01dee8e65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring using Application Insights, Metrics and Alerts / Alerts and Action Groups",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/8ff16d26-97ab-95b1-52ac-ce3670a96272",
+    "name": "8ff16d26-97ab-95b1-52ac-ce3670a96272",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring using Application Insights, Metrics and Alerts / Application Insights logs are missing or incorrect",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/10febfa6-de92-6cc5-aef7-7721bf4cac35",
+    "name": "10febfa6-de92-6cc5-aef7-7721bf4cac35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring using Application Insights, Metrics and Alerts / Change Analysis",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/44cc61a5-77b0-2288-47d6-b13e5a0da8d2",
+    "name": "44cc61a5-77b0-2288-47d6-b13e5a0da8d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring using Application Insights, Metrics and Alerts / Custom telemetry with Application Insights SDK",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/35fab75a-1c85-84a3-055f-02fd06a40468",
+    "name": "35fab75a-1c85-84a3-055f-02fd06a40468",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring using Application Insights, Metrics and Alerts / Issues with Diagnostic Settings",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/bcf0c892-5c55-199a-5833-422a6ac4c104",
+    "name": "bcf0c892-5c55-199a-5833-422a6ac4c104",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring using Application Insights, Metrics and Alerts / Log Analytics",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/638048a0-37be-772c-c0d8-e07281060cb3",
+    "name": "638048a0-37be-772c-c0d8-e07281060cb3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring using Application Insights, Metrics and Alerts / Metrics are missing or incorrect",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/22f5c80a-b6cc-ee4b-a16b-24d40b439e05",
+    "name": "22f5c80a-b6cc-ee4b-a16b-24d40b439e05",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Configuring Function App with App Gateway, Front Door, or Traffic Manager",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/21e20528-adff-30a4-2d66-f813ac77b795",
+    "name": "21e20528-adff-30a4-2d66-f813ac77b795",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Configuring hybrid connections with Functions",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/ba3d54f6-3f1c-7326-66cf-6050a0d9d69d",
+    "name": "ba3d54f6-3f1c-7326-66cf-6050a0d9d69d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Configuring Private Endpoints or Service Endpoints on Functions",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/76404f84-0d09-d072-1fb8-40fc7301c710",
+    "name": "76404f84-0d09-d072-1fb8-40fc7301c710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Configuring VNET integration with Functions",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/2f550394-351c-4add-5807-eba6428dac71",
+    "name": "2f550394-351c-4add-5807-eba6428dac71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Issues with inbound Access Restrictions",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/0b8639ef-81cd-b24f-9b15-0c93006139af",
+    "name": "0b8639ef-81cd-b24f-9b15-0c93006139af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Outbound connectivity to private or integrated network resources",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/8856038e-a071-236e-9823-41313ee4cb85",
+    "name": "8856038e-a071-236e-9823-41313ee4cb85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Questions about inbound and outbound IPs",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/84a0ec60-e892-141e-cc32-18525c17bc6a",
+    "name": "84a0ec60-e892-141e-cc32-18525c17bc6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Functions Premium Plan Scaling",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/23283078-1b2b-c5f6-2833-adc5a7116533",
+    "name": "23283078-1b2b-c5f6-2833-adc5a7116533",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Functions scaling issues",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/7b151215-8804-9136-90e3-262943a6ebbd",
+    "name": "7b151215-8804-9136-90e3-262943a6ebbd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / HTTP Functions Scaling",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/7f0b59b4-3a4e-05d4-0eaa-977fbc69fcc4",
+    "name": "7f0b59b4-3a4e-05d4-0eaa-977fbc69fcc4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Message Functions processing latency",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/df97e551-b56a-0b92-37ea-87d088a2508f",
+    "name": "df97e551-b56a-0b92-37ea-87d088a2508f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota / Not zone redundant",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/2dc2d1c0-e7eb-f011-8544-7c1e52491752",
+    "name": "2dc2d1c0-e7eb-f011-8544-7c1e52491752",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota / Zone redundant",
+    "id": "/providers/Microsoft.Support/services/5ce8de69-abba-65a0-e0e4-a684bcbc7931/problemClassifications/24c2d1c0-e7eb-f011-8544-7c1e52491752",
+    "name": "24c2d1c0-e7eb-f011-8544-7c1e52491752",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

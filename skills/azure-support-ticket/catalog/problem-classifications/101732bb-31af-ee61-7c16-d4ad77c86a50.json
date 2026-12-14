@@ -1,0 +1,338 @@
+[
+  {
+    "displayName": "Backend Health / Unhealthy or Unknown backends",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/955e8791-0c4e-a45b-156a-64930f8ceff0",
+    "name": "955e8791-0c4e-a45b-156a-64930f8ceff0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Access issues to Application Gateway Resources",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/4e225e1c-9a8d-66d4-5b9d-57051b91f085",
+    "name": "4e225e1c-9a8d-66d4-5b9d-57051b91f085",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Application Gateway V1 Retirement",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/5f840c79-ae00-e1d7-2fa2-2c83f90141e7",
+    "name": "5f840c79-ae00-e1d7-2fa2-2c83f90141e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure App service",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/087c9258-25f8-40a0-9dbd-cb000e2b1da3",
+    "name": "087c9258-25f8-40a0-9dbd-cb000e2b1da3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure Custom error pages",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/8465e398-fe29-fefa-ebba-cdee2574cd4e",
+    "name": "8465e398-fe29-fefa-ebba-cdee2574cd4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure dedicated backend connection",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/3af75d7f-55c3-927e-5445-6384d0d907b5",
+    "name": "3af75d7f-55c3-927e-5445-6384d0d907b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure diagnostics",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/fa2b8642-b871-d6f2-e796-42f39216704e",
+    "name": "fa2b8642-b871-d6f2-e796-42f39216704e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure health probes",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/43b75410-6798-1488-6d0a-c122aa1fea0c",
+    "name": "43b75410-6798-1488-6d0a-c122aa1fea0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure JWT Validation",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/a2c856f2-d4c3-f011-bbd3-6045bdd4833d",
+    "name": "a2c856f2-d4c3-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure multi-site hosting",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/095f93e3-0584-1b5e-bf05-af682671dc69",
+    "name": "095f93e3-0584-1b5e-bf05-af682671dc69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure Mutual Authentication",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/661a81b8-f2d8-6031-50b5-e992410a7727",
+    "name": "661a81b8-f2d8-6031-50b5-e992410a7727",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure Private Link",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/930e4fe8-dbde-c8c2-a6b1-879c73a4063f",
+    "name": "930e4fe8-dbde-c8c2-a6b1-879c73a4063f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure redirection",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/65dc7add-8fa1-314c-d363-0f51586cffa3",
+    "name": "65dc7add-8fa1-314c-d363-0f51586cffa3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure Rewrites",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/9013655b-306f-d8c9-798b-9cd0e2072358",
+    "name": "9013655b-306f-d8c9-798b-9cd0e2072358",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure Same Port for Public-Private IP",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/21d380e9-40d6-56e5-1c94-8bd924b866b3",
+    "name": "21d380e9-40d6-56e5-1c94-8bd924b866b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure URL path-based routing",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/44eedea3-3b05-472e-1fd3-a2c96f285c7d",
+    "name": "44eedea3-3b05-472e-1fd3-a2c96f285c7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure Virtual Network",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/45235e17-0e6e-991e-0d18-538a754c8956",
+    "name": "45235e17-0e6e-991e-0d18-538a754c8956",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / IPv6 Configuration",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/982b37bd-6680-fd82-5dfb-2da513d47a24",
+    "name": "982b37bd-6680-fd82-5dfb-2da513d47a24",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / TLS or TCP proxy",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/55c77d21-9305-bc21-d190-aed29588aca5",
+    "name": "55c77d21-9305-bc21-d190-aed29588aca5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connection timed out",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/6dce433d-1c79-b738-bd5f-96e25600127e",
+    "name": "6dce433d-1c79-b738-bd5f-96e25600127e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Too many redirects",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/b13299dd-066e-30ff-9b3a-addf00b2a2af",
+    "name": "b13299dd-066e-30ff-9b3a-addf00b2a2af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / WebSocket",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/8a3b37d8-5354-d17f-b70f-68bbdf2871e3",
+    "name": "8a3b37d8-5354-d17f-b70f-68bbdf2871e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End to end SSL or SSL offload / Configure end-to-end SSL",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/555e38d8-cb2e-2f48-4346-78586da4b142",
+    "name": "555e38d8-cb2e-2f48-4346-78586da4b142",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End to end SSL or SSL offload / Configure SSL offload",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/03109984-cd60-5051-6f5f-894bf1251da8",
+    "name": "03109984-cd60-5051-6f5f-894bf1251da8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End to end SSL or SSL offload / Configure SSL policy",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/d7d768cb-f36c-9fcc-8a40-4d9366e103d4",
+    "name": "d7d768cb-f36c-9fcc-8a40-4d9366e103d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End to end SSL or SSL offload / Renew expired certificate",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/cf933cc7-f72d-b499-ed48-c196ccddf343",
+    "name": "cf933cc7-f72d-b499-ed48-c196ccddf343",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End to end SSL or SSL offload / Upload authentication or trusted root certificate",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/01ee5a2e-02c1-5589-18a0-22099663453b",
+    "name": "01ee5a2e-02c1-5589-18a0-22099663453b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "End to end SSL or SSL offload / Upload listener or SSL certificate",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/d2db4cda-e572-4dd6-e19e-f0a198d4450e",
+    "name": "d2db4cda-e572-4dd6-e19e-f0a198d4450e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Facing 4xx errors / 400 Bad Request",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/ab61555e-fb38-348b-2271-6f537ddbaef1",
+    "name": "ab61555e-fb38-348b-2271-6f537ddbaef1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Facing 4xx errors / 403 Forbidden",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/dd63ca75-19e3-22ba-36a9-fa75ff7f8f8f",
+    "name": "dd63ca75-19e3-22ba-36a9-fa75ff7f8f8f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Facing 4xx errors / 404 Not Found",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/547313a0-bab1-4c5d-4ab3-e599add0fa7b",
+    "name": "547313a0-bab1-4c5d-4ab3-e599add0fa7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Facing 4xx errors / 4xx errors with JWT Validation enabled",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/a5c856f2-d4c3-f011-bbd3-6045bdd4833d",
+    "name": "a5c856f2-d4c3-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Facing 4xx errors / Other 4xx errors",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/ffd43d09-720f-0683-18f6-d4341fa8bf63",
+    "name": "ffd43d09-720f-0683-18f6-d4341fa8bf63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Facing 5xx errors / 502 errors",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/254d202b-7a20-f0af-d6bb-bc86e3e5cd47",
+    "name": "254d202b-7a20-f0af-d6bb-bc86e3e5cd47",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Facing 5xx errors / 504 errors",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/14212ab0-dd2e-c49e-ecad-802cc66599ed",
+    "name": "14212ab0-dd2e-c49e-ecad-802cc66599ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Facing 5xx errors / Other 5xx errors",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/99c59c10-7fa0-0637-5980-18c2dfb355a4",
+    "name": "99c59c10-7fa0-0637-5980-18c2dfb355a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ingress Controller for AKS - Add-On / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/de401b68-8114-843d-b999-d2582f332d95",
+    "name": "de401b68-8114-843d-b999-d2582f332d95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ingress Controller for AKS - Add-On / Connectivity",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/b9c0c795-7e57-a8ad-b39a-fe8584ef2d54",
+    "name": "b9c0c795-7e57-a8ad-b39a-fe8584ef2d54",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ingress Controller for AKS - Add-On / General Guidance or Advisory",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/baa2f284-9e24-c0ab-4ccc-90a5765ec2fb",
+    "name": "baa2f284-9e24-c0ab-4ccc-90a5765ec2fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ingress Controller for AKS - GitHub / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/e466a7c5-e8b7-3cac-d42e-d12ffb544385",
+    "name": "e466a7c5-e8b7-3cac-d42e-d12ffb544385",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ingress Controller for AKS - GitHub / Connectivity",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/8c1d71e5-013e-92d1-9b25-00e5d368d249",
+    "name": "8c1d71e5-013e-92d1-9b25-00e5d368d249",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Ingress Controller for AKS - GitHub / General Guidance or Advisory",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/3c4a2ba0-3b7c-f862-994f-5b2536bee988",
+    "name": "3c4a2ba0-3b7c-f862-994f-5b2536bee988",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Create, Update and Delete (CRUD) / Failed operations",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/588d318f-a084-8e9c-1729-5bb7f75e3f83",
+    "name": "588d318f-a084-8e9c-1729-5bb7f75e3f83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and logging / Analyze metrics",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/4e2b5ae3-7533-be76-a652-2260e1e56e32",
+    "name": "4e2b5ae3-7533-be76-a652-2260e1e56e32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and logging / Configure diagnostic logs",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/c57aa03b-1007-e23a-a96c-2f309df6769d",
+    "name": "c57aa03b-1007-e23a-a96c-2f309df6769d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and logging / Network Insights",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/21189d9b-1f64-6bfd-1e63-19a12eb89b8a",
+    "name": "21189d9b-1f64-6bfd-1e63-19a12eb89b8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Scaling / Autoscaling",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/9a7f0030-239b-8f94-f812-23e155c03c1c",
+    "name": "9a7f0030-239b-8f94-f812-23e155c03c1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Scaling / High latency",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/c42b2dbf-fc31-1d9e-3356-20aa94cca5ba",
+    "name": "c42b2dbf-fc31-1d9e-3356-20aa94cca5ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Scaling / Manual scaling",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/9c914b88-5dca-16d7-59da-0bbe06e86972",
+    "name": "9c914b88-5dca-16d7-59da-0bbe06e86972",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Scaling / Monitor performance",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/0246abef-6243-380e-d147-a8d908829d76",
+    "name": "0246abef-6243-380e-d147-a8d908829d76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Routing / Cookie based affinity",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/0aea7290-5e10-63cb-c549-009a6fb7104a",
+    "name": "0aea7290-5e10-63cb-c549-009a6fb7104a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Routing / Custom error page",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/dfb074b9-9078-cdb8-3e45-18781a09587f",
+    "name": "dfb074b9-9078-cdb8-3e45-18781a09587f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Routing / Incorrect request-routing rule picked",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/ac0d0398-4ab5-5d2b-9113-4ea5e63585ee",
+    "name": "ac0d0398-4ab5-5d2b-9113-4ea5e63585ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Routing / Path-based",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/d61a1c3d-21e0-d1be-4a2f-5687c3478e3f",
+    "name": "d61a1c3d-21e0-d1be-4a2f-5687c3478e3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Routing / Redirection",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/aadec35c-e80f-fff6-86ce-4f4f35e2776c",
+    "name": "aadec35c-e80f-fff6-86ce-4f4f35e2776c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Routing / Rewrites",
+    "id": "/providers/Microsoft.Support/services/101732bb-31af-ee61-7c16-d4ad77c86a50/problemClassifications/8d5a15a6-2e27-0a36-161f-1c54b4cb2c5b",
+    "name": "8d5a15a6-2e27-0a36-161f-1c54b4cb2c5b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]
