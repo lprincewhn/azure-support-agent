@@ -60,8 +60,11 @@ class DashboardDeploymentTests(unittest.TestCase):
         self.assertIn("or vector(0)", month_cost["targets"][0]["expr"])
         self.assertIn(">= bool 0", month_cost["targets"][0]["expr"])
         session = next(panel for panel in panels if panel["id"] == 4)
-        self.assertIn('sum by (session_id) (increase(claude_code_active_time_seconds_total{job=', session["targets"][0]["expr"])
-        self.assertIn('session_id!=""}[5m]', session["targets"][0]["expr"])
+        self.assertEqual(
+            session["targets"][0]["expr"],
+            'sum(increase(claude_code_session_count_total{job="job\\"unexpected"}[$__rate_interval]))',
+        )
+        self.assertEqual(session["targets"][0]["legendFormat"], "sessions started")
         self.assertEqual(
             [panel["gridPos"] for panel in panels if panel["id"] in (4, 5, 6)],
             [{"h": 9, "w": 24, "x": 0, "y": y} for y in (5, 14, 23)],
@@ -102,7 +105,7 @@ class DashboardDeploymentTests(unittest.TestCase):
 
         self.assertEqual(deployed[0]["dashboard"]["version"], 5)
         self.assertEqual(deployed[0]["dashboard"]["panels"][0], current["dashboard"]["panels"][0])
-        self.assertEqual(deployed[0]["dashboard"]["panels"][3]["title"], "Active sessions (last 5m)")
+        self.assertEqual(deployed[0]["dashboard"]["panels"][3]["title"], "Sessions started (adaptive interval)")
         self.assertEqual(
             [panel["id"] for panel in deployed[0]["dashboard"]["panels"]],
             [1, 2, 3, 4, 5, 6],
