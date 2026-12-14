@@ -48,12 +48,13 @@
       {
         "id": 4,
         "type": "timeseries",
-        "title": "Session count over time",
+        "title": "Active sessions (last 5m)",
+        "description": "Approximate number of distinct session IDs with active-time growth during the previous 5 minutes. An idle or recently ended session is not counted; this is not a real-time process count.",
         "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"},
-        "gridPos": {"h": 9, "w": 12, "x": 0, "y": 5},
+        "gridPos": {"h": 9, "w": 24, "x": 0, "y": 5},
         "fieldConfig": {"defaults": {"unit": "short", "decimals": 0}, "overrides": []},
         "options": {"legend": {"displayMode": "list", "placement": "bottom"}, "tooltip": {"mode": "single"}},
-        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum(claude_code_session_count_total{job=\"__PROMETHEUS_JOB__\"})", "legendFormat": "sessions", "instant": false, "range": true}]
+        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "count(sum by (session_id) (increase(claude_code_active_time_seconds_total{job=\"__PROMETHEUS_JOB__\",session_id!=\"\"}[5m])) > 0)", "legendFormat": "active sessions", "instant": false, "range": true}]
       },
       {
         "id": 5,
@@ -61,7 +62,7 @@
         "title": "Tokens by type (adaptive interval)",
         "description": "Tokens used per automatically sized time bucket. The bucket follows the selected time range and panel width; counter increases may overlap slightly to account for the scrape interval.",
         "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"},
-        "gridPos": {"h": 9, "w": 12, "x": 12, "y": 5},
+        "gridPos": {"h": 9, "w": 24, "x": 0, "y": 14},
         "fieldConfig": {"defaults": {"unit": "short", "decimals": 0, "custom": {"drawStyle": "bars", "fillOpacity": 80, "lineWidth": 0, "stacking": {"mode": "normal", "group": "A"}}}, "overrides": []},
         "options": {"legend": {"displayMode": "list", "placement": "bottom"}, "tooltip": {"mode": "multi"}},
         "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum by (type) (increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\"}[$__rate_interval]))", "legendFormat": "{{type}}", "instant": false, "range": true}]
@@ -72,7 +73,7 @@
         "title": "Estimated cost by token type (USD)",
         "description": "Estimated USD per adaptive time bucket using deployment-time prices per million tokens. Cache creation uses the configured cache-write price; excludes non-token charges and provider discounts.",
         "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"},
-        "gridPos": {"h": 9, "w": 24, "x": 0, "y": 14},
+        "gridPos": {"h": 9, "w": 24, "x": 0, "y": 23},
         "fieldConfig": {"defaults": {"unit": "currencyUSD", "decimals": 4, "custom": {"drawStyle": "bars", "fillOpacity": 80, "lineWidth": 0, "stacking": {"mode": "normal", "group": "A"}}}, "overrides": []},
         "options": {"legend": {"displayMode": "list", "placement": "bottom"}, "tooltip": {"mode": "multi"}},
         "targets": [

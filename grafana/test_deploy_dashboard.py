@@ -56,6 +56,13 @@ class DashboardDeploymentTests(unittest.TestCase):
             self.assertIn(f"* {price} / 1000000", month_cost["targets"][0]["expr"])
         self.assertIn("or vector(0)", month_cost["targets"][0]["expr"])
         self.assertIn(">= bool 0", month_cost["targets"][0]["expr"])
+        session = next(panel for panel in panels if panel["id"] == 4)
+        self.assertIn('sum by (session_id) (increase(claude_code_active_time_seconds_total{job=', session["targets"][0]["expr"])
+        self.assertIn('session_id!=""}[5m]', session["targets"][0]["expr"])
+        self.assertEqual(
+            [panel["gridPos"] for panel in panels if panel["id"] in (4, 5, 6)],
+            [{"h": 9, "w": 24, "x": 0, "y": y} for y in (5, 14, 23)],
+        )
 
     def test_update_preserves_unrelated_panels(self):
         current = {
@@ -63,7 +70,7 @@ class DashboardDeploymentTests(unittest.TestCase):
                 "uid": "existing", "version": 4,
                 "panels": [
                     {"id": 1, "title": "keep"}, {"id": 2}, {"id": 3},
-                    {"id": 4, "title": "also keep"}, {"id": 5}, {"id": 6},
+                    {"id": 4}, {"id": 5}, {"id": 6},
                 ],
             }
         }
@@ -92,7 +99,7 @@ class DashboardDeploymentTests(unittest.TestCase):
 
         self.assertEqual(deployed[0]["dashboard"]["version"], 5)
         self.assertEqual(deployed[0]["dashboard"]["panels"][0], current["dashboard"]["panels"][0])
-        self.assertEqual(deployed[0]["dashboard"]["panels"][3], current["dashboard"]["panels"][3])
+        self.assertEqual(deployed[0]["dashboard"]["panels"][3]["title"], "Active sessions (last 5m)")
         self.assertEqual(
             [panel["id"] for panel in deployed[0]["dashboard"]["panels"]],
             [1, 2, 3, 4, 5, 6],
