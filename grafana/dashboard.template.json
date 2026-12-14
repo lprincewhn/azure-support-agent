@@ -54,13 +54,13 @@
       {
         "id": 5,
         "type": "timeseries",
-        "title": "Tokens (cumulative) by type",
-        "description": "Running total since the exporter last started; stays flat when no tokens are used.",
+        "title": "Tokens per minute by type",
+        "description": "Tokens used in each one-minute window; drops to zero after a minute without requests.",
         "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"},
         "gridPos": {"h": 9, "w": 12, "x": 12, "y": 5},
         "fieldConfig": {"defaults": {"unit": "short", "decimals": 0, "custom": {"drawStyle": "bars", "fillOpacity": 80, "lineWidth": 0, "stacking": {"mode": "normal", "group": "A"}}}, "overrides": []},
         "options": {"legend": {"displayMode": "list", "placement": "bottom"}, "tooltip": {"mode": "multi"}},
-        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum by (type) (claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\"})", "legendFormat": "{{type}}", "instant": false, "range": true}]
+        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum by (type) (increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\"}[1m]))", "legendFormat": "{{type}}", "interval": "1m", "instant": false, "range": true}]
       },
       {
         "id": 6,
