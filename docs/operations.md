@@ -253,6 +253,8 @@ Token 与成本趋势均用 Grafana 的 `$__rate_interval` 随选择的时间范
 
 顶部两张卡片使用 `timeFrom: now/M` 将各自的时间范围覆盖为**本日历月月初至现在**，以 `increase(counter[$__range])` 计算月内 Token 用量与四类 Token 的预估费用；不是累计计数器当前值，也不受仪表盘默认最近 24 小时范围影响。Grafana 的面板相对时间覆盖在用户选择**绝对时间范围**时会失效，此时卡片按该绝对范围统计；月初以当前 Grafana 时区界定。月初刚开始时若 Prometheus 尚不足两个样本，统计可能显示「No data」，不应解读为零费用。Prometheus `increase` 会按可见样本外推，抓取缺失或指标短暂断流可能使结果与实际账单有出入。
 
+月度 Token 卡片用 `locale` 显示完整 Token 数（而不是易与价格中的 M 混淆的「Mil」缩写），费用卡片用不自动缩写的美元格式。费用 PromQL 中的 `>= bool 0` 将存在数据的判断转为 1；不能使用不带 `bool` 的比较，否则 Prometheus 会保留 Token 数值，再与费用相乘，造成百万倍左右的虚高。
+
 ## 6. 运行检查与更新
 
 ```bash

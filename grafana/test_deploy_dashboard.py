@@ -50,10 +50,12 @@ class DashboardDeploymentTests(unittest.TestCase):
             self.assertTrue(panel["targets"][0]["instant"])
             self.assertIn("[$__range]", panel["targets"][0]["expr"])
         self.assertIn("sum(increase(", month_tokens["targets"][0]["expr"])
-        self.assertEqual(month_cost["fieldConfig"]["defaults"]["unit"], "currencyUSD")
+        self.assertEqual(month_tokens["fieldConfig"]["defaults"]["unit"], "locale")
+        self.assertEqual(month_cost["fieldConfig"]["defaults"]["unit"], "currency:financial:$")
         for price in ("4", "20", "0.2", "5"):
             self.assertIn(f"* {price} / 1000000", month_cost["targets"][0]["expr"])
         self.assertIn("or vector(0)", month_cost["targets"][0]["expr"])
+        self.assertIn(">= bool 0", month_cost["targets"][0]["expr"])
 
     def test_update_preserves_unrelated_panels(self):
         current = {
@@ -95,7 +97,7 @@ class DashboardDeploymentTests(unittest.TestCase):
             [panel["id"] for panel in deployed[0]["dashboard"]["panels"]],
             [1, 2, 3, 4, 5, 6],
         )
-        self.assertEqual(deployed[0]["dashboard"]["panels"][1]["title"], "Tokens this month")
+        self.assertEqual(deployed[0]["dashboard"]["panels"][1]["title"], "Tokens this month (tokens)")
         self.assertEqual(
             deployed[0]["dashboard"]["panels"][2]["title"],
             "Estimated cost this month (USD)",

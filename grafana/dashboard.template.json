@@ -24,12 +24,12 @@
       {
         "id": 2,
         "type": "stat",
-        "title": "Tokens this month",
+        "title": "Tokens this month (tokens)",
         "description": "Token usage since the start of the current calendar month; independent of the dashboard time picker while it shows a relative range.",
         "timeFrom": "now/M",
         "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"},
         "gridPos": {"h": 5, "w": 8, "x": 8, "y": 0},
-        "fieldConfig": {"defaults": {"unit": "short", "decimals": 0}, "overrides": []},
+        "fieldConfig": {"defaults": {"unit": "locale", "decimals": 0}, "overrides": []},
         "options": {"reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "colorMode": "value", "graphMode": "none"},
         "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\"}[$__range]))", "instant": true, "range": false}]
       },
@@ -41,9 +41,9 @@
         "timeFrom": "now/M",
         "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"},
         "gridPos": {"h": 5, "w": 8, "x": 16, "y": 0},
-        "fieldConfig": {"defaults": {"unit": "currencyUSD", "decimals": 2}, "overrides": []},
+        "fieldConfig": {"defaults": {"unit": "currency:financial:$", "decimals": 2}, "overrides": []},
         "options": {"reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "colorMode": "value", "graphMode": "none"},
-        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "(sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=~\"input|output|cacheRead|cacheCreation\"}[$__range])) >= 0) * ((sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"input\"}[$__range])) or vector(0)) * __PRICE_INPUT__ / 1000000 + (sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"output\"}[$__range])) or vector(0)) * __PRICE_OUTPUT__ / 1000000 + (sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"cacheRead\"}[$__range])) or vector(0)) * __PRICE_CACHE_READ__ / 1000000 + (sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"cacheCreation\"}[$__range])) or vector(0)) * __PRICE_CACHE_CREATION__ / 1000000)", "instant": true, "range": false}]
+        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "(sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=~\"input|output|cacheRead|cacheCreation\"}[$__range])) >= bool 0) * ((sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"input\"}[$__range])) or vector(0)) * __PRICE_INPUT__ / 1000000 + (sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"output\"}[$__range])) or vector(0)) * __PRICE_OUTPUT__ / 1000000 + (sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"cacheRead\"}[$__range])) or vector(0)) * __PRICE_CACHE_READ__ / 1000000 + (sum(increase(claude_code_token_usage_tokens_total{job=\"__PROMETHEUS_JOB__\",type=\"cacheCreation\"}[$__range])) or vector(0)) * __PRICE_CACHE_CREATION__ / 1000000)", "instant": true, "range": false}]
       },
       {
         "id": 4,
