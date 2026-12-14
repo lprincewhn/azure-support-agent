@@ -49,13 +49,13 @@
         "id": 4,
         "type": "timeseries",
         "title": "Sessions started (adaptive interval)",
-        "description": "Number of sessions started during the adaptive query window. This is not the number of sessions currently active; adjacent windows can overlap.",
+        "description": "Distinct session IDs first observed during the adaptive query window. Session counters often start at 1, so increase() alone would show zero for a newly started session. This is not the number of sessions currently active.",
         "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"},
         "gridPos": {"h": 9, "w": 24, "x": 0, "y": 5},
         "maxDataPoints": 60,
         "fieldConfig": {"defaults": {"unit": "short", "decimals": 0}, "overrides": []},
         "options": {"legend": {"displayMode": "list", "placement": "bottom"}, "tooltip": {"mode": "single"}},
-        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "sum(increase(claude_code_session_count_total{job=\"__PROMETHEUS_JOB__\"}[$__rate_interval]))", "legendFormat": "sessions started", "instant": false, "range": true}]
+        "targets": [{"refId": "A", "datasource": {"type": "prometheus", "uid": "__PROMETHEUS_DATASOURCE_UID__"}, "expr": "count(count by (session_id) (max_over_time(claude_code_session_count_total{job=\"__PROMETHEUS_JOB__\",session_id!=\"\"}[$__rate_interval])) unless count by (session_id) (max_over_time(claude_code_session_count_total{job=\"__PROMETHEUS_JOB__\",session_id!=\"\"}[$__rate_interval] offset $__rate_interval)))", "legendFormat": "sessions started", "instant": false, "range": true}]
       },
       {
         "id": 5,

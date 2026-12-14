@@ -60,10 +60,11 @@ class DashboardDeploymentTests(unittest.TestCase):
         self.assertIn("or vector(0)", month_cost["targets"][0]["expr"])
         self.assertIn(">= bool 0", month_cost["targets"][0]["expr"])
         session = next(panel for panel in panels if panel["id"] == 4)
-        self.assertEqual(
-            session["targets"][0]["expr"],
-            'sum(increase(claude_code_session_count_total{job="job\\"unexpected"}[$__rate_interval]))',
-        )
+        expr = session["targets"][0]["expr"]
+        self.assertIn('session_id!=""}[$__rate_interval]', expr)
+        self.assertIn('session_id!=""}[$__rate_interval] offset $__rate_interval', expr)
+        self.assertIn(" unless ", expr)
+        self.assertNotIn("increase(claude_code_session_count_total", expr)
         self.assertEqual(session["targets"][0]["legendFormat"], "sessions started")
         self.assertEqual(
             [panel["gridPos"] for panel in panels if panel["id"] in (4, 5, 6)],
