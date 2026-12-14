@@ -1,0 +1,74 @@
+[
+  {
+    "displayName": "Billing and Pricing / Explain my bill",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/8a10109a-1381-25c6-d8a7-7b6f3fcdc7f6",
+    "name": "8a10109a-1381-25c6-d8a7-7b6f3fcdc7f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity, Limits and Quotas / Fleet limit",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/548ba949-60d7-a3c7-da9c-9c36b603b449",
+    "name": "548ba949-60d7-a3c7-da9c-9c36b603b449",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity, Limits and Quotas / Pool limit",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/22bf216f-53af-7d27-80b2-52ebaf2aa384",
+    "name": "22bf216f-53af-7d27-80b2-52ebaf2aa384",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fleet Administration",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/f784eb3a-77af-fbe6-2b67-e086a725aa4b",
+    "name": "f784eb3a-77af-fbe6-2b67-e086a725aa4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Alerts",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/5ef498c1-86c8-fe5b-1d9b-ca1a4e1445c5",
+    "name": "5ef498c1-86c8-fe5b-1d9b-ca1a4e1445c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Fleet Analytics",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/e53710fa-6d54-56e5-25ec-8773e18cd866",
+    "name": "e53710fa-6d54-56e5-25ec-8773e18cd866",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Insights and Workbooks",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/62b676bd-7b10-da08-0f70-3c3c8fa2656b",
+    "name": "62b676bd-7b10-da08-0f70-3c3c8fa2656b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Metrics",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/00cb1b95-8ea7-1218-edde-41e32d283954",
+    "name": "00cb1b95-8ea7-1218-edde-41e32d283954",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/d49d046a-2c2a-7e56-8706-10e8ec9425ea",
+    "name": "d49d046a-2c2a-7e56-8706-10e8ec9425ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Access control - Roles, Users, Permissions",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/597a71d4-0120-4c8a-c54b-a5949d519fb9",
+    "name": "597a71d4-0120-4c8a-c54b-a5949d519fb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Throughput pools / How-to",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/6126da4c-568f-05c8-d2f3-478423c04b1e",
+    "name": "6126da4c-568f-05c8-d2f3-478423c04b1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Throughput pools / Throughput and Scaling",
+    "id": "/providers/Microsoft.Support/services/3463058f-eeb7-f953-c74f-d093bb790e9e/problemClassifications/4489cb91-bf6e-cfb3-388d-7c8dcc7fa46f",
+    "name": "4489cb91-bf6e-cfb3-388d-7c8dcc7fa46f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

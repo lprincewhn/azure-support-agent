@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Billing",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/77e4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "77e4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment failure",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/7de4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "7de4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment status",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/6ee4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "6ee4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue not listed",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/83e4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "83e4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed identity",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/73e4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "73e4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Services / Azure Update Manager",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/8de4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "8de4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Services / Change Tracking and Inventory",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/90e4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "90e4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Services / Machine Configuration",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/96e4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "96e4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Services / VM Insights",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/93e4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "93e4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policy assignment",
+    "id": "/providers/Microsoft.Support/services/d9a42f90-391e-f111-8341-000d3a55fb3b/problemClassifications/80e4101f-5e21-f111-8341-7ced8d1a2372",
+    "name": "80e4101f-5e21-f111-8341-7ced8d1a2372",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

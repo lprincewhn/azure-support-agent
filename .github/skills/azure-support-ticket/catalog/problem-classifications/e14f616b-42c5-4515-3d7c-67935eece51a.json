@@ -1,0 +1,80 @@
+[
+  {
+    "displayName": "API and SDK / CI CD pipeline integration",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/5b9cb59d-47dd-0e47-c013-5047cbd8918b",
+    "name": "5b9cb59d-47dd-0e47-c013-5047cbd8918b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API and SDK / Dynamic Configuration",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/53924cd6-e059-6dd1-c1d8-1324c5a7a0bd",
+    "name": "53924cd6-e059-6dd1-c1d8-1324c5a7a0bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API and SDK / Feature Flags",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/19db7dc1-4bc8-b6e7-82a2-32c75cfcb306",
+    "name": "19db7dc1-4bc8-b6e7-82a2-32c75cfcb306",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API and SDK / Syntax, Usage and Errors",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/3bb4a03a-69bd-8042-1d6e-260e4a24d75b",
+    "name": "3bb4a03a-69bd-8042-1d6e-260e4a24d75b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CLI / Syntax, Usage and Errors",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/173c3296-ef09-5ad6-09c8-ade68f663582",
+    "name": "173c3296-ef09-5ad6-09c8-ade68f663582",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Access Config Store",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/9691b7c5-fbb7-0e9e-3fba-9ed3372db68c",
+    "name": "9691b7c5-fbb7-0e9e-3fba-9ed3372db68c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Access Keys",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/d01ccb3a-8d86-c7b7-1c56-ca769d84c519",
+    "name": "d01ccb3a-8d86-c7b7-1c56-ca769d84c519",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Run Experiment",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/399121ed-7a88-2161-1300-88b3a30b2ec0",
+    "name": "399121ed-7a88-2161-1300-88b3a30b2ec0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Issues / Compare",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/08e99fae-8ee6-f6fd-483f-0e9ebf8ce722",
+    "name": "08e99fae-8ee6-f6fd-483f-0e9ebf8ce722",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Issues / Create, Edit or Delete Keys or Values",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/e66acfa0-b2ab-d0d2-b0dd-655104cbb8eb",
+    "name": "e66acfa0-b2ab-d0d2-b0dd-655104cbb8eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Issues / Import or Export",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/f8c9c450-c3b3-66cf-bf53-93cb3c65bcb6",
+    "name": "f8c9c450-c3b3-66cf-bf53-93cb3c65bcb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Issue / Report an Azure AppConfig Service Issue",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/7b1b5882-a46f-6981-847f-b6731ddfd513",
+    "name": "7b1b5882-a46f-6981-847f-b6731ddfd513",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Telemetry and Application Insights",
+    "id": "/providers/Microsoft.Support/services/e14f616b-42c5-4515-3d7c-67935eece51a/problemClassifications/bc9302c5-d005-4313-346a-9e1096242352",
+    "name": "bc9302c5-d005-4313-346a-9e1096242352",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

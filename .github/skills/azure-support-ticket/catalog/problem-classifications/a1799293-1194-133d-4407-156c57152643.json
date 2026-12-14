@@ -1,0 +1,1118 @@
+[
+  {
+    "displayName": "Automated Machine Learning / Can't see generated code of my auto ml model",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/4f2b4526-03e7-01b1-0b41-fda5e6c3ccf2",
+    "name": "4f2b4526-03e7-01b1-0b41-fda5e6c3ccf2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Code generation for my auto ml model failed",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/65907b37-bc3d-3d14-44bf-bf0a5a66b1cf",
+    "name": "65907b37-bc3d-3d14-44bf-bf0a5a66b1cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Execution of generated code of my auto ml model fails",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/2329588f-8355-f22b-1f53-50631ac8cb6f",
+    "name": "2329588f-8355-f22b-1f53-50631ac8cb6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem selecting model and model performance",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/ab22bbd9-588a-5b11-f88f-9541f3983905",
+    "name": "ab22bbd9-588a-5b11-f88f-9541f3983905",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with AutoML model predictions",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/997d4e6a-ba3a-c4d6-0dc3-a23716c02362",
+    "name": "997d4e6a-ba3a-c4d6-0dc3-a23716c02362",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with AutoML model explainability",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/c41b5615-299d-6b90-2a07-cedbadf3397d",
+    "name": "c41b5615-299d-6b90-2a07-cedbadf3397d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with classification",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/2606f82a-136c-86bf-baaa-72ef63740b16",
+    "name": "2606f82a-136c-86bf-baaa-72ef63740b16",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with data for AutoML",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/98f49126-96fa-9205-bec4-1e20365cd84e",
+    "name": "98f49126-96fa-9205-bec4-1e20365cd84e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with forecasting",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/a0167d2c-a8bf-dd84-0951-ea249e254aca",
+    "name": "a0167d2c-a8bf-dd84-0951-ea249e254aca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with image models",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/90f9df71-ac28-e622-73ff-ac96b16cd95b",
+    "name": "90f9df71-ac28-e622-73ff-ac96b16cd95b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with NLP models",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/b169307b-9f81-adc0-1e50-5d1bd4292877",
+    "name": "b169307b-9f81-adc0-1e50-5d1bd4292877",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with regression",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/06ec4ff2-62bd-23af-6224-e2fe66b03471",
+    "name": "06ec4ff2-62bd-23af-6224-e2fe66b03471",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with setting up a run",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/ff6b00c7-ab54-d395-3a8a-647a1a301adb",
+    "name": "ff6b00c7-ab54-d395-3a8a-647a1a301adb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Problem with testing a model and Test Metrics",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/1419973c-aa2b-7b5e-2cb8-c41204288f00",
+    "name": "1419973c-aa2b-7b5e-2cb8-c41204288f00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automated Machine Learning / Troubleshoot AutoML run failures",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/ca3bcba2-6af7-be65-83ed-f4a197f96140",
+    "name": "ca3bcba2-6af7-be65-83ed-f4a197f96140",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CI or CD Workflows (MLOps) / Problem with Azure Data Factory integration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/3c65f2cc-405c-83ee-50a0-3aac9c36da10",
+    "name": "3c65f2cc-405c-83ee-50a0-3aac9c36da10",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CI or CD Workflows (MLOps) / Problem with Azure DevOps integration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/313c563d-1ede-fe1d-606f-515873795605",
+    "name": "313c563d-1ede-fe1d-606f-515873795605",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CI or CD Workflows (MLOps) / Problem with Azure Event Grid integration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/98837d88-7ff8-c0fd-0eb4-c2e4f00e9ce9",
+    "name": "98837d88-7ff8-c0fd-0eb4-c2e4f00e9ce9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CI or CD Workflows (MLOps) / Problem with Azure Logic Apps integration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/919d4c2b-fdf7-2c4b-00d2-89367c389f98",
+    "name": "919d4c2b-fdf7-2c4b-00d2-89367c389f98",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CI or CD Workflows (MLOps) / Problem with GitHub Actions integration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/347bc8db-d882-57f2-46b8-c20c33c621f9",
+    "name": "347bc8db-d882-57f2-46b8-c20c33c621f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Cluster / Cluster does not scale up or is stuck in resizing state",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/5b8488b0-6004-f467-7f2c-9b2e93ad1997",
+    "name": "5b8488b0-6004-f467-7f2c-9b2e93ad1997",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Cluster / Cluster has unusable nodes or is in a failed state",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/a9d0d96a-5cbd-e4f1-2388-19db421fde49",
+    "name": "a9d0d96a-5cbd-e4f1-2388-19db421fde49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Cluster / Network Configuration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/c0bdd955-df28-c7d7-43ba-5afde048d478",
+    "name": "c0bdd955-df28-c7d7-43ba-5afde048d478",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Cluster / No memory or disk space available",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/cf33eede-409f-c416-5a98-82911a1f8eab",
+    "name": "cf33eede-409f-c416-5a98-82911a1f8eab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / Compute has unusable nodes or is in a failed state",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/bfa9c7d3-cb8f-61e7-1bea-642a1639485e",
+    "name": "bfa9c7d3-cb8f-61e7-1bea-642a1639485e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / Corrupted Conda Environment",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9787125c-8d2e-8aa9-be9f-11a5a04e6f14",
+    "name": "9787125c-8d2e-8aa9-be9f-11a5a04e6f14",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / Custom Apps, Rstudio or POSIT",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/6b660d82-8dfb-8e77-7399-5186ac0ff0c0",
+    "name": "6b660d82-8dfb-8e77-7399-5186ac0ff0c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / Networking Configuration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/93b73ef2-23b2-0c31-8b95-73214847cfdc",
+    "name": "93b73ef2-23b2-0c31-8b95-73214847cfdc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / Other features (Setup scripts, shutdown, Identity etc.)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/835090db-ef81-4bef-c256-0027d7feb3c5",
+    "name": "835090db-ef81-4bef-c256-0027d7feb3c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / Problem with serverless compute",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/ec6692d6-2433-a748-b151-841133e786ef",
+    "name": "ec6692d6-2433-a748-b151-841133e786ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / Problems with Jupyter, JupyterLab , terminal or Notebooks in Compute instance",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/287a4bd6-bf9d-1dc4-9df3-63bcf7b26a1a",
+    "name": "287a4bd6-bf9d-1dc4-9df3-63bcf7b26a1a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / Problems with Storage (Disk full, file access, mounts)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/96cac866-bdd2-2f9f-f535-eb402086c3c7",
+    "name": "96cac866-bdd2-2f9f-f535-eb402086c3c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / Start, Stop or Restart Compute Instance",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/db1b10a5-dbee-e797-99b2-855a22439f55",
+    "name": "db1b10a5-dbee-e797-99b2-855a22439f55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute Instance / VSCode or VSCode Web",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/7c683fc4-1214-48c5-c8b7-b7db40d4c229",
+    "name": "7c683fc4-1214-48c5-c8b7-b7db40d4c229",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Designer / Cannot submit run",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/824753ad-70c1-d4aa-fe69-d05169fe8573",
+    "name": "824753ad-70c1-d4aa-fe69-d05169fe8573",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Designer / My experiment won't run or runs slowly",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/2e051062-d187-e7d4-c54b-2f64ae9a87a5",
+    "name": "2e051062-d187-e7d4-c54b-2f64ae9a87a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Designer / Problem creating or managing designer pipeline",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/35f5523a-c7f2-1b2c-c12b-15fdeef31de7",
+    "name": "35f5523a-c7f2-1b2c-c12b-15fdeef31de7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Designer / Problem of deploying real-time endpoints in Designer",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/6078a6a1-9e16-8747-f207-ea79e75f048f",
+    "name": "6078a6a1-9e16-8747-f207-ea79e75f048f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Designer / Problems of datasets in the Designer",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/51a17ca2-688b-129d-d673-3aecb0aec9fc",
+    "name": "51a17ca2-688b-129d-d673-3aecb0aec9fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Designer / Problems of using Designer in virtual network",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/8743ea63-d20d-b0d6-730d-7064f9f7b96f",
+    "name": "8743ea63-d20d-b0d6-730d-7064f9f7b96f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Designer / Unable to publish pipeline",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/49d097a9-9268-2fce-3e50-5307dd2158d1",
+    "name": "49d097a9-9268-2fce-3e50-5307dd2158d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Docker and Python Package Management (Environments) / Environment build fails",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/3eb44f19-876d-6632-4f34-f778bcc2f85d",
+    "name": "3eb44f19-876d-6632-4f34-f778bcc2f85d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Docker and Python Package Management (Environments) / Problem creating or managing environments",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/d0bf2ad9-5277-3d10-dc7c-3a16cf75c855",
+    "name": "d0bf2ad9-5277-3d10-dc7c-3a16cf75c855",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Docker and Python Package Management (Environments) / Problem using curated environments",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/2b95e01b-ab68-821c-5182-7b1c9045d8da",
+    "name": "2b95e01b-ab68-821c-5182-7b1c9045d8da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Docker and Python Package Management (Environments) / Problem using custom Docker images or Dockerfile",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/a7753c5f-6894-5790-389b-63ea4a74e299",
+    "name": "a7753c5f-6894-5790-389b-63ea4a74e299",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Docker and Python Package Management (Environments) / Problem using private Python packages",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/44b79d75-3e50-9062-144a-00b29b5c3833",
+    "name": "44b79d75-3e50-9062-144a-00b29b5c3833",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Foundation Models",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/1a056897-4c33-f895-ceeb-051aa936ef61",
+    "name": "1a056897-4c33-f895-ceeb-051aa936ef61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Interactive Jobs / Cannot connect to the training applications",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/b720b9e1-4683-6234-0c74-811a51c6f929",
+    "name": "b720b9e1-4683-6234-0c74-811a51c6f929",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Interactive Jobs / Cannot connect via job level SSH",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9f957ffb-ebf8-b546-3dd4-f5d1058076f1",
+    "name": "9f957ffb-ebf8-b546-3dd4-f5d1058076f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Interactive Jobs / Issues with distributed interactive jobs",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/162dc648-d383-fed6-2da1-b80add62b85f",
+    "name": "162dc648-d383-fed6-2da1-b80add62b85f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Creation / A job with this name already exists error",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/88eb5a6a-ee0d-bb1c-f1e6-f199b7180f61",
+    "name": "88eb5a6a-ee0d-bb1c-f1e6-f199b7180f61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Creation / Code or Data does not exist error",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/2195bcb4-b0b6-6117-d286-dfb2d1c50023",
+    "name": "2195bcb4-b0b6-6117-d286-dfb2d1c50023",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Creation / Debug a failed job",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/30e80747-93f7-d8df-a1a8-ce9c91ac194d",
+    "name": "30e80747-93f7-d8df-a1a8-ce9c91ac194d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Job Creation / Environment related issue",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/560117ab-04f3-9897-15b5-41fffa640c7a",
+    "name": "560117ab-04f3-9897-15b5-41fffa640c7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Local run fails",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/a9277824-79d3-e3c7-ab93-d281ff26a89e",
+    "name": "a9277824-79d3-e3c7-ab93-d281ff26a89e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Problem accessing or viewing run details and logs",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/a511f6a1-4083-091c-6d92-00fd07cf250a",
+    "name": "a511f6a1-4083-091c-6d92-00fd07cf250a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Problem configuring and submitting training jobs",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/626c2d11-a67b-f3a5-6f16-cd9f9be01bc8",
+    "name": "626c2d11-a67b-f3a5-6f16-cd9f9be01bc8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Problem managing runs and experiments",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/5b4e2f39-0d22-8cdc-f067-a8fcb522f7bd",
+    "name": "5b4e2f39-0d22-8cdc-f067-a8fcb522f7bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Problem with enabling logging in runs",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/b0d6dea9-8afa-170f-30da-edb33d1a4ed3",
+    "name": "b0d6dea9-8afa-170f-30da-edb33d1a4ed3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Problem with hyperparameter tuning",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/21f1b16e-f70d-9150-95a7-bf46a9fecaad",
+    "name": "21f1b16e-f70d-9150-95a7-bf46a9fecaad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Problem with MLFlow tracking integration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/363a05e1-a43f-4bc6-24bc-19705d722d05",
+    "name": "363a05e1-a43f-4bc6-24bc-19705d722d05",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Problems with configuring and attaching Kubernetes cluster (SDK/CLI v2)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/b2467fc2-d7a7-9254-8374-8ca38935fcdf",
+    "name": "b2467fc2-d7a7-9254-8374-8ca38935fcdf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Problems with Job Creation",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/bc7e7c9e-670c-ee68-ced4-e848990e9cd9",
+    "name": "bc7e7c9e-670c-ee68-ced4-e848990e9cd9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Local and Remote Runs / Remote run fails",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/a5d0731e-3d61-5b54-bab3-6db58986938b",
+    "name": "a5d0731e-3d61-5b54-bab3-6db58986938b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed feature store / Other problems",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/4916df91-54be-4350-cc3c-73f9dfbc070c",
+    "name": "4916df91-54be-4350-cc3c-73f9dfbc070c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed feature store / Problems with creating or updating feature sets",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/817ecdbb-b372-62b6-6320-03239c6604b4",
+    "name": "817ecdbb-b372-62b6-6320-03239c6604b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed feature store / Problems with creating or updating feature store",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/fa916f37-8dc0-6fd2-76b8-c39c5c84593e",
+    "name": "fa916f37-8dc0-6fd2-76b8-c39c5c84593e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed feature store / Problems with materialization",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/31dd5eff-e703-aed2-87bd-f15ce13cc417",
+    "name": "31dd5eff-e703-aed2-87bd-f15ce13cc417",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed feature store / Problems with retrieving feature data",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/1f62422b-ed85-7af5-8046-e638e1ff55a3",
+    "name": "1f62422b-ed85-7af5-8046-e638e1ff55a3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model catalog / Azure AI content safety configuration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/09a332c6-d004-3da3-c12d-aad2a60f7f9c",
+    "name": "09a332c6-d004-3da3-c12d-aad2a60f7f9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model catalog / Connection to azure open AI",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/73af5d69-60dd-016c-8c2c-87536a6fdf4d",
+    "name": "73af5d69-60dd-016c-8c2c-87536a6fdf4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model catalog / Deploy with Managed Compute",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/e460a414-423f-eafc-e82f-5c8506cee992",
+    "name": "e460a414-423f-eafc-e82f-5c8506cee992",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model catalog / Deploy with Serverless APIs (MaaS, Pay as you Go)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/5c1f12a4-1bfa-1c29-c9d1-6300d1dbb0ee",
+    "name": "5c1f12a4-1bfa-1c29-c9d1-6300d1dbb0ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model catalog / Finetuning with compute in your subscription (Managed Compute)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/4e2eff67-9136-fa34-8dc6-b3eae8da6a92",
+    "name": "4e2eff67-9136-fa34-8dc6-b3eae8da6a92",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model catalog / Hosted Finetuning (MaaS, Pay as you Go)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/f9ff1efc-64e1-ba12-3db7-a3e9d10ed300",
+    "name": "f9ff1efc-64e1-ba12-3db7-a3e9d10ed300",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model catalog / Import Models",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/ea0b3603-fdbf-ec31-1bbb-07f4237b3494",
+    "name": "ea0b3603-fdbf-ec31-1bbb-07f4237b3494",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model catalog / Problems with Evaluation",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/72e88598-dfb7-8154-286d-d404b24e350b",
+    "name": "72e88598-dfb7-8154-286d-d404b24e350b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model catalog / security and network isolation",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/7e29642b-1b60-37b7-1849-60eaac7628ea",
+    "name": "7e29642b-1b60-37b7-1849-60eaac7628ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Batch Endpoints) / Other problems with Batch Endpoint",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/7ddfb144-2273-dd3d-5a3a-0380511075e0",
+    "name": "7ddfb144-2273-dd3d-5a3a-0380511075e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Batch Endpoints) / Problem consuming Batch Endpoint",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/965c6545-3417-064d-e416-e905da392677",
+    "name": "965c6545-3417-064d-e416-e905da392677",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Batch Endpoints) / Problem in creating or updating Batch Endpoint",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/4d72065b-d325-2a53-f20c-fa07c0c7e1e8",
+    "name": "4d72065b-d325-2a53-f20c-fa07c0c7e1e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Batch Endpoints) / Problem with Batch Endpoint on Kubernetes (AKS and Arc K8s)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/93d552eb-f0ff-6724-6194-0d4ade673b0d",
+    "name": "93d552eb-f0ff-6724-6194-0d4ade673b0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and Serving (legacy web service) / Other problems with model deployment (not listed)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/5d956e09-c36e-cc88-8895-c2263845d83e",
+    "name": "5d956e09-c36e-cc88-8895-c2263845d83e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and Serving (legacy web service) / Problem consuming Web Services",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/173b8a27-64a8-e34e-8327-c8f21ef1fb51",
+    "name": "173b8a27-64a8-e34e-8327-c8f21ef1fb51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and Serving (legacy web service) / Problem deploying to ACI",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9e3a62a5-7b60-6da9-a132-ab9edf9e3a36",
+    "name": "9e3a62a5-7b60-6da9-a132-ab9edf9e3a36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and Serving (legacy web service) / Problem deploying to AKS",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/09e8c79a-adf9-5c32-8b3d-835965c4fd1d",
+    "name": "09e8c79a-adf9-5c32-8b3d-835965c4fd1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and Serving (legacy web service) / Problem with models or model registration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/e42f101a-61ab-0078-a52d-ab598bebd15c",
+    "name": "e42f101a-61ab-0078-a52d-ab598bebd15c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and Serving (legacy web service) / Problem with scoring endpoint",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9b62aa7d-4e45-580c-af1a-51dca30bd0e5",
+    "name": "9b62aa7d-4e45-580c-af1a-51dca30bd0e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Issue with collecting production data from Kubernetes Online Endpoint",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/e8607b2c-77b0-2329-249c-de811090ebc4",
+    "name": "e8607b2c-77b0-2329-249c-de811090ebc4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Issue with collecting production data from Managed Online Endpoint",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/6fce0d8d-5ef5-0019-b249-3a62b5c0ba73",
+    "name": "6fce0d8d-5ef5-0019-b249-3a62b5c0ba73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Other problems with Kubernetes online endpoints or deployments",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/8a05beac-ae97-a246-df86-3c1093948b7e",
+    "name": "8a05beac-ae97-a246-df86-3c1093948b7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Other problems with Managed  Online Endpoints",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9e7f23ff-0bf9-21d2-410c-79d98156ec18",
+    "name": "9e7f23ff-0bf9-21d2-410c-79d98156ec18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Problem consuming Kubernetes endpoints",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/b2e5cc78-3186-ad43-69ee-107a248afe96",
+    "name": "b2e5cc78-3186-ad43-69ee-107a248afe96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Problem consuming Managed Online Endpoint",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/d926d96e-b5ec-1675-61fa-6e8d97600988",
+    "name": "d926d96e-b5ec-1675-61fa-6e8d97600988",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Problem in creating or updating Kubernetes Online endpoints/deployments",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/ca87728c-153a-b5d0-9cb4-e81be0083ab8",
+    "name": "ca87728c-153a-b5d0-9cb4-e81be0083ab8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Problem in creating or updating Managed Online Endpoints",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/5cae0405-b143-563b-480f-932ec1c0949f",
+    "name": "5cae0405-b143-563b-480f-932ec1c0949f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Problem with Triton enabled endpoints",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/bd0ef271-ce75-de51-d40c-45ede3e0dee9",
+    "name": "bd0ef271-ce75-de51-d40c-45ede3e0dee9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Problems using Managed online endpoints in Vnet",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/d59df84c-2b27-ca88-d911-8f31d50032eb",
+    "name": "d59df84c-2b27-ca88-d911-8f31d50032eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model deployment and serving (Online Endpoints) / Problems with secure Kubernetes inferencing",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/77ce5cdb-ced0-fe29-eff2-8ac4030a8369",
+    "name": "77ce5cdb-ced0-fe29-eff2-8ac4030a8369",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model Evaluation Components / Problem loading Evaluation config",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/94af21cf-8a6b-c5d9-907b-834a65291e6b",
+    "name": "94af21cf-8a6b-c5d9-907b-834a65291e6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model Evaluation Components / Problems loading data or model into the component",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/044c41f7-d2b2-8425-87f6-01cd5bd330fd",
+    "name": "044c41f7-d2b2-8425-87f6-01cd5bd330fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model Evaluation Components / Problems with compute on Model Evaluation performance",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/a258268c-4fb2-bc4a-ec9b-69cd0ff41d54",
+    "name": "a258268c-4fb2-bc4a-ec9b-69cd0ff41d54",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Issue setting up or updating model monitor",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/815804f7-47b6-56fa-f508-56415b8afe68",
+    "name": "815804f7-47b6-56fa-f508-56415b8afe68",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Issue with consuming or understanding model monitoring results",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/e8ecd1d8-a4be-68be-4cfa-d53bc372dabb",
+    "name": "e8ecd1d8-a4be-68be-4cfa-d53bc372dabb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Issue with email alerts",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/c65c2f2d-a022-9bed-7e2e-5c6227ec809f",
+    "name": "c65c2f2d-a022-9bed-7e2e-5c6227ec809f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Issue with monitoring job failure(s)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9f445e1d-3007-0abc-d0c5-020468fe1685",
+    "name": "9f445e1d-3007-0abc-d0c5-020468fe1685",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Other issue with model monitoring",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/295d2f6d-c66f-d665-5643-189f358e8624",
+    "name": "295d2f6d-c66f-d665-5643-189f358e8624",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebooks / Can't connect to Jupyter or VSCode from my Notebook",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/f1dbe4bd-761b-0630-912e-5a04c45f2cd3",
+    "name": "f1dbe4bd-761b-0630-912e-5a04c45f2cd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebooks / Can't connect to terminal",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/866350f3-f0c9-7ce4-6d50-9b4f21563545",
+    "name": "866350f3-f0c9-7ce4-6d50-9b4f21563545",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebooks / Can't upload a file",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/03d9ff52-1b15-cdf4-8fe4-9280a49596f6",
+    "name": "03d9ff52-1b15-cdf4-8fe4-9280a49596f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebooks / Can’t access Notebook shared with me by URL",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/ce49761e-281e-53a2-f4d3-7c139caaa96a",
+    "name": "ce49761e-281e-53a2-f4d3-7c139caaa96a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebooks / Can’t delete my files",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/48101de5-373c-d67b-976b-bfbe7563d84a",
+    "name": "48101de5-373c-d67b-976b-bfbe7563d84a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebooks / Compute not starting",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/d290e0b5-3dc3-9d4a-5db8-8368d86e73e2",
+    "name": "d290e0b5-3dc3-9d4a-5db8-8368d86e73e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebooks / File not showing up",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/b1c9d88f-d9cc-1f78-f8eb-0e6e5be33fe0",
+    "name": "b1c9d88f-d9cc-1f78-f8eb-0e6e5be33fe0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebooks / Notebook not running",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/72083c34-db5c-e8de-7a05-ba2dd8aa8bfb",
+    "name": "72083c34-db5c-e8de-7a05-ba2dd8aa8bfb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebooks / Recover my deleted or corrupted files",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/f74417e1-8bc8-7f80-f61a-48eb6bd153c7",
+    "name": "f74417e1-8bc8-7f80-f61a-48eb6bd153c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Compute / Problem attaching other compute (i.e. Azure VMs, Azure DataBricks, HDInsights etc)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/7580c404-e7ff-239e-93c3-8353092dfdc1",
+    "name": "7580c404-e7ff-239e-93c3-8353092dfdc1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Compute / Problem creating, attaching, or managing AKS clusters (SDK/CLI v1)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/eb23481a-d70f-bab0-4237-fdff63d49205",
+    "name": "eb23481a-d70f-bab0-4237-fdff63d49205",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Compute / Problems with configuring and attaching Kubernetes cluster (SDK/CLI v2)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/01670984-4db1-1d41-7654-e3ab0846e743",
+    "name": "01670984-4db1-1d41-7654-e3ab0846e743",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Parallel processing (ParallelRunStep) / How to use ParallelRunStep",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/c4286d63-cfa7-bb88-7b3e-bb82848b0003",
+    "name": "c4286d63-cfa7-bb88-7b3e-bb82848b0003",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Parallel processing (ParallelRunStep) / ParallelRunStep run fails",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/37d369d6-b927-e22d-6124-0b6ff24188ca",
+    "name": "37d369d6-b927-e22d-6124-0b6ff24188ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines / Pipeline run fails",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/0b22a596-4bb5-66fa-7040-97ac536a6a25",
+    "name": "0b22a596-4bb5-66fa-7040-97ac536a6a25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines / Problem with a published pipeline",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/7d0e3461-afc2-ae93-e5d3-ce2d1fcf1b2e",
+    "name": "7d0e3461-afc2-ae93-e5d3-ce2d1fcf1b2e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines / Problem with creating a pipeline",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/3c975926-362f-2fd7-a54c-26cf22dda8c4",
+    "name": "3c975926-362f-2fd7-a54c-26cf22dda8c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipelines / Problem with scheduling or triggering a pipeline",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/bca8eaad-cad9-3e4f-f1b9-50e208016208",
+    "name": "bca8eaad-cad9-3e4f-f1b9-50e208016208",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Prompt flow / Problems in flow deployment",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/34bfa13f-bc78-9417-e350-39f4514d872d",
+    "name": "34bfa13f-bc78-9417-e350-39f4514d872d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Prompt flow / Problems in flow or batch run",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/2490057a-66ea-8843-96c6-528499ec3c68",
+    "name": "2490057a-66ea-8843-96c6-528499ec3c68",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Prompt flow / Problems in runtime creation or update",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/be8c0634-41ad-b63f-8d3c-9011afdf17c3",
+    "name": "be8c0634-41ad-b63f-8d3c-9011afdf17c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Prompt flow / Problems with Vnet configuration",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/6115c29b-f8fa-7f12-26bf-4091ce239d01",
+    "name": "6115c29b-f8fa-7f12-26bf-4091ce239d01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RAG (Retrieval Augmented Generation) / Prompt Flow index Lookup tool",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/369742e9-c34c-71d0-530d-9de4076173b8",
+    "name": "369742e9-c34c-71d0-530d-9de4076173b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RAG (Retrieval Augmented Generation) / Prompt flow Legacy Index Lookup Tool",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/a21d600c-2d26-f792-9bc0-00714c2a691f",
+    "name": "a21d600c-2d26-f792-9bc0-00714c2a691f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RAG (Retrieval Augmented Generation) / RAG Auto Prompt",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/13344ccd-81b9-e7fc-4b59-c5ce77e8e1c7",
+    "name": "13344ccd-81b9-e7fc-4b59-c5ce77e8e1c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RAG (Retrieval Augmented Generation) / RAG Data Ingestion Pipeline",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/e20d388b-4114-092a-4f8e-36c53204793f",
+    "name": "e20d388b-4114-092a-4f8e-36c53204793f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RAG (Retrieval Augmented Generation) / RAG Data Ingestion Pipeline in ML Studio - Prompt Flow - Vector Index Creation",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/e81214c8-0ba5-c1ff-20fa-6827a21c0db5",
+    "name": "e81214c8-0ba5-c1ff-20fa-6827a21c0db5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RAG (Retrieval Augmented Generation) / RAG Data Ingestion Pipeline in  AI Studio - Playground/Index Creation",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/e199efc7-5e1c-3e9d-53b4-8921c463a54c",
+    "name": "e199efc7-5e1c-3e9d-53b4-8921c463a54c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RAG (Retrieval Augmented Generation) / RAG SDK/Notebook",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/b67186c2-f2e5-913e-89cf-df7f9d9a90a2",
+    "name": "b67186c2-f2e5-913e-89cf-df7f9d9a90a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RAG (Retrieval Augmented Generation) / RAG Test Data Generation",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/72ab873a-9cef-1764-eea5-4491273f1780",
+    "name": "72ab873a-9cef-1764-eea5-4491273f1780",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registries / Cannot add or remove a region from registry",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/f5c80078-1bc9-4220-dae8-d417f50a1991",
+    "name": "f5c80078-1bc9-4220-dae8-d417f50a1991",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registries / Cannot add users to a registry",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/154c5ed0-e5d1-ec7e-bbb5-a29069e9d140",
+    "name": "154c5ed0-e5d1-ec7e-bbb5-a29069e9d140",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registries / Cannot create a registry",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/d5067562-dd08-6e9f-c54e-625017807e15",
+    "name": "d5067562-dd08-6e9f-c54e-625017807e15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Issue with connecting compute instance to Responsible AI dashboard",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/ca259c3e-26d6-088c-92a5-e83ba8c74765",
+    "name": "ca259c3e-26d6-088c-92a5-e83ba8c74765",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Issue with on-demand generation of Responsible AI dashboard",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/fb4b0f64-e133-7ddd-7b4c-b06131019504",
+    "name": "fb4b0f64-e133-7ddd-7b4c-b06131019504",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Issues with creating or viewing the Responsible AI scorecard",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/227d44db-8341-c773-ee86-bf1ccda6547d",
+    "name": "227d44db-8341-c773-ee86-bf1ccda6547d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Model, Dataset, component, job failed",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/657fc216-cf9b-4342-388b-0a575b469d02",
+    "name": "657fc216-cf9b-4342-388b-0a575b469d02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Problem with Fairness dashboard",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/3017c97b-58de-be89-346b-9361a6a65a03",
+    "name": "3017c97b-58de-be89-346b-9361a6a65a03",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Problem with Model Explanation",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/c2b65aa7-6c82-e716-8f2e-d79d21944d54",
+    "name": "c2b65aa7-6c82-e716-8f2e-d79d21944d54",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Problem with supported framework for image and text models",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/555918cd-8a7d-3b59-a240-e285aa333e35",
+    "name": "555918cd-8a7d-3b59-a240-e285aa333e35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Problem with supported image types",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9f13b18f-84e7-63df-d2f2-d1ec02b319a1",
+    "name": "9f13b18f-84e7-63df-d2f2-d1ec02b319a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Run to create Responsible AI dashboard is running indefinitely or won't finish",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/465a32f3-665f-c9de-92dd-f70c8f490ae6",
+    "name": "465a32f3-665f-c9de-92dd-f70c8f490ae6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Responsible AI dashboard / Scalability and out of memory issues",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/91b0f71a-b62d-0cb5-0933-ab2b02b9712b",
+    "name": "91b0f71a-b62d-0cb5-0933-ab2b02b9712b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK or CLI / Problem installing Python SDK",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/c64f2a54-6150-b7c2-3e5a-91109c6f5405",
+    "name": "c64f2a54-6150-b7c2-3e5a-91109c6f5405",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK or CLI / Problem using Machine Learning CLI",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9537acb2-21eb-9d59-ffd4-fe53a8155264",
+    "name": "9537acb2-21eb-9d59-ffd4-fe53a8155264",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK or CLI / Problem using R SDK",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/0d440f22-4ba8-6868-d65a-8e6b075b2cba",
+    "name": "0d440f22-4ba8-6868-d65a-8e6b075b2cba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Integration or Spark / Cannot run AML notebook on Attached Spark pool",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/3a87c99d-e087-6711-708e-fed4d305b2e3",
+    "name": "3a87c99d-e087-6711-708e-fed4d305b2e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Integration or Spark / Cannot run AML notebook on Managed Spark pool",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/0a9ead80-b5ee-7394-ac79-9080238bd555",
+    "name": "0a9ead80-b5ee-7394-ac79-9080238bd555",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Integration or Spark / Cannot run pipeline step on Attached Spark pool",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/b5c105d4-a45e-7307-79e8-de66a0780a8f",
+    "name": "b5c105d4-a45e-7307-79e8-de66a0780a8f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Integration or Spark / Cannot run pipeline step on Managed Spark pool",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/50521669-b998-e2c3-70ca-a4b2236d207a",
+    "name": "50521669-b998-e2c3-70ca-a4b2236d207a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Integration or Spark / Issues attaching Synapse Spark pool to Azure ML workspace",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9f063815-9a5b-07bd-1cf8-ce704f509c73",
+    "name": "9f063815-9a5b-07bd-1cf8-ce704f509c73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Integration or Spark / Issues linking Synapse workspace to Azure ML",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/8f32b34e-a038-1193-2c01-77056158cded",
+    "name": "8f32b34e-a038-1193-2c01-77056158cded",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Synapse Integration or Spark / Issues with Spark magic in interactive notebook sessions",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/06ef6fd5-aad0-a061-7d30-26e18a06cb7e",
+    "name": "06ef6fd5-aad0-a061-7d30-26e18a06cb7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Accessing or using data labeling tasks",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/9b5c009e-b143-f34c-2e7e-e8dea2a637f8",
+    "name": "9b5c009e-b143-f34c-2e7e-e8dea2a637f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Creating or configuring a data labeling project",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/1364e442-538a-8540-fbe6-bad55fb6fba5",
+    "name": "1364e442-538a-8540-fbe6-bad55fb6fba5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Data-drift issues",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/dd2bcffb-38a2-912e-d73d-1f2813e69598",
+    "name": "dd2bcffb-38a2-912e-d73d-1f2813e69598",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Issue accessing data in notebook(e.g. pandas.read_csv, mltable.to_pandas_dataframe, etc)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/a56bafbd-7e2f-c7e8-b981-dd7c11e0d66a",
+    "name": "a56bafbd-7e2f-c7e8-b981-dd7c11e0d66a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Issue consuming data in jobs or pipelines",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/8052f894-a455-91bc-68b4-3b3c720ea7ec",
+    "name": "8052f894-a455-91bc-68b4-3b3c720ea7ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Issue creating or updating a connection to external data source",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/97c54a29-a917-ae56-6363-e6754cd53229",
+    "name": "97c54a29-a917-ae56-6363-e6754cd53229",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Issue creating or updating Data assets",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/6f6b0c7a-f136-71d3-cc5e-a0808b2d2179",
+    "name": "6f6b0c7a-f136-71d3-cc5e-a0808b2d2179",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Issue creating or updating Datastore pointing to a database (e.g. Azure SQL DB)",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/7a718c6c-fe23-9e0e-5c70-0387a675ac0e",
+    "name": "7a718c6c-fe23-9e0e-5c70-0387a675ac0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Issue for datastore browse, data asset explore(Preview) in UI",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/af4e6a60-dc68-7713-7573-39f5fb376f2c",
+    "name": "af4e6a60-dc68-7713-7573-39f5fb376f2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Issue importing data from an external data source",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/59c3c294-86c0-d820-d9e8-fbfd4700f84e",
+    "name": "59c3c294-86c0-d820-d9e8-fbfd4700f84e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Issue mounting a dataset via mount_context",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/7748f12d-d3be-6baf-9510-8571652705e5",
+    "name": "7748f12d-d3be-6baf-9510-8571652705e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Data / Issue with collecting production data from deployed model",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/51216d79-6612-21ac-b1bb-d5afb14e19a8",
+    "name": "51216d79-6612-21ac-b1bb-d5afb14e19a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues authenticating and authorizing access to Azure ML resources",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/0fd3ea94-1946-fa67-4565-c8df1af8bdb7",
+    "name": "0fd3ea94-1946-fa67-4565-c8df1af8bdb7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues in Audit and Monitoring Events",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/dd2d862d-dd62-ee77-f6c3-c1d4f0938865",
+    "name": "dd2d862d-dd62-ee77-f6c3-c1d4f0938865",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues in Encryption",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/36fe2147-cf26-05f9-e8a3-227e755ca96b",
+    "name": "36fe2147-cf26-05f9-e8a3-227e755ca96b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues in managed network isolation",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/2f5d72ea-059e-a6ae-950e-81556b8c7939",
+    "name": "2f5d72ea-059e-a6ae-950e-81556b8c7939",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues in Vulnerability Management",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/664bfa0c-84f4-fe23-1677-b263a7ce8036",
+    "name": "664bfa0c-84f4-fe23-1677-b263a7ce8036",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues to access workspace",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/71e9ed13-1bbd-b1cf-e166-12b74bd91bea",
+    "name": "71e9ed13-1bbd-b1cf-e166-12b74bd91bea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues to create workspace using Azure Portal, Template",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/dac8bbeb-3d1b-bb7d-354e-47372db81097",
+    "name": "dac8bbeb-3d1b-bb7d-354e-47372db81097",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues to delete workspace",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/0b15b252-9253-6a12-eb02-9313e5606f56",
+    "name": "0b15b252-9253-6a12-eb02-9313e5606f56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues to migrate workspace",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/f7de8364-e292-d44f-65be-b4218cb7f931",
+    "name": "f7de8364-e292-d44f-65be-b4218cb7f931",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues to recover workspace and resources associated with workspace",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/395eccc2-955d-93c3-08a4-e75e44517523",
+    "name": "395eccc2-955d-93c3-08a4-e75e44517523",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues to update workspace properties",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/ef56a28f-0509-6843-3cee-9643df348852",
+    "name": "ef56a28f-0509-6843-3cee-9643df348852",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues when using your own Azure Virtual Network",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/bb717e67-8a70-a361-2cf2-d3c3ec3292eb",
+    "name": "bb717e67-8a70-a361-2cf2-d3c3ec3292eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Issues with Azure ML policies",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/49297ce5-36ad-f1ef-490c-f6628b88f446",
+    "name": "49297ce5-36ad-f1ef-490c-f6628b88f446",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace Management, Configuration and Security / Setting permissions for workspace users using role-based access control",
+    "id": "/providers/Microsoft.Support/services/a1799293-1194-133d-4407-156c57152643/problemClassifications/d20291e2-05cb-43c8-b31a-c740f173dabb",
+    "name": "d20291e2-05cb-43c8-b31a-c740f173dabb",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "displayName": "Agentic Retrieval / I'm getting an error when using Agentic Retrieval",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/59f5fbdf-156b-2bf6-5a33-10b3510b463c",
+    "name": "59f5fbdf-156b-2bf6-5a33-10b3510b463c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Agentic Retrieval / I'm not getting the Agentic Retrieval results I expected",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/e232394b-508f-0770-8410-7dab477aae49",
+    "name": "e232394b-508f-0770-8410-7dab477aae49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI Enrichment / Issue attaching cognitive service resource",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/ade25ba4-1695-527b-be6e-df86dca8045d",
+    "name": "ade25ba4-1695-527b-be6e-df86dca8045d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI Enrichment / Issue creating or updating a skillset",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/bb378604-1fdd-b5be-9850-b23150958ec9",
+    "name": "bb378604-1fdd-b5be-9850-b23150958ec9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI Enrichment / Issue with a custom skill",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/06c838c6-07f1-bd17-440f-4b5c4e49f4fc",
+    "name": "06c838c6-07f1-bd17-440f-4b5c4e49f4fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI Enrichment / Issue with an built-in cognitive skill",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/7cd26b02-4a42-cbe8-d3bd-35e8340d4991",
+    "name": "7cd26b02-4a42-cbe8-d3bd-35e8340d4991",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI Enrichment / Issues with running skillsets at scale",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/61224fea-71fb-8bce-44ea-2fe199aed28a",
+    "name": "61224fea-71fb-8bce-44ea-2fe199aed28a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aliases / Issue creating or updating an index alias",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/1cea1e4e-0314-1e44-2e3b-9f0177418c60",
+    "name": "1cea1e4e-0314-1e44-2e3b-9f0177418c60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aliases / Issue using an index alias",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/05c0f4f6-c660-464e-8b5b-3d198f29d278",
+    "name": "05c0f4f6-c660-464e-8b5b-3d198f29d278",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connection timeouts",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/71af06b8-6476-5e26-e61c-a123088e6855",
+    "name": "71af06b8-6476-5e26-e61c-a123088e6855",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Dropped or terminated connections",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/d10e6e4e-4e0b-4685-c3e4-00ec08b07f99",
+    "name": "d10e6e4e-4e0b-4685-c3e4-00ec08b07f99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / SSL or other security errors",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/6581ffb1-2c35-8bbb-e214-3cb5660ddec5",
+    "name": "6581ffb1-2c35-8bbb-e214-3cb5660ddec5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Issue with the .Net SDK",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/8e2a8130-8fbc-3aee-19c7-cb81db0d5bf7",
+    "name": "8e2a8130-8fbc-3aee-19c7-cb81db0d5bf7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Issue with the Java SDK",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/bd347108-8d52-2399-2237-bb3f3ae7b5fd",
+    "name": "bd347108-8d52-2399-2237-bb3f3ae7b5fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Issue with the JavaScript or Typescript SDK",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/9ab91e7a-0e42-e643-46ff-834f5b464215",
+    "name": "9ab91e7a-0e42-e643-46ff-834f5b464215",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Issue with the Python SDK",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/1e251ad9-f1d6-4553-f046-96321d2ae300",
+    "name": "1e251ad9-f1d6-4553-f046-96321d2ae300",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue creating a data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/f0242be0-e3c8-7298-2d16-281a0b9db706",
+    "name": "f0242be0-e3c8-7298-2d16-281a0b9db706",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue creating an indexer",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/f897b14f-adac-67bb-134f-ec2f8f43962a",
+    "name": "f897b14f-adac-67bb-134f-ec2f8f43962a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue indexing data from a OneLake files data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/17f9db81-6886-5ce0-4901-6706b3189124",
+    "name": "17f9db81-6886-5ce0-4901-6706b3189124",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue indexing data from a Sharepoint Online data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/3bc17570-e7a9-0d4e-0c1c-d025c383cbb1",
+    "name": "3bc17570-e7a9-0d4e-0c1c-d025c383cbb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue indexing data from an ADLS Gen2 data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/4447eca4-d1d2-3046-48c8-7583a4ac4cca",
+    "name": "4447eca4-d1d2-3046-48c8-7583a4ac4cca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue indexing data from an Azure Blob Storage data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/cecef991-fb0e-375e-e813-513e532edb6d",
+    "name": "cecef991-fb0e-375e-e813-513e532edb6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue indexing data from an Azure Cosmos DB data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/68e3bac2-9078-fd6b-a521-a763f02ed46a",
+    "name": "68e3bac2-9078-fd6b-a521-a763f02ed46a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue indexing data from an Azure Files data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/a4248829-32e8-9302-e612-e0cd2ace932d",
+    "name": "a4248829-32e8-9302-e612-e0cd2ace932d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue indexing data from an Azure MySQL data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/9361e53d-8706-a107-6fd0-bebeb820cecb",
+    "name": "9361e53d-8706-a107-6fd0-bebeb820cecb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue indexing data from an Azure SQL data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/bfc0675a-9c4d-f37b-5750-fd96b94f2164",
+    "name": "bfc0675a-9c4d-f37b-5750-fd96b94f2164",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue indexing data from an Azure Table Storage data source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/8b1771ac-c6f7-bb60-0dd6-09d8a347d271",
+    "name": "8b1771ac-c6f7-bb60-0dd6-09d8a347d271",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issue resetting skills or documents",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/a789ead4-28dd-a5e5-e3b1-82d87bb45699",
+    "name": "a789ead4-28dd-a5e5-e3b1-82d87bb45699",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issues with Incremental Enrichment and Caching",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/7bb09a97-fcb6-5710-9563-aa7b5a6ade2e",
+    "name": "7bb09a97-fcb6-5710-9563-aa7b5a6ade2e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Issues with indexer field mappings",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/2171314a-9c26-7060-247f-5dc642d83da7",
+    "name": "2171314a-9c26-7060-247f-5dc642d83da7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Indexers / Question about indexer related service limits",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/ca50d816-e734-ef08-e96c-fe64be636104",
+    "name": "ca50d816-e734-ef08-e96c-fe64be636104",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Retrieval / Issue with Blob Knowledge Source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/bea8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "bea8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Retrieval / Issue with Indexed OneLake Knowledge Source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/b8a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "b8a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Retrieval / Issue with Indexed SharePoint Knowledge Source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/b2a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "b2a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Retrieval / Issue with Knowledge Base configuration",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/c1a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "c1a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Retrieval / Issue with Knowledge Base retrieval",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/c4a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "c4a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Retrieval / Issue with Remote SharePoint Knowledge Source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/b5a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "b5a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Retrieval / Issue with Search Index Knowledge Source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/bba8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "bba8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Retrieval / Issue with Web Knowledge Source",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/aba8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "aba8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Store / Issue creating projections",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/e3e2c48e-981d-115e-304e-d8bbee48c0de",
+    "name": "e3e2c48e-981d-115e-304e-d8bbee48c0de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Store / Issue creating shaper skills",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/5fc41f10-d3ce-2438-af4d-cba55efd4cdb",
+    "name": "5fc41f10-d3ce-2438-af4d-cba55efd4cdb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Knowledge Store / Issue with using projections in PowerBI",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/53f59569-6179-4ba9-0f1d-c736fd87c6ed",
+    "name": "53f59569-6179-4ba9-0f1d-c736fd87c6ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / Indexing throughput is lower than expected",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/158025ee-f747-f2df-288c-ff5d6eda4b91",
+    "name": "158025ee-f747-f2df-288c-ff5d6eda4b91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / Search queries are consistently slow",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/bca17707-cff0-2789-b812-a9a52a0ff05c",
+    "name": "bca17707-cff0-2789-b812-a9a52a0ff05c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / Search queries are sometimes slow",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/0b2eb467-fe4e-d2ef-94ec-55be8bbeab57",
+    "name": "0b2eb467-fe4e-d2ef-94ec-55be8bbeab57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / Some search requests are throttled (Response code 503)",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/2721d2d6-cc64-a8c7-0cf3-d54f2a7d0b3f",
+    "name": "2721d2d6-cc64-a8c7-0cf3-d54f2a7d0b3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / I can’t scale the service in the portal (controls are disabled)",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/3e0f5ec1-8f77-0169-0ddb-f774c4b5030f",
+    "name": "3e0f5ec1-8f77-0169-0ddb-f774c4b5030f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Import Data wizard is not suggesting the index schema I expect",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/46c8fb6c-e59a-eae3-a95e-c66f374726cb",
+    "name": "46c8fb6c-e59a-eae3-a95e-c66f374726cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Imported data is incorrect after running the Import Data wizard",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/5d915fcf-bf22-8775-23a6-8cce6c83ed6b",
+    "name": "5d915fcf-bf22-8775-23a6-8cce6c83ed6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Issue loading the portal (rain cloud icon)",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/5054bba7-b0ee-a89c-b099-d699a9e6c169",
+    "name": "5054bba7-b0ee-a89c-b099-d699a9e6c169",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Issue with debug sessions",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/9216ab1e-be3d-567e-b3fd-1f726dbc5907",
+    "name": "9216ab1e-be3d-567e-b3fd-1f726dbc5907",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Search Explorer issues",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/d6c33adf-7305-21f9-2313-d80cd9ca365d",
+    "name": "d6c33adf-7305-21f9-2313-d80cd9ca365d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal / Service information displayed in portal is incorrect or out of date",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/b26c9aba-93c1-580b-211d-80471cd82afc",
+    "name": "b26c9aba-93c1-580b-211d-80471cd82afc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Search Index / Issue creating an index",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/e2b107c0-c692-f7eb-6db4-f63eba26170f",
+    "name": "e2b107c0-c692-f7eb-6db4-f63eba26170f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Search Index / Issue deleting an index",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/1665b5f7-041e-83a7-43de-e77347692bb8",
+    "name": "1665b5f7-041e-83a7-43de-e77347692bb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Search Index / Issue indexing documents using the REST API",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/4fd04b4e-fc18-2f3a-0977-ad0af458a5e5",
+    "name": "4fd04b4e-fc18-2f3a-0977-ad0af458a5e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Search Index / Issue modelling my preferred schema in an index",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/0df3920e-e3f3-69e4-a702-ec49f70fbd02",
+    "name": "0df3920e-e3f3-69e4-a702-ec49f70fbd02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Search Index / Issue querying an index using the REST API",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/83e62961-3706-cdfb-de15-fa19a73e1c33",
+    "name": "83e62961-3706-cdfb-de15-fa19a73e1c33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Search Index / Issue with Index Projections or chunked index",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/263ad924-3a0b-b37b-be65-b23644e87ce9",
+    "name": "263ad924-3a0b-b37b-be65-b23644e87ce9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Search Index / I’m not getting the search results I expected",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/657e74bc-ae8f-c7cf-1de3-ab0fd4a8ecce",
+    "name": "657e74bc-ae8f-c7cf-1de3-ab0fd4a8ecce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Search Index / My search results are not in the expected order",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/986119a7-bb99-3873-8de3-925fa611fea8",
+    "name": "986119a7-bb99-3873-8de3-925fa611fea8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Search Index / Question about index related service limits",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/a2207fbc-633a-ed6b-2514-6b2f44f3b898",
+    "name": "a2207fbc-633a-ed6b-2514-6b2f44f3b898",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issue configuring sensitivity labels",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/cda8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "cda8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issue indexing ACLs or RBAC roles using built-in indexers",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/23b5b01d-f0a2-b78d-a39d-48569f898c7e",
+    "name": "23b5b01d-f0a2-b78d-a39d-48569f898c7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issue indexing ACLs or RBAC roles using REST API/SDK",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/91f8c130-eddf-e508-1628-1b2e77ddb8af",
+    "name": "91f8c130-eddf-e508-1628-1b2e77ddb8af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issue indexing sensitivity labels using built-in indexers",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/c7a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "c7a8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issue with ACLs or RBAC roles when querying documents",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/c6afb75b-5f31-3bf4-201a-3ee644e122bb",
+    "name": "c6afb75b-5f31-3bf4-201a-3ee644e122bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issue with sensitivity labels when querying documents",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/caa8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "name": "caa8d9f7-a8c0-f011-bbd3-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Semantic Ranker / I'm getting an error when using Semantic Ranker",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/ed9ac1e8-2107-9e4d-d782-3d80d0d9987b",
+    "name": "ed9ac1e8-2107-9e4d-d782-3d80d0d9987b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Semantic Ranker / Issue with Semantic Configuration",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/ef468407-9295-95ce-8368-1902a0410d46",
+    "name": "ef468407-9295-95ce-8368-1902a0410d46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Semantic Ranker / I’m not getting the Semantic Ranker results I expected",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/3e75601e-d3b9-7c58-646a-4fbe028076f0",
+    "name": "3e75601e-d3b9-7c58-646a-4fbe028076f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Semantic Ranker / Semantic Ranker results are not in the expected order",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/9923385d-9f32-9496-6096-a9f5f8689e2d",
+    "name": "9923385d-9f32-9496-6096-a9f5f8689e2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Azure Search is not available in my desired region",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/a36b678e-721f-c2a1-d9c6-c7e375e2c0c1",
+    "name": "a36b678e-721f-c2a1-d9c6-c7e375e2c0c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Issue adding or removing partitions or replicas",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/025b8d07-f1a7-0fbf-e33f-d2c4f5ce7024",
+    "name": "025b8d07-f1a7-0fbf-e33f-d2c4f5ce7024",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Issue creating a Search service",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/5527a869-571a-d6c1-b223-46bb59108f3c",
+    "name": "5527a869-571a-d6c1-b223-46bb59108f3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Issue deleting a Search service",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/c1c638a0-b924-030a-47d5-9d907a2db9ae",
+    "name": "c1c638a0-b924-030a-47d5-9d907a2db9ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Issue moving a Search service between subscriptions",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/1115c9b8-1bc5-dfa1-e645-ba127d2adb27",
+    "name": "1115c9b8-1bc5-dfa1-e645-ba127d2adb27",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Issue upgrading to a new REST API Version",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/527f1ddb-f2ca-5c62-a32c-7ac1d136585d",
+    "name": "527f1ddb-f2ca-5c62-a32c-7ac1d136585d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Issue using the ARM template",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/7821f095-ee42-4c5e-cec8-48ec98fc6b56",
+    "name": "7821f095-ee42-4c5e-cec8-48ec98fc6b56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Issue using the Azure CLI or Powershell",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/9fd3b7ea-1077-bc47-56e4-0869060d26b2",
+    "name": "9fd3b7ea-1077-bc47-56e4-0869060d26b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Issue with security configuration of the service",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/f0b3f9be-abcb-8549-9ff4-b9dec3c732bd",
+    "name": "f0b3f9be-abcb-8549-9ff4-b9dec3c732bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / Issue indexing vectors with REST API",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/f437c706-e8f3-85f1-e2ee-6c3678c18abe",
+    "name": "f437c706-e8f3-85f1-e2ee-6c3678c18abe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / Issue querying index with vector or hybrid search",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/4cc0a060-c449-8c6b-9e65-6aa51c6c9167",
+    "name": "4cc0a060-c449-8c6b-9e65-6aa51c6c9167",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / Issue with Index Projections",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/35711214-8119-952c-65ca-341602333012",
+    "name": "35711214-8119-952c-65ca-341602333012",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / Issue with Integrated Vectorization at query time",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/94ecea18-7af7-3b3b-f9e4-31b0f8871780",
+    "name": "94ecea18-7af7-3b3b-f9e4-31b0f8871780",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / Issue with Integrated Vectorization while indexing",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/2fbdd3a7-4359-3017-689a-210f0b055331",
+    "name": "2fbdd3a7-4359-3017-689a-210f0b055331",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / Issue with Vector or Hybrid Search Configuration",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/a2165b80-435c-49ad-7e86-85a057d21f41",
+    "name": "a2165b80-435c-49ad-7e86-85a057d21f41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / Issue with Vector Search integration with external features",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/b3d97370-25a8-7266-3852-b1ca97b4cb6f",
+    "name": "b3d97370-25a8-7266-3852-b1ca97b4cb6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / I’m not getting the vector/hybrid search results I expected",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/1a4f4e5f-3259-7176-82d8-fde1c752ca46",
+    "name": "1a4f4e5f-3259-7176-82d8-fde1c752ca46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / My vector or hybrid search results are not in the expected order",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/a9bf49b5-f35e-3c45-eb26-90496b8da251",
+    "name": "a9bf49b5-f35e-3c45-eb26-90496b8da251",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vector Search / Vector queries are consistently slow",
+    "id": "/providers/Microsoft.Support/services/1b9679f1-9cb9-a8db-549e-2fcdfbb89e7c/problemClassifications/06021433-1074-1d2c-1201-fe1340cf4942",
+    "name": "06021433-1074-1d2c-1201-fe1340cf4942",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

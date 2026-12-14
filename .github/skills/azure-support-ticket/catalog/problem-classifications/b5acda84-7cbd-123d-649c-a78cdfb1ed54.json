@@ -1,0 +1,14 @@
+[
+  {
+    "displayName": "Technical issue deploying agent",
+    "id": "/providers/Microsoft.Support/services/b5acda84-7cbd-123d-649c-a78cdfb1ed54/problemClassifications/efd69e3b-4174-69aa-1b30-d514ea384d25",
+    "name": "efd69e3b-4174-69aa-1b30-d514ea384d25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Technical issue using agent",
+    "id": "/providers/Microsoft.Support/services/b5acda84-7cbd-123d-649c-a78cdfb1ed54/problemClassifications/01a77ae2-61c9-30ca-daa6-38c784e83a37",
+    "name": "01a77ae2-61c9-30ca-daa6-38c784e83a37",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

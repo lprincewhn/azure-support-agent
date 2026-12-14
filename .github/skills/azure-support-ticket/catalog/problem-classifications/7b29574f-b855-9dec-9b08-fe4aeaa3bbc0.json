@@ -1,0 +1,188 @@
+[
+  {
+    "displayName": "Configuration and Setup / Azure Monitor alerts didn't fire",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/7376da38-0cd9-bb56-0746-ddd1c1c7710e",
+    "name": "7376da38-0cd9-bb56-0746-ddd1c1c7710e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure Gateway Load Balancer",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/761139ae-ffe8-419c-c1fa-4b2ee6d1b284",
+    "name": "761139ae-ffe8-419c-c1fa-4b2ee6d1b284",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Configure load distribution",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/b7c4b4c1-79fb-2244-1bde-1aa0482423c9",
+    "name": "b7c4b4c1-79fb-2244-1bde-1aa0482423c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Cross-region Load Balancer",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/c58862fb-c995-23d0-1d07-5be0edc39fc8",
+    "name": "c58862fb-c995-23d0-1d07-5be0edc39fc8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Health Probe",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/3a8cce03-d599-05c4-90b2-39c7e341f520",
+    "name": "3a8cce03-d599-05c4-90b2-39c7e341f520",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Inbound NAT rules",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/a718e456-727f-1b48-1d5d-19f30efe2705",
+    "name": "a718e456-727f-1b48-1d5d-19f30efe2705",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Load Balancer logs",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/4a5bab05-df0f-9de2-71c0-32a4290ac92f",
+    "name": "4a5bab05-df0f-9de2-71c0-32a4290ac92f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Metrics",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/09ce8f80-d44c-c226-d564-679be12878bb",
+    "name": "09ce8f80-d44c-c226-d564-679be12878bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Outbound rules",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/91c2fda6-e021-9e91-83e5-33a851918595",
+    "name": "91c2fda6-e021-9e91-83e5-33a851918595",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / RHC status",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/eb19d660-28cb-bb50-f793-10f484a7f958",
+    "name": "eb19d660-28cb-bb50-f793-10f484a7f958",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / SKU mismatch issues",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/8952f777-7b12-87dd-7a78-36acda3648f2",
+    "name": "8952f777-7b12-87dd-7a78-36acda3648f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity-Inbound / Cannot connect to a specific port",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/3da15326-1548-e06b-f6f7-98094708f7eb",
+    "name": "3da15326-1548-e06b-f6f7-98094708f7eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity-Inbound / Cannot connect to Frontend IP configuration",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/2b63ee10-386f-840b-5948-168bd69b7fcc",
+    "name": "2b63ee10-386f-840b-5948-168bd69b7fcc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity-Inbound / Cannot Connect to Gateway Load Balancer",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/c7fd418f-40cc-d5bb-e1f1-e4146b7fb7e4",
+    "name": "c7fd418f-40cc-d5bb-e1f1-e4146b7fb7e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity-Inbound / Issues with inbound connectivity to Global Frontend",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/923cc8d1-ea08-5aaf-63f4-0e83f0b7ab65",
+    "name": "923cc8d1-ea08-5aaf-63f4-0e83f0b7ab65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity-Outbound / Cannot connect to Internet",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/1f4b67cf-294f-3fa6-8577-13cd6bfca5d1",
+    "name": "1f4b67cf-294f-3fa6-8577-13cd6bfca5d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity-Outbound / Issues with outbound connectivity to Global Frontend",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/12ad73b5-13c9-e267-d351-e90218429572",
+    "name": "12ad73b5-13c9-e267-d351-e90218429572",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity-Outbound / No outbound connectivity from Backend Pool",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/7cc06f90-ae93-1daa-da72-b5ebd7d602cb",
+    "name": "7cc06f90-ae93-1daa-da72-b5ebd7d602cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity-Outbound / SNAT port exhaustion",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/a37b9036-3605-8de8-1004-06002d565c77",
+    "name": "a37b9036-3605-8de8-1004-06002d565c77",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Add or remove load balanced resources",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/bbfbfb84-a5c8-d5a9-f980-c04a91cdad8d",
+    "name": "bbfbfb84-a5c8-d5a9-f980-c04a91cdad8d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cannot delete Load Balancer",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/879d9796-2f86-113f-c0a6-51aeff1c3ac4",
+    "name": "879d9796-2f86-113f-c0a6-51aeff1c3ac4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cross-region Load Balancer",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/1313da47-a252-e1fc-a0e0-34d54a90d12d",
+    "name": "1313da47-a252-e1fc-a0e0-34d54a90d12d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Health probe failures",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/0e88400d-eed7-bb41-de2f-dad5da9e9ecc",
+    "name": "0e88400d-eed7-bb41-de2f-dad5da9e9ecc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Network Insights",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/fab45700-a8ff-910c-6e0e-bfec172cbee8",
+    "name": "fab45700-a8ff-910c-6e0e-bfec172cbee8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Resource in failed state",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/18819394-e782-0fb1-88f8-7f699d37740f",
+    "name": "18819394-e782-0fb1-88f8-7f699d37740f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Upgrade from Basic to Standard",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/2ee63ee6-5a5c-c2f3-3e7b-28773146bd22",
+    "name": "2ee63ee6-5a5c-c2f3-3e7b-28773146bd22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "No connectivity to backend pool / Intermittent connectivity",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/685c9000-aba0-0857-373b-f79873d82dea",
+    "name": "685c9000-aba0-0857-373b-f79873d82dea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "No connectivity to backend pool / Loss of connectivity after being put behind by a load balancer",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/dc4dc241-bd2d-32b5-efda-2ae8111656fd",
+    "name": "dc4dc241-bd2d-32b5-efda-2ae8111656fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "No connectivity to backend pool / Sudden loss of connectivity without any configuration changes",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/5219f774-f9b6-4408-ccf6-1d23310d2abd",
+    "name": "5219f774-f9b6-4408-ccf6-1d23310d2abd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Load distribution issues",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/803daf7d-10a2-3759-6b49-d836bb6a56d2",
+    "name": "803daf7d-10a2-3759-6b49-d836bb6a56d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Load distribution issues with Cross-region Load Balancer",
+    "id": "/providers/Microsoft.Support/services/7b29574f-b855-9dec-9b08-fe4aeaa3bbc0/problemClassifications/ef1ce033-d415-34d1-8b57-5933a4aef5d2",
+    "name": "ef1ce033-d415-34d1-8b57-5933a4aef5d2",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

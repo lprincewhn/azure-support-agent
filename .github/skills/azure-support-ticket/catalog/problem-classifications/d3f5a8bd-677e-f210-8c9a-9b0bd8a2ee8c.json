@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Creating and configuring a Defender EASM resource",
+    "id": "/providers/Microsoft.Support/services/d3f5a8bd-677e-f210-8c9a-9b0bd8a2ee8c/problemClassifications/d0fd347a-5a00-20f8-6652-58709672d06e",
+    "name": "d0fd347a-5a00-20f8-6652-58709672d06e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dashboards",
+    "id": "/providers/Microsoft.Support/services/d3f5a8bd-677e-f210-8c9a-9b0bd8a2ee8c/problemClassifications/b768c0cc-1352-59a0-d793-3b16c785b36a",
+    "name": "b768c0cc-1352-59a0-d793-3b16c785b36a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing and Curating Asset Inventory",
+    "id": "/providers/Microsoft.Support/services/d3f5a8bd-677e-f210-8c9a-9b0bd8a2ee8c/problemClassifications/d4391f7f-0c8e-ee9d-b6b5-f30e328dd0b3",
+    "name": "d4391f7f-0c8e-ee9d-b6b5-f30e328dd0b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Asset Discovery",
+    "id": "/providers/Microsoft.Support/services/d3f5a8bd-677e-f210-8c9a-9b0bd8a2ee8c/problemClassifications/c968b632-d183-da41-17a1-a01a0e3249e0",
+    "name": "c968b632-d183-da41-17a1-a01a0e3249e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Troubleshooting",
+    "id": "/providers/Microsoft.Support/services/d3f5a8bd-677e-f210-8c9a-9b0bd8a2ee8c/problemClassifications/cbf589cc-954a-659d-4f8a-8338a4707297",
+    "name": "cbf589cc-954a-659d-4f8a-8338a4707297",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

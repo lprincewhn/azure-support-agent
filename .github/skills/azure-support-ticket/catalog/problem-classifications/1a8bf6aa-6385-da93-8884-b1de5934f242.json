@@ -1,0 +1,248 @@
+[
+  {
+    "displayName": "Analyze documents with prebuilt models / Accuracy or quality of the results",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/1bbaa489-c335-c71b-d362-0177afae8a0d",
+    "name": "1bbaa489-c335-c71b-d362-0177afae8a0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze documents with prebuilt models / Data input requirement on file types, sizes, or resolution",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/96dd35e8-9d99-9b46-584c-a6a3e6565ef9",
+    "name": "96dd35e8-9d99-9b46-584c-a6a3e6565ef9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze documents with prebuilt models / Fields are not extracted",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/9de366fd-d2f4-7a6c-b301-1fa226e333c8",
+    "name": "9de366fd-d2f4-7a6c-b301-1fa226e333c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze documents with prebuilt models / High latency or low performance",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/7c7cc5f3-74fe-6d9b-9d89-985a95066b20",
+    "name": "7c7cc5f3-74fe-6d9b-9d89-985a95066b20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze documents with prebuilt models / Unable to read PDF",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/91fc4a58-51a3-7ef6-9137-a385940520d1",
+    "name": "91fc4a58-51a3-7ef6-9137-a385940520d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API Errors and Exceptions / HTTP 400 Invalid Request",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/6787bbb6-e851-5e47-e630-5455b0c4e641",
+    "name": "6787bbb6-e851-5e47-e630-5455b0c4e641",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API Errors and Exceptions / HTTP 401 Authentication or key issues",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/6ca04228-8ff6-0e9e-69b8-7113257f30b6",
+    "name": "6ca04228-8ff6-0e9e-69b8-7113257f30b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API Errors and Exceptions / HTTP 403 Forbidden or Quota Exceeded",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/0294af83-231e-4631-74f6-f49150d9f846",
+    "name": "0294af83-231e-4631-74f6-f49150d9f846",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API Errors and Exceptions / HTTP 404 Operation or Model Not Found",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/ac6c5111-3d37-f15e-81d3-d2a907dc398e",
+    "name": "ac6c5111-3d37-f15e-81d3-d2a907dc398e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API Errors and Exceptions / HTTP 408 Timeout errors",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/552c8e57-dc19-6280-38dc-7911a4dbcac4",
+    "name": "552c8e57-dc19-6280-38dc-7911a4dbcac4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API Errors and Exceptions / HTTP 429 Rate Limit Exceeded",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/73cf9ae8-2631-23e4-07d0-bc36595e9199",
+    "name": "73cf9ae8-2631-23e4-07d0-bc36595e9199",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API Errors and Exceptions / HTTP 500 or 503 Internal Server Error",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/520c24ab-ab2b-7256-c6f7-72b8e7a1806c",
+    "name": "520c24ab-ab2b-7256-c6f7-72b8e7a1806c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Form Recognizer Containers / Deploy and run container",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/5bc1d532-9ff8-0182-424a-c4ae07b7a4a3",
+    "name": "5bc1d532-9ff8-0182-424a-c4ae07b7a4a3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Form Recognizer Containers / Setup and configuration",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/3ad356d4-706c-d1e3-bf71-9b082e4fc36d",
+    "name": "3ad356d4-706c-d1e3-bf71-9b082e4fc36d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Form Recognizer Studio / Resources or Models not showing",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/ddd6ac30-1c34-f89b-37b4-1e84e2b7e3d8",
+    "name": "ddd6ac30-1c34-f89b-37b4-1e84e2b7e3d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Form Recognizer Studio / Unable to sign in or access studio",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/309d323c-bff8-e945-aa6f-9ca9ddb4eb72",
+    "name": "309d323c-bff8-e945-aa6f-9ca9ddb4eb72",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model management / Compose model",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/0f34f306-befe-e407-eb04-f2f41943ac1a",
+    "name": "0f34f306-befe-e407-eb04-f2f41943ac1a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model management / Copy, Backup, or Export model",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/e1ec6820-ccf3-fd2f-50a7-5dbf09d7abe1",
+    "name": "e1ec6820-ccf3-fd2f-50a7-5dbf09d7abe1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Model management / High latency or low performance",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/d32928e3-1774-28fd-0d5e-e7593e294963",
+    "name": "d32928e3-1774-28fd-0d5e-e7593e294963",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pricing / Help me validate my usage",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/85ea7aae-d7bb-5444-9269-1d6625750a95",
+    "name": "85ea7aae-d7bb-5444-9269-1d6625750a95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pricing / How do I change pricing plans?",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/20b14c5b-a542-1c2d-0278-e1e8782d9cb6",
+    "name": "20b14c5b-a542-1c2d-0278-e1e8782d9cb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pricing / Price too high",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/7c681606-14ab-b5fa-eb64-3f4a0de9f659",
+    "name": "7c681606-14ab-b5fa-eb64-3f4a0de9f659",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy and responsible use of AI / Data privacy",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/d922b29f-4c14-c5ee-6cc0-388779334883",
+    "name": "d922b29f-4c14-c5ee-6cc0-388779334883",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy and responsible use of AI / GDPR compliance",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/f1218ce0-902a-1303-99c7-6af901a4931b",
+    "name": "f1218ce0-902a-1303-99c7-6af901a4931b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy and responsible use of AI / ISO, HIPAA, PCI and other certification issues",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/d1fc8437-6f33-37e2-eb6b-8359ce8d6149",
+    "name": "d1fc8437-6f33-37e2-eb6b-8359ce8d6149",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy and responsible use of AI / Responsible AI",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/cb11b8c9-a2a2-db0a-7c5d-c7ee78eb580f",
+    "name": "cb11b8c9-a2a2-db0a-7c5d-c7ee78eb580f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and enterprise readiness / Identity based access",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/02138353-2023-6c27-921f-ca69aea7b7c6",
+    "name": "02138353-2023-6c27-921f-ca69aea7b7c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and enterprise readiness / Key based access",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/f5a7d639-1628-63b5-f892-e7b4daef7dea",
+    "name": "f5a7d639-1628-63b5-f892-e7b4daef7dea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and enterprise readiness / Least privileged access",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/58dfd1c5-026e-e082-f337-d8073e68caf7",
+    "name": "58dfd1c5-026e-e082-f337-d8073e68caf7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and enterprise readiness / Local labeling",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/c939a492-4d14-0a44-4334-48174d4a0fee",
+    "name": "c939a492-4d14-0a44-4334-48174d4a0fee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and enterprise readiness / Private endpoint",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/916ccfae-80ed-9d2d-0113-42eb7b8dfe30",
+    "name": "916ccfae-80ed-9d2d-0113-42eb7b8dfe30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and enterprise readiness / Virtual Network",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/8294353c-af8a-4595-9633-60aa45b7bde7",
+    "name": "8294353c-af8a-4595-9633-60aa45b7bde7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Train custom model / Can't access files for training",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/cd7b95e5-f5fb-20a8-aed9-8cec8f8c852f",
+    "name": "cd7b95e5-f5fb-20a8-aed9-8cec8f8c852f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Train custom model / Create a training dataset",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/208c402d-6818-c457-a9da-5b1f1d037cd7",
+    "name": "208c402d-6818-c457-a9da-5b1f1d037cd7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Train custom model / Data input requirement on file types, sizes, or resolution",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/fe3af568-b96d-9792-dfae-937d9ceb9f59",
+    "name": "fe3af568-b96d-9792-dfae-937d9ceb9f59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Train custom model / Getting started with training a custom model",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/cf0a95dc-b699-2cc1-7584-3da0475513b6",
+    "name": "cf0a95dc-b699-2cc1-7584-3da0475513b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Train custom model / I can't label my data",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/00649923-d724-e237-ecaf-78111c749e0c",
+    "name": "00649923-d724-e237-ecaf-78111c749e0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Train custom model / Low accuracy during training",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/d44ebd99-7e16-4fc9-2b3c-9fbe83afe8ff",
+    "name": "d44ebd99-7e16-4fc9-2b3c-9fbe83afe8ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Train custom model / Low confidence score during prediction",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/76adc820-ebea-dc28-61e7-035cce2504d4",
+    "name": "76adc820-ebea-dc28-61e7-035cce2504d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Train custom model / Setup and configuration of labelling project",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/fe37a4dd-572a-750a-de53-9f8fe6e2826f",
+    "name": "fe37a4dd-572a-750a-de53-9f8fe6e2826f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Train custom model / Unable to read PDF",
+    "id": "/providers/Microsoft.Support/services/1a8bf6aa-6385-da93-8884-b1de5934f242/problemClassifications/dc0f81d7-01e3-ca5b-e9dc-536b027f1f7e",
+    "name": "dc0f81d7-01e3-ca5b-e9dc-536b027f1f7e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

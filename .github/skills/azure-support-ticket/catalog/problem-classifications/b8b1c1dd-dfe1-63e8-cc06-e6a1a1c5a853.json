@@ -1,0 +1,350 @@
+[
+  {
+    "displayName": "ADR integration with certificate management (preview)",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/7701cfc1-c0c0-f011-bbd3-7c1e52670273",
+    "name": "7701cfc1-c0c0-f011-bbd3-7c1e52670273",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Security Center / Alerts",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/da349bd0-a641-ba0c-e087-5217581e9a57",
+    "name": "da349bd0-a641-ba0c-e087-5217581e9a57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Security Center / Recommendations",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/19cdd6a6-bb46-eda1-40c2-a56c90bcc37c",
+    "name": "19cdd6a6-bb46-eda1-40c2-a56c90bcc37c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Security Center / Security agents and SDK",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/12ee6fcc-a521-4684-c3ab-0b04c11a36c2",
+    "name": "12ee6fcc-a521-4684-c3ab-0b04c11a36c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Security Center / Setup and configuration",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/78ad65e7-3c8c-7164-7465-3d8dc42f266a",
+    "name": "78ad65e7-3c8c-7164-7465-3d8dc42f266a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Bulk export or import device identities",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/a90e8f36-7e3f-eb0b-8ff3-51a15678efe8",
+    "name": "a90e8f36-7e3f-eb0b-8ff3-51a15678efe8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Certificates",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/64c3de4e-da0e-0dde-f71e-5968274e0021",
+    "name": "64c3de4e-da0e-0dde-f71e-5968274e0021",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / CLI or Powershell",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/8d70c58f-d318-d1b1-e193-2739c376025d",
+    "name": "8d70c58f-d318-d1b1-e193-2739c376025d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Device Explorer",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/1c2a171f-58fd-5f84-c986-9a5f6cb8be5e",
+    "name": "1c2a171f-58fd-5f84-c986-9a5f6cb8be5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / I'm having issues with manual failover",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/8bbdab50-4f49-8135-c7e4-9ec9c3160667",
+    "name": "8bbdab50-4f49-8135-c7e4-9ec9c3160667",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Issue with ARM deployment",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/078dedca-485e-179d-4373-dfe657a8d906",
+    "name": "078dedca-485e-179d-4373-dfe657a8d906",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Issue with authentication (SAS or AAD), TLS support, or certificates",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/eb079503-965b-d51b-46d6-d5ecd413b9c0",
+    "name": "eb079503-965b-d51b-46d6-d5ecd413b9c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Issue with Portal or CLI",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/85c608c2-cc06-00a3-15b1-c8bcf11f76a6",
+    "name": "85c608c2-cc06-00a3-15b1-c8bcf11f76a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Issues with configuring IP filters",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/b4edf866-332a-8022-0300-207bf6c7f36a",
+    "name": "b4edf866-332a-8022-0300-207bf6c7f36a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Managed Identity configuration",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/7c89c01e-c859-bf46-4de9-16c8c420d98a",
+    "name": "7c89c01e-c859-bf46-4de9-16c8c420d98a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Metrics, diagnostic logs, and alerts",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/0f64ab11-83d1-a1b1-b822-35330fc3c049",
+    "name": "0f64ab11-83d1-a1b1-b822-35330fc3c049",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / TLS Root Certificate Changes",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/be1216c9-1497-29b7-410d-561640cae13e",
+    "name": "be1216c9-1497-29b7-410d-561640cae13e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "IoT Hub management / Using REST APIs directly",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/792db6e1-1c1d-8258-2562-fe0fa5515e31",
+    "name": "792db6e1-1c1d-8258-2562-fe0fa5515e31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Is IoT Hub down? (e.g. errors 500 or 503)",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/b9d582b3-055a-1ed1-9029-e0585216424d",
+    "name": "b9d582b3-055a-1ed1-9029-e0585216424d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with C2D messages or D2C telemetry / Cloud-to-device (C2D) messages failing or timing out",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/513d227b-50f1-bd2f-50ef-a8cb9bbfe604",
+    "name": "513d227b-50f1-bd2f-50ef-a8cb9bbfe604",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with C2D messages or D2C telemetry / Device-to-cloud (D2C) telemetry failing",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/d780065e-7402-f44d-f5f3-f03b939e1250",
+    "name": "d780065e-7402-f44d-f5f3-f03b939e1250",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with C2D messages or D2C telemetry / Direct methods failing or timing out",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/39c7dd62-4536-8f00-b1f1-35d451a52b0a",
+    "name": "39c7dd62-4536-8f00-b1f1-35d451a52b0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with quota and throttling / I need a quota increase",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/eb30ca09-ea25-ab9c-36af-b3cf5aa69016",
+    "name": "eb30ca09-ea25-ab9c-36af-b3cf5aa69016",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with quota and throttling / Issues with changing SKU tiers or adding units",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/837daa60-6c31-bd40-ed72-3be8d89c0d20",
+    "name": "837daa60-6c31-bd40-ed72-3be8d89c0d20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with quota and throttling / Not sure why I'm getting throttled (429 errors)",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/24fe48af-b4e6-de0c-022a-146b77f98bc0",
+    "name": "24fe48af-b4e6-de0c-022a-146b77f98bc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device connectivity / Authentication errors",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/d5c333d1-7062-a723-a774-82080b971bbb",
+    "name": "d5c333d1-7062-a723-a774-82080b971bbb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device connectivity / Connect a device to IoT Hub",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/a14c0759-b902-6201-1bb4-ef5272a598a1",
+    "name": "a14c0759-b902-6201-1bb4-ef5272a598a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device connectivity / Connecting 3rd party devices via MQTT",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/167b3a96-155d-bb12-9143-4bbac18814b7",
+    "name": "167b3a96-155d-bb12-9143-4bbac18814b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device connectivity / Device Status",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/db4aa692-45aa-316f-d0b9-3e66888f2786",
+    "name": "db4aa692-45aa-316f-d0b9-3e66888f2786",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device connectivity / Device Streams",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/1be0753a-2f25-b5f7-ae6c-667beb0a0b3d",
+    "name": "1be0753a-2f25-b5f7-ae6c-667beb0a0b3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device connectivity / Getting an authorization error when trying to connect",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/1ed926ea-fdda-407e-b99d-5e8ae6dcbebf",
+    "name": "1ed926ea-fdda-407e-b99d-5e8ae6dcbebf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device connectivity / Jobs",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/9dd8b9d4-3a29-5850-e428-91db30ba86d5",
+    "name": "9dd8b9d4-3a29-5850-e428-91db30ba86d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device connectivity / My devices disconnected unexpectedly",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/5d05b2e1-5d0f-fd66-c1db-c7c5b7808a5e",
+    "name": "5d05b2e1-5d0f-fd66-c1db-c7c5b7808a5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device connectivity / My problem isn't listed",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/e5da8ecb-f9ca-5a0a-4b04-390e95856bcc",
+    "name": "e5da8ecb-f9ca-5a0a-4b04-390e95856bcc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device management / Can't create, update, or delete devices",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/b1f9871b-e8b7-819c-7889-be467cd13d8b",
+    "name": "b1f9871b-e8b7-819c-7889-be467cd13d8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device management / File uploads",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/45685e74-65ff-4fc5-f6cd-98548c467cec",
+    "name": "45685e74-65ff-4fc5-f6cd-98548c467cec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device management / Issues with twin reads or updates",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/8775bd63-d2e3-9310-8779-40ce06a0d871",
+    "name": "8775bd63-d2e3-9310-8779-40ce06a0d871",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with device management / Twin query failing or giving wrong results",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/46b3b301-d0f5-667b-4060-4521ece3b039",
+    "name": "46b3b301-d0f5-667b-4060-4521ece3b039",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Blob Storage",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/3ca8467a-608e-dfad-75b5-e3630f355e2f",
+    "name": "3ca8467a-608e-dfad-75b5-e3630f355e2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Built-in Endpoint",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/a3d2cbb9-3b46-fa82-7ef4-ab0fc64b5f6b",
+    "name": "a3d2cbb9-3b46-fa82-7ef4-ab0fc64b5f6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Endpoint shows Unhealthy, Unavailable or Dead",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/4b404ffe-2860-10b1-bf29-916e511d02f4",
+    "name": "4b404ffe-2860-10b1-bf29-916e511d02f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Event Hubs",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/8775b3d8-c2e1-a94b-9589-5747a5b3ebfb",
+    "name": "8775b3d8-c2e1-a94b-9589-5747a5b3ebfb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Functions",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/fdfb1bd9-c778-0a7e-3d97-70202bff4b59",
+    "name": "fdfb1bd9-c778-0a7e-3d97-70202bff4b59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Hybrid Connections",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/a437c410-7986-2e16-3676-a3b29b094f74",
+    "name": "a437c410-7986-2e16-3676-a3b29b094f74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / I'm having issues with getting events using Event Grid",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/e1d7c5de-9879-9744-f811-b1dfbca0b7a3",
+    "name": "e1d7c5de-9879-9744-f811-b1dfbca0b7a3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / I'm seeing duplicate messages",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/43188ec5-8929-5dad-5f6e-78dc5dae7370",
+    "name": "43188ec5-8929-5dad-5f6e-78dc5dae7370",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / I'm seeing high latency with routing",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/34541dd5-c79f-1e73-da94-3d2a56be99e3",
+    "name": "34541dd5-c79f-1e73-da94-3d2a56be99e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / I’m unable to create or update a new custom endpoint",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/98159f77-d56f-d09c-f0cd-99c1657623c8",
+    "name": "98159f77-d56f-d09c-f0cd-99c1657623c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Logic Apps",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/c73a39f3-cb9d-db54-50ef-0e2c163f792a",
+    "name": "c73a39f3-cb9d-db54-50ef-0e2c163f792a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / My telemetry messages aren't getting routed",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/b2f64929-2983-bacb-4334-da0a1ab20a32",
+    "name": "b2f64929-2983-bacb-4334-da0a1ab20a32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Service Bus Queues",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/9d76e9dd-ace5-e3b6-1071-67616d4d0f2d",
+    "name": "9d76e9dd-ace5-e3b6-1071-67616d4d0f2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Service Bus Topics",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/a9e5b009-9579-94d6-e43e-67998ba7ece2",
+    "name": "a9e5b009-9579-94d6-e43e-67998ba7ece2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Storage Queues",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/266af7fe-8fac-bbbf-006d-5aeaff6abe05",
+    "name": "266af7fe-8fac-bbbf-006d-5aeaff6abe05",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with routing or Event Grid / Web Hooks",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/ecd68132-814a-3cc5-b215-67302b27fee8",
+    "name": "ecd68132-814a-3cc5-b215-67302b27fee8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create or delete IoT hub / ARM templates",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/978d16f2-e884-063e-74e4-8ca222ed1f8e",
+    "name": "978d16f2-e884-063e-74e4-8ca222ed1f8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create or delete IoT hub / CLI",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/28f514e4-92f0-30c3-e1cf-21e66a41b5da",
+    "name": "28f514e4-92f0-30c3-e1cf-21e66a41b5da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create or delete IoT hub / REST APIs or Service SDK",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/49fabedf-6f17-1972-5ff0-95fa203e039d",
+    "name": "49fabedf-6f17-1972-5ff0-95fa203e039d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create or delete IoT hub / Using the portal",
+    "id": "/providers/Microsoft.Support/services/b8b1c1dd-dfe1-63e8-cc06-e6a1a1c5a853/problemClassifications/4b621278-f29b-de4c-346c-76f7f98b7f25",
+    "name": "4b621278-f29b-de4c-346c-76f7f98b7f25",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

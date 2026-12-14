@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "REST API issues",
+    "id": "/providers/Microsoft.Support/services/fb7709dd-65a6-1771-8c35-ada550fc81cb/problemClassifications/3e8b80f7-982f-fdaa-6fd4-8e97ce7a8a8d",
+    "name": "3e8b80f7-982f-fdaa-6fd4-8e97ce7a8a8d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to add a Member",
+    "id": "/providers/Microsoft.Support/services/fb7709dd-65a6-1771-8c35-ada550fc81cb/problemClassifications/e310a4cc-46c9-61f3-c38b-5f652af1e2de",
+    "name": "e310a4cc-46c9-61f3-c38b-5f652af1e2de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create or edit Service Group",
+    "id": "/providers/Microsoft.Support/services/fb7709dd-65a6-1771-8c35-ada550fc81cb/problemClassifications/0eff6312-558b-424a-faa4-45ace6396feb",
+    "name": "0eff6312-558b-424a-faa4-45ace6396feb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to move a Service Group or Member",
+    "id": "/providers/Microsoft.Support/services/fb7709dd-65a6-1771-8c35-ada550fc81cb/problemClassifications/2d5f3f85-e29e-7fa3-aa1a-e1b4c027c50f",
+    "name": "2d5f3f85-e29e-7fa3-aa1a-e1b4c027c50f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to remove a Service Group or Member",
+    "id": "/providers/Microsoft.Support/services/fb7709dd-65a6-1771-8c35-ada550fc81cb/problemClassifications/c77a484e-539c-2cba-c92c-3f4dc4c011cf",
+    "name": "c77a484e-539c-2cba-c92c-3f4dc4c011cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to view Service Group or Members",
+    "id": "/providers/Microsoft.Support/services/fb7709dd-65a6-1771-8c35-ada550fc81cb/problemClassifications/87e1434a-b49f-69a2-5f91-0fbec19ebf93",
+    "name": "87e1434a-b49f-69a2-5f91-0fbec19ebf93",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

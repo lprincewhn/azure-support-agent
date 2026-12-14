@@ -1,0 +1,1634 @@
+[
+  {
+    "displayName": "AI and Machine Learning / AI Playground, AI Functions, and AI Gateway issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ba901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "ba901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI and Machine Learning / Classic machine learning model problems ",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/6ac20cba-ed2f-7a1a-2e22-5c6448bb26ba",
+    "name": "6ac20cba-ed2f-7a1a-2e22-5c6448bb26ba",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI and Machine Learning / Deep learning and distributed training problems",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ec1bf12e-9f5b-8d3a-4822-a9c850a23605",
+    "name": "ec1bf12e-9f5b-8d3a-4822-a9c850a23605",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI and Machine Learning / Generative AI and foundation models and applications issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/bd901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "bd901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI and Machine Learning / GPU-enabled compute issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c0901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "c0901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI and Machine Learning / MLflow failures",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/2af6bbb0-4e9e-f6b6-b23a-36fcd49a1384",
+    "name": "2af6bbb0-4e9e-f6b6-b23a-36fcd49a1384",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI and Machine Learning / Mosaic AI model serving deployment failures",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/0453d796-aca7-ff7a-6ba3-19a5e17f25cc",
+    "name": "0453d796-aca7-ff7a-6ba3-19a5e17f25cc",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI and Machine Learning / Mosaic AI model serving features availability",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c3901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "c3901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI and Machine Learning / Mosaic AI model serving query failures",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c6901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "c6901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AI and Machine Learning / Vector search issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c9901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "c9901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Apache Spark and Databricks Runtime (DBR) / Databricks runtime issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/0e911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "0e911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Apache Spark and Databricks Runtime (DBR) / Driver and executor node health and errors",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/25911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "25911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Apache Spark and Databricks Runtime (DBR) / Spark Core coding and configuration (Python, Scala, R)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/b116b8da-31f3-a5eb-afd3-667a6c0b5130",
+    "name": "b116b8da-31f3-a5eb-afd3-667a6c0b5130",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Apache Spark and Databricks Runtime (DBR) / Spark SQL and dataframe development",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f3dab812-bcb8-80b8-13ce-51c8303a37b2",
+    "name": "f3dab812-bcb8-80b8-13ce-51c8303a37b2",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Apache Spark and Databricks Runtime (DBR) / Spark Streaming coding and configuration (Structured Streaming)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/248a69ac-7ce9-8b33-868a-315d3559dcb1",
+    "name": "248a69ac-7ce9-8b33-868a-315d3559dcb1",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Apache Spark and Databricks Runtime (DBR) / Spark UI access, responsiveness, and usage",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/de7acfd6-32ac-9645-a5b4-c3898283004a",
+    "name": "de7acfd6-32ac-9645-a5b4-c3898283004a",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing / Budgets management",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/a2901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "a2901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing / Cost analysis and pricing",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c48405ec-0e27-bc3b-519a-b3884ae3cbf8",
+    "name": "c48405ec-0e27-bc3b-519a-b3884ae3cbf8",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing / Tags",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/3e6885b3-7b21-cb2d-3258-2bd470fcb122",
+    "name": "3e6885b3-7b21-cb2d-3258-2bd470fcb122",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business Intelligence / AI BI administration",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ff901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "ff901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business Intelligence / Dashboards",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/1c911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "1c911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business Intelligence / Genie space",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/02911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "02911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Classic compute configurations and access modes",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/71230306-ea3c-d4e7-fd2f-52393b9112e1",
+    "name": "71230306-ea3c-d4e7-fd2f-52393b9112e1",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Classic compute launch failure due to other errors",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/482bd735-8c3d-71b2-c777-f940638106ff",
+    "name": "482bd735-8c3d-71b2-c777-f940638106ff",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Classic compute performance issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/74174d09-6e06-47e7-a5ff-ca3e9322ace3",
+    "name": "74174d09-6e06-47e7-a5ff-ca3e9322ace3",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Compute policy issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/cf8dbd5a-fc23-022a-9c28-0c00981015d6",
+    "name": "cf8dbd5a-fc23-022a-9c28-0c00981015d6",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Databricks Container Services (DCS) issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c41d3737-a1d5-bde5-debd-ffed5d353205",
+    "name": "c41d3737-a1d5-bde5-debd-ffed5d353205",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Init script failure during classic compute launch",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f0bbf466-81bc-2181-9b14-6fe45dc5bd44",
+    "name": "f0bbf466-81bc-2181-9b14-6fe45dc5bd44",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Launch failure due to cloud provider issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/a5901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "a5901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Launch failure due to quota issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/489787b7-54bd-3ff6-5806-913c62ab7976",
+    "name": "489787b7-54bd-3ff6-5806-913c62ab7976",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Network configuration, network check, and bootstrap errors",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/5e80f678-b880-d02f-51cd-c8a2ea28459b",
+    "name": "5e80f678-b880-d02f-51cd-c8a2ea28459b",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Sizing or auto scaling",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/be0bcaa7-02b0-fc53-2ed8-b26e60c5ddeb",
+    "name": "be0bcaa7-02b0-fc53-2ed8-b26e60c5ddeb",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Slow classic compute launch",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/71f39493-50aa-c073-3876-cd89a1e017e4",
+    "name": "71f39493-50aa-c073-3876-cd89a1e017e4",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Classic Compute / Termination or Deletion",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/b528a786-4066-bc50-0d78-845c2ca08ba9",
+    "name": "b528a786-4066-bc50-0d78-845c2ca08ba9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / ADF or Airflow pipeline",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/28911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "28911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to Azure Cosmos DB",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/54ab2478-3560-0157-10a7-53f6964b5d6b",
+    "name": "54ab2478-3560-0157-10a7-53f6964b5d6b",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to Azure Synapse Analytics",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/8f53be0d-c072-ec15-00bc-5e8cdf29e831",
+    "name": "8f53be0d-c072-ec15-00bc-5e8cdf29e831",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to Oracle",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/a8901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "a8901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to other data sources and services",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f6339a43-abfe-a458-ced8-7779dbd30d32",
+    "name": "f6339a43-abfe-a458-ced8-7779dbd30d32",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to Power BI",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/cca512d2-177e-a12a-6ce3-b259492f8b98",
+    "name": "cca512d2-177e-a12a-6ce3-b259492f8b98",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to Salesforce",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ab901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "ab901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to SharePoint Online",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ae901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "ae901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to Snowflake",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/b1901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "b1901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to SQL resources",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/0de737c6-7f03-8637-58af-6a28082163f7",
+    "name": "0de737c6-7f03-8637-58af-6a28082163f7",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to Tableau",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/b4901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "b4901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Connectivity to Teradata",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/b7901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "b7901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to data sources and services / Partner Connect",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/367caa24-a782-ab4f-044f-34342aea78a9",
+    "name": "367caa24-a782-ab4f-044f-34342aea78a9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Governance (Unity Catalog) / Capture, query, and view Data Lineage",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/d63c57aa-3e98-b21d-7b39-ee090286248e",
+    "name": "d63c57aa-3e98-b21d-7b39-ee090286248e",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Governance (Unity Catalog) / Create and manage database objects (Catalog, Schema, Table, View)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c9952fcb-af0c-89d7-7278-acea29729278",
+    "name": "c9952fcb-af0c-89d7-7278-acea29729278",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Governance (Unity Catalog) / Create and manage shares for Delta Sharing",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/153f9d6d-44ae-5f59-e2ab-f83d264c8b39",
+    "name": "153f9d6d-44ae-5f59-e2ab-f83d264c8b39",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Governance (Unity Catalog) / Manage access control and privileges",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/4ab0065d-2c44-450e-b70c-633c533f926b",
+    "name": "4ab0065d-2c44-450e-b70c-633c533f926b",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Governance (Unity Catalog) / Post migration issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/db901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "db901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Governance (Unity Catalog) / Set up and manage Unity Catalog metastore",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/51e6ca12-9d57-abdd-f5dd-9b2b5ea29c8d",
+    "name": "51e6ca12-9d57-abdd-f5dd-9b2b5ea29c8d",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Warehousing / Classic or Pro SQL Warehouse",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/534e3908-807e-da6b-48c1-204cef438fae",
+    "name": "534e3908-807e-da6b-48c1-204cef438fae",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Warehousing / Issues related to Databricks SQL APIs",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/636c9cd0-96c3-b6ed-74bb-32708c3d9776",
+    "name": "636c9cd0-96c3-b6ed-74bb-32708c3d9776",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Warehousing / Photon",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/bf6ba420-b7ef-0b58-c504-43edf1e2f615",
+    "name": "bf6ba420-b7ef-0b58-c504-43edf1e2f615",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Warehousing / Query",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/15404cad-c117-e946-dbc3-e837c29a9157",
+    "name": "15404cad-c117-e946-dbc3-e837c29a9157",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Warehousing / Serverless SQL Warehouse",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/8e3f8470-8aec-3907-b134-0f17781f0855",
+    "name": "8e3f8470-8aec-3907-b134-0f17781f0855",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Warehousing / SQL Alerts",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/66f2c807-9552-6f02-579f-f7b8694cd375",
+    "name": "66f2c807-9552-6f02-579f-f7b8694cd375",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Delta Lake / Create, manage, and modify tables and schemas",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/997f8913-ac5a-fc91-1ff5-63406a9ad825",
+    "name": "997f8913-ac5a-fc91-1ff5-63406a9ad825",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Delta Lake / Manage batch workloads",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/d0dbdb22-5efe-cd93-93ac-ee5724cee6a8",
+    "name": "d0dbdb22-5efe-cd93-93ac-ee5724cee6a8",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Delta Lake / Manage incremental and streaming workloads",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/540b8c26-03d4-fae2-4509-8d5a48ef992f",
+    "name": "540b8c26-03d4-fae2-4509-8d5a48ef992f",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Delta Lake / Optimize data operations and performance",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ff6265ff-342f-e1fe-3daf-6289ebe8a5cb",
+    "name": "ff6265ff-342f-e1fe-3daf-6289ebe8a5cb",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Delta Lake / Table history, versions, and data retention",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ff2c5a9d-482d-e50e-18eb-189828d3c58a",
+    "name": "ff2c5a9d-482d-e50e-18eb-189828d3c58a",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Delta Lake / Transaction management (isolation levels, write conflicts, and concurrency control)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/fcbb47bb-6521-2631-3da8-65b4baa54d96",
+    "name": "fcbb47bb-6521-2631-3da8-65b4baa54d96",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development and Automation / Authenticating for automation",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f35d2a0c-f968-6439-1c83-0e5c5b37ae56",
+    "name": "f35d2a0c-f968-6439-1c83-0e5c5b37ae56",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development and Automation / CI-CD on Azure Databricks",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f006a31a-8698-08d8-9390-e9af4625f64f",
+    "name": "f006a31a-8698-08d8-9390-e9af4625f64f",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development and Automation / Databricks Apps",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/cc901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "cc901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development and Automation / Databricks CLI or REST API",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/a8d910bd-3058-c6b8-61d1-1c2bcc2654ad",
+    "name": "a8d910bd-3058-c6b8-61d1-1c2bcc2654ad",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development and Automation / Databricks Connect",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/04ad9931-dab8-e6a4-3e8a-8a2c6d0b1908",
+    "name": "04ad9931-dab8-e6a4-3e8a-8a2c6d0b1908",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development and Automation / Databricks SDKs",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/71db408d-30ad-886e-2120-aa7aec45ff61",
+    "name": "71db408d-30ad-886e-2120-aa7aec45ff61",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development and Automation / Git folders",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/24c837f4-83a9-8234-6850-3648ceba03ab",
+    "name": "24c837f4-83a9-8234-6850-3648ceba03ab",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development and Automation / Infrastructure as Code (IaC)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/9d86cd90-2450-990b-dcf8-abffd0d88610",
+    "name": "9d86cd90-2450-990b-dcf8-abffd0d88610",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development and Automation / SQL drivers and tools",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/d41ad410-c843-ca70-7f04-98c3058f0d17",
+    "name": "d41ad410-c843-ca70-7f04-98c3058f0d17",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Jobs / Create, configure, and manage jobs and tasks",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ad6adedb-879d-7e81-c59d-587f10ac306c",
+    "name": "ad6adedb-879d-7e81-c59d-587f10ac306c",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Jobs / GC (Garbage Collection) and OutOfMemory errors",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/e4901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "e4901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Jobs / Job creation rate and concurrency limits",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c2d68a74-9632-8aa1-057a-04ed688a202e",
+    "name": "c2d68a74-9632-8aa1-057a-04ed688a202e",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Jobs / Job execution delays or stuck runs (Classic Compute)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/51db96fb-2015-9931-6ed3-6a48ff6ca693",
+    "name": "51db96fb-2015-9931-6ed3-6a48ff6ca693",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Jobs / Job execution delays or stuck runs (Serverless Compute)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/e7901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "e7901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Jobs / Job run failed, cancelled, or skipped (Classic Compute)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/48136392-d8b2-793e-cd06-901c9c3df493",
+    "name": "48136392-d8b2-793e-cd06-901c9c3df493",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Jobs / Job run failed, cancelled, or skipped (Serverless Compute)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ea901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "ea901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Jobs / Python REPL or Kernel errors",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/6fffc86a-fb4f-3c86-b2d6-456b15920037",
+    "name": "6fffc86a-fb4f-3c86-b2d6-456b15920037",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Spark Declarative Pipelines (LSDP) / Create, develop, and manage Lakeflow Pipelines",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f89cf474-67a0-2f85-ccec-2988c61d1963",
+    "name": "f89cf474-67a0-2f85-ccec-2988c61d1963",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Spark Declarative Pipelines (LSDP) / Lakeflow Pipeline scheduling and startup issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/25f0223b-e982-e9a3-a312-f68ba1373e2f",
+    "name": "25f0223b-e982-e9a3-a312-f68ba1373e2f",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Spark Declarative Pipelines (LSDP) / Monitor and optimize Lakeflow Pipeline performance (Classic Compute)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/0fffbbea-0156-d1ac-c1c6-086f6862e66c",
+    "name": "0fffbbea-0156-d1ac-c1c6-086f6862e66c",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Spark Declarative Pipelines (LSDP) / Monitor and optimize Lakeflow Pipeline performance (Serverless Compute)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/de901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "de901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Spark Declarative Pipelines (LSDP) / Resolve Lakeflow Pipeline run failures (Classic Compute)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/11f3543c-8144-46dc-79a3-b48bc50849c6",
+    "name": "11f3543c-8144-46dc-79a3-b48bc50849c6",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lakeflow Spark Declarative Pipelines (LSDP) / Resolve Lakeflow Pipeline run failures (Serverless Compute)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/e1901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "e1901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Libraries / Maven libraries or JARs installation issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ac862512-d114-f541-7cff-b43dd24bd404",
+    "name": "ac862512-d114-f541-7cff-b43dd24bd404",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Libraries / Python libraries installation issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/4bf86330-0c43-590d-7c38-1a839eaa26e2",
+    "name": "4bf86330-0c43-590d-7c38-1a839eaa26e2",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Libraries / R libraries installation issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c8056895-19d4-beda-d19d-5723293f2e60",
+    "name": "c8056895-19d4-beda-d19d-5723293f2e60",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Libraries / Ubuntu packages or init script libraries installation issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/e06194d5-da33-11ae-be01-2eec90ab0b54",
+    "name": "e06194d5-da33-11ae-be01-2eec90ab0b54",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and diagnostics / Compute metrics, driver logs, and classic compute log delivery",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f4dc7180-3aba-2124-fc3a-1a869ee98411",
+    "name": "f4dc7180-3aba-2124-fc3a-1a869ee98411",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and diagnostics / Diagnostics logs",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/18f4a1eb-498e-0cb1-8367-2986ad30b76a",
+    "name": "18f4a1eb-498e-0cb1-8367-2986ad30b76a",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and diagnostics / Monitor quotas used in Azure Databricks",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/3230ae21-dbf0-79f9-28f8-f3331552833b",
+    "name": "3230ae21-dbf0-79f9-28f8-f3331552833b",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and diagnostics / System tables",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/cf901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "cf901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / Enable Private Link in the workspace",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/16911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "16911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / IP access lists",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f0901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "f0901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / Network Security Group (NSG) configuration",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f3901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "f3901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / Other network configuration issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/19911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "19911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / Private or custom DNS configuration",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f6901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "f6901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / Service endpoint configuration",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/f9901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "f9901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / Single outbound IP setup",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/11911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "11911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network configuration / Upgrade the workspace subnets CIDR",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/fc901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "fc901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebook / Create, organize, and manage notebooks",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/e59f1be7-0a00-1e12-590e-1d0284383609",
+    "name": "e59f1be7-0a00-1e12-590e-1d0284383609",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebook / Execute notebooks and optimize performance",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/27a4afbf-b90d-1d20-c293-0b11326f6a94",
+    "name": "27a4afbf-b90d-1d20-c293-0b11326f6a94",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notebook / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/0dbecd7d-a6bc-1e44-fda5-5b99113d01e9",
+    "name": "0dbecd7d-a6bc-1e44-fda5-5b99113d01e9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RDS or metastore / External metastore (legacy)",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/c0a2c7ff-dbe6-4f0c-b1e8-a47fbcf75e90",
+    "name": "c0a2c7ff-dbe6-4f0c-b1e8-a47fbcf75e90",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "RDS or metastore / Hosted metastore",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/94501390-9d29-d367-59e6-28304cf3c4dc",
+    "name": "94501390-9d29-d367-59e6-28304cf3c4dc",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Authentication and access control",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/e9767054-52a2-448f-5a67-55dbbe0febc2",
+    "name": "e9767054-52a2-448f-5a67-55dbbe0febc2",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Data security and encryption",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/a6eb4734-3139-f9c5-c0a0-28efcd167acd",
+    "name": "a6eb4734-3139-f9c5-c0a0-28efcd167acd",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/3d06ffb2-4b8a-a2e8-5c41-11f0fee54ff9",
+    "name": "3d06ffb2-4b8a-a2e8-5c41-11f0fee54ff9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Personal access token",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/6bb0f9f2-da9e-606c-8fe1-11921374aff5",
+    "name": "6bb0f9f2-da9e-606c-8fe1-11921374aff5",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / SCIM",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/a09c1b27-c37a-3c09-bc56-3570c3f824d9",
+    "name": "a09c1b27-c37a-3c09-bc56-3570c3f824d9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Secret scope and secret management",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/2bc9a9c5-27e3-2d6e-e41f-02a2a9dc7270",
+    "name": "2bc9a9c5-27e3-2d6e-e41f-02a2a9dc7270",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / User, group and service principal management",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/2b911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "2b911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Serverless Compute / Serverless compute launch failure",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/05911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "05911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Serverless Compute / Serverless environment configurations",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/08911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "08911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Serverless Compute / Serverless private connectivity and egress control",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/0b911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "0b911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Configure private connectivity to a storage account",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/d2901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "d2901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Connect to an external storage account",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/54edc521-206b-b701-e826-65c8d8cec2e9",
+    "name": "54edc521-206b-b701-e826-65c8d8cec2e9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Connect to AWS S3",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/d5901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "d5901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Enable firewall support for the managed storage account",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/d8901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "d8901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Managed storage account issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/641c540d-0f2b-b8c1-d3ee-ace3ac33b20c",
+    "name": "641c540d-0f2b-b8c1-d3ee-ace3ac33b20c",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Mount a storage account",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/b43bfc85-575b-9b75-a556-9e2a4cd1c79e",
+    "name": "b43bfc85-575b-9b75-a556-9e2a4cd1c79e",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Unity Catalog external locations and storage credentials",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/1f911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "1f911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / Account Console access and login issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/22911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "22911c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / Issues deleting a workspace",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/1de75627-6f75-5150-f706-1b30fb6f79d4",
+    "name": "1de75627-6f75-5150-f706-1b30fb6f79d4",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / Issues deploying a workspace",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/d2fce0f4-81c2-4c3c-b7de-dffa7d61cfb4",
+    "name": "d2fce0f4-81c2-4c3c-b7de-dffa7d61cfb4",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / Migrate an existing workspace to a new workspace",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/5874d1a7-ea45-c0dc-0021-51c813356151",
+    "name": "5874d1a7-ea45-c0dc-0021-51c813356151",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/6a8487de-cade-6aef-f808-9edb489bcd50",
+    "name": "6a8487de-cade-6aef-f808-9edb489bcd50",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / Recover a deleted workspace",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/19ed79a4-b4ae-48a5-5d75-87bac04767dc",
+    "name": "19ed79a4-b4ae-48a5-5d75-87bac04767dc",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / Serverless Workspace",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/ed901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "name": "ed901c87-8ed0-f011-bbd3-7c1e52470a12",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / Unable to launch workspace",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/b2cf2be0-50f1-d6be-a5ab-c028454c6730",
+    "name": "b2cf2be0-50f1-d6be-a5ab-c028454c6730",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / Unlock the managed resource group or storage",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/a46b62c7-19da-afc7-d9ee-333a65661f66",
+    "name": "a46b62c7-19da-afc7-d9ee-333a65661f66",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workspace / Workspace management issues",
+    "id": "/providers/Microsoft.Support/services/3461f86b-df79-07f2-aad9-34a81b2d9023/problemClassifications/3de56513-790a-ff72-4fb0-43e856d40e0b",
+    "name": "3de56513-790a-ff72-4fb0-43e856d40e0b",
+    "secondaryConsentEnabled": [
+      {
+        "description": "For faster resolution, allow Microsoft and Databricks to temporarily have read and write access to your Databricks workspace. We will only access to read and write to your cluster for the purpose of resolving your support issue and in conformance with Microsoft's Privacy Policy.",
+        "type": "DatabricksConsent"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

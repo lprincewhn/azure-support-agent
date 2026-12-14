@@ -1,0 +1,74 @@
+[
+  {
+    "displayName": "Authoring a policy / Assistance with aliases",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/f46ab9f9-e311-2c68-cd8b-1f52352d0f15",
+    "name": "f46ab9f9-e311-2c68-cd8b-1f52352d0f15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring a policy / Debugging a policy",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/e01365e6-cb69-70d8-2181-2ff562217093",
+    "name": "e01365e6-cb69-70d8-2181-2ff562217093",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring a policy / Writing a policy definition",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/ba35892e-3f82-b6ed-88cc-167b94d24d6a",
+    "name": "ba35892e-3f82-b6ed-88cc-167b94d24d6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Guest Configuration",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/c466fb0d-3525-482c-041c-07b9f66627c9",
+    "name": "c466fb0d-3525-482c-041c-07b9f66627c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Policy Assignments or Exemptions / Issues related to Policy Exemptions",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/d4c40319-85a7-6afa-bc58-f93000329531",
+    "name": "d4c40319-85a7-6afa-bc58-f93000329531",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Policy Assignments or Exemptions / Issues when assigning a policy",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/d5b70249-7c14-ee80-8ff5-a06d362423cf",
+    "name": "d5b70249-7c14-ee80-8ff5-a06d362423cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem is not listed here / My problem is not listed here",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/9622ff00-66cd-9725-aa32-763594b658ef",
+    "name": "9622ff00-66cd-9725-aa32-763594b658ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem is not listed here / PS, CLI or API Inquires or Issues",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/f5ba5487-5425-2850-ef36-5f174c190abf",
+    "name": "f5ba5487-5425-2850-ef36-5f174c190abf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operation blocked by Policy / Operation blocked by Policy",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/7505f8a6-2ed5-5dc3-bd76-75f51e4ee12c",
+    "name": "7505f8a6-2ed5-5dc3-bd76-75f51e4ee12c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policy behavior not as expected / Compliance state and details not as expected",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/c5aa3fa8-ed82-9d73-88ca-9aee18d4c6ea",
+    "name": "c5aa3fa8-ed82-9d73-88ca-9aee18d4c6ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policy behavior not as expected / Policy enforcement not as expected",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/d781bfdc-3de0-d98d-71e1-16472224760c",
+    "name": "d781bfdc-3de0-d98d-71e1-16472224760c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policy behavior not as expected / Remediation task behavior not as expected",
+    "id": "/providers/Microsoft.Support/services/10b4ca52-06e3-3064-3788-5b396ae8ff45/problemClassifications/1ec5a213-c64b-33dc-4a8c-c7f1ad0782c2",
+    "name": "1ec5a213-c64b-33dc-4a8c-c7f1ad0782c2",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

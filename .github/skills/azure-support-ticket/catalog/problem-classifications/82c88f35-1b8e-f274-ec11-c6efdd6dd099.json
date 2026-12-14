@@ -1,0 +1,158 @@
+[
+  {
+    "displayName": "Alerts / Handling alerts issues",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/ad897daf-5740-a826-4350-792328b8c54d",
+    "name": "ad897daf-5740-a826-4350-792328b8c54d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts / Issues with forwarding Alerts",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/9c0b60c1-c45e-67c2-dfa2-015ce02fca07",
+    "name": "9c0b60c1-c45e-67c2-dfa2-015ce02fca07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts / Mismatch in alert data",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/bb9a3d38-0a00-1f30-d250-5e39e5dc7644",
+    "name": "bb9a3d38-0a00-1f30-d250-5e39e5dc7644",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Certificates",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/52cfccb7-6cc6-ca53-b858-7bcd22f33eca",
+    "name": "52cfccb7-6cc6-ca53-b858-7bcd22f33eca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / I am unable to activate a cloud connected sensor",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/4274c635-396a-a82f-a438-0584d2548b19",
+    "name": "4274c635-396a-a82f-a438-0584d2548b19",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / My sensor appears to be disconnected from Azure",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/8f2d7f50-edd8-c46c-7713-2ad5c5051429",
+    "name": "8f2d7f50-edd8-c46c-7713-2ad5c5051429",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Data is missing on devices monitored by defender for IoT",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/3848d7a2-798f-0b9c-9691-6a07e8a9406f",
+    "name": "3848d7a2-798f-0b9c-9691-6a07e8a9406f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / My devices don't appear or are misclassified",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/e5ba59c8-d962-e4e8-24f5-69423ee6be1e",
+    "name": "e5ba59c8-d962-e4e8-24f5-69423ee6be1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firmware analysis / Firmware extraction / analysis results",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/e2c8fa39-2432-5821-cfc0-415b5695494f",
+    "name": "e2c8fa39-2432-5821-cfc0-415b5695494f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firmware analysis / Issues onboarding or using the portal",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/99fd9ae8-95f5-ad89-cfc3-079b13606d76",
+    "name": "99fd9ae8-95f5-ad89-cfc3-079b13606d76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Sensor Management / Activation/License renewal/Trial",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/36276190-baaa-eb81-b40f-edec726cee79",
+    "name": "36276190-baaa-eb81-b40f-edec726cee79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Sensor Management / I am having problems configuring a pricing plan",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/56f598f8-d22f-4fba-40c9-1bbc4398ae46",
+    "name": "56f598f8-d22f-4fba-40c9-1bbc4398ae46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Sensor Management / I am having problems on boarding sensors",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/12374dc9-d3c1-fcc8-abf0-b8c3233d13ae",
+    "name": "12374dc9-d3c1-fcc8-abf0-b8c3233d13ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Sensor Management / Offboarding a subscription",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/290c4b35-e63f-1c74-f99d-102f36649e7f",
+    "name": "290c4b35-e63f-1c74-f99d-102f36649e7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Sensor Management / Password recovery",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/a64562b6-7da0-c17f-f864-c7fd203388cf",
+    "name": "a64562b6-7da0-c17f-f864-c7fd203388cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Sensor Management / Software installation",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/c223f2a5-6524-21a6-b301-bb6413fce05f",
+    "name": "c223f2a5-6524-21a6-b301-bb6413fce05f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations / I am having problems integrating with other Azure products",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/99818ec0-935f-7e81-7ca8-93e1f1ab5aa9",
+    "name": "99818ec0-935f-7e81-7ca8-93e1f1ab5aa9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations / I am having problems integrating with third party products",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/6b0a6f0e-8556-98ab-1701-a495162848e8",
+    "name": "6b0a6f0e-8556-98ab-1701-a495162848e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Stability / Systems seems slow to respond",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/3c2a166d-a62d-8d1e-8883-08609093b3d6",
+    "name": "3c2a166d-a62d-8d1e-8883-08609093b3d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Stability / The Sensor is not accessible",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/33873d73-94f6-0380-3aef-7909cd66b3c0",
+    "name": "33873d73-94f6-0380-3aef-7909cd66b3c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sensor backup on the cloud",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/0617e771-780a-bc7e-8ceb-ed9fa267caf3",
+    "name": "0617e771-780a-bc7e-8ceb-ed9fa267caf3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Software updates / I am not able to upgrade my Defender for IoT sensor",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/72c4e5ad-01af-6d18-826b-99879e3d40ed",
+    "name": "72c4e5ad-01af-6d18-826b-99879e3d40ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Software updates / The TI package on my sensor is not being updated",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/e6fe815a-b3a3-4ffa-35c5-80499337fee8",
+    "name": "e6fe815a-b3a3-4ffa-35c5-80499337fee8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic monitoring / I only see broadcast and multicast connections",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/b848c030-1d92-ea7a-c052-b339cb098aaf",
+    "name": "b848c030-1d92-ea7a-c052-b339cb098aaf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic monitoring / I'm seeing traffic that Is different than what I'm expecting",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/19ae63c7-271c-0274-dbd1-7ad9681bd676",
+    "name": "19ae63c7-271c-0274-dbd1-7ad9681bd676",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic monitoring / There is no traffic on the sensor",
+    "id": "/providers/Microsoft.Support/services/82c88f35-1b8e-f274-ec11-c6efdd6dd099/problemClassifications/092c680d-3ee8-9922-6a9c-51a9c73b61ec",
+    "name": "092c680d-3ee8-9922-6a9c-51a9c73b61ec",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,524 @@
+[
+  {
+    "displayName": "Azure Health Bot",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/000d0a23-8c8a-e162-0188-469c8bb934ae",
+    "name": "000d0a23-8c8a-e162-0188-469c8bb934ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bot is not working as expected / Bot code is returning an exception or an error",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/0ce32a41-a00e-4aa7-3a29-4d0b1120b4bc",
+    "name": "0ce32a41-a00e-4aa7-3a29-4d0b1120b4bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bot is not working as expected / Bot conversation flow issues",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/096dd1ce-ca05-599e-54df-a46e044bd9e5",
+    "name": "096dd1ce-ca05-599e-54df-a46e044bd9e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bot is not working as expected / Bot is not responding at all or times out",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/812b2393-67d8-5dce-f01a-bbf595e7c7bd",
+    "name": "812b2393-67d8-5dce-f01a-bbf595e7c7bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bot is not working as expected / Bot is returning an error",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/4af6e778-2f89-4a3e-ac4f-03b4292670f0",
+    "name": "4af6e778-2f89-4a3e-ac4f-03b4292670f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bot is not working as expected / Bot is slow to respond",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/7fb8163c-b0a5-8133-efc5-d23d32ab5612",
+    "name": "7fb8163c-b0a5-8133-efc5-d23d32ab5612",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying a bot / Continuous Deployment",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/bb062109-2b94-341a-387a-e54fb2872811",
+    "name": "bb062109-2b94-341a-387a-e54fb2872811",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying a bot / Using ARM and AZ CLI",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/f5b88730-fe7b-0669-62ce-3e3a59b72d5c",
+    "name": "f5b88730-fe7b-0669-62ce-3e3a59b72d5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying a bot / Using Powershell",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/a98e207e-c0a3-aea4-6c73-20f5b17d82ab",
+    "name": "a98e207e-c0a3-aea4-6c73-20f5b17d82ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying a bot / Using Visual Studio",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/af2608a2-529b-aa98-1e50-0a4ef8628c48",
+    "name": "af2608a2-529b-aa98-1e50-0a4ef8628c48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying a Virtual Assistant bot / CI and CD (YAML)",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/6c5c5d85-cd42-05b4-c22e-1d44a5ab7c71",
+    "name": "6c5c5d85-cd42-05b4-c22e-1d44a5ab7c71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying a Virtual Assistant bot / Installing Virtual Assistant template",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/2cebb0b5-cc97-a1aa-7d19-bad501213a26",
+    "name": "2cebb0b5-cc97-a1aa-7d19-bad501213a26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying a Virtual Assistant bot / Using Deployment Scripts",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/bb2e32e2-1901-1575-2531-4c5e167a8dc7",
+    "name": "bb2e32e2-1901-1575-2531-4c5e167a8dc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying a Virtual Assistant bot / Using PowerBI template or Analytics",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/8e878223-72c8-741f-6919-f88cb354ade5",
+    "name": "8e878223-72c8-741f-6919-f88cb354ade5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / Billing related",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/1a16d930-604e-ff79-78f1-76f22a568108",
+    "name": "1a16d930-604e-ff79-78f1-76f22a568108",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / Bot Analytics",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/219109c5-82e1-792f-b6de-c494c079cb17",
+    "name": "219109c5-82e1-792f-b6de-c494c079cb17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / Certifications",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/856b27dc-13ee-82d5-2eb1-c7c054d6b53d",
+    "name": "856b27dc-13ee-82d5-2eb1-c7c054d6b53d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / How to configure a channel",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/d6f0f3d6-9e2f-0104-fbdf-d771452a1877",
+    "name": "d6f0f3d6-9e2f-0104-fbdf-d771452a1877",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / How to configure application insights for the Bot Service",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/b33c73a4-f944-a1c7-3d56-236a1e69cbff",
+    "name": "b33c73a4-f944-a1c7-3d56-236a1e69cbff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / How to create a bot",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/4a19648c-f135-0a12-bda9-c3f42656da5f",
+    "name": "4a19648c-f135-0a12-bda9-c3f42656da5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / How to deploy a bot",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/8f768b51-8943-b25c-3bc8-d1454426a5a0",
+    "name": "8f768b51-8943-b25c-3bc8-d1454426a5a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / How to manage access permissions to bot",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/b2967864-ef69-6da6-a6f0-c92b88f01229",
+    "name": "b2967864-ef69-6da6-a6f0-c92b88f01229",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / How to use Cognitive Services",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/61ffea3d-a365-03f1-7859-9036977afb49",
+    "name": "61ffea3d-a365-03f1-7859-9036977afb49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / I need to understand a bot template",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/8988c5ef-7c1f-8d56-4dec-f83ab60fbe79",
+    "name": "8988c5ef-7c1f-8d56-4dec-f83ab60fbe79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / IP Addresses for Allow List",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/5a00f1ab-1798-015b-328b-ad8fe8457d6c",
+    "name": "5a00f1ab-1798-015b-328b-ad8fe8457d6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / Load tests",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/f3e97a2a-131a-f782-1eb6-8eacc709d6ce",
+    "name": "f3e97a2a-131a-f782-1eb6-8eacc709d6ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/88f27193-b0d6-e53a-a5be-450ffc0a21a6",
+    "name": "88f27193-b0d6-e53a-a5be-450ffc0a21a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / Privacy",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/0f49828e-9c9c-3702-49ef-6c857b185081",
+    "name": "0f49828e-9c9c-3702-49ef-6c857b185081",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need advice on / Security",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/1f945ffb-3586-b27e-d31f-a3eba1ea2c3d",
+    "name": "1f945ffb-3586-b27e-d31f-a3eba1ea2c3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework Composer / Creating a bot",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/f190480d-e363-419d-6706-dcfc3ab553f0",
+    "name": "f190480d-e363-419d-6706-dcfc3ab553f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework Composer / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/af1dbad6-7dec-6511-0910-f821172a8201",
+    "name": "af1dbad6-7dec-6511-0910-f821172a8201",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework Composer / Publishing a bot",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/bcf7e943-425a-dd82-3dc8-b382b0db611c",
+    "name": "bcf7e943-425a-dd82-3dc8-b382b0db611c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework Composer / Settings",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/7fd81373-8373-6d8c-0f0b-f9ab34a3bc2c",
+    "name": "7fd81373-8373-6d8c-0f0b-f9ab34a3bc2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework Composer / Working with actions",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/f551d287-f38c-a269-95cd-9d0c4f5af3c6",
+    "name": "f551d287-f38c-a269-95cd-9d0c4f5af3c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework Composer / Working with triggers",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/a92762cb-5dca-f52e-a794-136466537989",
+    "name": "a92762cb-5dca-f52e-a794-136466537989",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Adaptive Dialogs",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/172c66cc-b386-8020-fe99-ce26be35431d",
+    "name": "172c66cc-b386-8020-fe99-ce26be35431d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Cards",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/894dd02f-4ab0-fec8-7837-6a3165d95d2a",
+    "name": "894dd02f-4ab0-fec8-7837-6a3165d95d2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / CLI",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/d7e197dd-7dee-1da2-fdf5-99c57887f937",
+    "name": "d7e197dd-7dee-1da2-fdf5-99c57887f937",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Cognitive - Text Analytics",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/ac0b3667-496a-03e9-4b31-0676dab528f3",
+    "name": "ac0b3667-496a-03e9-4b31-0676dab528f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Configure application insights for Bot SDK code",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/9a60a994-6503-0fa5-18c1-723a332c9348",
+    "name": "9a60a994-6503-0fa5-18c1-723a332c9348",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Connector or REST API",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/f9a8c1cf-0858-e775-998e-146ae4039eef",
+    "name": "f9a8c1cf-0858-e775-998e-146ae4039eef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Direct Line App Service Extensions",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/98fb3ab5-991c-adcb-b002-8eac1ee6c83a",
+    "name": "98fb3ab5-991c-adcb-b002-8eac1ee6c83a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Emulator",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/2735752a-8df7-4eee-00f7-978c72e9ce91",
+    "name": "2735752a-8df7-4eee-00f7-978c72e9ce91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Middleware",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/aacdb975-9834-64d0-72ca-b29a94f1b369",
+    "name": "aacdb975-9834-64d0-72ca-b29a94f1b369",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Migration from version of the SDK to another",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/8665aeba-4b51-3d8b-a01a-513ba5d3777e",
+    "name": "8665aeba-4b51-3d8b-a01a-513ba5d3777e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/9d40ddfe-58f3-0b90-80e8-aecc4b0d24e0",
+    "name": "9d40ddfe-58f3-0b90-80e8-aecc4b0d24e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / State management",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/a9007856-452e-834a-8649-bc8c11de3b29",
+    "name": "a9007856-452e-834a-8649-bc8c11de3b29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Virtual Assistant skills",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/dd4fa1f7-6149-99ee-d6e6-fd0e40330738",
+    "name": "dd4fa1f7-6149-99ee-d6e6-fd0e40330738",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Virtual Assistant template",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/29238de4-ed9b-2b29-9dcc-992b4fdf5957",
+    "name": "29238de4-ed9b-2b29-9dcc-992b4fdf5957",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help on Bot Framework SDK (Bot Development) / Web Chat Control",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/10ec7551-3f9e-81e5-39ea-33a473674fdb",
+    "name": "10ec7551-3f9e-81e5-39ea-33a473674fdb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Agents",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/bb0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "bb0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / CLI",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/be0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "be0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Configure application insights for Bot SDK code",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/c10b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "c10b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Connector or REST API",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/c40b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "c40b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Direct Line App Service Extensions",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/c70b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "c70b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Emulator",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/ca0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "ca0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Errors",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/cd0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "cd0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Middleware",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/d00b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "d00b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Migration from version of the SDK to another",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/d30b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "d30b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/d60b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "d60b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Networking issues",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/d90b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "d90b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Security",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/dd0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "dd0b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / State management",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/e00b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "e00b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "M365 Agents SDK / Web Chat ",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/e30b5823-03d2-f011-bbd3-7c1e525bd959",
+    "name": "e30b5823-03d2-f011-bbd3-7c1e525bd959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage a bot / Back up or restore a bot",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/31726a88-1dac-cedc-6bf3-36d10d1c15a7",
+    "name": "31726a88-1dac-cedc-6bf3-36d10d1c15a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage a bot / Create a bot channel registration",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/8b0b1d06-5dca-2fd0-99a2-c9290fd02a82",
+    "name": "8b0b1d06-5dca-2fd0-99a2-c9290fd02a82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage a bot / Create a bot through ARM template",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/57d8167e-0f8f-c97f-51f1-6f034511f0c6",
+    "name": "57d8167e-0f8f-c97f-51f1-6f034511f0c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage a bot / Create a bot through CLI",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/8edc22ec-f68a-a04b-7caa-1be1f9ad7ed9",
+    "name": "8edc22ec-f68a-a04b-7caa-1be1f9ad7ed9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage a bot / Create a bot through the portal",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/062785be-6cd4-e80f-78fd-4e3652c4f8d6",
+    "name": "062785be-6cd4-e80f-78fd-4e3652c4f8d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage a bot / Delete a bot",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/eba7b885-58ef-c980-7525-06550df287b5",
+    "name": "eba7b885-58ef-c980-7525-06550df287b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage a bot / Manage App Registration (App ID and Password)",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/38c2a9f5-a819-1cc1-6be9-c89da43f025f",
+    "name": "38c2a9f5-a819-1cc1-6be9-c89da43f025f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage a bot / Managing a bot configuration",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/92549aaf-aa13-f44a-8b48-81befce55f2c",
+    "name": "92549aaf-aa13-f44a-8b48-81befce55f2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Bot Channels / Activity not working on a specific Channel",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/7784562c-ed8a-ee19-782b-3bf219144feb",
+    "name": "7784562c-ed8a-ee19-782b-3bf219144feb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Bot Channels / Bot is not working with a specific channel",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/19c7c413-b06b-1e38-5a44-94f31176b454",
+    "name": "19c7c413-b06b-1e38-5a44-94f31176b454",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Bot Channels / Cannot configure a channel",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/8fb042b0-6101-5e86-aefd-6f160ac9ef3f",
+    "name": "8fb042b0-6101-5e86-aefd-6f160ac9ef3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Activities",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/619bbd70-b5db-efb2-c8e0-48a0b9522d72",
+    "name": "619bbd70-b5db-efb2-c8e0-48a0b9522d72",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Authentication",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/cd7835bb-d1ce-1f22-7ef7-f3334132b471",
+    "name": "cd7835bb-d1ce-1f22-7ef7-f3334132b471",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Creating a skill",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/78ab993c-df5a-79d9-3dab-67162a41b8a4",
+    "name": "78ab993c-df5a-79d9-3dab-67162a41b8a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Deploying a skill",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/5aaf2c68-c4f0-a8bf-34ce-a34012db9a70",
+    "name": "5aaf2c68-c4f0-a8bf-34ce-a34012db9a70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Dispatch, Routing, or Manifest",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/4530fcb7-2382-73d6-1ccf-9cbb9c910422",
+    "name": "4530fcb7-2382-73d6-1ccf-9cbb9c910422",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Enabling skills in your bot",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/f22b19b2-cb08-b672-49c6-4057a75379cf",
+    "name": "f22b19b2-cb08-b672-49c6-4057a75379cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Fallback provider",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/f83459e1-78fb-d1f7-301c-c68fd6297f95",
+    "name": "f83459e1-78fb-d1f7-301c-c68fd6297f95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Installing Skill template",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/1ed63729-2352-005d-d5d4-c2e44c678f88",
+    "name": "1ed63729-2352-005d-d5d4-c2e44c678f88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/86a1d107-2d32-3249-502f-5e15e18b4ddc",
+    "name": "86a1d107-2d32-3249-502f-5e15e18b4ddc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Proactive notifications",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/879839bc-19b7-5c5f-ee5a-93a45240fecd",
+    "name": "879839bc-19b7-5c5f-ee5a-93a45240fecd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Speech assistant",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/9f74fd47-d809-ae23-7b6c-96e1ef7ac27e",
+    "name": "9f74fd47-d809-ae23-7b6c-96e1ef7ac27e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Working with Virtual Assistant / Using a Microsoft provided skill",
+    "id": "/providers/Microsoft.Support/services/98134488-9bd9-db12-619c-06636d1ee55e/problemClassifications/ac0365da-5ce8-2f93-b7c3-707462dba417",
+    "name": "ac0365da-5ce8-2f93-b7c3-707462dba417",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

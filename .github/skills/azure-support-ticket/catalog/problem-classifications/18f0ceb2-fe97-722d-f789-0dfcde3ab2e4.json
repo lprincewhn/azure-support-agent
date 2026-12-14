@@ -1,0 +1,326 @@
+[
+  {
+    "displayName": "Cache Management / Data Access Policy",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/18c7540a-75b5-f09c-0ca0-deca9e19c8dc",
+    "name": "18c7540a-75b5-f09c-0ca0-deca9e19c8dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Management / Delete",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/7a61c88f-76e9-59c7-7920-d3ee132cd1eb",
+    "name": "7a61c88f-76e9-59c7-7920-d3ee132cd1eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Management / Maintenance",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/1de0e169-a6da-019d-4910-28fbf56b81ad",
+    "name": "1de0e169-a6da-019d-4910-28fbf56b81ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Management / Managed Identity for persistence",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/62fdb44d-d2fd-8544-9c2d-50bf870883ce",
+    "name": "62fdb44d-d2fd-8544-9c2d-50bf870883ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Management / Microsoft Entra Authentication",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/15449da5-2fe4-468c-2153-139146e0c0ea",
+    "name": "15449da5-2fe4-468c-2153-139146e0c0ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Management / Modules",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/477f1cc3-987a-73cf-faab-22c9ef0f3f31",
+    "name": "477f1cc3-987a-73cf-faab-22c9ef0f3f31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Management / Multiple replicas per primary",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/d659132c-a48b-a3c1-7b25-accfa50e6483",
+    "name": "d659132c-a48b-a3c1-7b25-accfa50e6483",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Management / Reboot",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/c4cec6c9-a363-ed18-7638-a18ec7bbd4d5",
+    "name": "c4cec6c9-a363-ed18-7638-a18ec7bbd4d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Management / Upgrade",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/1e08937c-57e0-d2db-19f1-e977a99ac4d2",
+    "name": "1e08937c-57e0-d2db-19f1-e977a99ac4d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cache Management / Zone Redundancy",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/868d087e-766c-0dd0-cccf-7eff1fe4141c",
+    "name": "868d087e-766c-0dd0-cccf-7eff1fe4141c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Issues / .NET",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/13f6d375-9de9-ce6e-c87f-4be3bb02bb7c",
+    "name": "13f6d375-9de9-ce6e-c87f-4be3bb02bb7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Issues / ASP.NET",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/33743231-488f-a623-7670-3e873bd617ee",
+    "name": "33743231-488f-a623-7670-3e873bd617ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Issues / Java",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/97003e8a-2005-662d-8a3a-6b52b175123c",
+    "name": "97003e8a-2005-662d-8a3a-6b52b175123c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Issues / Node.js",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/80d47681-3531-278b-54ce-b0b36f5831b9",
+    "name": "80d47681-3531-278b-54ce-b0b36f5831b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Issues / Other Client Language",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/a6801ddb-40b4-86e3-6820-6ead0b7c43b3",
+    "name": "a6801ddb-40b4-86e3-6820-6ead0b7c43b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Issues / PHP",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/f570c19e-1262-e9d6-ac50-5effe2f8d2d7",
+    "name": "f570c19e-1262-e9d6-ac50-5effe2f8d2d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Issues / Python",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/4d547edf-c250-17c7-fcbe-808a53fa2e5f",
+    "name": "4d547edf-c250-17c7-fcbe-808a53fa2e5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Issues / Redis CLI",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/bfd09308-a4d0-8118-9c5c-ec2b9b76ba52",
+    "name": "bfd09308-a4d0-8118-9c5c-ec2b9b76ba52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Issues / Spring",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/02c50d07-7ddd-f8f4-bfb1-64c8f5303b3c",
+    "name": "02c50d07-7ddd-f8f4-bfb1-64c8f5303b3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creation",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/7db8c477-e495-989b-b340-03b3fbec2536",
+    "name": "7db8c477-e495-989b-b340-03b3fbec2536",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Management / AOF",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/62e1c912-3ad5-f558-a09d-be53f9210bae",
+    "name": "62e1c912-3ad5-f558-a09d-be53f9210bae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Management / Data loss",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/0972eee5-976c-d54e-272a-a0ea2a5c46e2",
+    "name": "0972eee5-976c-d54e-272a-a0ea2a5c46e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Management / Flush",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/2d588899-93b5-a508-59a7-1fb4775f5bc0",
+    "name": "2d588899-93b5-a508-59a7-1fb4775f5bc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Management / Import/export",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/54899bdc-36b9-b00f-1de3-cf3d8e773801",
+    "name": "54899bdc-36b9-b00f-1de3-cf3d8e773801",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Management / RDB",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/fbfedcfa-8e43-6cbe-3fec-676dac5b3e50",
+    "name": "fbfedcfa-8e43-6cbe-3fec-676dac5b3e50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / ASP.NET Redis Providers",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/a5d9d6df-5572-9199-95b4-80e80539a4aa",
+    "name": "a5d9d6df-5572-9199-95b4-80e80539a4aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / CLI/Powershell/REST",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/e4520318-89bc-6134-f302-8bb51b417524",
+    "name": "e4520318-89bc-6134-f302-8bb51b417524",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Portal",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/530d0725-7db0-9433-5c32-430b920fae72",
+    "name": "530d0725-7db0-9433-5c32-430b920fae72",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Geo-Replication / Add or delete link",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/6ac25288-bb96-4846-eb11-95f7feef7eb5",
+    "name": "6ac25288-bb96-4846-eb11-95f7feef7eb5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Geo-Replication / Data replication",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/a1ce3f1d-7cc3-2f7c-d9ee-8f6be6adad0f",
+    "name": "a1ce3f1d-7cc3-2f7c-d9ee-8f6be6adad0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Geo-Replication / Geo-failover",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/f9982538-d817-3194-0cd1-2226ca1bb537",
+    "name": "f9982538-d817-3194-0cd1-2226ca1bb537",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Geo-Replication / Georeplication link health metrics",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/86f45678-9cda-a2a5-890f-0126226adb61",
+    "name": "86f45678-9cda-a2a5-890f-0126226adb61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Azure Event Grid",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/17fde72f-af2f-be61-a5eb-e87fc2d2a84b",
+    "name": "17fde72f-af2f-be61-a5eb-e87fc2d2a84b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Critical alerts",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/765e0c63-deb8-100f-dd2d-42003655f05e",
+    "name": "765e0c63-deb8-100f-dd2d-42003655f05e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Diagnostic Logs.",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/c8b5825f-78bb-9776-968e-bff9c00698ab",
+    "name": "c8b5825f-78bb-9776-968e-bff9c00698ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Missing or inaccurate metrics",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/95765e75-2158-f89c-11c6-be3cfd9d0bc0",
+    "name": "95765e75-2158-f89c-11c6-be3cfd9d0bc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Alerting / Notifications",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/a7a7068a-32fd-0cf7-aa63-5774859c5034",
+    "name": "a7a7068a-32fd-0cf7-aa63-5774859c5034",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Connection / Firewall rules",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/17cc1f8d-87bc-4426-be68-a76747fac203",
+    "name": "17cc1f8d-87bc-4426-be68-a76747fac203",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Connection / Network Security",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/91fbe7f1-3c31-af3d-ba0e-581b0a805fce",
+    "name": "91fbe7f1-3c31-af3d-ba0e-581b0a805fce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Connection / Private Link",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/82c40783-d2b8-fe70-f197-eb39f2dee675",
+    "name": "82c40783-d2b8-fe70-f197-eb39f2dee675",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Connection / TLS Version",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/192cde24-9e46-2911-d12b-3487c4566134",
+    "name": "192cde24-9e46-2911-d12b-3487c4566134",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Connection / Unable to connect",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/207428e7-56bf-302b-b85f-fa86ae17c149",
+    "name": "207428e7-56bf-302b-b85f-fa86ae17c149",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Connection / Virtual Network",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/908195ee-2d3a-5042-45e8-c69beed46268",
+    "name": "908195ee-2d3a-5042-45e8-c69beed46268",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / Cache availability",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/6c871ad1-c37d-b33d-89f0-461389b2d946",
+    "name": "6c871ad1-c37d-b33d-89f0-461389b2d946",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / High latency",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/47501253-1b9b-d4bd-ab6e-59249e9169bb",
+    "name": "47501253-1b9b-d4bd-ab6e-59249e9169bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / High memory usage",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/76486b45-fc42-6bfe-2da7-394794e317fa",
+    "name": "76486b45-fc42-6bfe-2da7-394794e317fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / High Server load",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/ae339e89-87b8-bdd9-3694-86b9398d1b8e",
+    "name": "ae339e89-87b8-bdd9-3694-86b9398d1b8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / Timeout",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/7758926a-ddd5-7cfd-3ec7-60234d8b16b0",
+    "name": "7758926a-ddd5-7cfd-3ec7-60234d8b16b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Retirement and Migration / How-to questions on migration to AMR and product roadmap",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/447670c8-0614-f111-8406-70a8a541f1c6",
+    "name": "447670c8-0614-f111-8406-70a8a541f1c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Retirement and Migration / Migration rollback",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/4a7670c8-0614-f111-8406-70a8a541f1c6",
+    "name": "4a7670c8-0614-f111-8406-70a8a541f1c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Retirement and Migration / Migration to Azure Managed Redis",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/ea64b76f-e450-a331-2b18-577422cfc7c3",
+    "name": "ea64b76f-e450-a331-2b18-577422cfc7c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Retirement and Migration / Post migration performance or availability issues",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/4d7670c8-0614-f111-8406-70a8a541f1c6",
+    "name": "4d7670c8-0614-f111-8406-70a8a541f1c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Retirement and Migration / Receiving error during migration or migration is stuck",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/477670c8-0614-f111-8406-70a8a541f1c6",
+    "name": "477670c8-0614-f111-8406-70a8a541f1c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scale(Up/Down/In/Out)",
+    "id": "/providers/Microsoft.Support/services/18f0ceb2-fe97-722d-f789-0dfcde3ab2e4/problemClassifications/e498a628-5fdb-580a-5df1-cbecb8f63dda",
+    "name": "e498a628-5fdb-580a-5df1-cbecb8f63dda",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

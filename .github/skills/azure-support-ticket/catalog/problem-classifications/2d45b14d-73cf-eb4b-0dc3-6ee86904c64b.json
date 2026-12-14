@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "AAD RBAC",
+    "id": "/providers/Microsoft.Support/services/2d45b14d-73cf-eb4b-0dc3-6ee86904c64b/problemClassifications/78474016-2aab-7989-e10c-959d0293f439",
+    "name": "78474016-2aab-7989-e10c-959d0293f439",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create VMware vCenter VM using Azure Arc",
+    "id": "/providers/Microsoft.Support/services/2d45b14d-73cf-eb4b-0dc3-6ee86904c64b/problemClassifications/7d02bd02-e988-0b7a-5818-5cceb4d4aabe",
+    "name": "7d02bd02-e988-0b7a-5818-5cceb4d4aabe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment issues / Enable VMware vCenter in Azure",
+    "id": "/providers/Microsoft.Support/services/2d45b14d-73cf-eb4b-0dc3-6ee86904c64b/problemClassifications/e815a5bc-8b5b-79c5-48cf-926357391787",
+    "name": "e815a5bc-8b5b-79c5-48cf-926357391787",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage VMware VM in Azure / CLI or REST API issue",
+    "id": "/providers/Microsoft.Support/services/2d45b14d-73cf-eb4b-0dc3-6ee86904c64b/problemClassifications/5c27afe9-9832-c5a8-c209-4b6214111300",
+    "name": "5c27afe9-9832-c5a8-c209-4b6214111300",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage VMware VM in Azure / Extensions and management service issue",
+    "id": "/providers/Microsoft.Support/services/2d45b14d-73cf-eb4b-0dc3-6ee86904c64b/problemClassifications/0e716485-cecc-e8d6-8bac-d3b6c4eb4156",
+    "name": "0e716485-cecc-e8d6-8bac-d3b6c4eb4156",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage VMware VM in Azure / VMware VM networking registration issue",
+    "id": "/providers/Microsoft.Support/services/2d45b14d-73cf-eb4b-0dc3-6ee86904c64b/problemClassifications/0f139bf8-c0b7-a0b6-c65c-0008751d5a31",
+    "name": "0f139bf8-c0b7-a0b6-c65c-0008751d5a31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage VMware VM in Azure / VMware VM registration issue",
+    "id": "/providers/Microsoft.Support/services/2d45b14d-73cf-eb4b-0dc3-6ee86904c64b/problemClassifications/c50e305b-275b-fbad-5175-c4a6d685feb7",
+    "name": "c50e305b-275b-fbad-5175-c4a6d685feb7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage VMware VM in Azure / VMware VM template registration issue",
+    "id": "/providers/Microsoft.Support/services/2d45b14d-73cf-eb4b-0dc3-6ee86904c64b/problemClassifications/a4d29b32-072d-1a41-4f59-3b75e5741b9b",
+    "name": "a4d29b32-072d-1a41-4f59-3b75e5741b9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage VMware VM in Azure / VMware vSphere inventory issue",
+    "id": "/providers/Microsoft.Support/services/2d45b14d-73cf-eb4b-0dc3-6ee86904c64b/problemClassifications/ce02c3fc-5c5f-99d4-7a0f-06cff1024b75",
+    "name": "ce02c3fc-5c5f-99d4-7a0f-06cff1024b75",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

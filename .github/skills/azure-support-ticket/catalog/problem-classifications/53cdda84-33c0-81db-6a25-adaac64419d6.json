@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Cluster Configuration / AutoScale your Clusters",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/73a1ae2a-ada0-4355-d239-8bf94d4f5fd4",
+    "name": "73a1ae2a-ada0-4355-d239-8bf94d4f5fd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Configuration / Cluster Operations",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/2b7d1721-8b72-ada9-90fc-88d81e3dd75b",
+    "name": "2b7d1721-8b72-ada9-90fc-88d81e3dd75b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Configuration / Customize Clusters",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/c235ad81-8919-fb7b-2f52-9d424c0585b7",
+    "name": "c235ad81-8919-fb7b-2f52-9d424c0585b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Configuration / Reference or Help for Schedulers",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/1c8bd87b-95e3-83ea-86f1-ae34101a6e36",
+    "name": "1c8bd87b-95e3-83ea-86f1-ae34101a6e36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CycleCloud Application Issues / CycleCloud App",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/1ab3036b-e1ec-3103-417d-bbec5ac459c9",
+    "name": "1ab3036b-e1ec-3103-417d-bbec5ac459c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Node-Software Installation / Node Preparation",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/5a19388b-36ce-c4e3-d660-2fab84038b7f",
+    "name": "5a19388b-36ce-c4e3-d660-2fab84038b7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines and Provisioning / Autoscaling with VMs",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/2704103a-d81e-b96f-2979-0b9220dd21df",
+    "name": "2704103a-d81e-b96f-2979-0b9220dd21df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines and Provisioning / Customize Clusters with VMs",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/270fd1aa-a163-1af6-f7da-4dd26013b4ec",
+    "name": "270fd1aa-a163-1af6-f7da-4dd26013b4ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines and Provisioning / CycleCloud App Common Error Messages",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/c61f51d3-2cc3-94f4-7a87-195803176f97",
+    "name": "c61f51d3-2cc3-94f4-7a87-195803176f97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines and Provisioning / Node Preparation with VMs",
+    "id": "/providers/Microsoft.Support/services/53cdda84-33c0-81db-6a25-adaac64419d6/problemClassifications/541f58b0-73db-ff40-b476-1ccb826870bd",
+    "name": "541f58b0-73db-ff40-b476-1ccb826870bd",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

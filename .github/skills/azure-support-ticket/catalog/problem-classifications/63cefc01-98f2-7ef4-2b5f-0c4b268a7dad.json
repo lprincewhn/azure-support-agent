@@ -1,0 +1,548 @@
+[
+  {
+    "displayName": "Authenticating to Azure Virtual Desktop / Configuring access to Azure Virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/d1d83d96-244d-3029-b92b-d092943630ad",
+    "name": "d1d83d96-244d-3029-b92b-d092943630ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authenticating to Azure Virtual Desktop / Unable to logon to Entra joined VM",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/0f0e1eac-1087-b3f4-09c9-13b4c73821e8",
+    "name": "0f0e1eac-1087-b3f4-09c9-13b4c73821e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authenticating to Azure Virtual Desktop / Using Business to Business (B2B) with Azure Virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/a6f3d39d-1942-d07f-9ac2-69fb56fe5516",
+    "name": "a6f3d39d-1942-d07f-9ac2-69fb56fe5516",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authenticating to Azure Virtual Desktop / Using Single Sign-On with Azure virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/28c53e95-92ac-65e1-7463-30c0393c9799",
+    "name": "28c53e95-92ac-65e1-7463-30c0393c9799",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authenticating to Azure Virtual Desktop / Using smart card authentication for Azure Virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/66318eb5-377f-3269-b0f0-eb8098130b53",
+    "name": "66318eb5-377f-3269-b0f0-eb8098130b53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Link for Azure Virtual Desktop / Issues creating or configuring private endpoints",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/a7d61981-1d55-92f3-377a-76e52612c92d",
+    "name": "a7d61981-1d55-92f3-377a-76e52612c92d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Link for Azure Virtual Desktop / Users are not able to make a connection over Private Link",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/0c8e47a3-fc54-3efd-04f4-aef3ecaf2c70",
+    "name": "0c8e47a3-fc54-3efd-04f4-aef3ecaf2c70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Link for Azure Virtual Desktop / Users are not able to see feed/workspaces",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/3997f23a-3844-7e11-5e07-c318cd07cd39",
+    "name": "3997f23a-3844-7e11-5e07-c318cd07cd39",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Link for Azure Virtual Desktop / VM’s are not showing up in host pool or are reporting Not Available",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/1a965ede-44c2-b6e6-91bb-1d53ab7de3da",
+    "name": "1a965ede-44c2-b6e6-91bb-1d53ab7de3da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Desktop for Azure Local",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/2f6e843e-06b5-9d9f-c51b-997977fed23f",
+    "name": "2f6e843e-06b5-9d9f-c51b-997977fed23f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Desktop for Hybrid Environments / Azure Arc Agent for AVD",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/3b752665-db26-f111-8342-0022482fb642",
+    "name": "3b752665-db26-f111-8342-0022482fb642",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Desktop Insights / I cannot interpret the data or data isn't available",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/70c4c31b-94d0-ac85-d147-81560e6f4f65",
+    "name": "70c4c31b-94d0-ac85-d147-81560e6f4f65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Desktop Insights / I see a problem or error message in my deployment",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/2f7c80fa-9198-abb5-6987-667b0699cbfc",
+    "name": "2f7c80fa-9198-abb5-6987-667b0699cbfc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Desktop Insights / I see an error message in how my data appears in the dashboard",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/eb5dafbe-6055-df4d-b251-94a6c23fff8e",
+    "name": "eb5dafbe-6055-df4d-b251-94a6c23fff8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Virtual Desktop Insights / Issues with Workbook configuration and setup",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/36ed7bbf-3b4e-29d3-4c9c-394603a3718e",
+    "name": "36ed7bbf-3b4e-29d3-4c9c-394603a3718e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating or customizing an AVD image / Building an image with AVD created scripts",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/445d6524-0521-9e49-c788-aa64f6fd0149",
+    "name": "445d6524-0521-9e49-c788-aa64f6fd0149",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating or customizing an AVD image / Creating a template",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/088611a2-6ea3-a63c-a59c-42fbc9971e93",
+    "name": "088611a2-6ea3-a63c-a59c-42fbc9971e93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Display issues in a session",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/d60c2041-20d1-afe4-9499-e9e5573c07df",
+    "name": "d60c2041-20d1-afe4-9499-e9e5573c07df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Apps: Appx or UWP application issues",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/e86f2c66-1d37-7b86-73a8-5d8519d2270f",
+    "name": "e86f2c66-1d37-7b86-73a8-5d8519d2270f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Apps: FSLogix service crash",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/52b1b6a3-dd70-13cd-8ec2-21a7376e40ab",
+    "name": "52b1b6a3-dd70-13cd-8ec2-21a7376e40ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Apps: Installation issues",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/55cf4562-303d-b455-1ad6-dabbac8efc93",
+    "name": "55cf4562-303d-b455-1ad6-dabbac8efc93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Apps: Masking rule issues",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/2ffd848f-7fa6-13c1-7e8f-0a2acaa04b64",
+    "name": "2ffd848f-7fa6-13c1-7e8f-0a2acaa04b64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Apps: Redirection rule issues",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/6f54aefc-25a0-20e8-2082-d4499ab807ba",
+    "name": "6f54aefc-25a0-20e8-2082-d4499ab807ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: Corruption (new profile generated)",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/7a4073a0-0b24-f5ae-e5eb-d259222ee35c",
+    "name": "7a4073a0-0b24-f5ae-e5eb-d259222ee35c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: File system complication involving other apps",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/399105be-705f-3319-1413-317db54d6410",
+    "name": "399105be-705f-3319-1413-317db54d6410",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: Group Policy failed error during logon",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/48008441-c4d8-2f47-cabd-160c0bf781a1",
+    "name": "48008441-c4d8-2f47-cabd-160c0bf781a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: Issues with old,temp, or local profiles",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/bceb00df-3d17-1579-30e9-c46986dfc37c",
+    "name": "bceb00df-3d17-1579-30e9-c46986dfc37c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: Long sign-in or failed sign in",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/bee0d04f-c90d-b53d-f806-26d5406e8ad4",
+    "name": "bee0d04f-c90d-b53d-f806-26d5406e8ad4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: Open file handles",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/847477b4-3a32-2a78-8735-c4cb6df5fbf1",
+    "name": "847477b4-3a32-2a78-8735-c4cb6df5fbf1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: Per User or Per Group issues",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/5c411988-3e6a-46a6-83c0-54998c8593af",
+    "name": "5c411988-3e6a-46a6-83c0-54998c8593af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: System resources (invalid operation)",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/2f56279b-d660-6829-4cba-a3d33a486c07",
+    "name": "2f56279b-d660-6829-4cba-a3d33a486c07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: VHD compaction",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/296a72cc-5d58-0b70-df50-f232ea65c16e",
+    "name": "296a72cc-5d58-0b70-df50-f232ea65c16e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: VHD failed to attach or detach",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/3c51291f-3098-fede-8d6b-0cb8b5b3c409",
+    "name": "3c51291f-3098-fede-8d6b-0cb8b5b3c409",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: VHD locked or in use",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/5d779520-7444-4ad2-25da-017516581ebc",
+    "name": "5d779520-7444-4ad2-25da-017516581ebc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: VHD low disk space",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/19c07842-3064-f325-5246-7006730dbcbd",
+    "name": "19c07842-3064-f325-5246-7006730dbcbd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / Profile: VHD not created (network or permission issue)",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/19abe82f-bdfe-5812-1760-89f32e98c622",
+    "name": "19abe82f-bdfe-5812-1760-89f32e98c622",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "FSLogix / VM: System hangs or crashes (BSOD)",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/c24d1b74-7f9b-5fe6-f340-d4fbdf395fad",
+    "name": "c24d1b74-7f9b-5fe6-f340-d4fbdf395fad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring application groups",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/85f66c21-d0c5-3aa2-fe57-7ae47fa796c6",
+    "name": "85f66c21-d0c5-3aa2-fe57-7ae47fa796c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Desktop (Classic) / Failed deployment using Azure Marketplace template or PowerShell",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/ae5d84b2-e990-a7f7-6f9f-6752bc7d4e6b",
+    "name": "ae5d84b2-e990-a7f7-6f9f-6752bc7d4e6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Desktop (Classic) / Issues configuring device redirection.",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/ad04108f-8e46-996d-f299-ab5a7e2463a7",
+    "name": "ad04108f-8e46-996d-f299-ab5a7e2463a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Desktop (Classic) / Issues configuring tenant using PowerShell",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/0801c14b-01d6-e5d3-5102-bf57302fe3ff",
+    "name": "0801c14b-01d6-e5d3-5102-bf57302fe3ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Desktop (Classic) / Issues configuring your domain",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/b3cac155-bc94-9df7-dc6e-569f113df282",
+    "name": "b3cac155-bc94-9df7-dc6e-569f113df282",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Desktop (Classic) / Issues creating a host pool and session host",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/55d536da-280a-e043-308d-3d2022079c1e",
+    "name": "55d536da-280a-e043-308d-3d2022079c1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Desktop (Classic) / Issues creating Azure Virtual Desktop tenant",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/bd353e2d-3c88-e548-4016-6730bc465916",
+    "name": "bd353e2d-3c88-e548-4016-6730bc465916",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Desktop (Classic) / Migrating AVD Classic to ARM deployment",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/2ba18eb5-5a18-a484-cc58-4d3090902299",
+    "name": "2ba18eb5-5a18-a484-cc58-4d3090902299",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Desktop (Classic) / RemoteApp publishing and configuration",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/f1f9d107-18db-58bf-5908-cff49a4788fd",
+    "name": "f1f9d107-18db-58bf-5908-cff49a4788fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Desktop (Classic) / Tenant creation exemption request",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/72a655dd-8dd5-d1c1-3df3-803eeeac1b3b",
+    "name": "72a655dd-8dd5-d1c1-3df3-803eeeac1b3b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a host pool and session hosts / Deployment failures joining the domain",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/8bb94b36-7d3d-8dd7-eb8b-d8ad5166d14d",
+    "name": "8bb94b36-7d3d-8dd7-eb8b-d8ad5166d14d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a host pool and session hosts / Ephemeral OS Disk for Azure Virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/a46355fe-aa47-29bb-f2a8-f34568ec6c01",
+    "name": "a46355fe-aa47-29bb-f2a8-f34568ec6c01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a host pool and session hosts / First party extension",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/8d827526-786a-c15d-9fad-8618c22d7536",
+    "name": "8d827526-786a-c15d-9fad-8618c22d7536",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a host pool and session hosts / General questions",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/367486f1-a3a1-f9f1-525d-355902806168",
+    "name": "367486f1-a3a1-f9f1-525d-355902806168",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a host pool and session hosts / Managed Identity",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/f52c6d90-16ab-2312-ce5d-e8d68f8065bb",
+    "name": "f52c6d90-16ab-2312-ce5d-e8d68f8065bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a host pool and session hosts / Preparing and deploying an image",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/f6aa2bca-8ef9-b79d-a289-b4abb4d28140",
+    "name": "f6aa2bca-8ef9-b79d-a289-b4abb4d28140",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a host pool and session hosts / QuickStart",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/5d671b16-f1c9-c05a-7756-76e16453ea43",
+    "name": "5d671b16-f1c9-c05a-7756-76e16453ea43",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a host pool and session hosts / Session hosts are not showing up",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/44d2bd7b-c6f2-5e20-05cb-5470989ab89d",
+    "name": "44d2bd7b-c6f2-5e20-05cb-5470989ab89d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a host pool and session hosts / Session hosts stuck in unavailable or upgrading",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/5c626b4a-7842-3d44-e9da-73367303feb7",
+    "name": "5c626b4a-7842-3d44-e9da-73367303feb7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a workspace / Issue subscribing the workspace",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/62a3ba2a-3615-9744-861d-615098b0aa55",
+    "name": "62a3ba2a-3615-9744-861d-615098b0aa55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with App Attach with Azure Virtual Desktop / I am seeing an error message with App Attach",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/0bc4f7fa-fc8f-2a53-8935-9c79be44a632",
+    "name": "0bc4f7fa-fc8f-2a53-8935-9c79be44a632",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with App Attach with Azure Virtual Desktop / Setting up App Attach (certificates,shares, permissions)",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/4387d898-2d0f-84a2-05d5-cf6f74804e79",
+    "name": "4387d898-2d0f-84a2-05d5-cf6f74804e79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Licensing for Azure Virtual Desktop / General licensing issues",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/3635fe2e-90cd-b7e5-9554-2b98b579310b",
+    "name": "3635fe2e-90cd-b7e5-9554-2b98b579310b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Licensing for Azure Virtual Desktop / Issues with per-user access pricing",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/ab658348-93c5-c6a2-6e7d-3ae636b86df8",
+    "name": "ab658348-93c5-c6a2-6e7d-3ae636b86df8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Autoscale",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/9362e84a-9bd6-510c-fd2c-ccbed8746b3c",
+    "name": "9362e84a-9bd6-510c-fd2c-ccbed8746b3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Desktop Clients / Calling and meetings using Microsoft Teams",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/54a965ce-e241-1199-9a37-0e19ce67a228",
+    "name": "54a965ce-e241-1199-9a37-0e19ce67a228",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Desktop Clients / Installing and updating the client",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/d2e91bb6-94ae-636d-55d4-d938e5ae286a",
+    "name": "d2e91bb6-94ae-636d-55d4-d938e5ae286a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Desktop Clients / Managing and configuring the client",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/3578f370-dcbf-f9f5-18c9-97c01ee0af12",
+    "name": "3578f370-dcbf-f9f5-18c9-97c01ee0af12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Desktop Clients / Multimedia Redirection (MMR)",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/9246e1a7-694d-95b6-8228-0704ec31d689",
+    "name": "9246e1a7-694d-95b6-8228-0704ec31d689",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Desktop Clients / Redirecting resources via the client",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/c5d718d5-4658-dc01-a88d-73e069161e66",
+    "name": "c5d718d5-4658-dc01-a88d-73e069161e66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Schedule Agent Updates",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/5dcfd697-53b7-c255-4636-600baa048a3d",
+    "name": "5dcfd697-53b7-c255-4636-600baa048a3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Screen Capture Protection and Watermark issues",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/8c1f5380-3357-8f4b-c5f6-c11ad3465fe1",
+    "name": "8c1f5380-3357-8f4b-c5f6-c11ad3465fe1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Cloud IO Protection",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/d8b8a52d-dac4-f011-bbd3-6045bdef3e02",
+    "name": "d8b8a52d-dac4-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session connectivity / Error code: 0x3 seen with failed connections",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/fe928525-16a8-3324-2589-288f717ac559",
+    "name": "fe928525-16a8-3324-2589-288f717ac559",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session connectivity / Login into session shows black or blank screen",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/4c003aea-3213-d1bb-a9bd-c53bb2ae4b14",
+    "name": "4c003aea-3213-d1bb-a9bd-c53bb2ae4b14",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session connectivity / Network errors or network configuration issues affecting connections",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/4250bb7a-0237-50de-bcfe-c26f8702e35f",
+    "name": "4250bb7a-0237-50de-bcfe-c26f8702e35f",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session connectivity / RDP Shortpath",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/a97f2829-f7b5-c182-4d0f-9d82fca6133f",
+    "name": "a97f2829-f7b5-c182-4d0f-9d82fca6133f",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session connectivity / Slowness or degradation seen at login or navigating virtual desktops",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/3c2c321a-9dd0-ea91-9a37-e73ff8d2533c",
+    "name": "3c2c321a-9dd0-ea91-9a37-e73ff8d2533c",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session connectivity / TLS failures or TLS configuration issues affecting connections",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/9c56a931-7f4e-6eff-e87d-bf01a8cea4b3",
+    "name": "9c56a931-7f4e-6eff-e87d-bf01a8cea4b3",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session connectivity / Unable to connect to session with error: “session host are unavailable.”",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/3fdde99b-c6f2-1196-86df-c07edcd6dfa2",
+    "name": "3fdde99b-c6f2-1196-86df-c07edcd6dfa2",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session connectivity / Users are not able to make a connection",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/26ec31dd-bd92-b94a-30f8-3dbe0ae364ce",
+    "name": "26ec31dd-bd92-b94a-30f8-3dbe0ae364ce",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session connectivity / Users see random or intermittent disconnects",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/e89c1dbd-0c8d-0e61-39b9-1ce209a575e1",
+    "name": "e89c1dbd-0c8d-0e61-39b9-1ce209a575e1",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session Host Configuration or Session Host Update / Creating and updating configuration",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/60343c30-06c3-7465-c3d0-844ea7caea06",
+    "name": "60343c30-06c3-7465-c3d0-844ea7caea06",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session Host Configuration or Session Host Update / Update fails in flight",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/d7592d98-bc4f-ac88-b453-59d174178660",
+    "name": "d7592d98-bc4f-ac88-b453-59d174178660",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Session Host Configuration or Session Host Update / Update fails to Start",
+    "id": "/providers/Microsoft.Support/services/63cefc01-98f2-7ef4-2b5f-0c4b268a7dad/problemClassifications/07d04b8e-c469-c4e6-c0df-46d2725a1c23",
+    "name": "07d04b8e-c469-c4e6-c0df-46d2725a1c23",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

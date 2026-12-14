@@ -1,0 +1,80 @@
+[
+  {
+    "displayName": "Alerts and Investigation / Investigating discovered apps",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/0e64c310-6db1-569c-3ea7-d486155f068c",
+    "name": "0e64c310-6db1-569c-3ea7-d486155f068c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Investigation / Request for more information on an alert",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/0e71ffe8-4260-2ebb-580a-1ed54129f14b",
+    "name": "0e71ffe8-4260-2ebb-580a-1ed54129f14b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Policy and Controls / Discovery Data sources formats and parsing",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/46e4eea9-a77a-a728-58fe-815926aa2538",
+    "name": "46e4eea9-a77a-a728-58fe-815926aa2538",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring Policy and Controls / Shadow IT and app discovery policies",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/bfda7759-e725-0c2e-0b7a-b9ffb41df909",
+    "name": "bfda7759-e725-0c2e-0b7a-b9ffb41df909",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations with Cloud App Discovery / Discovery Integrations",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/956ee4f6-32a9-aab3-396e-0737f185b66f",
+    "name": "956ee4f6-32a9-aab3-396e-0737f185b66f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations with Cloud App Discovery / Log Collector",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/583694b0-8c2d-4c97-bf7f-43d99695d9f9",
+    "name": "583694b0-8c2d-4c97-bf7f-43d99695d9f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations with Cloud App Discovery / REST APIs",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/43ef64e1-3b4e-1430-a943-a2a347d6b81e",
+    "name": "43ef64e1-3b4e-1430-a943-a2a347d6b81e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Usage and Configuration / Data anonymization",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/7a34ede6-49e4-f579-4c73-a67e7ad04bbb",
+    "name": "7a34ede6-49e4-f579-4c73-a67e7ad04bbb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Usage and Configuration / Email notifications",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/20b5f126-f011-4608-1882-f75aaacd6eb2",
+    "name": "20b5f126-f011-4608-1882-f75aaacd6eb2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Usage and Configuration / Investigating performance and latency issues",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/66ed262d-aedf-c3bc-7d9f-fc6f4ec921c0",
+    "name": "66ed262d-aedf-c3bc-7d9f-fc6f4ec921c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Usage and Configuration / Licensing",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/75b982c2-3f1b-c3d3-967d-e567a977f6a0",
+    "name": "75b982c2-3f1b-c3d3-967d-e567a977f6a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Usage and Configuration / Roles and permission",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/eeabba32-e7f3-6fc2-001b-2624966b0eb1",
+    "name": "eeabba32-e7f3-6fc2-001b-2624966b0eb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal Usage and Configuration / Unable to log in",
+    "id": "/providers/Microsoft.Support/services/2f9ed23d-9575-75e3-cdfb-3e9a5ad5223c/problemClassifications/c0e3f5d1-7873-cee5-1851-8f3fa11ee4b5",
+    "name": "c0e3f5d1-7873-cee5-1851-8f3fa11ee4b5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

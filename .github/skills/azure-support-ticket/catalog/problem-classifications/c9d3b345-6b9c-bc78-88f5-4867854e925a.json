@@ -1,0 +1,164 @@
+[
+  {
+    "displayName": "Application related issues / I am getting errors or warnings in my application",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/0661f975-af0d-3abd-be37-19dce2802da1",
+    "name": "0661f975-af0d-3abd-be37-19dce2802da1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application related issues / I have performance issues with my application",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/3debae53-7bda-bd9e-cac9-4d57089ca84c",
+    "name": "3debae53-7bda-bd9e-cac9-4d57089ca84c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application related issues / I have queries related to application development",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/4219e0b6-c26f-ba84-d994-6e3abec055b7",
+    "name": "4219e0b6-c26f-ba84-d994-6e3abec055b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application related issues / My problem is related to application deployment",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/55103c24-c9d2-123f-cab3-e7d9f8a28bec",
+    "name": "55103c24-c9d2-123f-cab3-e7d9f8a28bec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application related issues / My problem is related to application or service deletion",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/51817ef0-d0c4-b4cf-0a6d-e6d92fac06a1",
+    "name": "51817ef0-d0c4-b4cf-0a6d-e6d92fac06a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application related issues / My problems is related to application upgrade",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/e9a2e317-bbdf-a3d6-6b9a-55563ff9d5e5",
+    "name": "e9a2e317-bbdf-a3d6-6b9a-55563ff9d5e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application related issues / My service endpoint is not responding or throwing an error",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/f4545087-e581-ebef-a9c2-be4a9fcb7020",
+    "name": "f4545087-e581-ebef-a9c2-be4a9fcb7020",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application related issues / Service Fabric Explorer related issues",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/d4dda8e3-416d-caf8-4d12-afdd7b7e7606",
+    "name": "d4dda8e3-416d-caf8-4d12-afdd7b7e7606",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Certificates and Security related issues / Azure AD configuration",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/90034a4c-2baf-dd5b-4e89-e96350d10809",
+    "name": "90034a4c-2baf-dd5b-4e89-e96350d10809",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Certificates and Security related issues / Client Thumbprint Configuration",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/d31f32fc-0b0c-c61f-adc7-78ed51520095",
+    "name": "d31f32fc-0b0c-c61f-adc7-78ed51520095",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / I need help with modifying an existing cluster config",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/ef313589-6276-d640-1abd-7d8a0d4f5d57",
+    "name": "ef313589-6276-d640-1abd-7d8a0d4f5d57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / I see nodes are down or in error or warning state",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/009181fd-3714-310f-1883-01ea77b27d65",
+    "name": "009181fd-3714-310f-1883-01ea77b27d65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / My cluster is stuck or in a failed state",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/b3e5b887-a7d7-8418-7655-261665a41f55",
+    "name": "b3e5b887-a7d7-8418-7655-261665a41f55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / My cluster nodes are running out of disk space",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/766af869-f147-5fe8-7670-d911600872b3",
+    "name": "766af869-f147-5fe8-7670-d911600872b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / My cluster shows UpgradeServiceNotReachable state",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/a1589c9e-efe0-8b54-23ca-1397289a2182",
+    "name": "a1589c9e-efe0-8b54-23ca-1397289a2182",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / My problem is related to cluster deployment or creation",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/db5ea30c-997a-2cc9-60f5-8ef2517e3316",
+    "name": "db5ea30c-997a-2cc9-60f5-8ef2517e3316",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / My problem is related to cluster upgrade",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/2096e87d-ef7f-2c7e-efb0-c93160079044",
+    "name": "2096e87d-ef7f-2c7e-efb0-c93160079044",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / My problem is related to deleting my cluster or nodes",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/1d4f3fc7-71f0-2ba4-1b9e-4ea5385a0b8a",
+    "name": "1d4f3fc7-71f0-2ba4-1b9e-4ea5385a0b8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / My problem is related to scale up or down of cluster",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/66e06a16-be57-3b11-8650-a876a715c5cd",
+    "name": "66e06a16-be57-3b11-8650-a876a715c5cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster related issues / Node Problems (Down,Restarted,Stuck,Error or Warning)",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/378c053a-60ff-54e3-77a5-f047b58718ed",
+    "name": "378c053a-60ff-54e3-77a5-f047b58718ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mirantis Container Image Deprecation / Ubuntu",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/8e2246af-ccd2-4734-c95e-c1212d084509",
+    "name": "8e2246af-ccd2-4734-c95e-c1212d084509",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mirantis Container Image Deprecation / Windows Server 2016",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/a8895ce5-b7f2-b5e5-e2dc-acd89ee4be7f",
+    "name": "a8895ce5-b7f2-b5e5-e2dc-acd89ee4be7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mirantis Container Image Deprecation / Windows Server 2019",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/cfd13886-8475-bcbf-fc43-389f781b2270",
+    "name": "cfd13886-8475-bcbf-fc43-389f781b2270",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mirantis Container Image Deprecation / Windows Server 2022",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/ab53231d-dcf2-e9b3-bc5b-3ec5177ec7ab",
+    "name": "ab53231d-dcf2-e9b3-bc5b-3ec5177ec7ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network / Azure Basic Load Balancer Deprecation",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/d15a7644-a403-4a35-6e9c-10dd127048f2",
+    "name": "d15a7644-a403-4a35-6e9c-10dd127048f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network / Load balancing configuration and issues",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/639860b1-eeb8-60f6-2a7b-49ef58e8380e",
+    "name": "639860b1-eeb8-60f6-2a7b-49ef58e8380e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network / NSG rules",
+    "id": "/providers/Microsoft.Support/services/c9d3b345-6b9c-bc78-88f5-4867854e925a/problemClassifications/b3161327-95b0-7c5b-bb24-3880d7e4cea1",
+    "name": "b3161327-95b0-7c5b-bb24-3880d7e4cea1",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

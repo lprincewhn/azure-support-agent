@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Authorization Problem",
+    "id": "/providers/Microsoft.Support/services/cb6b214b-fbeb-8fd1-a055-3d60bbe81c28/problemClassifications/9f599f2b-2a69-7cba-9e87-fc19c8d7f6b1",
+    "name": "9f599f2b-2a69-7cba-9e87-fc19c8d7f6b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other",
+    "id": "/providers/Microsoft.Support/services/cb6b214b-fbeb-8fd1-a055-3d60bbe81c28/problemClassifications/f85e870e-cc3c-a916-e52d-d7800e155d35",
+    "name": "f85e870e-cc3c-a916-e52d-d7800e155d35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with SDK ( e.g. REST API, PowerShell, CLI , etc.)",
+    "id": "/providers/Microsoft.Support/services/cb6b214b-fbeb-8fd1-a055-3d60bbe81c28/problemClassifications/823eb565-b00c-0e51-57e4-7c9c60d96160",
+    "name": "823eb565-b00c-0e51-57e4-7c9c60d96160",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Problem",
+    "id": "/providers/Microsoft.Support/services/cb6b214b-fbeb-8fd1-a055-3d60bbe81c28/problemClassifications/8c9cde1f-466a-c312-a78f-f023dca6f030",
+    "name": "8c9cde1f-466a-c312-a78f-f023dca6f030",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Throttling",
+    "id": "/providers/Microsoft.Support/services/cb6b214b-fbeb-8fd1-a055-3d60bbe81c28/problemClassifications/2753c6df-df5f-3ee5-5213-b076dc991f54",
+    "name": "2753c6df-df5f-3ee5-5213-b076dc991f54",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

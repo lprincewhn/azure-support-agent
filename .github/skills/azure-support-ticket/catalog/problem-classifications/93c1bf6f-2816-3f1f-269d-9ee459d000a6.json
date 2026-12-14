@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "Billing migration from bundled to standalone products",
+    "id": "/providers/Microsoft.Support/services/93c1bf6f-2816-3f1f-269d-9ee459d000a6/problemClassifications/8651453d-f9e8-6a7f-a743-7cf0949d0af0",
+    "name": "8651453d-f9e8-6a7f-a743-7cf0949d0af0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Code scanning results",
+    "id": "/providers/Microsoft.Support/services/93c1bf6f-2816-3f1f-269d-9ee459d000a6/problemClassifications/b0922481-9748-36ed-033f-89131ff4a48f",
+    "name": "b0922481-9748-36ed-033f-89131ff4a48f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CodeQL bundle installation in self-hosted agents",
+    "id": "/providers/Microsoft.Support/services/93c1bf6f-2816-3f1f-269d-9ee459d000a6/problemClassifications/a0f98d5a-0d78-048e-097b-acf3bab85053",
+    "name": "a0f98d5a-0d78-048e-097b-acf3bab85053",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dependency scanning results",
+    "id": "/providers/Microsoft.Support/services/93c1bf6f-2816-3f1f-269d-9ee459d000a6/problemClassifications/1d9bf675-63c4-99d5-c9a1-212fc1260017",
+    "name": "1d9bf675-63c4-99d5-c9a1-212fc1260017",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Permissions configuration",
+    "id": "/providers/Microsoft.Support/services/93c1bf6f-2816-3f1f-269d-9ee459d000a6/problemClassifications/7eaee6fb-eebf-c4c9-3435-2bc347e8fb9d",
+    "name": "7eaee6fb-eebf-c4c9-3435-2bc347e8fb9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pull request annotation / CodeQL alert",
+    "id": "/providers/Microsoft.Support/services/93c1bf6f-2816-3f1f-269d-9ee459d000a6/problemClassifications/ac4540bc-b64e-5d4a-4272-8aa801483023",
+    "name": "ac4540bc-b64e-5d4a-4272-8aa801483023",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pull request annotation / Dependency alert",
+    "id": "/providers/Microsoft.Support/services/93c1bf6f-2816-3f1f-269d-9ee459d000a6/problemClassifications/51c68787-88b3-8bfe-92c4-ad6ea9fbb503",
+    "name": "51c68787-88b3-8bfe-92c4-ad6ea9fbb503",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pull request annotation / Legal license alert",
+    "id": "/providers/Microsoft.Support/services/93c1bf6f-2816-3f1f-269d-9ee459d000a6/problemClassifications/ace95b86-d3d1-879c-d0ca-23f1d800e1fd",
+    "name": "ace95b86-d3d1-879c-d0ca-23f1d800e1fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secret scanning results",
+    "id": "/providers/Microsoft.Support/services/93c1bf6f-2816-3f1f-269d-9ee459d000a6/problemClassifications/84d7156c-3c5c-13d4-fe1c-73a8ea153ece",
+    "name": "84d7156c-3c5c-13d4-fe1c-73a8ea153ece",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

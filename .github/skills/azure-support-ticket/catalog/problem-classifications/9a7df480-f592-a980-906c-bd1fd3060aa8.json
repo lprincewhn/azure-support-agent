@@ -1,0 +1,86 @@
+[
+  {
+    "displayName": "Annotate data source / Issue or error annotating a data source",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/e2fa1e7a-3a4f-e440-a520-47ed3c648193",
+    "name": "e2fa1e7a-3a4f-e440-a520-47ed3c648193",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Catalog Retirement",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/c339c0dc-7b2f-5f8e-e4cd-ffdbc0f9b6fa",
+    "name": "c339c0dc-7b2f-5f8e-e4cd-ffdbc0f9b6fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing and subscription / Questions on billing or subscription",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/96107d66-e27a-1460-f72d-b231427a26c1",
+    "name": "96107d66-e27a-1460-f72d-b231427a26c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Desktop Registration Tool / Download and install",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/8934db6e-dd3c-2391-e5c2-65e0125c03ed",
+    "name": "8934db6e-dd3c-2391-e5c2-65e0125c03ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer / Issue or question on Azure Data Catalog REST APIs",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/bd786fe0-878d-2c8a-8508-5ed750fc49ec",
+    "name": "bd786fe0-878d-2c8a-8508-5ed750fc49ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discover data source / Issue exploring the data source data in SQL Server Data Tools",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/c7a5798b-d783-93ec-f039-0b2fd0914f37",
+    "name": "c7a5798b-d783-93ec-f039-0b2fd0914f37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discover data source / Issue or error opening the data source data in Excel",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/b8a472ca-bbad-7e89-b466-dd61106d96e6",
+    "name": "b8a472ca-bbad-7e89-b466-dd61106d96e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Discover data source / Issue that is related to exploring the data source data",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/6ac69977-9049-3239-ffff-37310142f016",
+    "name": "6ac69977-9049-3239-ffff-37310142f016",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage data source / Issue or error managing the owner, administrator, and-or users",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/ebb70c9f-27f6-c7fa-099a-f08be100e15b",
+    "name": "ebb70c9f-27f6-c7fa-099a-f08be100e15b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provision / Issue or error connecting to Azure Data Catalog",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/b3ff7788-92fb-80bd-9f68-969bd234792c",
+    "name": "b3ff7788-92fb-80bd-9f68-969bd234792c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provision / Issue or error creating an Azure Data Catalog",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/047b2ba4-49b4-3ea1-7ef7-9cd8baa4a64f",
+    "name": "047b2ba4-49b4-3ea1-7ef7-9cd8baa4a64f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Register data source / Issue or error connecting to the data source",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/ac1ea736-7b63-8d56-d1cf-ea5453699af6",
+    "name": "ac1ea736-7b63-8d56-d1cf-ea5453699af6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Register data source / Issue or error registering a data source through Manual Entry",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/bc48ad6b-b493-0eaa-517d-b8e947df3149",
+    "name": "bc48ad6b-b493-0eaa-517d-b8e947df3149",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Register data source / Issue or error running Azure Data Catalog application",
+    "id": "/providers/Microsoft.Support/services/9a7df480-f592-a980-906c-bd1fd3060aa8/problemClassifications/90fcad3d-54dc-3aaf-6d1a-1a13f2ab96e5",
+    "name": "90fcad3d-54dc-3aaf-6d1a-1a13f2ab96e5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

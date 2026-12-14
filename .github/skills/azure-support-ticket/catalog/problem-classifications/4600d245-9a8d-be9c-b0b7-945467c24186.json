@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "System Managed Identity",
+    "id": "/providers/Microsoft.Support/services/4600d245-9a8d-be9c-b0b7-945467c24186/problemClassifications/5c1b5d28-f337-0f69-d0cc-edf0aa7050e7",
+    "name": "5c1b5d28-f337-0f69-d0cc-edf0aa7050e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Assigned Managed Identity / Authentication Issues with Managed Identity Federated Credentials",
+    "id": "/providers/Microsoft.Support/services/4600d245-9a8d-be9c-b0b7-945467c24186/problemClassifications/32c9425f-dc76-97d0-47da-a487327693ee",
+    "name": "32c9425f-dc76-97d0-47da-a487327693ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Assigned Managed Identity / Problem with user-assigned managed identity",
+    "id": "/providers/Microsoft.Support/services/4600d245-9a8d-be9c-b0b7-945467c24186/problemClassifications/1d74b392-d99c-5d1c-90ce-f8327a98cdf3",
+    "name": "1d74b392-d99c-5d1c-90ce-f8327a98cdf3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Assigned Managed Identity / Problems configuring my resource to have a managed identity",
+    "id": "/providers/Microsoft.Support/services/4600d245-9a8d-be9c-b0b7-945467c24186/problemClassifications/d804f042-71b3-f405-63a1-94793886eece",
+    "name": "d804f042-71b3-f405-63a1-94793886eece",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Assigned Managed Identity / Problems with Managed Identity Federated Credentials",
+    "id": "/providers/Microsoft.Support/services/4600d245-9a8d-be9c-b0b7-945467c24186/problemClassifications/568de53b-d277-696a-4a16-147edcb82b02",
+    "name": "568de53b-d277-696a-4a16-147edcb82b02",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

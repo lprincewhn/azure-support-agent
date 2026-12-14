@@ -1,0 +1,362 @@
+[
+  {
+    "displayName": "Advisory and best practices",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/0676be07-bbb5-eb1c-9ad1-3ea2af3058a5",
+    "name": "0676be07-bbb5-eb1c-9ad1-3ea2af3058a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Packages",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/929c120f-350b-4990-8a84-41d6c3e177c5",
+    "name": "929c120f-350b-4990-8a84-41d6c3e177c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Batch REST API",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/c315cde6-36e8-53f8-f916-307410fd3e74",
+    "name": "c315cde6-36e8-53f8-f916-307410fd3e74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal or Batch Explorer",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/d3dfbaf3-3afc-5c3e-2674-3d2a7f6e1d16",
+    "name": "d3dfbaf3-3afc-5c3e-2674-3d2a7f6e1d16",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Batch Accounts / Authentication",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/2bbe27e6-fb64-e1a0-3f81-a93ddafb33e2",
+    "name": "2bbe27e6-fb64-e1a0-3f81-a93ddafb33e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Batch Accounts / Azure Storage",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/1c5235ce-5d43-0125-cf84-be73d2461f61",
+    "name": "1c5235ce-5d43-0125-cf84-be73d2461f61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Batch Accounts / Connectivity and network related",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/3d472f7f-e6c3-d3c5-6045-e90bc701beb3",
+    "name": "3d472f7f-e6c3-d3c5-6045-e90bc701beb3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Batch Accounts / Creating or deleting an account",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/ab27350c-7daf-7901-97fb-3207154fd5c3",
+    "name": "ab27350c-7daf-7901-97fb-3207154fd5c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Batch Accounts / Feature enablement",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/bb25cd66-da11-3ca5-fad3-872ead7f3dd4",
+    "name": "bb25cd66-da11-3ca5-fad3-872ead7f3dd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Batch Accounts / Integrate with private endpoints",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/d867ea64-1a46-21ae-a6aa-3654252ae637",
+    "name": "d867ea64-1a46-21ae-a6aa-3654252ae637",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Batch Accounts / Other issues with Batch Accounts",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/e9d8eadb-2ad5-b1fd-9d73-0d316b83cc6d",
+    "name": "e9d8eadb-2ad5-b1fd-9d73-0d316b83cc6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Batch Pool Migration to Virtual Machine Configuration",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/58af5061-85bc-3208-65f0-9f912d2528c4",
+    "name": "58af5061-85bc-3208-65f0-9f912d2528c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Certificates",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/a5acb73c-6493-9d53-9929-d484eebad713",
+    "name": "a5acb73c-6493-9d53-9929-d484eebad713",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client SDKs / Client APIs (C#, Python, Node.js, Java)",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/629116f5-cd06-9185-012b-b845a56a25cf",
+    "name": "629116f5-cd06-9185-012b-b845a56a25cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client SDKs / Powershell, Azure CLI and Batch extension",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/fbb80760-3da3-7d4e-0adb-2025c5099c45",
+    "name": "fbb80760-3da3-7d4e-0adb-2025c5099c45",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Feature retirement related",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/b711a2f6-5bf8-ae18-9f2d-0416af91d8d4",
+    "name": "b711a2f6-5bf8-ae18-9f2d-0416af91d8d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Creating a job",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/9db52882-c249-9c24-9f1d-b5b177d593e7",
+    "name": "9db52882-c249-9c24-9f1d-b5b177d593e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Creating tasks",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/38dc7faa-47eb-b7fb-0156-e02ac0b4fe7f",
+    "name": "38dc7faa-47eb-b7fb-0156-e02ac0b4fe7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Deleting a job",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/160f4d20-09b6-d373-7a2c-69d921f86821",
+    "name": "160f4d20-09b6-d373-7a2c-69d921f86821",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Job manager tasks",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/02715699-76ad-747e-0575-07c710b8458c",
+    "name": "02715699-76ad-747e-0575-07c710b8458c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Job preparation or job release tasks",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/3ca040f4-7b7e-c758-4367-cf2a758433f2",
+    "name": "3ca040f4-7b7e-c758-4367-cf2a758433f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Job schedules",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/bc8b7ab6-6c9b-70b7-a2ab-82997ec372e9",
+    "name": "bc8b7ab6-6c9b-70b7-a2ab-82997ec372e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Multi-instance tasks",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/8346794d-a2e5-80e3-246a-6a9acf73068b",
+    "name": "8346794d-a2e5-80e3-246a-6a9acf73068b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Other issues not listed related to Job and Tasks",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/f29c04a9-2361-d5b8-a5ae-66f4e443a005",
+    "name": "f29c04a9-2361-d5b8-a5ae-66f4e443a005",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Start Task failures",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/07f6938e-9022-1081-9161-98af4c9ee164",
+    "name": "07f6938e-9022-1081-9161-98af4c9ee164",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Task dependencies",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/ab1967d8-00ed-373e-a7e8-203badb50b08",
+    "name": "ab1967d8-00ed-373e-a7e8-203badb50b08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Task resource files or output files",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/f5d1ef62-ee3f-5034-4070-ee06b9b6cf8f",
+    "name": "f5d1ef62-ee3f-5034-4070-ee06b9b6cf8f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Tasks are not running",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/56a3e197-7ed0-594d-48db-917ec0662260",
+    "name": "56a3e197-7ed0-594d-48db-917ec0662260",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Terminating a job",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/f3308e43-4b55-2716-ef64-9699eb65ac0d",
+    "name": "f3308e43-4b55-2716-ef64-9699eb65ac0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Jobs and Tasks / Using containers applications",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/aad50b75-feef-19a3-a1e5-b39edd527307",
+    "name": "aad50b75-feef-19a3-a1e5-b39edd527307",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Configuring diagnostic settings",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/e0e1887d-ab87-adec-267e-30a397aedbd0",
+    "name": "e0e1887d-ab87-adec-267e-30a397aedbd0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Diagnostics log events",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/1817d309-c0aa-2861-2015-f74be8af2aa3",
+    "name": "1817d309-c0aa-2861-2015-f74be8af2aa3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Metrics data or chart",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/3ac3364d-7fba-e860-f8a7-8a790a4521ee",
+    "name": "3ac3364d-7fba-e860-f8a7-8a790a4521ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Other issues not listed about Monitoring and Diagnostics",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/e73d2bbd-61c5-f34e-db91-635ac6d34f3f",
+    "name": "e73d2bbd-61c5-f34e-db91-635ac6d34f3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Access other resources from Batch Node",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/7c801e66-c803-ac86-d031-26fe12ba5776",
+    "name": "7c801e66-c803-ac86-d031-26fe12ba5776",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Auto-scale of pool",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/08bd9404-147a-33f0-c4a7-c4c845ff2389",
+    "name": "08bd9404-147a-33f0-c4a7-c4c845ff2389",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Configuring pool nodes with a VNET",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/42447a9e-3254-219b-e209-a6cf1a9902d2",
+    "name": "42447a9e-3254-219b-e209-a6cf1a9902d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Connecting to node using RDP or SSH",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/fc91b6bb-4147-fe68-6fa6-eff4417858c9",
+    "name": "fc91b6bb-4147-fe68-6fa6-eff4417858c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Connectivity and network related",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/53aa80e5-2726-f225-4a34-f41c7b0e4172",
+    "name": "53aa80e5-2726-f225-4a34-f41c7b0e4172",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Creating or resizing a pool",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/c7a0d377-5b43-3b85-7e1a-1691aa880384",
+    "name": "c7a0d377-5b43-3b85-7e1a-1691aa880384",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Deleting a pool",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/183011f8-7ff8-48fe-d9a3-b95d9bd40992",
+    "name": "183011f8-7ff8-48fe-d9a3-b95d9bd40992",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Marketplace images",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/d3f5d8c6-73d7-50e5-c808-cf3aa7fada88",
+    "name": "d3f5d8c6-73d7-50e5-c808-cf3aa7fada88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Mounting Storage container and files to the pool",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/926b09e9-1e96-a592-a7a6-05ac5331f8a4",
+    "name": "926b09e9-1e96-a592-a7a6-05ac5331f8a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / No public IP pools",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/ac076ede-776d-f0ec-186a-3174ab27fdd7",
+    "name": "ac076ede-776d-f0ec-186a-3174ab27fdd7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Node communication mode",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/bd947c07-a3c3-a507-1698-5c5122bb286c",
+    "name": "bd947c07-a3c3-a507-1698-5c5122bb286c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Operating System related",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/a88bbb02-0541-842f-165d-1e2932e57b18",
+    "name": "a88bbb02-0541-842f-165d-1e2932e57b18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Other issues not listed with Pools and Nodes",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/25b587bd-b186-187b-8bed-4c978f4237ea",
+    "name": "25b587bd-b186-187b-8bed-4c978f4237ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Performance",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/68460e08-418f-a0aa-6f5e-d900908f05b5",
+    "name": "68460e08-418f-a0aa-6f5e-d900908f05b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Pool nodes stuck in a state and can’t run tasks",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/06c0b62e-e133-0fd1-cc1b-95dde061cdb4",
+    "name": "06c0b62e-e133-0fd1-cc1b-95dde061cdb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Unexpected behavior",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/a09b1855-d1d1-5383-274f-39e5e1a2437d",
+    "name": "a09b1855-d1d1-5383-274f-39e5e1a2437d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Using a custom image to create a pool",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/7174bfbf-48d6-9b11-9f70-cd73e6e3b5b0",
+    "name": "7174bfbf-48d6-9b11-9f70-cd73e6e3b5b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Using an unsupported image",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/dafaf2a2-548a-41de-4f54-95ceadd874e1",
+    "name": "dafaf2a2-548a-41de-4f54-95ceadd874e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Using containers",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/984e8af5-a36f-f04d-4433-375ecd9d24d4",
+    "name": "984e8af5-a36f-f04d-4433-375ecd9d24d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pools and Nodes / Using low-priority nodes",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/f87e54af-7bf5-c6f2-258f-05ebec171162",
+    "name": "f87e54af-7bf5-c6f2-258f-05ebec171162",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal issues",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/7fb9aced-991d-a090-ddae-79718af3b05b",
+    "name": "7fb9aced-991d-a090-ddae-79718af3b05b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Rendering / Other issues not listed about Rendering",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/93b3f263-2841-5f70-a31f-0d30030f934d",
+    "name": "93b3f263-2841-5f70-a31f-0d30030f934d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Rendering / Pay-for-use licensing",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/36f90a59-377e-7d84-7ae6-b3a28c505263",
+    "name": "36f90a59-377e-7d84-7ae6-b3a28c505263",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Rendering / Render manager integration",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/e293b3a1-ba6c-4c0f-b966-178df4b054d3",
+    "name": "e293b3a1-ba6c-4c0f-b966-178df4b054d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Rendering / Rendering VM image applications",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/8e88456e-7ad4-e498-8550-b9ca14c6737d",
+    "name": "8e88456e-7ad4-e498-8550-b9ca14c6737d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Batch with Azure Data Factory",
+    "id": "/providers/Microsoft.Support/services/3f33d852-e61f-d835-8217-a9a677d96914/problemClassifications/7a2678ef-0368-d2cd-8234-440678f00b3e",
+    "name": "7a2678ef-0368-d2cd-8234-440678f00b3e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

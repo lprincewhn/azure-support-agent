@@ -1,0 +1,122 @@
+[
+  {
+    "displayName": "Getting Started / Arc Enabled Servers",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/e93fb818-43b9-9f5b-53f2-507ca68cb224",
+    "name": "e93fb818-43b9-9f5b-53f2-507ca68cb224",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Getting Started / I need help to onboard to Azure Update Manager",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/561960e2-c2ef-176a-add7-72639c673051",
+    "name": "561960e2-c2ef-176a-add7-72639c673051",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Getting Started / WSUS or Configuration Manager integration",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/0be31d90-dd62-a54f-c60c-950b32e4c7b0",
+    "name": "0be31d90-dd62-a54f-c60c-950b32e4c7b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance / Cannot add or remove from schedule",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/5c285054-a066-14d4-3b83-1bd012cb3f38",
+    "name": "5c285054-a066-14d4-3b83-1bd012cb3f38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance / Delete Configuration",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/50a77c22-bf1c-d396-3aca-06d7d8d071cc",
+    "name": "50a77c22-bf1c-d396-3aca-06d7d8d071cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance / Dynamic Scopes",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/55cbb99d-76fe-63ca-8219-0c9d5d5a1d2c",
+    "name": "55cbb99d-76fe-63ca-8219-0c9d5d5a1d2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance / Schedule issues",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/047adf32-ce0d-bbaa-743c-a981d7a2fc92",
+    "name": "047adf32-ce0d-bbaa-743c-a981d7a2fc92",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/60aceba4-340f-5cab-3bbc-9af2c10a888a",
+    "name": "60aceba4-340f-5cab-3bbc-9af2c10a888a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / I have questions about ARG query",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/67d20c07-183c-82b6-a13b-dd3940672e63",
+    "name": "67d20c07-183c-82b6-a13b-dd3940672e63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Reporting inaccuracy",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/7a6bd612-7de2-9fa8-58e4-5ac31261bd1d",
+    "name": "7a6bd612-7de2-9fa8-58e4-5ac31261bd1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unsupported OS or Image",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/015f3889-58ac-59c5-6742-4c0ea4e8f9a0",
+    "name": "015f3889-58ac-59c5-6742-4c0ea4e8f9a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Update or Patching Issues / Assessment Failed",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/ec931f35-ab00-819b-ec89-a8c12927cbbf",
+    "name": "ec931f35-ab00-819b-ec89-a8c12927cbbf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Update or Patching Issues / Classifications",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/f11319ff-01e9-9575-7bac-6f6f1cd36743",
+    "name": "f11319ff-01e9-9575-7bac-6f6f1cd36743",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Update or Patching Issues / Include or Exclude updates",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/b67032e9-3a35-21bb-20da-e4324ff71b75",
+    "name": "b67032e9-3a35-21bb-20da-e4324ff71b75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Update or Patching Issues / My server rebooted unexpectedly",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/25ab53df-767d-12b5-108e-1b75e0ef0732",
+    "name": "25ab53df-767d-12b5-108e-1b75e0ef0732",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Update or Patching Issues / Patching not started",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/d9fb042c-de07-742a-486f-b13cb9ed455b",
+    "name": "d9fb042c-de07-742a-486f-b13cb9ed455b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Update or Patching Issues / Pre or Post",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/110392d1-59e7-e254-8a50-48fc8f884382",
+    "name": "110392d1-59e7-e254-8a50-48fc8f884382",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Update or Patching Issues / Unexpected updates",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/9e6d340e-8d5c-9c39-e4e3-067cc4236473",
+    "name": "9e6d340e-8d5c-9c39-e4e3-067cc4236473",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Update or Patching Issues / Update Failed or Not Installed",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/1ec4edec-4192-22e5-d2aa-3121a93f753e",
+    "name": "1ec4edec-4192-22e5-d2aa-3121a93f753e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Update Settings",
+    "id": "/providers/Microsoft.Support/services/5c41904f-1bcf-76e4-7a54-5fc07468f3cc/problemClassifications/955d6287-1bb5-8063-0fd7-acdcb6d19d7e",
+    "name": "955d6287-1bb5-8063-0fd7-acdcb6d19d7e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

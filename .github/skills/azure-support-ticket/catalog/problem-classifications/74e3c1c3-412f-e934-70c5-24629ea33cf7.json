@@ -1,0 +1,116 @@
+[
+  {
+    "displayName": "Configuration and Setup / Capacity unavailable in desired peering location",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/e47f8fc8-fe7a-a11e-bd78-60680f37d875",
+    "name": "e47f8fc8-fe7a-a11e-bd78-60680f37d875",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issues establishing link or other physical issues",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/705115b8-fe57-717e-3ca7-4be37a95e21b",
+    "name": "705115b8-fe57-717e-3ca7-4be37a95e21b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issues setting the admin state on the port",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/ecf979a2-0ad4-1027-d795-0423119616cc",
+    "name": "ecf979a2-0ad4-1027-d795-0423119616cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issues with the Letter of Authorization (LOA)",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/9478e6d3-412e-cae6-85ce-c88e1e547106",
+    "name": "9478e6d3-412e-cae6-85ce-c88e1e547106",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / MACsec configuration",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/9c05539e-3077-1947-d01d-a80e9e587a6e",
+    "name": "9c05539e-3077-1947-d01d-a80e9e587a6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Other",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/b15c831f-dcc3-cce0-9ca2-5f01ba727a16",
+    "name": "b15c831f-dcc3-cce0-9ca2-5f01ba727a16",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Peering location unavailable",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/94d9c665-fa96-5f25-5c2e-bfa1ef78667f",
+    "name": "94d9c665-fa96-5f25-5c2e-bfa1ef78667f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity issues detected by Connection Monitor",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/ad6139c3-e6e7-e208-d8eb-3d84e29b78e0",
+    "name": "ad6139c3-e6e7-e208-d8eb-3d84e29b78e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity to Azure Private, Azure Public or Dynamics 365 Services",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/81a0f24b-a2a3-0de0-61e3-b86c93574a00",
+    "name": "81a0f24b-a2a3-0de0-61e3-b86c93574a00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity to Office 365 Services",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/e4b118fd-ae47-e6bc-f4d3-0b57b1aaf80c",
+    "name": "e4b118fd-ae47-e6bc-f4d3-0b57b1aaf80c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "De-provisioning issues",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/c53e5573-778d-9678-f9be-8e23ccd2b6a5",
+    "name": "c53e5573-778d-9678-f9be-8e23ccd2b6a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General Guidance or Advisory",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/ddc83222-058a-0e87-1241-fa71f36282f4",
+    "name": "ddc83222-058a-0e87-1241-fa71f36282f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Configuration and Setup / ExpressRoute Global Reach",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/c29d889a-4b21-83f5-648f-e5c819f069bb",
+    "name": "c29d889a-4b21-83f5-648f-e5c819f069bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Configuration and Setup / FastPath",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/eda72e55-2812-bfe2-2370-5473fbf80299",
+    "name": "eda72e55-2812-bfe2-2370-5473fbf80299",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Configuration and Setup / Rate Limiting",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/2eb1dd22-2d84-66be-4c19-74aeabfbf2eb",
+    "name": "2eb1dd22-2d84-66be-4c19-74aeabfbf2eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Configuration and Setup / Setup Connection Monitor for ExpressRoute",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/10e2bf75-c364-60ae-ca42-2605ca98b8ac",
+    "name": "10e2bf75-c364-60ae-ca42-2605ca98b8ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Configuration and Setup / Tool issues (Portal, PS, or CLI)",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/3aa2af05-e84b-3804-da76-1200312e9787",
+    "name": "3aa2af05-e84b-3804-da76-1200312e9787",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other Configuration and Setup / Traffic Collector",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/43bdbd6e-f293-4f1f-8fea-e039751a18e2",
+    "name": "43bdbd6e-f293-4f1f-8fea-e039751a18e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance",
+    "id": "/providers/Microsoft.Support/services/74e3c1c3-412f-e934-70c5-24629ea33cf7/problemClassifications/4afef7d2-b26e-e185-b602-404c05fb992a",
+    "name": "4afef7d2-b26e-e185-b602-404c05fb992a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

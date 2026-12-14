@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "Client tool issues (CLI, PowerShell, REST API, SDK)",
+    "id": "/providers/Microsoft.Support/services/2c32f727-0b95-8324-22c8-b953c938833c/problemClassifications/d77b5d74-b45a-5335-f84f-d866e5c5d41d",
+    "name": "d77b5d74-b45a-5335-f84f-d866e5c5d41d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/2c32f727-0b95-8324-22c8-b953c938833c/problemClassifications/a296f77c-a942-efd4-5419-dfe1acaf440f",
+    "name": "a296f77c-a942-efd4-5419-dfe1acaf440f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create or edit a Management Group",
+    "id": "/providers/Microsoft.Support/services/2c32f727-0b95-8324-22c8-b953c938833c/problemClassifications/caa6d8da-5604-3a63-b57c-0fb5d0c16c0c",
+    "name": "caa6d8da-5604-3a63-b57c-0fb5d0c16c0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to move a Management Group or Subscription",
+    "id": "/providers/Microsoft.Support/services/2c32f727-0b95-8324-22c8-b953c938833c/problemClassifications/c57c0361-ca15-ce33-9c4c-f3d43ceafeff",
+    "name": "c57c0361-ca15-ce33-9c4c-f3d43ceafeff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to remove a Management Group",
+    "id": "/providers/Microsoft.Support/services/2c32f727-0b95-8324-22c8-b953c938833c/problemClassifications/15aa7349-8975-0b00-794b-56e409ccfd4b",
+    "name": "15aa7349-8975-0b00-794b-56e409ccfd4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to view Management Group or Subscription",
+    "id": "/providers/Microsoft.Support/services/2c32f727-0b95-8324-22c8-b953c938833c/problemClassifications/744c0fd4-97e5-95ce-08bf-344002ed7286",
+    "name": "744c0fd4-97e5-95ce-08bf-344002ed7286",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

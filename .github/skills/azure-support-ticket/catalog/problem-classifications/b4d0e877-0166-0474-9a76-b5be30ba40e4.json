@@ -1,0 +1,326 @@
+[
+  {
+    "displayName": "Authentication and Security / Azure Active Directory B2C Authentication",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/98d7e8dc-b790-8602-cfd1-6345f30862b1",
+    "name": "98d7e8dc-b790-8602-cfd1-6345f30862b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Basic Authentication",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/60f48403-37be-cbca-6fa5-aa7f6c3d77e2",
+    "name": "60f48403-37be-cbca-6fa5-aa7f6c3d77e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Client Certificates",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/1d91a89e-3f32-acfa-9185-d9d9a97934af",
+    "name": "1d91a89e-3f32-acfa-9185-d9d9a97934af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Credential Manager",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/740b1898-a03c-e3a5-6542-59f949d1ed64",
+    "name": "740b1898-a03c-e3a5-6542-59f949d1ed64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Entra ID Authentication",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/6c2a6277-fc95-a4bf-7e9b-55ac3e401969",
+    "name": "6c2a6277-fc95-a4bf-7e9b-55ac3e401969",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Managed Service Identity (MSI) and KeyVault",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/3eeea2b1-36af-c1b4-fb6e-63e6d4051136",
+    "name": "3eeea2b1-36af-c1b4-fb6e-63e6d4051136",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Microsoft Entra External ID",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/f07d0ec6-59d4-f011-8544-7c1e52491752",
+    "name": "f07d0ec6-59d4-f011-8544-7c1e52491752",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Product Application Access",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/8bfe688e-a7f7-452a-0141-9efa791d5557",
+    "name": "8bfe688e-a7f7-452a-0141-9efa791d5557",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Resource Permissions (RBAC)",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/f9522dfc-ba4b-56ae-f622-765defcb9933",
+    "name": "f9522dfc-ba4b-56ae-f622-765defcb9933",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / SSL/TLS Configurations",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/73e09b7c-39a3-56e4-a357-83be61ec808f",
+    "name": "73e09b7c-39a3-56e4-a357-83be61ec808f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / User or Group Management",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/f810189a-b9fa-60ff-2062-dbcba1d03cc6",
+    "name": "f810189a-b9fa-60ff-2062-dbcba1d03cc6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability or Unexpected API Responses / API Management APIs returning 200 with no response body",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/004dd048-d651-13d2-7911-6d1565b59038",
+    "name": "004dd048-d651-13d2-7911-6d1565b59038",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability or Unexpected API Responses / API Management APIs returning Authorization Errors",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/1174c97e-6329-67f7-39fd-22ae689540bb",
+    "name": "1174c97e-6329-67f7-39fd-22ae689540bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability or Unexpected API Responses / API Management APIs returning Other Errors (400, 500, 503, etc.)",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/32c9551d-d6b4-d78f-e192-13836f354bf9",
+    "name": "32c9551d-d6b4-d78f-e192-13836f354bf9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability or Unexpected API Responses / API Management APIs Slow Performance",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/bb7d7e55-c83e-f3e9-9dc2-8b1fcfb6ebe7",
+    "name": "bb7d7e55-c83e-f3e9-9dc2-8b1fcfb6ebe7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability or Unexpected API Responses / Service is Down or Service Outage",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/a61b9135-2e65-3261-7ba9-4d2c05a922d3",
+    "name": "a61b9135-2e65-3261-7ba9-4d2c05a922d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Backup or Restore Service",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/c22c45e9-a87e-053e-9288-de04712cbd76",
+    "name": "c22c45e9-a87e-053e-9288-de04712cbd76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Creating API Management service",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/c339a470-ebe1-441b-d26e-2fa5246edb73",
+    "name": "c339a470-ebe1-441b-d26e-2fa5246edb73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Custom Domains",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/21c436e7-dbbc-cb82-36d4-dd26c84b9c03",
+    "name": "21c436e7-dbbc-cb82-36d4-dd26c84b9c03",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Email Notifications",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/f8a76e9d-5da9-162f-a067-d905933e3520",
+    "name": "f8a76e9d-5da9-162f-a067-d905933e3520",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / GIT Repository",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/70c9f9fe-1763-3a91-1e8d-da257fc2e1e4",
+    "name": "70c9f9fe-1763-3a91-1e8d-da257fc2e1e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Migration",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/17bd9098-5a17-03a0-fb7c-4d076261e407",
+    "name": "17bd9098-5a17-03a0-fb7c-4d076261e407",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Multi-Region Deployment",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/972a6ee1-c34e-93c0-fd62-b177fb24e088",
+    "name": "972a6ee1-c34e-93c0-fd62-b177fb24e088",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Product Subscriptions Management",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/4d21eeb2-be55-0e3a-4064-7b352cf6dd6d",
+    "name": "4d21eeb2-be55-0e3a-4064-7b352cf6dd6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Upgrade, Scale or SKU Changes",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/d833283b-325e-c592-e652-c95693444d8b",
+    "name": "d833283b-325e-c592-e652-c95693444d8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Versioning or Revisions",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/d441d37b-d7e0-e149-2842-a399f0d0a9ec",
+    "name": "d441d37b-d7e0-e149-2842-a399f0d0a9ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Workspaces",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/6a9537c0-a471-6888-45a9-74bdf263db44",
+    "name": "6a9537c0-a471-6888-45a9-74bdf263db44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Importing APIs / Adding API Manually",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/390d849c-fac5-d2e0-812e-0e5d31d8dbde",
+    "name": "390d849c-fac5-d2e0-812e-0e5d31d8dbde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Importing APIs / Adding APIs using ARM or Bicep templates",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/8935588b-5a69-24de-77f1-cf74da580833",
+    "name": "8935588b-5a69-24de-77f1-cf74da580833",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Importing APIs / GraphQL APIs",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/30b3d347-346c-c61f-6204-9df9b5d198c9",
+    "name": "30b3d347-346c-c61f-6204-9df9b5d198c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Importing APIs / Importing API (Logic, API or Function Apps)",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/45b28240-840c-137d-1b13-98b5433cf5c0",
+    "name": "45b28240-840c-137d-1b13-98b5433cf5c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Importing APIs / Importing API (OpenAPI, WSDL, WADL)",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/00767da0-64eb-a6cd-48a0-054c9a600665",
+    "name": "00767da0-64eb-a6cd-48a0-054c9a600665",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer Portal / Managed Developer Portal",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/ed7d0ec6-59d4-f011-8544-7c1e52491752",
+    "name": "ed7d0ec6-59d4-f011-8544-7c1e52491752",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developer Portal / Self-Hosted Developer Portal",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/ea7d0ec6-59d4-f011-8544-7c1e52491752",
+    "name": "ea7d0ec6-59d4-f011-8544-7c1e52491752",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MCP",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/fa9d9eef-4919-0d01-4bcf-373b08ac8b2c",
+    "name": "fa9d9eef-4919-0d01-4bcf-373b08ac8b2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Alerts or Metrics",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/f7cbfe2d-d528-94fe-d796-ebb90157db2f",
+    "name": "f7cbfe2d-d528-94fe-d796-ebb90157db2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Analytics or Dashboard data",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/cb674e9f-aca6-9bdf-e7b1-47b751882500",
+    "name": "cb674e9f-aca6-9bdf-e7b1-47b751882500",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / API Inspector Traces",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/d8512c11-63a6-a29a-490a-4d26de0b64fe",
+    "name": "d8512c11-63a6-a29a-490a-4d26de0b64fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Application Insights Integration",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/571b0947-da7d-099d-b19b-3cca640f7606",
+    "name": "571b0947-da7d-099d-b19b-3cca640f7606",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Capacity Metric",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/16572f30-7b9e-7c7f-034f-84a60c3078a5",
+    "name": "16572f30-7b9e-7c7f-034f-84a60c3078a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / Adding service to VNET",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/5724df2a-a62a-59cc-83aa-1525fbc22377",
+    "name": "5724df2a-a62a-59cc-83aa-1525fbc22377",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / Connectivity to Gateway API",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/c58fc0f6-30c3-ca29-fe31-65cbd0a2573b",
+    "name": "c58fc0f6-30c3-ca29-fe31-65cbd0a2573b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / Connectivity to Management API",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/c4be2190-1ffc-e36c-b242-f744490951a2",
+    "name": "c4be2190-1ffc-e36c-b242-f744490951a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity / Private Link Endpoint",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/d330b3ed-2c0d-851f-1ac8-63f7576c98eb",
+    "name": "d330b3ed-2c0d-851f-1ac8-63f7576c98eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies / Caching Policy",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/317d2bb8-4a47-ca4b-c3e6-6048865245a0",
+    "name": "317d2bb8-4a47-ca4b-c3e6-6048865245a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies / Content Validation Policy",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/7138b267-a273-145d-27ff-d685273c6cf0",
+    "name": "7138b267-a273-145d-27ff-d685273c6cf0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies / Cross-domain (CORS) Policy",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/91e9152e-eb22-79e1-09f3-aee02992d8fb",
+    "name": "91e9152e-eb22-79e1-09f3-aee02992d8fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies / JSON to XML Policy",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/550f925a-df39-bcb2-d288-d1ef178a0c8a",
+    "name": "550f925a-df39-bcb2-d288-d1ef178a0c8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies / Other Policy types",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/20a89903-7ddc-1e73-bbcd-bb789a1f101a",
+    "name": "20a89903-7ddc-1e73-bbcd-bb789a1f101a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies / Policy Expressions",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/d90bcc12-a818-e831-4717-1340712e826f",
+    "name": "d90bcc12-a818-e831-4717-1340712e826f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies / Quota and Rate Limit Policy",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/8d65351d-19b2-e1b4-e56b-90be6270019d",
+    "name": "8d65351d-19b2-e1b4-e56b-90be6270019d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies / Retry Policy",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/c51d1e96-b195-801b-a5ab-65d6d5d118b2",
+    "name": "c51d1e96-b195-801b-a5ab-65d6d5d118b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies / Validate JWT Policy",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/c2eb5296-4f55-b85a-c41f-a4fa0f6a034d",
+    "name": "c2eb5296-4f55-b85a-c41f-a4fa0f6a034d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Self-Hosted Gateway",
+    "id": "/providers/Microsoft.Support/services/b4d0e877-0166-0474-9a76-b5be30ba40e4/problemClassifications/9e7e7ece-efd9-a8cb-3cb0-26bfc33381a7",
+    "name": "9e7e7ece-efd9-a8cb-3cb0-26bfc33381a7",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

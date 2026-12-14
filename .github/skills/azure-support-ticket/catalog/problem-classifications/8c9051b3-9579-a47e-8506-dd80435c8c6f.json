@@ -1,0 +1,794 @@
+[
+  {
+    "displayName": "Account and License / Assign Licenses",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/49e7f3f0-796b-032b-ae83-feae8eecdadb",
+    "name": "49e7f3f0-796b-032b-ae83-feae8eecdadb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Account and License / Capacity consumption",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/372207bb-3499-5824-ba0e-d509701a9cdc",
+    "name": "372207bb-3499-5824-ba0e-d509701a9cdc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Account and License / Fabric Trial user licenses and Fabric Trial capacities",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/ceab1a90-3198-b84a-d872-0d5728e8a664",
+    "name": "ceab1a90-3198-b84a-d872-0d5728e8a664",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Account and License / Unable to Login to Power BI Desktop",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/7d7a0109-3760-3140-6cf3-9295fef2d085",
+    "name": "7d7a0109-3760-3140-6cf3-9295fef2d085",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Account and License / Unable to Login to Power BI Service",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/93ca995d-705e-da70-9b74-4ba55d5cf091",
+    "name": "93ca995d-705e-da70-9b74-4ba55d5cf091",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Audit and Activity Logs",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/ce610e42-48e6-e4ec-2d88-04c3768d13d1",
+    "name": "ce610e42-48e6-e4ec-2d88-04c3768d13d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Azure Analysis Services to Power BI Premium Migration",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/d7d76a9a-9c53-8951-d19c-fb066485977d",
+    "name": "d7d76a9a-9c53-8951-d19c-fb066485977d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Azure Connections and Data Storage Limit",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/89bd3358-cb7b-1bd7-249e-396e840ca95f",
+    "name": "89bd3358-cb7b-1bd7-249e-396e840ca95f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Data loss prevention policies",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/de72fb85-c45b-a072-f0fb-c697ea04726a",
+    "name": "de72fb85-c45b-a072-f0fb-c697ea04726a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Fabric URL and allow list",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/ead9966c-46c6-cfb1-e896-93aa8030252f",
+    "name": "ead9966c-46c6-cfb1-e896-93aa8030252f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Monitoring Hub",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/a3ec4496-9bf1-30cb-52b4-7ada1e01d045",
+    "name": "a3ec4496-9bf1-30cb-52b4-7ada1e01d045",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Sensitivity labels for information protection",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/d280c700-41e6-e788-95bb-af155640aeeb",
+    "name": "d280c700-41e6-e788-95bb-af155640aeeb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Tenant management",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/a87b94eb-d20e-a3be-2354-e81c46a88869",
+    "name": "a87b94eb-d20e-a3be-2354-e81c46a88869",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Tenant migration to new region",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/7d0b3130-e347-d5c2-372b-101ec11b132c",
+    "name": "7d0b3130-e347-d5c2-372b-101ec11b132c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Tenant settings and feature management",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/c8c4570c-68a4-0221-1146-b2de607e5037",
+    "name": "c8c4570c-68a4-0221-1146-b2de607e5037",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Usage Metrics",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/613a978b-6448-6c36-30c5-3b5192d08bf1",
+    "name": "613a978b-6448-6c36-30c5-3b5192d08bf1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / User and group management",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/a668b789-9aee-d754-88ac-004ed285c316",
+    "name": "a668b789-9aee-d754-88ac-004ed285c316",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administration / Workspace Management",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/7ec3d1ee-2a7b-9cd6-1d25-9f15d963e5d8",
+    "name": "7ec3d1ee-2a7b-9cd6-1d25-9f15d963e5d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Capacity load and performance",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/578c24d5-821e-0bb2-7dfe-eaa1d82d8811",
+    "name": "578c24d5-821e-0bb2-7dfe-eaa1d82d8811",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Capacity scale, pause and resume",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/08ef2b2d-182a-827d-51d4-2c990b862953",
+    "name": "08ef2b2d-182a-827d-51d4-2c990b862953",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Capacity setup, settings and configuration",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/48c8c56d-3873-d883-44e4-38ecc605b0ef",
+    "name": "48c8c56d-3873-d883-44e4-38ecc605b0ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Capacity unresponsive or hung",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/025d7d8e-5eaa-f420-0591-9b0c5e391a30",
+    "name": "025d7d8e-5eaa-f420-0591-9b0c5e391a30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Fabric Capacity Metrics App",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/024ae2b7-f6bd-c8d8-1506-4797540642f7",
+    "name": "024ae2b7-f6bd-c8d8-1506-4797540642f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Log Analytics Integration",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/2a97384c-ccc9-e5e2-07cc-74b353f1305b",
+    "name": "2a97384c-ccc9-e5e2-07cc-74b353f1305b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Manage Power BI capacity workloads",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/0923e4bc-001a-174d-7282-5ed0e64931fb",
+    "name": "0923e4bc-001a-174d-7282-5ed0e64931fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / Premium Per User capacity",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/c183b6a5-a927-4f20-d4e2-01b9bc54f3c7",
+    "name": "c183b6a5-a927-4f20-d4e2-01b9bc54f3c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Capacity Management / XMLA endpoint",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/706ee1b7-93aa-7614-b09e-9ee077c679f9",
+    "name": "706ee1b7-93aa-7614-b09e-9ee077c679f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Create Data Model in Power BI Service",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/88eb8aba-6f88-ec48-4a7f-85541c41a8e2",
+    "name": "88eb8aba-6f88-ec48-4a7f-85541c41a8e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Edit Data Model in Power BI Service",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/3c5e273f-2a94-d060-bbbc-d6d022eb3713",
+    "name": "3c5e273f-2a94-d060-bbbc-d6d022eb3713",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Integration with Excel",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/a67d6c49-fd71-4065-cf50-dcce20c28783",
+    "name": "a67d6c49-fd71-4065-cf50-dcce20c28783",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Integration with SharePoint",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/81f6610e-a1aa-bc6f-8c9b-05a34a209a2b",
+    "name": "81f6610e-a1aa-bc6f-8c9b-05a34a209a2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Integration with Teams",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/e1adb66d-7410-a894-8ada-513d1ba7c3c3",
+    "name": "e1adb66d-7410-a894-8ada-513d1ba7c3c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Paginated Report Rendering",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/7b2215cc-d988-86cb-ac97-e1091189dc60",
+    "name": "7b2215cc-d988-86cb-ac97-e1091189dc60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Power BI MCP Server",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/d14466e1-2355-f111-bec6-7ced8d1a24fe",
+    "name": "d14466e1-2355-f111-bec6-7ced8d1a24fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / PowerPoint Integration",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/28ef5c3f-6a70-c3c8-7523-ac9823f79344",
+    "name": "28ef5c3f-6a70-c3c8-7523-ac9823f79344",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Rendering Dashboard",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/5f6c3a52-f7ab-d277-43fb-da36de475f1d",
+    "name": "5f6c3a52-f7ab-d277-43fb-da36de475f1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Rendering Report",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/5837a546-705b-5b2b-b323-8e07244406c5",
+    "name": "5837a546-705b-5b2b-b323-8e07244406c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Row Level Security (RLS)",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/1649fcc0-8a7b-6b61-4ca0-f39459862262",
+    "name": "1649fcc0-8a7b-6b61-4ca0-f39459862262",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Scorecards and Metric Set",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/47f0d705-a496-4dd0-cbb8-f23623dfe0c7",
+    "name": "47f0d705-a496-4dd0-cbb8-f23623dfe0c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Set alert for Data Activator",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/151e239e-dda7-4303-c081-002fadf7a07e",
+    "name": "151e239e-dda7-4303-c081-002fadf7a07e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Unable to use Alert other or trigger Flows",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/267c8dba-475b-0ec0-f904-a7e180afe5e7",
+    "name": "267c8dba-475b-0ec0-f904-a7e180afe5e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / User Interface and UX",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/c84f8d71-25ba-ca83-8ad4-4aa3133bc264",
+    "name": "c84f8d71-25ba-ca83-8ad4-4aa3133bc264",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Consume and View / Visuals Rendering",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/8ab4dfcd-6f17-b196-7718-f38595c80a0f",
+    "name": "8ab4dfcd-6f17-b196-7718-f38595c80a0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copilot / Copilot Access and Enablement",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/4da9d687-6a5f-a801-3dc2-a963cee7b124",
+    "name": "4da9d687-6a5f-a801-3dc2-a963cee7b124",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copilot / Copilot did not execute the supported scenario",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/e8d86ebb-9909-7747-5f63-074fff59f3d2",
+    "name": "e8d86ebb-9909-7747-5f63-074fff59f3d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copilot / Issue using Copilot Narrative and Summarize",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/09682698-4e20-47bf-7d22-634a0c939609",
+    "name": "09682698-4e20-47bf-7d22-634a0c939609",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / AI Insights",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/d1687170-4dc8-bf9f-4ea4-f505faf5a5ad",
+    "name": "d1687170-4dc8-bf9f-4ea4-f505faf5a5ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Authoring Paginated Report and Formatted Tables",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/9503f509-e125-0491-8a2a-cc1061fa58cc",
+    "name": "9503f509-e125-0491-8a2a-cc1061fa58cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Data Transformation",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/f3d42866-b23b-7f6b-e4e4-b25c3dcb3000",
+    "name": "f3d42866-b23b-7f6b-e4e4-b25c3dcb3000",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Dataflow",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/8941d19c-3314-5de9-a33e-f16a5103d661",
+    "name": "8941d19c-3314-5de9-a33e-f16a5103d661",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Datamarts",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/a38e2920-d6f0-0a04-9473-3eae3eda700c",
+    "name": "a38e2920-d6f0-0a04-9473-3eae3eda700c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Direct Lake",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/31d1fc76-5f3e-cc75-b264-fe0634ea53cb",
+    "name": "31d1fc76-5f3e-cc75-b264-fe0634ea53cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / External Tools",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/8b4b626f-75fc-f236-1a7c-13467e603aec",
+    "name": "8b4b626f-75fc-f236-1a7c-13467e603aec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Install, Setup and Configure Power BI Desktop",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/0e1a8c57-8fe8-b963-8bba-e0899cc77db6",
+    "name": "0e1a8c57-8fe8-b963-8bba-e0899cc77db6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Model View and Relationships",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/bc778e2e-076c-148e-af5d-3d53fbc39164",
+    "name": "bc778e2e-076c-148e-af5d-3d53fbc39164",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Power BI Report Builder  - Connecting to Data source",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/894bdfe8-447d-1b4e-a9a5-8371003a478b",
+    "name": "894bdfe8-447d-1b4e-a9a5-8371003a478b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Problems connecting to data source",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/323a0d34-d904-2d0b-e200-c929e728f300",
+    "name": "323a0d34-d904-2d0b-e200-c929e728f300",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Problems getting data from a data source",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/61736fd9-afb6-8f74-267d-3a9ab122b98a",
+    "name": "61736fd9-afb6-8f74-267d-3a9ab122b98a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Refresh data in Desktop",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/2c4a34e5-0c12-6621-40d3-c610e67f8349",
+    "name": "2c4a34e5-0c12-6621-40d3-c610e67f8349",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Row Level Security (RLS) in Desktop",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/891fceb9-eb01-759a-3149-66fc25a8212a",
+    "name": "891fceb9-eb01-759a-3149-66fc25a8212a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Scorecards and Metric Set",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/31efa8bf-37ef-e089-9902-e83726e05731",
+    "name": "31efa8bf-37ef-e089-9902-e83726e05731",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Unable to Login to Power BI Desktop",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/31afc716-1a3b-2618-236f-48c971fda116",
+    "name": "31afc716-1a3b-2618-236f-48c971fda116",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Unable to Login to Power BI Service",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/402bc27a-b8b3-3ae0-4df6-9750f2cc8429",
+    "name": "402bc27a-b8b3-3ae0-4df6-9750f2cc8429",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Unable to Open PBIX",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/bbf63f29-8182-45f9-a6f1-581ba10acb7e",
+    "name": "bbf63f29-8182-45f9-a6f1-581ba10acb7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Using Custom Visual",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/e6f27b57-9d4c-2f0c-514a-d118b1921970",
+    "name": "e6f27b57-9d4c-2f0c-514a-d118b1921970",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create and Author Data / Visual Format, Filters, and Slicers",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/bca75aa3-d67b-0b24-595a-50592424f373",
+    "name": "bca75aa3-d67b-0b24-595a-50592424f373",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Admin API's and PowerShell",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/41eb2087-640b-6dd3-9566-da2f198b6ea4",
+    "name": "41eb2087-640b-6dd3-9566-da2f198b6ea4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / App Registration & Credentials",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/a000c943-2e7e-41ec-101a-dda4d64694e3",
+    "name": "a000c943-2e7e-41ec-101a-dda4d64694e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Develop Power BI Visual",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/f7b346c7-7e8d-7b1b-03fb-cd08fd872764",
+    "name": "f7b346c7-7e8d-7b1b-03fb-cd08fd872764",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Embed Token",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/8489035e-41f9-c23c-6bbe-c8342c274603",
+    "name": "8489035e-41f9-c23c-6bbe-c8342c274603",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Embedded capacity management",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/80495966-9cc2-671b-6116-972174381b5b",
+    "name": "80495966-9cc2-671b-6116-972174381b5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Embedded content not loading",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/d9a97f0d-e9dc-3f6b-a092-37c18ed16041",
+    "name": "d9a97f0d-e9dc-3f6b-a092-37c18ed16041",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Embedded content not refreshing",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/7d3b2760-37b8-5a11-1b70-038349926a64",
+    "name": "7d3b2760-37b8-5a11-1b70-038349926a64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Power BI embedded analytics Client APIs",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/3d3c9718-8b4c-e7d9-dc45-6b9bd8f2ea7d",
+    "name": "3d3c9718-8b4c-e7d9-dc45-6b9bd8f2ea7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Row Level Security (RLS) issue in Power BI Embedded",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/e6b6a7a2-649d-c94b-bd65-5597bede8a0e",
+    "name": "e6b6a7a2-649d-c94b-bd65-5597bede8a0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Unable to Embed",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/e66b8589-705e-6581-cd69-9a9b31823f88",
+    "name": "e66b8589-705e-6581-cd69-9a9b31823f88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Using Power BI REST API's",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/beebabdf-5ebf-dbf2-52b0-86defdf42f06",
+    "name": "beebabdf-5ebf-dbf2-52b0-86defdf42f06",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Embedded, REST API or PowerShell / Using Powershell cmdlets",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/af943696-6c95-ebc2-94ba-926b1d3006b3",
+    "name": "af943696-6c95-ebc2-94ba-926b1d3006b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Add or Remove Datasource",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/f1923f4f-3c7b-b0b4-001a-98d763ee6795",
+    "name": "f1923f4f-3c7b-b0b4-001a-98d763ee6795",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Configure Gateway Cluster",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/56258939-4b1e-57bc-ac97-051107f30c43",
+    "name": "56258939-4b1e-57bc-ac97-051107f30c43",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Gateway Offline or Unreachable",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/264b112f-f649-0204-0835-492dc079ecda",
+    "name": "264b112f-f649-0204-0835-492dc079ecda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Install or Uninstall Gateway",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/f16cd6e7-0418-8bc1-751f-2b557ae1072c",
+    "name": "f16cd6e7-0418-8bc1-751f-2b557ae1072c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Manage Credential",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/c6c900ce-3e92-8de0-3557-36d14d42404a",
+    "name": "c6c900ce-3e92-8de0-3557-36d14d42404a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Manage Gateways",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/61fb2c1e-0ce2-abc1-a97b-10478371d7c5",
+    "name": "61fb2c1e-0ce2-abc1-a97b-10478371d7c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Setup or Configure Gateway",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/540deb82-6a56-ab37-c930-233c14bb9599",
+    "name": "540deb82-6a56-ab37-c930-233c14bb9599",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Shareable Cloud Connections",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/7b8a209a-5653-0060-5fdd-dbce2640e3de",
+    "name": "7b8a209a-5653-0060-5fdd-dbce2640e3de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Gateway / Vnet Gateway",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/69d8656e-4645-7b70-9ea3-6edc2e250e81",
+    "name": "69d8656e-4645-7b70-9ea3-6edc2e250e81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile Apps / Accessing content",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/4bd6e4d3-5ae7-dfbe-00f2-6354352c1536",
+    "name": "4bd6e4d3-5ae7-dfbe-00f2-6354352c1536",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile Apps / App installation and update",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/35e87b54-2d6f-f8cb-8f65-a92c62cdf29e",
+    "name": "35e87b54-2d6f-f8cb-8f65-a92c62cdf29e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile Apps / App Issues",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/d1fba342-f884-0ddf-4b9e-2a6730976b2c",
+    "name": "d1fba342-f884-0ddf-4b9e-2a6730976b2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile Apps / Report Server",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/c882d53a-6d02-9354-0fa7-77513d310c1b",
+    "name": "c882d53a-6d02-9354-0fa7-77513d310c1b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile Apps / Setup and Configure with Intune",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/25d04cad-ed03-e7dc-4ca1-58ff3c6f33ba",
+    "name": "25d04cad-ed03-e7dc-4ca1-58ff3c6f33ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile Apps / Sign in",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/cd29b5d7-b36c-927f-910e-be248b8cf97b",
+    "name": "cd29b5d7-b36c-927f-910e-be248b8cf97b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mobile Apps / Viewing content",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/a7d9f178-43e3-5faa-b094-1beab6b75218",
+    "name": "a7d9f178-43e3-5faa-b094-1beab6b75218",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publish Content / Embed Using Publish to Web",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/94535e85-911f-2776-4aa2-28921f6960be",
+    "name": "94535e85-911f-2776-4aa2-28921f6960be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publish Content / Publish from Desktop or Upload",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/03684709-6548-c711-ff54-9ad45963c23b",
+    "name": "03684709-6548-c711-ff54-9ad45963c23b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publish Content / Publish from OneDrive",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/49654a64-6da6-96a4-4210-04ab6f647cd4",
+    "name": "49654a64-6da6-96a4-4210-04ab6f647cd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publish Content / Publish or Save to Report Server",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/13dece81-a41c-8e15-9eff-04f7fcd9e611",
+    "name": "13dece81-a41c-8e15-9eff-04f7fcd9e611",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publish Content / Publish Paginated report",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/6da94e75-cb5e-8e06-1978-e35177d8c576",
+    "name": "6da94e75-cb5e-8e06-1978-e35177d8c576",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publish Content / Publish to App Source",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/3f5815ec-a26e-fd8c-f6db-a31323fc4286",
+    "name": "3f5815ec-a26e-fd8c-f6db-a31323fc4286",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publish Content / Streaming Dataset",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/39ffa879-f0fd-99a7-c320-915757a2670f",
+    "name": "39ffa879-f0fd-99a7-c320-915757a2670f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Add or Remove Datasource in Gateway",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/a0930916-388f-4e6a-1db3-f67ca957d400",
+    "name": "a0930916-388f-4e6a-1db3-f67ca957d400",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Custom Data Connectors",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/cefc099d-8a6a-9b4a-f5fe-0639f4329e57",
+    "name": "cefc099d-8a6a-9b4a-f5fe-0639f4329e57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Dataflow refresh (Service)",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/947cba7b-5717-71ea-d414-da6f92730a8e",
+    "name": "947cba7b-5717-71ea-d414-da6f92730a8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Datamart refresh (Service)",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/eeea22ec-e0cb-408d-1355-a3348f919a5f",
+    "name": "eeea22ec-e0cb-408d-1355-a3348f919a5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Refresh using Personal Gateway",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/4fc95d9b-e9f3-e8e9-f082-946fa634b012",
+    "name": "4fc95d9b-e9f3-e8e9-f082-946fa634b012",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Semantic Model (Dataset) Incremental Refresh",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/faa13584-c18a-8c28-e154-83e34a9277dd",
+    "name": "faa13584-c18a-8c28-e154-83e34a9277dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Semantic Model (Dataset) Refresh with Data Source Related Issue",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/46212dd3-828e-19d7-200d-8ae2e594f805",
+    "name": "46212dd3-828e-19d7-200d-8ae2e594f805",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Semantic Model (Dataset) Refresh with Gateway Related Issue",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/868ec630-694e-24b5-c69a-fdd41d2e97a1",
+    "name": "868ec630-694e-24b5-c69a-fdd41d2e97a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Semantic Model (Dataset) Refresh with Other Issue",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/b0d72380-7be5-5f81-2d49-74c828c999d9",
+    "name": "b0d72380-7be5-5f81-2d49-74c828c999d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Refresh Data / Semantic model privacy settings",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/48101cea-821a-b188-91e6-0d025ef833d7",
+    "name": "48101cea-821a-b188-91e6-0d025ef833d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Commenting",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/4424297f-e953-ee72-803c-e3fd23dc02d6",
+    "name": "4424297f-e953-ee72-803c-e3fd23dc02d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Content Endorsement and Data Lineage",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/820f11a3-bb40-88c1-55db-a480351e52ae",
+    "name": "820f11a3-bb40-88c1-55db-a480351e52ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Deployment Pipelines with Power BI artifacts",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/1d08e15b-1d60-fbfd-2748-f2fbf57a91f9",
+    "name": "1d08e15b-1d60-fbfd-2748-f2fbf57a91f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Distribute to External Guests",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/78cea1b0-92b6-85c1-ee0a-fd7f8743e436",
+    "name": "78cea1b0-92b6-85c1-ee0a-fd7f8743e436",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Download PBIX",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/5259e6cb-1aa7-6847-83c4-18d52fb0cb7b",
+    "name": "5259e6cb-1aa7-6847-83c4-18d52fb0cb7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Email Subscription",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/d5d00f27-0868-fb9b-f509-d3e718ab2095",
+    "name": "d5d00f27-0868-fb9b-f509-d3e718ab2095",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Export or Print Content",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/1aa60bb8-8a4b-28e2-97ab-141816a847ec",
+    "name": "1aa60bb8-8a4b-28e2-97ab-141816a847ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Export or Print Content - Paginated Report",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/8b2ad42d-4b64-92ff-6575-53cc553d366a",
+    "name": "8b2ad42d-4b64-92ff-6575-53cc553d366a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Git Integration issues with Power BI artifacts",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/41eab876-fe7a-03a5-6457-86ea0d663d2a",
+    "name": "41eab876-fe7a-03a5-6457-86ea0d663d2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Power BI Organizational Apps",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/f3bf33d1-bdd3-a1f3-b8e1-acf8ac01a8c3",
+    "name": "f3bf33d1-bdd3-a1f3-b8e1-acf8ac01a8c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Share Report and Dashboard with Internal Users",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/fcb37e04-bd3e-eab3-bcee-ffa5e954d175",
+    "name": "fcb37e04-bd3e-eab3-bcee-ffa5e954d175",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Share and Collaborate / Template Apps",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/42c57835-6820-6642-aeda-c447a37bf7ca",
+    "name": "42c57835-6820-6642-aeda-c447a37bf7ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow Performance / When Creating or Editing a Data Model and Its Relationships",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/97c5b9ff-3e5e-1d5c-ef9d-b5fcb15c50b9",
+    "name": "97c5b9ff-3e5e-1d5c-ef9d-b5fcb15c50b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow Performance / When I interact with all of my Fabric Capacity artifacts",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/1f4605c6-58d9-988b-0160-84e6c7080c61",
+    "name": "1f4605c6-58d9-988b-0160-84e6c7080c61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow Performance / When I interact with Power BI portal",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/8416c3fa-8d99-65ea-859b-104f06832d08",
+    "name": "8416c3fa-8d99-65ea-859b-104f06832d08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow Performance / When I refresh my dataflow or datamart",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/3f8d1e35-1e82-ad5a-7385-719965183fdd",
+    "name": "3f8d1e35-1e82-ad5a-7385-719965183fdd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow Performance / When I refresh my Paginated Report",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/f0136216-b69f-a8fc-eafe-052f5489bef8",
+    "name": "f0136216-b69f-a8fc-eafe-052f5489bef8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow Performance / When I refresh the data in my semantic model (dataset)",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/48ce4d81-6624-7d73-d673-b3a4800e009d",
+    "name": "48ce4d81-6624-7d73-d673-b3a4800e009d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow Performance / When I refresh using my gateway",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/624dd6d6-7c51-9862-b85e-2a9e034314ee",
+    "name": "624dd6d6-7c51-9862-b85e-2a9e034314ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow Performance / When I see my embedded report",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/780cc97f-4bd6-4cca-69d4-4c0880a25e50",
+    "name": "780cc97f-4bd6-4cca-69d4-4c0880a25e50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow Performance / When I use Power BI mobile app",
+    "id": "/providers/Microsoft.Support/services/8c9051b3-9579-a47e-8506-dd80435c8c6f/problemClassifications/1336bd3e-03ef-64bf-0e73-2120c7210fd8",
+    "name": "1336bd3e-03ef-64bf-0e73-2120c7210fd8",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

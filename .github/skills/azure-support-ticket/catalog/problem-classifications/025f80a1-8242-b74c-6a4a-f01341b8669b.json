@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "Advisory",
+    "id": "/providers/Microsoft.Support/services/025f80a1-8242-b74c-6a4a-f01341b8669b/problemClassifications/09fa486a-f1d6-0968-81ed-02048703a7b7",
+    "name": "09fa486a-f1d6-0968-81ed-02048703a7b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration",
+    "id": "/providers/Microsoft.Support/services/025f80a1-8242-b74c-6a4a-f01341b8669b/problemClassifications/c8e8128b-8d98-f471-45c0-8c1d39b37594",
+    "name": "c8e8128b-8d98-f471-45c0-8c1d39b37594",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others",
+    "id": "/providers/Microsoft.Support/services/025f80a1-8242-b74c-6a4a-f01341b8669b/problemClassifications/43b83b4f-e0cc-c058-d647-c273d726cc2b",
+    "name": "43b83b4f-e0cc-c058-d647-c273d726cc2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Client issues / Client-side library Version",
+    "id": "/providers/Microsoft.Support/services/025f80a1-8242-b74c-6a4a-f01341b8669b/problemClassifications/75c9e361-b1d7-9a72-afe8-41ee42412701",
+    "name": "75c9e361-b1d7-9a72-afe8-41ee42412701",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Client issues / Performance Issues",
+    "id": "/providers/Microsoft.Support/services/025f80a1-8242-b74c-6a4a-f01341b8669b/problemClassifications/e759fd40-a19e-fa57-86f6-45f86234a799",
+    "name": "e759fd40-a19e-fa57-86f6-45f86234a799",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Client issues / Unexpected behavior",
+    "id": "/providers/Microsoft.Support/services/025f80a1-8242-b74c-6a4a-f01341b8669b/problemClassifications/8b44d600-a270-62c1-5fa2-e173d3d9c6e8",
+    "name": "8b44d600-a270-62c1-5fa2-e173d3d9c6e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning Issues / Azure Portal",
+    "id": "/providers/Microsoft.Support/services/025f80a1-8242-b74c-6a4a-f01341b8669b/problemClassifications/4835b32e-21c6-c1d4-ecfc-3237ba2f49d3",
+    "name": "4835b32e-21c6-c1d4-ecfc-3237ba2f49d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning Issues / CLI / PS / ARM Template",
+    "id": "/providers/Microsoft.Support/services/025f80a1-8242-b74c-6a4a-f01341b8669b/problemClassifications/edcd6c7a-07eb-2cc8-0f91-2ac3e03d5aa9",
+    "name": "edcd6c7a-07eb-2cc8-0f91-2ac3e03d5aa9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning Issues / Others",
+    "id": "/providers/Microsoft.Support/services/025f80a1-8242-b74c-6a4a-f01341b8669b/problemClassifications/09aedd1a-c574-c746-6ae6-d2c493e784d0",
+    "name": "09aedd1a-c574-c746-6ae6-d2c493e784d0",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

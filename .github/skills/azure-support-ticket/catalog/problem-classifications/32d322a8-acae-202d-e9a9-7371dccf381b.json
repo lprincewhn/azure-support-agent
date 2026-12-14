@@ -1,0 +1,650 @@
+[
+  {
+    "displayName": "Add-on Resource Providers and Marketplace / Custom marketplace items - Issues creating and publishing",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/6848be8a-bc7e-b6e4-7b09-8b9fa1687ae9",
+    "name": "6848be8a-bc7e-b6e4-7b09-8b9fa1687ae9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Add-on Resource Providers and Marketplace / Marketplace image licensing",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/9c97dbb5-0239-d195-c926-ef07228b76e2",
+    "name": "9c97dbb5-0239-d195-c926-ef07228b76e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Add-on Resource Providers and Marketplace / Marketplace Management - Delete issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/8dcf763f-7d15-1ff4-bf6a-fba9238e68a7",
+    "name": "8dcf763f-7d15-1ff4-bf6a-fba9238e68a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Add-on Resource Providers and Marketplace / Marketplace Management - Download issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/70d49cb3-cbc8-3b14-4329-afbf83b9e599",
+    "name": "70d49cb3-cbc8-3b14-4329-afbf83b9e599",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Add-on Resource Providers and Marketplace / MySQL - Deployment or Update issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/09ee5320-1039-bfed-1b99-b2f429188042",
+    "name": "09ee5320-1039-bfed-1b99-b2f429188042",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Add-on Resource Providers and Marketplace / MySQL - Operational issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/bfe35e43-4c55-1d01-6b0c-9472726ee3ae",
+    "name": "bfe35e43-4c55-1d01-6b0c-9472726ee3ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Add-on Resource Providers and Marketplace / SQL - Deployment or Update issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/2c955157-c507-f9a8-3005-1a75f06000c0",
+    "name": "2c955157-c507-f9a8-3005-1a75f06000c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Add-on Resource Providers and Marketplace / SQL - Operational issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/5ba62d70-5747-aa56-68a2-0762a6adc148",
+    "name": "5ba62d70-5747-aa56-68a2-0762a6adc148",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Azure Stack AAD Home Directory needs to be configured",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/7c223422-3b17-5516-6f45-97c07a1007c9",
+    "name": "7c223422-3b17-5516-6f45-97c07a1007c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Azure Stack AAD Home Guest Directory Tenant needs to be configured",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/6161ea8f-c35f-58ae-2be4-784d226a49a0",
+    "name": "6161ea8f-c35f-58ae-2be4-784d226a49a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Capacity - File share is over xx% utilized",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/3a398ea2-670c-bd78-728c-2dc887cbed5b",
+    "name": "3a398ea2-670c-bd78-728c-2dc887cbed5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Capacity - Other Infrastructure capacity issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/2be4b67b-6c20-ad12-4d66-5d263f6d8021",
+    "name": "2be4b67b-6c20-ad12-4d66-5d263f6d8021",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Capacity - stamp memory exhausted",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/369336df-2151-a028-b697-0e7e3322df36",
+    "name": "369336df-2151-a028-b697-0e7e3322df36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Connectivity to a physical disk has been lost",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/5f821654-8673-c52f-c1cb-8ec3c5ba49fb",
+    "name": "5f821654-8673-c52f-c1cb-8ec3c5ba49fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / External Monitoring (SCOM, Syslog)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/7b04f510-a627-61bc-2ca0-e2781a2a5073",
+    "name": "7b04f510-a627-61bc-2ca0-e2781a2a5073",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Infrastructure backup partially completed",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/6feac00f-1b82-174f-35dc-83c7ae9d37de",
+    "name": "6feac00f-1b82-174f-35dc-83c7ae9d37de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Infrastructure Role instance unavailable",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/bb0f154d-2c52-5711-9724-1fbd7c45c438",
+    "name": "bb0f154d-2c52-5711-9724-1fbd7c45c438",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Infrastructure role is unhealthy",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/b41ec3de-1649-8dad-abd6-6b2813dcb278",
+    "name": "b41ec3de-1649-8dad-abd6-6b2813dcb278",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Other Alerts",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/77bb319e-b2e3-13cc-606b-07b5a820e341",
+    "name": "77bb319e-b2e3-13cc-606b-07b5a820e341",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Security - Pending external certificate expiration",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/612782fa-af34-d8c8-f484-d26a46a9afb8",
+    "name": "612782fa-af34-d8c8-f484-d26a46a9afb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts and Health Monitoring / Security - Pending internal certificate expiration",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/c0fe7db3-5117-b7c9-d074-0d1a5c272a2b",
+    "name": "c0fe7db3-5117-b7c9-d074-0d1a5c272a2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ASDK - Azure Stack Development Kit / Azure Stack Development Kit",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/9dded50f-68e9-19d9-812f-c867b98c3771",
+    "name": "9dded50f-68e9-19d9-812f-c867b98c3771",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Disaster Recovery / IaaS VM - Enabling data protection with 3rd party products",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/3c188226-6a0c-8085-e97d-2a35abca3a77",
+    "name": "3c188226-6a0c-8085-e97d-2a35abca3a77",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Disaster Recovery / IaaS VM - Enabling data protection with Azure Backup",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/21f189e8-3f3d-0301-282e-41104647911d",
+    "name": "21f189e8-3f3d-0301-282e-41104647911d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Disaster Recovery / IaaS VM - Enabling VM replication with 3rd party products",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/c228dac0-f3d1-f0f6-c2f5-94fb3ea92437",
+    "name": "c228dac0-f3d1-f0f6-c2f5-94fb3ea92437",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Disaster Recovery / IaaS VM - Enabling VM replication with Azure Site Recovery",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/27a3fcfd-5057-e31d-3735-758b2e2a42b6",
+    "name": "27a3fcfd-5057-e31d-3735-758b2e2a42b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Disaster Recovery / Infrastructure Backup - Failures during backup",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/2bdefc45-14c3-0313-bdca-2765f8dbceec",
+    "name": "2bdefc45-14c3-0313-bdca-2765f8dbceec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Disaster Recovery / Infrastructure Backup - Issues enabling or reconfiguring",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/36664371-9f0c-76e2-71f1-16bc566e5a82",
+    "name": "36664371-9f0c-76e2-71f1-16bc566e5a82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Disaster Recovery / System recovery - General guidance",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/fb7d4c97-8d3f-b4ac-17bf-9977dfcee20f",
+    "name": "fb7d4c97-8d3f-b4ac-17bf-9977dfcee20f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Disaster Recovery / System recovery - Recovery of resource provider data",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/55de25a0-c429-a306-1a92-4f2a62fe3cb9",
+    "name": "55de25a0-c429-a306-1a92-4f2a62fe3cb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing or Usage Tracking / Usage reporting and billing issues and questions",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/5fb1b477-4498-b370-6c91-38bbd48cfb84",
+    "name": "5fb1b477-4498-b370-6c91-38bbd48cfb84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Operator Issues / Issues with Offers",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/4fb4b5ba-abbf-71de-f7ab-ea4af199b5a0",
+    "name": "4fb4b5ba-abbf-71de-f7ab-ea4af199b5a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Operator Issues / Issues with Plans and Add-ons",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/4367efbb-e41d-b88a-c10e-fb2f99723481",
+    "name": "4367efbb-e41d-b88a-c10e-fb2f99723481",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Operator Issues / Issues with Quotas",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/259bcd67-f09f-f713-d241-e704e71c5f9c",
+    "name": "259bcd67-f09f-f713-d241-e704e71c5f9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Operator Issues / Issues with Subscriptions",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/667d29f8-c275-05c8-0e5d-70f923c9d62b",
+    "name": "667d29f8-c275-05c8-0e5d-70f923c9d62b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Operator Issues / Portal issues (login or load failures)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/af2464ca-0a9a-cf94-1019-ce806cffaf1e",
+    "name": "af2464ca-0a9a-cf94-1019-ce806cffaf1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Operator Issues / Privileged Endpoint (PEP) or Operator Access Workstation (OAW) issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/eeeb83f4-2cd4-c9b3-8a33-a3e964c92892",
+    "name": "eeeb83f4-2cd4-c9b3-8a33-a3e964c92892",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cloud Operator Issues / Tenant Management",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/c825f1a3-1cca-b2aa-4dd6-f6b315bd316b",
+    "name": "c825f1a3-1cca-b2aa-4dd6-f6b315bd316b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Registration of Azure Stack / Azure Stack Deployment Failure",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/2c4fb54b-90f1-1d5d-4f28-0e3ea3fa9609",
+    "name": "2c4fb54b-90f1-1d5d-4f28-0e3ea3fa9609",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Registration of Azure Stack / Deployment questions - Presales",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/8a8bc58f-d95e-02bf-5360-1c03a78ab102",
+    "name": "8a8bc58f-d95e-02bf-5360-1c03a78ab102",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Registration of Azure Stack / Registration Failure (Connected)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/b0655c49-26e5-673f-183c-9f0f6626b96c",
+    "name": "b0655c49-26e5-673f-183c-9f0f6626b96c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and Registration of Azure Stack / Registration Failure (Disconnected)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/b8407124-2971-4879-6a3c-0a930ea799df",
+    "name": "b8407124-2971-4879-6a3c-0a930ea799df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware, Node or Scale Unit Issues / Hardware issues - Not storage related",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/6fb60b1b-8076-5fc6-78c8-7e33fa92a330",
+    "name": "6fb60b1b-8076-5fc6-78c8-7e33fa92a330",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware, Node or Scale Unit Issues / Hardware issues - Physical Disks and Storage",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/b19e79ba-f8f7-8e5a-2cda-c1c07b4ee4a6",
+    "name": "b19e79ba-f8f7-8e5a-2cda-c1c07b4ee4a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware, Node or Scale Unit Issues / Node Management issues (Add, Drain, Repair, etc.)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/d180a570-a585-4565-4416-4eea7c141c42",
+    "name": "d180a570-a585-4565-4416-4eea7c141c42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware, Node or Scale Unit Issues / Scale unit node is offline or rebooted unexpectedly",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/18a6d748-7150-98ab-0bdc-0f1c473ff25c",
+    "name": "18a6d748-7150-98ab-0bdc-0f1c473ff25c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Hardware, Node or Scale Unit Issues / Stop-AzureStack or Start-AzureStack Issues or questions",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/b92a7f8c-bb0c-32c1-6572-d503c97555fd",
+    "name": "b92a7f8c-bb0c-32c1-6572-d503c97555fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for Azure Stack infrastructure / Add or Remove Public IP to Pool",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/22170cc1-7c4b-684d-86bc-fcab770ffc88",
+    "name": "22170cc1-7c4b-684d-86bc-fcab770ffc88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for Azure Stack infrastructure / Datacenter Networking Devices",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/067c2dcc-47d2-71fc-e379-5eaa1ad1d85f",
+    "name": "067c2dcc-47d2-71fc-e379-5eaa1ad1d85f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for Azure Stack infrastructure / DNS Integration",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/6f52dc06-6c89-08cb-e685-6896b0f3e19f",
+    "name": "6f52dc06-6c89-08cb-e685-6896b0f3e19f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for Azure Stack infrastructure / Firewall",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/32da9999-5ffa-6fcb-21a0-15a03152d185",
+    "name": "32da9999-5ffa-6fcb-21a0-15a03152d185",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for Azure Stack infrastructure / Network Security and Hardening",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/a8e993db-fddd-5cc1-cdca-f05e3371feb5",
+    "name": "a8e993db-fddd-5cc1-cdca-f05e3371feb5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / Connectivity to or from Virtual Machines",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/fc9f6c87-876d-b15b-96ad-7b654363b584",
+    "name": "fc9f6c87-876d-b15b-96ad-7b654363b584",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / DNS resolution for User environment",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/41e0d437-9dd2-6719-843c-6f99f6d44a0c",
+    "name": "41e0d437-9dd2-6719-843c-6f99f6d44a0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / Express Route",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/b15715f2-ac21-d3d3-5476-7bccc77547eb",
+    "name": "b15715f2-ac21-d3d3-5476-7bccc77547eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / Load Balancers",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/24dda133-3082-aeca-0bb5-c22ef873f55b",
+    "name": "24dda133-3082-aeca-0bb5-c22ef873f55b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / Network Performance or Packet loss",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/985f93a4-18cd-45f5-3939-982d9a0e2574",
+    "name": "985f93a4-18cd-45f5-3939-982d9a0e2574",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / Network Security Groups (NSG)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/7eb0b2b2-6f93-1c40-9c89-7c2a0084dfa7",
+    "name": "7eb0b2b2-6f93-1c40-9c89-7c2a0084dfa7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / Network Virtual Appliance (NVA)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/b85c1c13-3f37-df8a-0b50-a8842bf3a652",
+    "name": "b85c1c13-3f37-df8a-0b50-a8842bf3a652",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / Virtual Networks",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/c3a80102-1cc8-a913-ef00-f98944f65a66",
+    "name": "c3a80102-1cc8-a913-ef00-f98944f65a66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / vNIC operations",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/c07fe5f8-994a-035c-50c2-db5a10da2798",
+    "name": "c07fe5f8-994a-035c-50c2-db5a10da2798",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network for User Environment / VPN Gateway (VNG, LNG, Connection)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/acba8e31-02de-0bba-f6a9-84f61342f338",
+    "name": "acba8e31-02de-0bba-f6a9-84f61342f338",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Azure Stack Update Failures",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/304295bb-9801-24cb-f325-e0940ded56be",
+    "name": "304295bb-9801-24cb-f325-e0940ded56be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Patch management questions (not related to precheck)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/cbf74ac9-344b-b425-9d2f-1af1d92c7f20",
+    "name": "cbf74ac9-344b-b425-9d2f-1af1d92c7f20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Precheck questions or Test-AzureStack failures",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/224e4e80-5cdd-341d-f146-03e0d6baac58",
+    "name": "224e4e80-5cdd-341d-f146-03e0d6baac58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Preparation Failure",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/fb61c748-b0c2-e772-3a5b-a8a40599cc41",
+    "name": "fb61c748-b0c2-e772-3a5b-a8a40599cc41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Update not progressing",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/e0a0d737-3cb7-dcf2-81e6-96f2210de4f1",
+    "name": "e0a0d737-3cb7-dcf2-81e6-96f2210de4f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Update of OEM drivers and firmware issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/0431701f-89da-b51d-5c9e-4b6a9c0aa6a8",
+    "name": "0431701f-89da-b51d-5c9e-4b6a9c0aa6a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Update package not recognized",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/47cc3dca-d07a-94cd-ad0b-7ac0255240eb",
+    "name": "47cc3dca-d07a-94cd-ad0b-7ac0255240eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Patch and Update / Updates not displayed",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/e239c8b9-40cb-184b-3fac-931fc1026b69",
+    "name": "e239c8b9-40cb-184b-3fac-931fc1026b69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Certificates, and Identity / Account management (add, remove, rotate passwords, custom RBAC roles)",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/e524568b-6d6c-70e5-c685-66c1dd2c27c6",
+    "name": "e524568b-6d6c-70e5-c685-66c1dd2c27c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Certificates, and Identity / AD FS Authentication and SPN Issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/96587c34-1177-5792-a152-1b6ccfa89a36",
+    "name": "96587c34-1177-5792-a152-1b6ccfa89a36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Certificates, and Identity / Azure Active Directory Authentication and SPN Issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/45cf0cf0-200d-f724-5630-08e1938df235",
+    "name": "45cf0cf0-200d-f724-5630-08e1938df235",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Certificates, and Identity / Compromise, Security, and Compliance concerns",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/2ac017b0-da9f-5087-d935-ba1891f1377d",
+    "name": "2ac017b0-da9f-5087-d935-ba1891f1377d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Certificates, and Identity / External certificate expiration - Rotation Failure",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/7ef37fab-c6a6-d2e1-ed0c-e1f8902b668c",
+    "name": "7ef37fab-c6a6-d2e1-ed0c-e1f8902b668c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Certificates, and Identity / External certificate expiration alert - How do I get started?",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/9164e579-0783-a42a-05a8-9cd60a177c12",
+    "name": "9164e579-0783-a42a-05a8-9cd60a177c12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Certificates, and Identity / Internal certificate expiration - Rotation Failure",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/f4c75d8a-8bfe-f208-6485-53f968dda8ed",
+    "name": "f4c75d8a-8bfe-f208-6485-53f968dda8ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security, Certificates, and Identity / Internal certificate expiration alert - How do I get started?",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/e51437f6-e8d4-0cde-a7ff-cd6112a6f80b",
+    "name": "e51437f6-e8d4-0cde-a7ff-cd6112a6f80b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Services - Blobs, Tables and Queues / Issues creating storage accounts",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/dbb87f8c-9c72-691d-0cdb-a1bdf4f5f34a",
+    "name": "dbb87f8c-9c72-691d-0cdb-a1bdf4f5f34a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Services - Blobs, Tables and Queues / Issues managing storage accounts",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/a75cd898-4b31-18ae-5389-90f8ad97a7f8",
+    "name": "a75cd898-4b31-18ae-5389-90f8ad97a7f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Services - Blobs, Tables and Queues / Issues using Blob service",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/a583bab8-a12c-0a18-4b65-a0c171a62ef3",
+    "name": "a583bab8-a12c-0a18-4b65-a0c171a62ef3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Services - Blobs, Tables and Queues / Issues using Queue service",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/1755af9b-a59f-9330-d8bd-3b549292c5a1",
+    "name": "1755af9b-a59f-9330-d8bd-3b549292c5a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Services - Blobs, Tables and Queues / Issues using Table service",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/5b7fa69c-3e16-a804-d922-c67d586ebeba",
+    "name": "5b7fa69c-3e16-a804-d922-c67d586ebeba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Services - Blobs, Tables and Queues / Storage account management",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/6888c67d-1a0c-1214-69f1-a942e5a6f1e7",
+    "name": "6888c67d-1a0c-1214-69f1-a942e5a6f1e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage Services - Blobs, Tables and Queues / Volume capacity and rebalancing",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/0fa16741-73c8-f5b4-592f-00ff36f39ab9",
+    "name": "0fa16741-73c8-f5b4-592f-00ff36f39ab9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tools and SDK (Software Developers Kits) / CLI, REST API and PowerShell",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/d80e8f80-059d-66c2-2df4-f90affbe910b",
+    "name": "d80e8f80-059d-66c2-2df4-f90affbe910b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tools and SDK (Software Developers Kits) / Visual Studio, Team Foundation Services (TFS) and other SDK's",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/e0268345-b904-a3ea-9d0f-40db605bb638",
+    "name": "e0268345-b904-a3ea-9d0f-40db605bb638",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / Cannot connect to my VM",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/d7d7436f-e85a-0058-9361-a3e71b9983e8",
+    "name": "d7d7436f-e85a-0058-9361-a3e71b9983e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / Cannot create a VM",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/cac3f28d-b508-d1db-b50c-a69784ab882d",
+    "name": "cac3f28d-b508-d1db-b50c-a69784ab882d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / Cannot delete a VM",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/18aa6471-7f00-5d30-746b-1421f2475718",
+    "name": "18aa6471-7f00-5d30-746b-1421f2475718",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / Cannot start or stop my VM",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/707be4b1-617a-bea9-5e40-27eebf96bc2a",
+    "name": "707be4b1-617a-bea9-5e40-27eebf96bc2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/24f11a9d-316e-49c6-5629-661c9180cf5f",
+    "name": "24f11a9d-316e-49c6-5629-661c9180cf5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / Issues with attaching, detatching, or managing disks",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/5faaebf5-23ed-c0da-50d5-a3de17927cde",
+    "name": "5faaebf5-23ed-c0da-50d5-a3de17927cde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / Issues with VM monitoring and diagnostics",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/999a1242-1628-087a-7a98-b87b11b6e152",
+    "name": "999a1242-1628-087a-7a98-b87b11b6e152",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / VM Extensions not operating correctly",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/e2486205-96a8-8b63-a0dc-4e4b5e977c64",
+    "name": "e2486205-96a8-8b63-a0dc-4e4b5e977c64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / VM Performance",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/5a92f99a-2d8b-3067-f6f5-a3f2d082b8da",
+    "name": "5a92f99a-2d8b-3067-f6f5-a3f2d082b8da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Linux / VM restarted or stopped unexpectedly",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/1662a7fe-7f56-cc04-cd59-86a8488c0d20",
+    "name": "1662a7fe-7f56-cc04-cd59-86a8488c0d20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / Activation issues",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/0c88224b-1990-3b43-9150-e2f0ba5e72e0",
+    "name": "0c88224b-1990-3b43-9150-e2f0ba5e72e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / Cannot connect to my VM",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/be13a621-758d-6f2d-5bfd-87903a60b594",
+    "name": "be13a621-758d-6f2d-5bfd-87903a60b594",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / Cannot create a VM",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/94efd0f3-4eaa-c941-8888-88607c72164e",
+    "name": "94efd0f3-4eaa-c941-8888-88607c72164e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / Cannot delete a VM",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/ebcdf19d-a470-f37a-b6e1-475fe4d3f7dc",
+    "name": "ebcdf19d-a470-f37a-b6e1-475fe4d3f7dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / Cannot start or stop my VM",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/c7eff80e-c107-52db-f0ce-68b79bfd22d4",
+    "name": "c7eff80e-c107-52db-f0ce-68b79bfd22d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/ebbd7c6b-e502-6af9-f6ed-6a626c409b5b",
+    "name": "ebbd7c6b-e502-6af9-f6ed-6a626c409b5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / Issues with attaching, detatching, or managing disks",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/8c127d8c-d311-d95d-a2e8-460acb91c4f7",
+    "name": "8c127d8c-d311-d95d-a2e8-460acb91c4f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / Issues with VM monitoring and diagnostics",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/5ddedcaf-2317-9150-db62-64e79beb940c",
+    "name": "5ddedcaf-2317-9150-db62-64e79beb940c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / VM Extensions not operating correctly",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/24dd5feb-c196-3be1-c94d-2b17c43f1598",
+    "name": "24dd5feb-c196-3be1-c94d-2b17c43f1598",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / VM Performance",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/45597953-0596-d210-cecf-10e134e57332",
+    "name": "45597953-0596-d210-cecf-10e134e57332",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine running Windows / VM restarted or stopped unexpectedly",
+    "id": "/providers/Microsoft.Support/services/32d322a8-acae-202d-e9a9-7371dccf381b/problemClassifications/b5ac38e6-6d3c-a48e-4a92-8c704bacd0e1",
+    "name": "b5ac38e6-6d3c-a48e-4a92-8c704bacd0e1",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

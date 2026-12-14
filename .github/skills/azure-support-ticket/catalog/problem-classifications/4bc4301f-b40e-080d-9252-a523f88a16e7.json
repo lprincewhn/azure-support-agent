@@ -1,0 +1,290 @@
+[
+  {
+    "displayName": "API errors and exceptions / HTTP 400 Invalid Request",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/aaa1abad-d61c-efb1-1f79-3637a032dc74",
+    "name": "aaa1abad-d61c-efb1-1f79-3637a032dc74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 401 Authentication or key issues",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/6d216ac7-e6d7-0a13-5b61-4d99db1dc394",
+    "name": "6d216ac7-e6d7-0a13-5b61-4d99db1dc394",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 403 Quota Exceeded",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/f9d86c98-0374-f73d-3061-ee361f50723e",
+    "name": "f9d86c98-0374-f73d-3061-ee361f50723e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 404 Operation Not Found",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/88fca119-d5f4-5dc4-4018-3d09d21c1871",
+    "name": "88fca119-d5f4-5dc4-4018-3d09d21c1871",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 408 Timeout errors",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/816c992f-2895-9801-69f2-750d188cb9d7",
+    "name": "816c992f-2895-9801-69f2-750d188cb9d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 429 Rate Limit Exceeded",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/54e14a11-90b9-bec9-70a4-94bf27b5ef23",
+    "name": "54e14a11-90b9-bec9-70a4-94bf27b5ef23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 500 Internal Server Error",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/d82400f9-a75a-d5af-0eeb-bfe3c6c68077",
+    "name": "d82400f9-a75a-d5af-0eeb-bfe3c6c68077",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 503 Service Unavailable Error",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/359a0bad-dd66-31c0-3df3-077848757404",
+    "name": "359a0bad-dd66-31c0-3df3-077848757404",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Poor performance",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/60f15e00-73c5-54ec-dfaf-a510527d0e3f",
+    "name": "60f15e00-73c5-54ec-dfaf-a510527d0e3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Problem related to a region",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/990f1c6e-4d6c-603f-ccdb-84a00dbcf8e6",
+    "name": "990f1c6e-4d6c-603f-ccdb-84a00dbcf8e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Service unavailable",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/c17582de-7f1c-e044-ff2f-c14ccb25d99b",
+    "name": "c17582de-7f1c-e044-ff2f-c14ccb25d99b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator / Data filtering",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/08e56d97-a7a7-3dff-d60a-ca8abf5c0abf",
+    "name": "08e56d97-a7a7-3dff-d60a-ca8abf5c0abf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator / Dictionaries",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/eb512d8f-ec54-3019-a1ca-c9506c27370a",
+    "name": "eb512d8f-ec54-3019-a1ca-c9506c27370a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator / Document formats",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/7c9a37a6-8e5b-dadf-c777-040f806da46f",
+    "name": "7c9a37a6-8e5b-dadf-c777-040f806da46f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator / Parallel documents and sentence alignments",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/20175c81-aa02-74cd-5109-62c2d02ca76e",
+    "name": "20175c81-aa02-74cd-5109-62c2d02ca76e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator / Training and BLEU Score",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/4b976322-bc12-182e-d05e-c642000122d8",
+    "name": "4b976322-bc12-182e-d05e-c642000122d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator / Translation problems",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/28e4e412-183f-e788-6a0f-be7959a74ba4",
+    "name": "28e4e412-183f-e788-6a0f-be7959a74ba4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator portal / Deploy a model",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/59691228-fb17-c294-1632-dca06c80bd4b",
+    "name": "59691228-fb17-c294-1632-dca06c80bd4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator portal / Document upload, processing and management",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/9603eaa9-036e-fd2e-0ae5-7cb81d2ddaee",
+    "name": "9603eaa9-036e-fd2e-0ae5-7cb81d2ddaee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator portal / Manage projects",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/62be8c4a-bda6-7bb7-2f99-0e3047568c94",
+    "name": "62be8c4a-bda6-7bb7-2f99-0e3047568c94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator portal / Manage workspaces",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/cba2c583-1b26-08a8-f991-4970f3fa899f",
+    "name": "cba2c583-1b26-08a8-f991-4970f3fa899f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator portal / Test a model",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/dbbcb9bb-2da4-840e-47fe-efc529710522",
+    "name": "dbbcb9bb-2da4-840e-47fe-efc529710522",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator portal / Train or edit a model",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/add8a979-ceec-eecd-3e07-8086dcc20935",
+    "name": "add8a979-ceec-eecd-3e07-8086dcc20935",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Translator portal / Unable to sign in or unresponsive portal",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/7aba6736-0e36-07bd-863f-a727880692d5",
+    "name": "7aba6736-0e36-07bd-863f-a727880692d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Document Translation / Custom Translation issues",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/f156cb47-a004-c971-c520-52e858db8cc7",
+    "name": "f156cb47-a004-c971-c520-52e858db8cc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Document Translation / Dictionary Support",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/c279ceca-0e78-588c-b411-77c47ea37fba",
+    "name": "c279ceca-0e78-588c-b411-77c47ea37fba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Document Translation / File format issues",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/dd48cd17-0e8b-811f-1078-d78f93f3a0e8",
+    "name": "dd48cd17-0e8b-811f-1078-d78f93f3a0e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Document Translation / File size limitations",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/621c596c-227c-e232-6b41-c6480cfa4d28",
+    "name": "621c596c-227c-e232-6b41-c6480cfa4d28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Document Translation / Issues with Asynchronous Operations",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/ff4149ca-3efa-39fa-ac60-f9f0cfd22f82",
+    "name": "ff4149ca-3efa-39fa-ac60-f9f0cfd22f82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics and Alerts",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/bb1589c8-0c40-9206-d8ec-5d52fefb8ab9",
+    "name": "bb1589c8-0c40-9206-d8ec-5d52fefb8ab9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / Data storage and processing location",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/8498e9e4-5e4f-0e28-c87c-6676dcebacca",
+    "name": "8498e9e4-5e4f-0e28-c87c-6676dcebacca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / GDPR compliance",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/37456fe7-25aa-ecda-ce03-9f9c711d9b94",
+    "name": "37456fe7-25aa-ecda-ce03-9f9c711d9b94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / ISO, HIPAA, PCI and other certification issues",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/ead5c668-33b7-d149-1c45-bd154724f46f",
+    "name": "ead5c668-33b7-d149-1c45-bd154724f46f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Customer Managed Keys",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/ab17fecd-f0eb-be10-b892-9d2b3897788e",
+    "name": "ab17fecd-f0eb-be10-b892-9d2b3897788e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Virtual Network",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/e2342e25-ba53-5ea1-8d22-c839c5132d65",
+    "name": "e2342e25-ba53-5ea1-8d22-c839c5132d65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Alternate translation dictionary",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/d5919e72-dacb-a89a-bc94-4f38c6e01ace",
+    "name": "d5919e72-dacb-a89a-bc94-4f38c6e01ace",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Batch Document Translation",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/33bccdf6-c6aa-3472-a751-b6275b2033b8",
+    "name": "33bccdf6-c6aa-3472-a751-b6275b2033b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Capitalization problems",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/0f5784e7-dc37-8dc5-0ce3-42aecc7d5804",
+    "name": "0f5784e7-dc37-8dc5-0ce3-42aecc7d5804",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Document upload, processing and management",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/e73e3337-52e1-63f0-0a83-835593546bfa",
+    "name": "e73e3337-52e1-63f0-0a83-835593546bfa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Dynamic dictionary",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/5721874c-abae-b87e-b516-67360146b4e8",
+    "name": "5721874c-abae-b87e-b516-67360146b4e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Improve translation quality",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/9643d558-dded-cdc0-9459-929619998981",
+    "name": "9643d558-dded-cdc0-9459-929619998981",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Language detection",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/89c62c77-de08-fecf-7cde-fbbb02bef471",
+    "name": "89c62c77-de08-fecf-7cde-fbbb02bef471",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Prevent translation of keywords",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/bd07c8c5-a600-a640-fb60-c861cbd96b40",
+    "name": "bd07c8c5-a600-a640-fb60-c861cbd96b40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Profanity filtering",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/8dbd24c9-d90b-288d-2f67-185e53c35709",
+    "name": "8dbd24c9-d90b-288d-2f67-185e53c35709",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Translation problems",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/89bf37cb-7edf-9d8b-096c-48c2595c5a91",
+    "name": "89bf37cb-7edf-9d8b-096c-48c2595c5a91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Transliterate problems",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/f6df3068-96eb-013d-2c15-b28f56698c6c",
+    "name": "f6df3068-96eb-013d-2c15-b28f56698c6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Using Text APIs behind firewalls",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/c6b2234d-504e-3220-0aa3-3e55ceda2496",
+    "name": "c6b2234d-504e-3220-0aa3-3e55ceda2496",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Translator Text / Word alignment and sentence breaks",
+    "id": "/providers/Microsoft.Support/services/4bc4301f-b40e-080d-9252-a523f88a16e7/problemClassifications/99819f22-823f-3d3a-d236-48dae13a0de1",
+    "name": "99819f22-823f-3d3a-d236-48dae13a0de1",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

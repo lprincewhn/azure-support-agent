@@ -1,0 +1,140 @@
+[
+  {
+    "displayName": "Designer / Create Network Service Design",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/fd86f23a-cf4c-4515-3bba-2efe0b1c9986",
+    "name": "fd86f23a-cf4c-4515-3bba-2efe0b1c9986",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Designer / Delete Network Service Design",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/576bd20d-5cd8-a72f-f2a2-91c107ceba57",
+    "name": "576bd20d-5cd8-a72f-f2a2-91c107ceba57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Designer / Update Network Service Design",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/6abcd323-7d36-7aee-82a3-fb6b73caa97a",
+    "name": "6abcd323-7d36-7aee-82a3-fb6b73caa97a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator / Network Function Management: Deployment",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/4049786f-de32-bce8-0faf-ba31fcd04c17",
+    "name": "4049786f-de32-bce8-0faf-ba31fcd04c17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator / Network Function Management: Update",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/24a0ff4f-cea7-00c8-1101-dc12115f4042",
+    "name": "24a0ff4f-cea7-00c8-1101-dc12115f4042",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator / Network Function Management: Upgrades/Rollback",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/26e52ba0-7ad6-470f-572c-408b4a6702ef",
+    "name": "26e52ba0-7ad6-470f-572c-408b4a6702ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator / Site Network Service Management: Creating Sites",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/69c8a93f-061c-8894-dee5-ab7f253a73a7",
+    "name": "69c8a93f-061c-8894-dee5-ab7f253a73a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator / Site Network Service Management: Deleting Sites",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/fd373af7-a15e-4cd6-3739-b2b3f0a4f6fd",
+    "name": "fd373af7-a15e-4cd6-3739-b2b3f0a4f6fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator / Site Network Service Management: Deploying Site Network Service",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/1d1c07f6-d5af-918a-7f14-cd50159428e5",
+    "name": "1d1c07f6-d5af-918a-7f14-cd50159428e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator / Site Network Service Management: Updating Site Network Service",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/d279faf0-7a7a-3aad-a65b-760960f34d3c",
+    "name": "d279faf0-7a7a-3aad-a65b-760960f34d3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator / Site Network Service Management: Updating Sites",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/8b1ebbd9-383a-fee4-7604-c7edc2fb838e",
+    "name": "8b1ebbd9-383a-fee4-7604-c7edc2fb838e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operator / Site Network Service Management: Upgrades/Rollback/SDP of Site Network Service",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/36c7059d-ca69-2747-1abd-25876b9dad83",
+    "name": "36c7059d-ca69-2747-1abd-25876b9dad83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Artifact Management",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/d15a0c01-f0c0-022b-22d5-6fdfd45eb45b",
+    "name": "d15a0c01-f0c0-022b-22d5-6fdfd45eb45b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Create Network Function (CNF)",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/4978d0d6-5a39-17a0-5f10-2455b68f1423",
+    "name": "4978d0d6-5a39-17a0-5f10-2455b68f1423",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Create Network Function (VNF Azure)",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/4a17e621-e823-22c1-5eb1-676362a1d7fe",
+    "name": "4a17e621-e823-22c1-5eb1-676362a1d7fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Create Network Function (VNF Nexus)",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/a423f059-63b8-1673-eda5-c6b18a133f86",
+    "name": "a423f059-63b8-1673-eda5-c6b18a133f86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Create Publisher",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/8b389c73-35de-ef84-3c65-7a33540b20aa",
+    "name": "8b389c73-35de-ef84-3c65-7a33540b20aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Delete Network Function",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/6854157f-3d87-f444-fd96-2f814d4bf961",
+    "name": "6854157f-3d87-f444-fd96-2f814d4bf961",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Delete Publisher",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/b8f55e6d-fbee-4249-b8f4-6cdb2e63c8b0",
+    "name": "b8f55e6d-fbee-4249-b8f4-6cdb2e63c8b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Update Network Function (CNF)",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/31bedffa-d399-f0e1-3073-7e9554fe9e68",
+    "name": "31bedffa-d399-f0e1-3073-7e9554fe9e68",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Update Network Function (VNF Azure)",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/a2541f1c-2536-7951-e8ff-50793b77fde4",
+    "name": "a2541f1c-2536-7951-e8ff-50793b77fde4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Update Network Function (VNF Nexus)",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/cf144d44-6b3b-36b8-3d0c-5c7ff8567df3",
+    "name": "cf144d44-6b3b-36b8-3d0c-5c7ff8567df3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Publisher / Update Publisher",
+    "id": "/providers/Microsoft.Support/services/376a9fef-266e-08ca-fdd8-e85b43d0b66e/problemClassifications/d46ad7f7-97f1-2afa-3c8d-d1aa76757317",
+    "name": "d46ad7f7-97f1-2afa-3c8d-d1aa76757317",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

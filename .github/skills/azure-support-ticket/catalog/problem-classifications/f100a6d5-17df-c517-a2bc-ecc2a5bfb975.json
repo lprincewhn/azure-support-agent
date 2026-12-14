@@ -1,0 +1,296 @@
+[
+  {
+    "displayName": "ACR Tasks / ACR Task does not trigger",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/956ddfb1-9931-fce2-34a1-ae2ee519aa59",
+    "name": "956ddfb1-9931-fce2-34a1-ae2ee519aa59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ACR Tasks / Configure dedicated agent pools",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/8bc136f9-6826-c76e-0933-64f90ff5b760",
+    "name": "8bc136f9-6826-c76e-0933-64f90ff5b760",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ACR Tasks / My problem isn't listed",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/58c542a1-0b0f-fffa-c006-f579fa924a79",
+    "name": "58c542a1-0b0f-fffa-c006-f579fa924a79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ACR Tasks / Pull images with ACR Tasks",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/c4206f25-abe0-73ed-7fe8-3b2a2cd9c118",
+    "name": "c4206f25-abe0-73ed-7fe8-3b2a2cd9c118",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ACR Tasks / Push with ACR Task",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/b8c39932-d311-5ece-0968-d6ba961eab4b",
+    "name": "b8c39932-d311-5ece-0968-d6ba961eab4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifact Cache / Cached images aren't appearing in repository",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/6d9b5512-cd6f-ff48-70e7-95506cdf64cb",
+    "name": "6d9b5512-cd6f-ff48-70e7-95506cdf64cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifact Cache / Create cache rule",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/2c5fbf6b-539a-d58b-b382-e3b40aa46cf5",
+    "name": "2c5fbf6b-539a-d58b-b382-e3b40aa46cf5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifact Cache / Create credential set",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/23ee5ac2-87b1-8315-2691-f82c41143d69",
+    "name": "23ee5ac2-87b1-8315-2691-f82c41143d69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifact Cache / Error 429 - Rate limit reached",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/7dbb9f39-b098-3651-5215-87477d5eb99e",
+    "name": "7dbb9f39-b098-3651-5215-87477d5eb99e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifact Cache / My problem isn't listed",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/fd16ef40-fbe9-ea0e-9815-6db90aeccd6b",
+    "name": "fd16ef40-fbe9-ea0e-9815-6db90aeccd6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifact Cache / Resolve unhealthy credential set",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/41a53aa0-76ab-b181-1cf6-35b79d77930e",
+    "name": "41a53aa0-76ab-b181-1cf6-35b79d77930e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Attribute-based access control (ABAC) for ACR",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/273cde65-d985-04a2-f07f-8152dc28dd40",
+    "name": "273cde65-d985-04a2-f07f-8152dc28dd40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Authenticate to registry",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/c566b680-e0d0-660e-ed53-68d3eebb3a69",
+    "name": "c566b680-e0d0-660e-ed53-68d3eebb3a69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Connect through firewall",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/9cfde77f-0393-96c0-0992-2c263d34e179",
+    "name": "9cfde77f-0393-96c0-0992-2c263d34e179",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Content Trust",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/2bd83bfe-4719-ab32-07b1-6a4a4b9957cc",
+    "name": "2bd83bfe-4719-ab32-07b1-6a4a4b9957cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Image Signing",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/b10aaa0e-fc69-95ae-9530-8f0ef95eada4",
+    "name": "b10aaa0e-fc69-95ae-9530-8f0ef95eada4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / Image Validation",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/b8f181e9-7969-2ce8-53a5-213b831dd2c8",
+    "name": "b8f181e9-7969-2ce8-53a5-213b831dd2c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Security / My problem isn't listed",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/6ba45780-5daa-f2d1-7312-bb7ced3716fd",
+    "name": "6ba45780-5daa-f2d1-7312-bb7ced3716fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connected registry / Authenticate with Connected registry",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/b19a957d-785f-4b68-5c50-bb89b2eda050",
+    "name": "b19a957d-785f-4b68-5c50-bb89b2eda050",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connected registry / My problem isn't listed",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/cd6e864f-a2b6-d060-3846-b72a3fa605c5",
+    "name": "cd6e864f-a2b6-d060-3846-b72a3fa605c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connected registry / Pull or push with Connected registry",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/385748f4-feba-964f-9d02-46dce2242790",
+    "name": "385748f4-feba-964f-9d02-46dce2242790",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connected registry / Sync images with Connected registry",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/f79fc9f5-9193-479a-f213-44dd00b86ea3",
+    "name": "f79fc9f5-9193-479a-f213-44dd00b86ea3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Pull Issues / Anonymously pull images",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/25f40e74-bf31-7f3f-ea52-ac57c8a5cec5",
+    "name": "25f40e74-bf31-7f3f-ea52-ac57c8a5cec5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Pull Issues / Connection timed out while pulling images",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/5d6a0d7d-1e96-6b0e-64aa-54db87969abf",
+    "name": "5d6a0d7d-1e96-6b0e-64aa-54db87969abf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Pull Issues / Import from a registry",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/30a50165-0760-81e1-4b90-19e801c56f96",
+    "name": "30a50165-0760-81e1-4b90-19e801c56f96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Pull Issues / Pull from an AKS cluster",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/ee023641-584d-d001-3aa8-db2dfc29a024",
+    "name": "ee023641-584d-d001-3aa8-db2dfc29a024",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Pull Issues / Pull images from other services",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/049b18a6-95b7-90c1-1f75-f16b0920289f",
+    "name": "049b18a6-95b7-90c1-1f75-f16b0920289f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Pull Issues / Pull images with ACR Tasks",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/f1055f4b-5cdb-c456-4cb3-834f1967fcca",
+    "name": "f1055f4b-5cdb-c456-4cb3-834f1967fcca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Pull Issues / Pull is slow",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/365e94ee-333d-ea2f-a208-05828f925820",
+    "name": "365e94ee-333d-ea2f-a208-05828f925820",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Pull Issues / Unauthorized error while pulling images",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/bb9fbbdd-8d88-ca34-1283-7715a7368304",
+    "name": "bb9fbbdd-8d88-ca34-1283-7715a7368304",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Push Issues / Import to a registry",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/cf270940-6f1d-41da-05bd-630033d8694b",
+    "name": "cf270940-6f1d-41da-05bd-630033d8694b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Push Issues / Push is slow",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/2544030d-80a3-4ba9-f177-7230126ea5ac",
+    "name": "2544030d-80a3-4ba9-f177-7230126ea5ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Push Issues / Push to a registry",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/d6512405-f824-b324-ed62-12d9d0ac12ee",
+    "name": "d6512405-f824-b324-ed62-12d9d0ac12ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Push Issues / Push to a registry with a 20TB limit",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/904c0463-7834-1257-0aa8-45114bd1d1f7",
+    "name": "904c0463-7834-1257-0aa8-45114bd1d1f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Push Issues / Push with ACR Task",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/ce777932-aedb-cd5d-b355-fc46610dbb71",
+    "name": "ce777932-aedb-cd5d-b355-fc46610dbb71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Image Push Issues / Unauthorized error while pushing images",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/4a66f456-5b38-55b7-bb4c-403306159a23",
+    "name": "4a66f456-5b38-55b7-bb4c-403306159a23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link/Endpoints / Accessing Private Link/Endpoint from ACR Task",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/8115436b-a690-25f1-aa42-d20cf71f8211",
+    "name": "8115436b-a690-25f1-aa42-d20cf71f8211",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link/Endpoints / Creating Private Link/Endpoints",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/5085b396-63dc-a47a-9030-142795308bf2",
+    "name": "5085b396-63dc-a47a-9030-142795308bf2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link/Endpoints / Increase Private Link/Endpoint limit",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/9b8cf6d2-be60-9893-98bd-59b532b225ea",
+    "name": "9b8cf6d2-be60-9893-98bd-59b532b225ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link/Endpoints / My problem isn't listed",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/93b490da-dbde-544f-8b64-e931a660697a",
+    "name": "93b490da-dbde-544f-8b64-e931a660697a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link/Endpoints / Pull or push through Private Link/Endpoint",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/92bab8a0-e85a-3003-3a30-34e51054b3ce",
+    "name": "92bab8a0-e85a-3003-3a30-34e51054b3ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link/Endpoints / Updating Private Link/Endpoints configuration",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/e825b5ca-4620-52c3-dbd6-1226f83163f4",
+    "name": "e825b5ca-4620-52c3-dbd6-1226f83163f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registry Configuration / Artifact Streaming Issues",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/6bde7e2d-20eb-00d6-b9d1-ae60a9868361",
+    "name": "6bde7e2d-20eb-00d6-b9d1-ae60a9868361",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registry Configuration / Configure registry settings",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/6087ed3f-615d-9e7d-67cf-df2ce6184e08",
+    "name": "6087ed3f-615d-9e7d-67cf-df2ce6184e08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registry Configuration / Delete images from registry",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/285bbedc-8fac-516f-536c-2729d7c9c4a0",
+    "name": "285bbedc-8fac-516f-536c-2729d7c9c4a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registry Configuration / Delete untagged manifest with retention policy enabled",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/8863edb1-c8e4-a420-783b-334cc930799e",
+    "name": "8863edb1-c8e4-a420-783b-334cc930799e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registry Configuration / Geo-replication",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/0b0bff2b-a554-859a-49d5-49dd41aa76b4",
+    "name": "0b0bff2b-a554-859a-49d5-49dd41aa76b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registry Configuration / Recovering deleted image/repository",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/1bef2764-65aa-30c5-13ce-f26d5e872b16",
+    "name": "1bef2764-65aa-30c5-13ce-f26d5e872b16",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Registry Configuration / Webhook Issues",
+    "id": "/providers/Microsoft.Support/services/f100a6d5-17df-c517-a2bc-ecc2a5bfb975/problemClassifications/d1c736ce-a3e3-1b13-d3c6-fe6694cbc694",
+    "name": "d1c736ce-a3e3-1b13-d3c6-fe6694cbc694",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

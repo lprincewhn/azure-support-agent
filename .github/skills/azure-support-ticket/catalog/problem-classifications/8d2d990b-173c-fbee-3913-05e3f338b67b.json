@@ -1,0 +1,380 @@
+[
+  {
+    "displayName": "API errors and exceptions / Authentication failures - E.g. HTTP 401 errors",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/1a971b2b-a273-dbb8-b174-b86e00560776",
+    "name": "1a971b2b-a273-dbb8-b174-b86e00560776",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 400 Invalid Request",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/45cc7af3-74df-b873-0dbd-04e19b658735",
+    "name": "45cc7af3-74df-b873-0dbd-04e19b658735",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 403 Quota Exceeded",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/a56a1676-8022-d6b1-e626-be3ea4b07619",
+    "name": "a56a1676-8022-d6b1-e626-be3ea4b07619",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 404 Operation Not Found",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/4d00c530-f998-2fbd-61d4-067b07957fa6",
+    "name": "4d00c530-f998-2fbd-61d4-067b07957fa6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 429 Rate Limit Exceeded",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/a7ea8bcb-dcff-c2ca-892a-5c3e05a57728",
+    "name": "a7ea8bcb-dcff-c2ca-892a-5c3e05a57728",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 500 Internal Server Error",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/4c04103d-bb8e-618a-3cc4-54450ccfe163",
+    "name": "4c04103d-bb8e-618a-3cc4-54450ccfe163",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 503 Service Unavailable Error",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/0c79d28e-6da1-130f-dddc-516188f69ddb",
+    "name": "0c79d28e-6da1-130f-dddc-516188f69ddb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / Results not as expected",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/c5bd48a1-665f-02f5-f065-602adae3e419",
+    "name": "c5bd48a1-665f-02f5-f065-602adae3e419",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / Timeouts - E.g. HTTP 408 errors",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/4038e4e6-e9fe-0d46-9961-58a34c2cf69f",
+    "name": "4038e4e6-e9fe-0d46-9961-58a34c2cf69f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Poor performance",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/c063bac9-6656-757f-6df2-f274d316f9fe",
+    "name": "c063bac9-6656-757f-6df2-f274d316f9fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Problem related to a region",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/a51633ca-c1c6-cc7f-8d47-1e3c3555f126",
+    "name": "a51633ca-c1c6-cc7f-8d47-1e3c3555f126",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Service unavailable",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/7b5a7ee2-c24d-1bc1-f39f-170ac8caf91a",
+    "name": "7b5a7ee2-c24d-1bc1-f39f-170ac8caf91a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Commands / Issues creating your voice assistant",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/4df6d150-9d7f-d3bd-e8e9-45981c043fe7",
+    "name": "4df6d150-9d7f-d3bd-e8e9-45981c043fe7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Commands / Issues responding to custom commands",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/0aa2d036-36fb-a78a-e0e4-67ad06ce0b6b",
+    "name": "0aa2d036-36fb-a78a-e0e4-67ad06ce0b6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Commands / Issues responding to wake-words",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/4484c22f-0883-8421-9acf-8390261ffe34",
+    "name": "4484c22f-0883-8421-9acf-8390261ffe34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Direct Line Speech",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/f82e50a6-313d-568d-391d-25cd861bc48d",
+    "name": "f82e50a6-313d-568d-391d-25cd861bc48d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / CLI deployment",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/471456c3-0102-8187-1ef1-c2b972098880",
+    "name": "471456c3-0102-8187-1ef1-c2b972098880",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / Connectivity issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/a3beae95-fb46-4553-3ebf-bc9bc831e9f3",
+    "name": "a3beae95-fb46-4553-3ebf-bc9bc831e9f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / Container issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/054f8d8a-6047-6d45-edbf-0d0c6e764a33",
+    "name": "054f8d8a-6047-6d45-edbf-0d0c6e764a33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / Deployment issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/49b2a71b-d60e-f7d8-fea8-efb4615e6444",
+    "name": "49b2a71b-d60e-f7d8-fea8-efb4615e6444",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / Device issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/3d6b888c-5a1d-e3bb-0efa-3d08cb68a3b3",
+    "name": "3d6b888c-5a1d-e3bb-0efa-3d08cb68a3b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / Integrating with Bot Services",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/4fa003d7-c53e-63ff-5efa-d12064964e8e",
+    "name": "4fa003d7-c53e-63ff-5efa-d12064964e8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / PowerShell deployment",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/b9ce68c4-2ba5-736a-6aff-c076de94a492",
+    "name": "b9ce68c4-2ba5-736a-6aff-c076de94a492",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / Using a device SDK",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/4dd6ce40-ea7c-610f-a4b7-f5ebf3973e52",
+    "name": "4dd6ce40-ea7c-610f-a4b7-f5ebf3973e52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / Using a service SDK",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/ccd872c2-5fb0-061c-c7a2-c61c13da2d3f",
+    "name": "ccd872c2-5fb0-061c-c7a2-c61c13da2d3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-to development questions / Using REST APIs directly",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/753b8cfb-9a57-80ec-cf01-460f105dcb69",
+    "name": "753b8cfb-9a57-80ec-cf01-460f105dcb69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating from Bing Speech or Translator Speech",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/bff3e31f-ec20-e3b2-ef1a-f74bc01deb4c",
+    "name": "bff3e31f-ec20-e3b2-ef1a-f74bc01deb4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / GDPR compliance",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/12b9675d-b9c7-1f00-5ef2-54218cd61d3d",
+    "name": "12b9675d-b9c7-1f00-5ef2-54218cd61d3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / ISO, HIPAA, PCI and other certification issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/5bc6e02a-df6c-73b0-e39b-d44adbef942b",
+    "name": "5bc6e02a-df6c-73b0-e39b-d44adbef942b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Subscription issues / Quota or concurrent requests increase",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/65b72331-00b7-b0aa-1188-28a9b752bc36",
+    "name": "65b72331-00b7-b0aa-1188-28a9b752bc36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Subscription issues / Quota or usage validation",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/2708e9d4-521e-2120-3335-fa849135ccf1",
+    "name": "2708e9d4-521e-2120-3335-fa849135ccf1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/e6fdb09d-4f5a-6e53-cc51-9760037b105b",
+    "name": "e6fdb09d-4f5a-6e53-cc51-9760037b105b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speaker Recognition / Speaker Identification",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/e3872835-e748-5b63-5aa7-4a4a56953b8f",
+    "name": "e3872835-e748-5b63-5aa7-4a4a56953b8f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speaker Recognition / Speaker Verification",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/445dcc38-e892-8c69-7d2b-aad5b4f7a505",
+    "name": "445dcc38-e892-8c69-7d2b-aad5b4f7a505",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech Containers / Container usage",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/748e6339-d5f9-e884-8e99-92110d08e573",
+    "name": "748e6339-d5f9-e884-8e99-92110d08e573",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech Containers / Setup and configuration",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/055b0af4-681b-182b-a82c-9d2113aa290a",
+    "name": "055b0af4-681b-182b-a82c-9d2113aa290a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech Device SDK / Custom wake-word",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/86b73696-998f-b926-d507-1f6033f5484e",
+    "name": "86b73696-998f-b926-d507-1f6033f5484e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech Device SDK / Device issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/fa224fb6-a18c-c7c1-f601-c9a3fd2b39af",
+    "name": "fa224fb6-a18c-c7c1-f601-c9a3fd2b39af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Accuracy or quality of results",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/71e8ac6a-dd6d-a087-7ea7-0ff21efb48fc",
+    "name": "71e8ac6a-dd6d-a087-7ea7-0ff21efb48fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Audio format issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/9781055d-be35-5f74-a8b9-c9dad65a4c71",
+    "name": "9781055d-be35-5f74-a8b9-c9dad65a4c71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Batch Transcription",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/ded2102e-f2d4-d769-e13c-6b4ba11988f0",
+    "name": "ded2102e-f2d4-d769-e13c-6b4ba11988f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Client issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/fc020429-2e58-f427-0b42-ff2da161ae7a",
+    "name": "fc020429-2e58-f427-0b42-ff2da161ae7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Container issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/02087091-63b0-ca15-fe7e-43e8d7bd3def",
+    "name": "02087091-63b0-ca15-fe7e-43e8d7bd3def",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Conversation Transcription Multichannel Audio",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/796ed741-b351-37a5-2599-0a90baef98e2",
+    "name": "796ed741-b351-37a5-2599-0a90baef98e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Custom Speech",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/98d2e173-157c-1a02-0d21-2561f718df18",
+    "name": "98d2e173-157c-1a02-0d21-2561f718df18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Custom Speech endpoint hosting",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/e15a3fe8-327d-bd24-f4e5-251891e92d15",
+    "name": "e15a3fe8-327d-bd24-f4e5-251891e92d15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Custom Speech phrase list",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/3ff424bf-1ca5-cd84-a520-30684840ca77",
+    "name": "3ff424bf-1ca5-cd84-a520-30684840ca77",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Custom Speech with O365 Model",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/d6b46cc1-62cb-b7dc-f6bd-1728272ab9d5",
+    "name": "d6b46cc1-62cb-b7dc-f6bd-1728272ab9d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Issues with Diarization",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/830de04c-9cde-fe0d-4e36-ebd43cf8c3b1",
+    "name": "830de04c-9cde-fe0d-4e36-ebd43cf8c3b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech to Text / Issues with Pronunciation Assessment",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/d2faf2dc-8d7a-0c9a-7a08-d369b162795e",
+    "name": "d2faf2dc-8d7a-0c9a-7a08-d369b162795e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech Translation / Language support",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/44e1dec4-57b0-5a00-7395-414e375a7764",
+    "name": "44e1dec4-57b0-5a00-7395-414e375a7764",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech Translation / Speech quality (noisy, distorted output)",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/7aa2b0d6-4cbe-043a-d6db-ecb6d98c5952",
+    "name": "7aa2b0d6-4cbe-043a-d6db-ecb6d98c5952",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Speech Translation / Translation accuracy",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/33d82fd3-8e75-14a5-0af2-56203bf6583f",
+    "name": "33d82fd3-8e75-14a5-0af2-56203bf6583f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant Language model",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/d6254da4-14db-313b-6768-b99f814e21e4",
+    "name": "d6254da4-14db-313b-6768-b99f814e21e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Text to Speech / Accuracy of speech output",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/4dcb9b1e-b8b4-03fa-086f-f75c1e52fccd",
+    "name": "4dcb9b1e-b8b4-03fa-086f-f75c1e52fccd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Text to Speech / Client issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/c97a60f0-7736-34e8-ea29-81a2d9850c4b",
+    "name": "c97a60f0-7736-34e8-ea29-81a2d9850c4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Text to Speech / Container issues",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/b2c1c858-371f-d174-7e60-3baa17a471d2",
+    "name": "b2c1c858-371f-d174-7e60-3baa17a471d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Text to Speech / Custom Neural Voice",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/bbb4e6c0-a6a1-5eab-64b2-84d240cc58e6",
+    "name": "bbb4e6c0-a6a1-5eab-64b2-84d240cc58e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Text to Speech / Custom Voice",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/bd5ba96f-a797-0e58-1031-a4b6780f7dda",
+    "name": "bd5ba96f-a797-0e58-1031-a4b6780f7dda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Text to Speech / Custom Voice enpoint hosting",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/96f99e9f-0bf6-6ab6-1f1b-d2797fd8e5c1",
+    "name": "96f99e9f-0bf6-6ab6-1f1b-d2797fd8e5c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Text to Speech / Long audio transcription",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/cc0f310a-9a66-988f-d91d-279412d7ddcd",
+    "name": "cc0f310a-9a66-988f-d91d-279412d7ddcd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Text to Speech / Neural Voice",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/4100bfd7-239f-de7c-c209-714ee483c4e3",
+    "name": "4100bfd7-239f-de7c-c209-714ee483c4e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Text to Speech / Speech quality (noisy, distorted output)",
+    "id": "/providers/Microsoft.Support/services/8d2d990b-173c-fbee-3913-05e3f338b67b/problemClassifications/f8e5d8ad-2936-cbba-ffcd-5a1f95520f38",
+    "name": "f8e5d8ad-2936-cbba-ffcd-5a1f95520f38",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

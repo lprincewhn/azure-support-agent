@@ -1,0 +1,158 @@
+[
+  {
+    "displayName": "Azure Data Factory (ADF) Extension",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/47cb1e95-7b60-c6a4-6696-4f16de6d19bf",
+    "name": "47cb1e95-7b60-c6a4-6696-4f16de6d19bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Issues / After enabling the storage firewall",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/4e2c8615-38b7-7b56-fc33-cdb1f0084725",
+    "name": "4e2c8615-38b7-7b56-fc33-cdb1f0084725",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Issues / ETIMEOUT error",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/e4f8317d-796c-605c-1158-40959131e6fb",
+    "name": "e4f8317d-796c-605c-1158-40959131e6fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Issues / Issues using a Private Endpoint",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/160fe0ab-6199-2c7e-ea19-e76d9398d710",
+    "name": "160fe0ab-6199-2c7e-ea19-e76d9398d710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Issues / Other",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/a78fdb0c-8142-c1a1-5fc2-74e5a996b256",
+    "name": "a78fdb0c-8142-c1a1-5fc2-74e5a996b256",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity Issues / SSL Certificate issues",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/2e72607f-57a7-d45b-5c74-8bd37d64c119",
+    "name": "2e72607f-57a7-d45b-5c74-8bd37d64c119",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Failure or Error",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/bcdbf7f9-db95-f570-88db-0186711a2c17",
+    "name": "bcdbf7f9-db95-f570-88db-0186711a2c17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / How to",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/7493c100-7668-97ba-89e2-94e456ee5199",
+    "name": "7493c100-7668-97ba-89e2-94e456ee5199",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Timeouts",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/9c627d42-7c9d-8333-4f1c-c4a9b4c5e3a3",
+    "name": "9c627d42-7c9d-8333-4f1c-c4a9b4c5e3a3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation Issues",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/5d3b8436-f103-8502-cb8c-776f91b3437f",
+    "name": "5d3b8436-f103-8502-cb8c-776f91b3437f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Data transfer to or from Storage is slow",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/92b67a6a-11d8-a4e4-281c-e39c7c77a2f5",
+    "name": "92b67a6a-11d8-a4e4-281c-e39c7c77a2f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Folder statistics",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/5d9d8bbe-8fff-80d8-856c-a0cc56aec02d",
+    "name": "5d9d8bbe-8fff-80d8-856c-a0cc56aec02d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Other",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/d627a074-c5bc-8e58-8548-2279ee2666e9",
+    "name": "d627a074-c5bc-8e58-8548-2279ee2666e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Permission issues / ACL (ADLS Gen2)",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/e1e80760-8cd2-7e11-5045-556db4bc88aa",
+    "name": "e1e80760-8cd2-7e11-5045-556db4bc88aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Permission issues / Attaching storage resources",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/50da04b8-fec5-61fd-738e-2a713cabd668",
+    "name": "50da04b8-fec5-61fd-738e-2a713cabd668",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Permission issues / Other",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/9c3b9855-763c-948b-8eba-84329597a5c4",
+    "name": "9c3b9855-763c-948b-8eba-84329597a5c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Permission issues / RBAC or OAuth",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/984a6e8c-e383-3cb3-f7b9-e277e73f45fb",
+    "name": "984a6e8c-e383-3cb3-f7b9-e277e73f45fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Permission issues / SAS Token",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/693ddb11-e0d6-0401-1af9-0e736edbce5f",
+    "name": "693ddb11-e0d6-0401-1af9-0e736edbce5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Startup and Login Issues / Cannot connect through a proxy",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/e2c376a3-3147-976e-48e7-d19565d7950b",
+    "name": "e2c376a3-3147-976e-48e7-d19565d7950b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Startup and Login Issues / Login loop",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/cf32b494-bc6a-4244-738a-2f888dadad67",
+    "name": "cf32b494-bc6a-4244-738a-2f888dadad67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Startup and Login Issues / Other",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/3d101861-c4c3-0881-b458-3d44b378ebfc",
+    "name": "3d101861-c4c3-0881-b458-3d44b378ebfc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Startup and Login Issues / Storage Explorer won't start",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/43d01b21-cd48-235d-f573-9ef43e4d9bfb",
+    "name": "43d01b21-cd48-235d-f573-9ef43e4d9bfb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Table storage issues / Deleting entities",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/d67dea2c-0da8-dc61-9484-6db2d24e54b7",
+    "name": "d67dea2c-0da8-dc61-9484-6db2d24e54b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Table storage issues / Exporting data",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/5971710a-cece-e0d4-ca8e-4edc4079ac66",
+    "name": "5971710a-cece-e0d4-ca8e-4edc4079ac66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Table storage issues / Other",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/0aa7fd74-f7de-f35e-8c07-55e870bf3108",
+    "name": "0aa7fd74-f7de-f35e-8c07-55e870bf3108",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Table storage issues / Search issues",
+    "id": "/providers/Microsoft.Support/services/94c5f326-7ab1-6ef3-c3c0-8e0b5a584085/problemClassifications/a2d41baa-9e8d-c833-56dd-36fe884ef79b",
+    "name": "a2d41baa-9e8d-c833-56dd-36fe884ef79b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

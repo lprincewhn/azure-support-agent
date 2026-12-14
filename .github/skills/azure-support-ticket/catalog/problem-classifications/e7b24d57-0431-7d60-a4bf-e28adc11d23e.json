@@ -1,0 +1,698 @@
+[
+  {
+    "displayName": "Arc for AVS issues / Enabling or disabling Arc for your private cloud",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/6c8f2759-964c-3886-1e4f-75399c07715d",
+    "name": "6c8f2759-964c-3886-1e4f-75399c07715d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc for AVS issues / Install extensions and use management services on Arc AVS VMs",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/a59afc5f-20ca-a71d-f12b-ebd00008b785",
+    "name": "a59afc5f-20ca-a71d-f12b-ebd00008b785",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc for AVS issues / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/8f9dda58-e31d-c8fc-7f96-e25c71b29992",
+    "name": "8f9dda58-e31d-c8fc-7f96-e25c71b29992",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc for AVS issues / Provision, edit or delete Arc enabled AVS VMs",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/eadbf359-c733-bc11-eee1-b10d978d3e87",
+    "name": "eadbf359-c733-bc11-eee1-b10d978d3e87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Arc for AVS issues / Unable to use vCenter resources in Azure (resourcepools, networks, templates, etc.)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/8e84dcb2-2316-fa57-ec97-2f18a837e30a",
+    "name": "8e84dcb2-2316-fa57-ec97-2f18a837e30a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aria Suite Lifecycle (VCF operations fleet management) / Aria Automation and automation config (VCF Automation)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/ad51fa8a-d3fc-0f04-15f3-1359703ca662",
+    "name": "ad51fa8a-d3fc-0f04-15f3-1359703ca662",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aria Suite Lifecycle (VCF operations fleet management) / Aria Automation Config (VCF Automation Config)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/926fbb3b-d810-aa8d-bf84-7ea5d2697c5a",
+    "name": "926fbb3b-d810-aa8d-bf84-7ea5d2697c5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aria Suite Lifecycle (VCF operations fleet management) / Aria Automation Orchestrator (VCF Operations orchestrator)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/c96e8164-5a8a-01c5-4fd1-9190dcb35920",
+    "name": "c96e8164-5a8a-01c5-4fd1-9190dcb35920",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aria Suite Lifecycle (VCF operations fleet management) / Aria Operations (VCF Operations)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/ad62331c-a0d6-1fbe-cdb9-4e5412558046",
+    "name": "ad62331c-a0d6-1fbe-cdb9-4e5412558046",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aria Suite Lifecycle (VCF operations fleet management) / Aria Operations for Logs (VCF Operations log insight)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/2985fbf0-d902-999b-12e0-a61038d175ed",
+    "name": "2985fbf0-d902-999b-12e0-a61038d175ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aria Suite Lifecycle (VCF operations fleet management) / Aria Operations for Networks (VCF Operations Network Insight)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/562b0a7e-af6a-cf4f-8926-2796ee384cde",
+    "name": "562b0a7e-af6a-cf4f-8926-2796ee384cde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aria Suite Lifecycle (VCF operations fleet management) / Identity Manager or Workspace One (VCF Identity Broker, VIDB)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/fbcb7af6-926d-e75a-579c-f56e94d41570",
+    "name": "fbcb7af6-926d-e75a-579c-f56e94d41570",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Aria Suite Lifecycle (VCF operations fleet management) / My Issue is not Listed here",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/79fc6645-273d-ac7c-ae2c-b040f9c9c295",
+    "name": "79fc6645-273d-ac7c-ae2c-b040f9c9c295",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AVS Quota request",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/2c82e6fe-9d2c-91ed-4bdd-837c82df5643",
+    "name": "2c82e6fe-9d2c-91ed-4bdd-837c82df5643",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup & 3rd party products / Netapp Cloud Backup Issues",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/0d076ea4-9acc-ee04-5cfe-f36cbfa36b6e",
+    "name": "0d076ea4-9acc-ee04-5cfe-f36cbfa36b6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup & 3rd party products / Third Party Backup & Recovery Solution Issues",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/89839ee8-6792-e14c-3201-f64407203b9d",
+    "name": "89839ee8-6792-e14c-3201-f64407203b9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / AVS Status is in failed state",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/134a8408-96e0-9fd9-d0db-0d0857e95212",
+    "name": "134a8408-96e0-9fd9-d0db-0d0857e95212",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Migration Assistance",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/e2a56a91-a525-c31b-5a23-9c516ef00b57",
+    "name": "e2a56a91-a525-c31b-5a23-9c516ef00b57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Reserved Instance",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/594db346-600f-93f7-0630-984d5932956b",
+    "name": "594db346-600f-93f7-0630-984d5932956b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Unable to delete Cluster/Private cloud",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/0e617a6e-5bae-a0a0-171d-52b8d2568ec9",
+    "name": "0e617a6e-5bae-a0a0-171d-52b8d2568ec9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Unable to Deploy/Redeploy Private cloud",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/93131223-0257-6c75-f738-cd649dba44e4",
+    "name": "93131223-0257-6c75-f738-cd649dba44e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment / Unable to Scaleup/Scale Down cluster",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/1803a2a0-a3d3-09b4-2ab4-2d3fa3f38d7e",
+    "name": "1803a2a0-a3d3-09b4-2ab4-2d3fa3f38d7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disaster Recovery / Collect Logs to Troubleshoot DR solutions",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/b794fd7c-9d5c-50ab-b27f-23f8104e8af0",
+    "name": "b794fd7c-9d5c-50ab-b27f-23f8104e8af0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disaster Recovery / JetStream [Partner Support Team Only]",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/07e90f78-b8dc-9920-df71-ecb795cae50e",
+    "name": "07e90f78-b8dc-9920-df71-ecb795cae50e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disaster Recovery / Live Site Recovery Install or Uninstall",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/761bb248-85b8-b9e3-8927-7fd3ce86214e",
+    "name": "761bb248-85b8-b9e3-8927-7fd3ce86214e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disaster Recovery / Need AVS log for troubleshooting",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/1e292e57-57fb-f6e8-88ff-eec378473c83",
+    "name": "1e292e57-57fb-f6e8-88ff-eec378473c83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disaster Recovery / Zerto [Partner Support Team Only]",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/588817a3-0085-7ba8-ee3e-d74a88e14392",
+    "name": "588817a3-0085-7ba8-ee3e-d74a88e14392",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / Bulk Migration failure",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/532bfce7-3285-9c20-cb9e-f44e4fbc423e",
+    "name": "532bfce7-3285-9c20-cb9e-f44e4fbc423e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / Configuration",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/57a58dcc-cd4d-617b-9e10-38ab71d6d469",
+    "name": "57a58dcc-cd4d-617b-9e10-38ab71d6d469",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / Connectivity",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/2691f5f2-4ed2-f968-6f00-6504c42c49ff",
+    "name": "2691f5f2-4ed2-f968-6f00-6504c42c49ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / HCX connector issue (On-prem HCX)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/66d2caa3-1454-510e-b3b6-92d0ed517eb8",
+    "name": "66d2caa3-1454-510e-b3b6-92d0ed517eb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / HCX Disaster recovery",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/a44a8213-cb25-a59b-1b9d-c97b47afd321",
+    "name": "a44a8213-cb25-a59b-1b9d-c97b47afd321",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / HCX Licensing Key Issues",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/4a12b3e6-35b9-9a3d-ee26-0f13651c1584",
+    "name": "4a12b3e6-35b9-9a3d-ee26-0f13651c1584",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / HCX upgrade to Enterprise Edition",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/199da8bc-a53c-d473-1cda-46249e54206e",
+    "name": "199da8bc-a53c-d473-1cda-46249e54206e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / HCX version Upgrade",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/56913b11-af62-edf0-c6cb-efac31705ed7",
+    "name": "56913b11-af62-edf0-c6cb-efac31705ed7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / Install or Uninstall",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/c9319854-d574-042d-3845-0311199f5cd9",
+    "name": "c9319854-d574-042d-3845-0311199f5cd9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / Install/Uninstall HCX Addons",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/e8ea11a3-818d-79a0-0bca-280d56152296",
+    "name": "e8ea11a3-818d-79a0-0bca-280d56152296",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / MON/WAN optimization issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/a3b94750-3b67-e649-b474-6e916606c2be",
+    "name": "a3b94750-3b67-e649-b474-6e916606c2be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / NE/IX Appliance issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/2e3b3c77-a79c-e451-3947-193044f69303",
+    "name": "2e3b3c77-a79c-e451-3947-193044f69303",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / Network Extension failing",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/fbc32809-494f-4156-5f09-b71dafd7a2eb",
+    "name": "fbc32809-494f-4156-5f09-b71dafd7a2eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / Performance",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/34749355-aaf9-5bd4-110a-3e757549e24a",
+    "name": "34749355-aaf9-5bd4-110a-3e757549e24a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / RAV/OSAM Migration Failure",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/4bead0ef-54c5-2374-e7f8-24c0ba4ccaf7",
+    "name": "4bead0ef-54c5-2374-e7f8-24c0ba4ccaf7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / Service mesh failure",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/06106d75-25d5-8002-de41-9a622ebc9f6d",
+    "name": "06106d75-25d5-8002-de41-9a622ebc9f6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / Site Pairing Issues",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/12cf6df7-004a-b821-3c2f-6293cddffde0",
+    "name": "12cf6df7-004a-b821-3c2f-6293cddffde0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HCX / VMotion Migration failure",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/5d01341e-1ff3-935c-d9a9-c10056f96e0f",
+    "name": "5d01341e-1ff3-935c-d9a9-c10056f96e0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Alerts / AVS Vcenter Alerts",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/1ae5d334-d568-c8b1-f87c-3881cd1de518",
+    "name": "1ae5d334-d568-c8b1-f87c-3881cd1de518",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Alerts / Azure Resource Health",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/2fc9ebb4-7168-aea4-6214-cf9e75ed99f5",
+    "name": "2fc9ebb4-7168-aea4-6214-cf9e75ed99f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Alerts / HA Failover Alerts",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/445f0dde-4a96-ae94-2d07-f850f1988d05",
+    "name": "445f0dde-4a96-ae94-2d07-f850f1988d05",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Alerts / Host Metric issues",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/b5581492-a945-b453-31ee-35e9d3807d6f",
+    "name": "b5581492-a945-b453-31ee-35e9d3807d6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring & Alerts / Vmwaresyslog to Log Analytics/Event Hub/Blob storage",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/4dd7b6c5-9ce0-d4f8-8775-17ef3f978c87",
+    "name": "4dd7b6c5-9ce0-d4f8-8775-17ef3f978c87",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / AVS Interconnect (SDDC to SDDC) Connectivity issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/6d41dfdd-c222-8e50-e5cd-28980cab215c",
+    "name": "6d41dfdd-c222-8e50-e5cd-28980cab215c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / AVS internet connectivity (Default Route,SNAT,Public IP)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/a694357a-e336-1b81-964c-ee88a5927e90",
+    "name": "a694357a-e336-1b81-964c-ee88a5927e90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Azure hosted NVA/Azure Firewall issues",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/2f08326a-f5d1-dec8-db68-3581bc1f6c24",
+    "name": "2f08326a-f5d1-dec8-db68-3581bc1f6c24",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Express route/Global reach issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/28bcea2d-4267-40c5-d292-13d21129a0f5",
+    "name": "28bcea2d-4267-40c5-d292-13d21129a0f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Network performance issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/c0137f7a-53ab-45c1-3fdd-8daf308e8899",
+    "name": "c0137f7a-53ab-45c1-3fdd-8daf308e8899",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / On-prem DNS Resolution",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/82078edc-5f7b-0b3a-012a-90159d9bb908",
+    "name": "82078edc-5f7b-0b3a-012a-90159d9bb908",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Public IP to NSX Edge",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/b65edf05-dff4-766e-1238-b9f75a72bd5d",
+    "name": "b65edf05-dff4-766e-1238-b9f75a72bd5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Site to Site VPN Connectivity issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/57f52ed0-0631-e684-13a8-0d422259f3fe",
+    "name": "57f52ed0-0631-e684-13a8-0d422259f3fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Unable to Access Vcenter",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/296dceac-23d6-25a0-0315-9d8b9cdba885",
+    "name": "296dceac-23d6-25a0-0315-9d8b9cdba885",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Unable to connect Azure Native services from AVS Virtual machine",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/40669207-5764-5370-408a-acb5a384acd8",
+    "name": "40669207-5764-5370-408a-acb5a384acd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Unable to connect from On-prem to AVS/AVS to On-prem",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/aa483bfc-839c-01a8-ea00-f0f38a94c4e5",
+    "name": "aa483bfc-839c-01a8-ea00-f0f38a94c4e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Unable to create/delete Segment/DHCP/DNS",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/a5ba8022-ffab-9ab4-445a-0dd7aa7a3f5c",
+    "name": "a5ba8022-ffab-9ab4-445a-0dd7aa7a3f5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Vnet/Vwan/Vhub/Route server Configuration issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/560ea32f-104d-8bfc-5946-7c09d075fdc6",
+    "name": "560ea32f-104d-8bfc-5946-7c09d075fdc6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NSX-T / 3rd Party solutions",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/f8057ed7-b323-8b3d-3607-e51335f893e6",
+    "name": "f8057ed7-b323-8b3d-3607-e51335f893e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NSX-T / AD integration Issue/RBAC/Login issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/ac90efb5-5b30-fcd3-73e7-9630e2344681",
+    "name": "ac90efb5-5b30-fcd3-73e7-9630e2344681",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NSX-T / NSX Alerts/Alarm",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/f96a4506-6e04-e493-aa0a-9d12f9b1f60a",
+    "name": "f96a4506-6e04-e493-aa0a-9d12f9b1f60a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NSX-T / NSX firewall issue/NVA",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/15750dfd-6d01-4b4a-369d-81416547a139",
+    "name": "15750dfd-6d01-4b4a-369d-81416547a139",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NSX-T / NSX Gateway issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/f69735f6-0282-9123-d420-4d90ada08d06",
+    "name": "f69735f6-0282-9123-d420-4d90ada08d06",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NSX-T / NSX Load balancer",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/c8dc877d-58cc-8b2f-2d28-5396138d2dd4",
+    "name": "c8dc877d-58cc-8b2f-2d28-5396138d2dd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NSX-T / NSX networking (Segment,DHCP,DNS)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/1bb96e40-ba07-adb4-ddc5-8574e4c3b8d2",
+    "name": "1bb96e40-ba07-adb4-ddc5-8574e4c3b8d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NSX-T / NSX performance issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/583d908f-2d79-5eee-95c2-87ba92bf10ff",
+    "name": "583d908f-2d79-5eee-95c2-87ba92bf10ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "NSX-T / Unable to Access NSX-T Manager",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/1a8328c2-dadf-e737-f3af-5da31b017322",
+    "name": "1a8328c2-dadf-e737-f3af-5da31b017322",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations / Jetstream installation",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/cb2dd178-fb8d-ece4-0da5-7e63a1d8e183",
+    "name": "cb2dd178-fb8d-ece4-0da5-7e63a1d8e183",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations / LDAP/LDAPS Configuration issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/b3185daf-7bf4-08ac-cf1b-b360b8a2766a",
+    "name": "b3185daf-7bf4-08ac-cf1b-b360b8a2766a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations / RUN Command failed",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/c32c2ab1-871e-8fa1-b5f6-f53bcf36b376",
+    "name": "c32c2ab1-871e-8fa1-b5f6-f53bcf36b376",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations / Unable to login with SSO user",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/84ca65ba-3787-e09f-41b2-d5f140d4d684",
+    "name": "84ca65ba-3787-e09f-41b2-d5f140d4d684",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations / User/Role permission issues",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/717db70b-864e-396e-9ed8-25206aef08f4",
+    "name": "717db70b-864e-396e-9ed8-25206aef08f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations / Vcenter/NSX-T Password Rotation",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/b804f491-4d2d-f711-b5f4-0ab233b68224",
+    "name": "b804f491-4d2d-f711-b5f4-0ab233b68224",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Operations / VM Placement policy",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/4dae313f-3c4e-30ee-5e61-15d908108c3b",
+    "name": "4dae313f-3c4e-30ee-5e61-15d908108c3b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance issue / Network performance issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/42c70cc3-026c-8272-6e2b-0ad7f8685446",
+    "name": "42c70cc3-026c-8272-6e2b-0ad7f8685446",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance issue / VM/service performance issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/451adc3d-2e71-ccb7-e9ee-a74d6f2fc3c7",
+    "name": "451adc3d-2e71-ccb7-e9ee-a74d6f2fc3c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance issue / VSAN storage performance issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/6e991907-daad-f8b3-77a2-99a53c606bbb",
+    "name": "6e991907-daad-f8b3-77a2-99a53c606bbb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/a51ace63-0022-f463-7907-b6f1368b9e44",
+    "name": "a51ace63-0022-f463-7907-b6f1368b9e44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies and Permissions / Managed Key Encryption",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/b42a70f9-484b-5617-09d2-071ce2c94f9e",
+    "name": "b42a70f9-484b-5617-09d2-071ce2c94f9e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Policies and Permissions / Placement Polices Policies",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/d368ddf2-f103-412f-1563-239f4989d0cc",
+    "name": "d368ddf2-f103-412f-1563-239f4989d0cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Cloudadmin Permission",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/bf4a16a4-3b0f-8724-1045-283db0f701f8",
+    "name": "bf4a16a4-3b0f-8724-1045-283db0f701f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Customer managed key(CMK)   - Access Denied",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/2098e197-4f03-7de4-d033-bc266cc8cd8c",
+    "name": "2098e197-4f03-7de4-d033-bc266cc8cd8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Customer managed key(CMK)  - Other issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/f50851c2-216f-d7ac-b3c6-3d13668d0397",
+    "name": "f50851c2-216f-d7ac-b3c6-3d13668d0397",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Extended Security Update for Windows (ESU)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/f5115a15-9b7d-f243-6002-7edc4d945a00",
+    "name": "f5115a15-9b7d-f243-6002-7edc4d945a00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Issues configuring customer-managed keys (Managed HSM)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/9b70df74-1f61-2440-6822-291f364831fe",
+    "name": "9b70df74-1f61-2440-6822-291f364831fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Microsoft Manage key (MMK)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/16aec1dc-486d-fcd6-fb98-dfe300f1e16e",
+    "name": "16aec1dc-486d-fcd6-fb98-dfe300f1e16e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / TLS Certificate",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/14ec0ab5-1a06-c388-c114-eda54a8bb83c",
+    "name": "14ec0ab5-1a06-c388-c114-eda54a8bb83c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Virtual Trusted Platform Module (vTPM) issues",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/2d214ba3-107d-a969-819a-df177c2194f8",
+    "name": "2d214ba3-107d-a969-819a-df177c2194f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Issues / Always On (AG and Failover Cluster Instance)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/cd866bef-3173-939c-cbd4-07e8bff6c915",
+    "name": "cd866bef-3173-939c-cbd4-07e8bff6c915",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Issues / Backup and Restore",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/2287a769-8a38-b287-3453-97befb357990",
+    "name": "2287a769-8a38-b287-3453-97befb357990",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Issues / Cannot connect to SQL Instance",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/fa5cb274-03e5-288f-e2bd-61711e6f1071",
+    "name": "fa5cb274-03e5-288f-e2bd-61711e6f1071",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Issues / Performance",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/8e9f60be-6340-58ae-90c6-70b680e6da85",
+    "name": "8e9f60be-6340-58ae-90c6-70b680e6da85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Issues / SQL Administration and Management",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/733fde9b-5b14-bcde-b98b-186c9fd9ee27",
+    "name": "733fde9b-5b14-bcde-b98b-186c9fd9ee27",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Issues / SQL Licensing, Installation and Patching",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/f0a73d6a-423a-f829-6dfa-ad2737d21a35",
+    "name": "f0a73d6a-423a-f829-6dfa-ad2737d21a35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server Issues / SQL Server Security",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/557c47a4-41b1-9828-6f2e-39a152f60e43",
+    "name": "557c47a4-41b1-9828-6f2e-39a152f60e43",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Azure Netapp Files  -  ANF Connectivity issue(Vnet, Gateway, Express route)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/b30098fd-cffa-3bd4-8280-39b3eb3414df",
+    "name": "b30098fd-cffa-3bd4-8280-39b3eb3414df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Azure Netapp Files  -  Unable to Mount ANF Volume to AVS Host",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/bb37e854-df70-4ee6-6bd3-f7ce381913ea",
+    "name": "bb37e854-df70-4ee6-6bd3-f7ce381913ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Azure Netapp Files -   Unable to Mount ANF Volume to AVS VM",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/138ccea4-a152-694a-df3d-aa3a0c194e18",
+    "name": "138ccea4-a152-694a-df3d-aa3a0c194e18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Azure Netapp Files -  ANF Datastore performance issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/f30545c3-6429-2c76-503b-d76612ee387a",
+    "name": "f30545c3-6429-2c76-503b-d76612ee387a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Azure Netapp Files -  ANF Volume Performance issue on AVS VM",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/3bfc9522-5c69-754e-e4cc-6c47bf2e8acc",
+    "name": "3bfc9522-5c69-754e-e4cc-6c47bf2e8acc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Elastic SAN - Elastic SAN Datastore performance issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/26cb4a7b-d4a3-1693-da6a-23a11be3c031",
+    "name": "26cb4a7b-d4a3-1693-da6a-23a11be3c031",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Elastic SAN - Unable to Mount Elastic SAN Volume to AVS Host",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/279d532d-de6f-c3bf-b536-9373a40f29dd",
+    "name": "279d532d-de6f-c3bf-b536-9373a40f29dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Pure Cloud Block Store (CBS)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/8e863b45-4ed0-6415-e968-31334a567a69",
+    "name": "8e863b45-4ed0-6415-e968-31334a567a69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Pure Storage Cloud Service (vVols)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/51e51d37-1027-4bd3-4ac9-dbe2c04ff4d9",
+    "name": "51e51d37-1027-4bd3-4ac9-dbe2c04ff4d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / VSAN - Alerts/Alarm",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/342b9a88-81dc-06cd-7812-d16c6bbfb23b",
+    "name": "342b9a88-81dc-06cd-7812-d16c6bbfb23b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / VSAN - Metric issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/d0061e9f-d484-8492-2d71-b0d14c4bda18",
+    "name": "d0061e9f-d484-8492-2d71-b0d14c4bda18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / VSAN - Performance issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/ece4216c-3da3-d0ae-1f82-a9a6f4151516",
+    "name": "ece4216c-3da3-d0ae-1f82-a9a6f4151516",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / VSAN - Space issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/e8b893d0-d94c-1752-4f40-0256eaa5ef0c",
+    "name": "e8b893d0-d94c-1752-4f40-0256eaa5ef0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / VSAN - storage policy issue",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/3c724369-6c07-e125-e55d-cad959bb91b8",
+    "name": "3c724369-6c07-e125-e55d-cad959bb91b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / VSAN - Stretched Cluster",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/953ff4e6-4a80-c288-4c67-7e5601b65208",
+    "name": "953ff4e6-4a80-c288-4c67-7e5601b65208",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VMware Cloud Director (VCD)",
+    "id": "/providers/Microsoft.Support/services/e7b24d57-0431-7d60-a4bf-e28adc11d23e/problemClassifications/42c082d0-2d5f-49a0-7d1c-ff7a403c2e4a",
+    "name": "42c082d0-2d5f-49a0-7d1c-ff7a403c2e4a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

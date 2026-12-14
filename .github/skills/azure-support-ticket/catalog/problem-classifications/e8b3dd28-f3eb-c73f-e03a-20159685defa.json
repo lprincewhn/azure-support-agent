@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "Development Issues",
+    "id": "/providers/Microsoft.Support/services/e8b3dd28-f3eb-c73f-e03a-20159685defa/problemClassifications/6ddfdaf0-cbee-cd6b-4bf9-6724846133a5",
+    "name": "6ddfdaf0-cbee-cd6b-4bf9-6724846133a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Issues / Azure Resource Manager, CLI and PowerShell issues",
+    "id": "/providers/Microsoft.Support/services/e8b3dd28-f3eb-c73f-e03a-20159685defa/problemClassifications/c4995c08-25fd-ab3f-daeb-e587a37ac723",
+    "name": "c4995c08-25fd-ab3f-daeb-e587a37ac723",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Issues / Installation issues",
+    "id": "/providers/Microsoft.Support/services/e8b3dd28-f3eb-c73f-e03a-20159685defa/problemClassifications/5f11be88-592e-af9a-63ae-c7172fb568ad",
+    "name": "5f11be88-592e-af9a-63ae-c7172fb568ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Issues / Portal issues",
+    "id": "/providers/Microsoft.Support/services/e8b3dd28-f3eb-c73f-e03a-20159685defa/problemClassifications/9ede3cd4-9d36-5f26-a3d9-a91c046a5866",
+    "name": "9ede3cd4-9d36-5f26-a3d9-a91c046a5866",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Issues / Upgrade issues",
+    "id": "/providers/Microsoft.Support/services/e8b3dd28-f3eb-c73f-e03a-20159685defa/problemClassifications/63f59094-db33-c785-37d9-9ba79b3c5aad",
+    "name": "63f59094-db33-c785-37d9-9ba79b3c5aad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime Issues / Issue calling webhook",
+    "id": "/providers/Microsoft.Support/services/e8b3dd28-f3eb-c73f-e03a-20159685defa/problemClassifications/ff92dd5f-85e4-d23c-1885-205cae7b3450",
+    "name": "ff92dd5f-85e4-d23c-1885-205cae7b3450",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime Issues / Latency calling webhook",
+    "id": "/providers/Microsoft.Support/services/e8b3dd28-f3eb-c73f-e03a-20159685defa/problemClassifications/1693a113-a750-4e5d-c51d-cbfb0916a560",
+    "name": "1693a113-a750-4e5d-c51d-cbfb0916a560",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime Issues / Publisher issues",
+    "id": "/providers/Microsoft.Support/services/e8b3dd28-f3eb-c73f-e03a-20159685defa/problemClassifications/81f3beeb-3c67-5ad4-d521-d361ee853817",
+    "name": "81f3beeb-3c67-5ad4-d521-d361ee853817",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime Issues / Subscriber issues",
+    "id": "/providers/Microsoft.Support/services/e8b3dd28-f3eb-c73f-e03a-20159685defa/problemClassifications/ddb79d4f-253a-bc5c-eb84-6db2fb27d929",
+    "name": "ddb79d4f-253a-bc5c-eb84-6db2fb27d929",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

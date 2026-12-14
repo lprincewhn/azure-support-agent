@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "App Compliance Automation Tool for Microsoft 365 REST API question",
+    "id": "/providers/Microsoft.Support/services/862f5cc8-0f41-97a5-d2d8-940d7aba6de4/problemClassifications/00de37f8-baf6-813c-1486-43ac11048d71",
+    "name": "00de37f8-baf6-813c-1486-43ac11048d71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Compliance Automation Tool for Microsoft 365 SDK/CLI",
+    "id": "/providers/Microsoft.Support/services/862f5cc8-0f41-97a5-d2d8-940d7aba6de4/problemClassifications/0238d30c-65c0-e536-becc-e80455ed566c",
+    "name": "0238d30c-65c0-e536-becc-e80455ed566c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compliance Reports / Managing Compliance Reports",
+    "id": "/providers/Microsoft.Support/services/862f5cc8-0f41-97a5-d2d8-940d7aba6de4/problemClassifications/2c9ba968-63e1-12b6-d773-1872105091bc",
+    "name": "2c9ba968-63e1-12b6-d773-1872105091bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compliance Reports / Request for Report Quota",
+    "id": "/providers/Microsoft.Support/services/862f5cc8-0f41-97a5-d2d8-940d7aba6de4/problemClassifications/0a1796da-9161-b7b2-78ee-c00164e7659d",
+    "name": "0a1796da-9161-b7b2-78ee-c00164e7659d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compliance Reports / Using Compliance Reports with M365 certification",
+    "id": "/providers/Microsoft.Support/services/862f5cc8-0f41-97a5-d2d8-940d7aba6de4/problemClassifications/ad1c37e3-331f-4773-6874-299065c57f0a",
+    "name": "ad1c37e3-331f-4773-6874-299065c57f0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Control Assessment / M365 certification Control question",
+    "id": "/providers/Microsoft.Support/services/862f5cc8-0f41-97a5-d2d8-940d7aba6de4/problemClassifications/3cf95a5e-c2d3-fb6e-510a-4840a8108816",
+    "name": "3cf95a5e-c2d3-fb6e-510a-4840a8108816",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Control Assessment / Missing or incorrect data for Control Assessment",
+    "id": "/providers/Microsoft.Support/services/862f5cc8-0f41-97a5-d2d8-940d7aba6de4/problemClassifications/c0df33fa-dd31-456f-f52f-9919de938f85",
+    "name": "c0df33fa-dd31-456f-f52f-9919de938f85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Control Assessment / Unclear or incorrect status for Customer responsibility",
+    "id": "/providers/Microsoft.Support/services/862f5cc8-0f41-97a5-d2d8-940d7aba6de4/problemClassifications/f90a9c11-0a8e-f38a-594c-7d4f9ce74bcf",
+    "name": "f90a9c11-0a8e-f38a-594c-7d4f9ce74bcf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other questions/issues",
+    "id": "/providers/Microsoft.Support/services/862f5cc8-0f41-97a5-d2d8-940d7aba6de4/problemClassifications/9647c17a-a5d4-493d-f375-380ec14169a1",
+    "name": "9647c17a-a5d4-493d-f375-380ec14169a1",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "Blueprint Assignments / Blueprint locks and deny assignments",
+    "id": "/providers/Microsoft.Support/services/f26f06d5-c3b1-0372-8c5b-93a371ec434c/problemClassifications/5d2ae630-dd90-45e3-393e-7b5fdc29f29e",
+    "name": "5d2ae630-dd90-45e3-393e-7b5fdc29f29e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blueprint Assignments / Issues with parameters",
+    "id": "/providers/Microsoft.Support/services/f26f06d5-c3b1-0372-8c5b-93a371ec434c/problemClassifications/a77cd493-9fa8-bcfe-5e4d-fff320ae279d",
+    "name": "a77cd493-9fa8-bcfe-5e4d-fff320ae279d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blueprint Assignments / Managed Identity and other permissions issues",
+    "id": "/providers/Microsoft.Support/services/f26f06d5-c3b1-0372-8c5b-93a371ec434c/problemClassifications/a80b798c-26f6-adfd-cf3d-8685d184e3bd",
+    "name": "a80b798c-26f6-adfd-cf3d-8685d184e3bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blueprint Assignments / Other blueprint assignment issues",
+    "id": "/providers/Microsoft.Support/services/f26f06d5-c3b1-0372-8c5b-93a371ec434c/problemClassifications/5b7648c8-aa89-a27f-e959-a252f4ef38a1",
+    "name": "5b7648c8-aa89-a27f-e959-a252f4ef38a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blueprint Definitions / Artifacts",
+    "id": "/providers/Microsoft.Support/services/f26f06d5-c3b1-0372-8c5b-93a371ec434c/problemClassifications/f398b151-21ad-5da7-72ef-7af13d82d142",
+    "name": "f398b151-21ad-5da7-72ef-7af13d82d142",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blueprint Definitions / Issues with parameters",
+    "id": "/providers/Microsoft.Support/services/f26f06d5-c3b1-0372-8c5b-93a371ec434c/problemClassifications/7240072e-3fb6-c122-15ab-049998cb4c86",
+    "name": "7240072e-3fb6-c122-15ab-049998cb4c86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blueprint Definitions / Managing blueprint definitions with PowerShell (blueprints-as-code)",
+    "id": "/providers/Microsoft.Support/services/f26f06d5-c3b1-0372-8c5b-93a371ec434c/problemClassifications/2bb09564-032a-8bf4-3ca9-6bde6207c41f",
+    "name": "2bb09564-032a-8bf4-3ca9-6bde6207c41f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Blueprint Definitions / Other blueprint definition issues",
+    "id": "/providers/Microsoft.Support/services/f26f06d5-c3b1-0372-8c5b-93a371ec434c/problemClassifications/00991c90-a0ab-14f1-dced-80143d03b843",
+    "name": "00991c90-a0ab-14f1-dced-80143d03b843",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems specific to PowerShell, SDKs or REST API",
+    "id": "/providers/Microsoft.Support/services/f26f06d5-c3b1-0372-8c5b-93a371ec434c/problemClassifications/938491ec-9dad-b08a-542d-95b76ce70510",
+    "name": "938491ec-9dad-b08a-542d-95b76ce70510",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

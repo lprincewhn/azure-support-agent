@@ -1,0 +1,332 @@
+[
+  {
+    "displayName": "Alerts, Metrics and Logging / Find who accessed or used my storage resource",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/6087ef63-f2d8-5c91-9d17-dfa9b34636c0",
+    "name": "6087ef63-f2d8-5c91-9d17-dfa9b34636c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Help me understand the Diagnostics log entries",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/a66f4ed4-fed9-2186-17b0-3c67d77d9dd6",
+    "name": "a66f4ed4-fed9-2186-17b0-3c67d77d9dd6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Incorrect metrics or questions with viewing metrics",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/5e9d979e-e305-5114-f384-8272b44b684d",
+    "name": "5e9d979e-e305-5114-f384-8272b44b684d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Issues with Alerts",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/85d252a6-d0a6-d228-effd-97a5cc90e417",
+    "name": "85d252a6-d0a6-d228-effd-97a5cc90e417",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Issues with Blob Inventory feature",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/e0ba094a-4a4c-fdc6-6837-52109098e21a",
+    "name": "e0ba094a-4a4c-fdc6-6837-52109098e21a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Monitoring - Issues with enabling, saving, extracting diagnostics logs",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/ebfb8a1f-3f62-fd57-53db-c7b5fce1772d",
+    "name": "ebfb8a1f-3f62-fd57-53db-c7b5fce1772d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Issues using Access Control Lists (ACLs)",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/afad9bf5-13b2-6b9e-804d-1e289689b526",
+    "name": "afad9bf5-13b2-6b9e-804d-1e289689b526",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Issues using Anonymous Access",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/7f239101-6675-786e-260b-6a58437390e2",
+    "name": "7f239101-6675-786e-260b-6a58437390e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Issues using Azure AD (RBAC, ABAC & oAuth)",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/82d8bf7e-861c-910b-b0a7-d647c5ffdf2b",
+    "name": "82d8bf7e-861c-910b-b0a7-d647c5ffdf2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Issues using Shared Access Signature (SAS Token)",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/8088e1ea-a8f5-68a3-4e9d-ba84f2633395",
+    "name": "8088e1ea-a8f5-68a3-4e9d-ba84f2633395",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Issues using Storage Key (aka Shared Key)",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/732f055e-13db-8978-a510-53ea5b5cf90a",
+    "name": "732f055e-13db-8978-a510-53ea5b5cf90a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Storage Explorer - Login and Connectivity Issues",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/3768e9d7-d2f0-c339-d4d5-3a137184912a",
+    "name": "3768e9d7-d2f0-c339-d4d5-3a137184912a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Endpoints / Issues with approving or rejecting Private Endpoint connections",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/e3c7a366-bb55-be30-7796-02e702e3697e",
+    "name": "e3c7a366-bb55-be30-7796-02e702e3697e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Endpoints / Issues with connecting to storage account over Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/3c823453-9a2e-391f-94e3-5c0e503d47fe",
+    "name": "3c823453-9a2e-391f-94e3-5c0e503d47fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Endpoints / Issues with creating or deleting Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/1042e44d-384a-c72e-9299-90b6fc5f551d",
+    "name": "1042e44d-384a-c72e-9299-90b6fc5f551d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity issues after enabling storage firewall",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/2cce1d80-151b-3c89-ef82-608df75c13d4",
+    "name": "2cce1d80-151b-3c89-ef82-608df75c13d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Dropped or terminated connections",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/ac134f5c-ece1-2e98-3109-0eb3546a83cb",
+    "name": "ac134f5c-ece1-2e98-3109-0eb3546a83cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Throttling",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/d79557cf-a8c2-bc92-36d9-8dc8f1497e58",
+    "name": "d79557cf-a8c2-bc92-36d9-8dc8f1497e58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Time-outs",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/dc2f1ad2-25c2-7ea1-ee0e-f1d8fe6f9d74",
+    "name": "dc2f1ad2-25c2-7ea1-ee0e-f1d8fe6f9d74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Help me choose a data migration solution",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/f9bd35be-4822-80ad-75ae-902d905b4e32",
+    "name": "f9bd35be-4822-80ad-75ae-902d905b4e32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Issues with portal based migration from Gen1 to Gen2",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/5c3bc3e9-2303-330a-04e9-4cf34fe2cc6c",
+    "name": "5c3bc3e9-2303-330a-04e9-4cf34fe2cc6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Problems with using AzCopy",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/8efd276a-ba3b-c31a-cc2b-0e450bb690de",
+    "name": "8efd276a-ba3b-c31a-cc2b-0e450bb690de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Problems with using Storage Explorer",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/9acf1efe-2ade-2534-4f19-4b3bff853581",
+    "name": "9acf1efe-2ade-2534-4f19-4b3bff853581",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Troubleshooting migration issue",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/9c2ec948-2556-2d42-1264-c2fe2c842330",
+    "name": "9c2ec948-2556-2d42-1264-c2fe2c842330",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Cannot delete blob container",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/2ed29565-6a44-6947-ed21-cbc768183fd2",
+    "name": "2ed29565-6a44-6947-ed21-cbc768183fd2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Issues with soft delete feature",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/80e89a09-1f64-d560-2676-5e455066d438",
+    "name": "80e89a09-1f64-d560-2676-5e455066d438",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Recover ADLS Gen2 Data",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/e6186ced-88c7-2b00-05aa-d859925566f1",
+    "name": "e6186ced-88c7-2b00-05aa-d859925566f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Recover deleted storage account",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/fa13d9a7-464b-667e-8eb7-1bd0c450476c",
+    "name": "fa13d9a7-464b-667e-8eb7-1bd0c450476c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Azure CLI",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/2c43f4df-4837-2015-6086-2adf81a77e7b",
+    "name": "2c43f4df-4837-2015-6086-2adf81a77e7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Client library or SDK",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/3a826827-21a3-250d-cc18-a4c054cba049",
+    "name": "3a826827-21a3-250d-cc18-a4c054cba049",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / Issues with ADLS Query Acceleration",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/5cc16507-b341-0794-aafb-e1cedbb58f72",
+    "name": "5cc16507-b341-0794-aafb-e1cedbb58f72",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / PowerShell",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/72c90df4-e990-eb62-b860-fafeb01f5579",
+    "name": "72c90df4-e990-eb62-b860-fafeb01f5579",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Development / REST APIs",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/1d5389f7-10e5-b1b5-794a-5e8e27e3f847",
+    "name": "1d5389f7-10e5-b1b5-794a-5e8e27e3f847",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / Issue encrypting with Customer Managed Keys(CMK)",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/95d8f008-41b4-2f48-d6da-32782598992a",
+    "name": "95d8f008-41b4-2f48-d6da-32782598992a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / Issues encrypting with Customer Provided Keys(CPK)",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/8e7d0b2c-1fef-a576-3baf-72ec4828cb96",
+    "name": "8e7d0b2c-1fef-a576-3baf-72ec4828cb96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / Issues with Client-Side Encryption",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/d52cbe8a-1bbd-d103-bfa4-41aaab0f6697",
+    "name": "d52cbe8a-1bbd-d103-bfa4-41aaab0f6697",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / Issues with Named Encryption Scopes",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/474a034a-4915-e378-8ac3-b54fa6a5aa56",
+    "name": "474a034a-4915-e378-8ac3-b54fa6a5aa56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firewalls and Virtual Networks / Connectivity issues after enabling storage firewall",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/f000f25a-f6a3-bfd6-0bba-31bdab5149c2",
+    "name": "f000f25a-f6a3-bfd6-0bba-31bdab5149c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firewalls and Virtual Networks / Issues with configuring Network Security Perimeter(NSP)",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/9ba93f22-6d3e-6251-bd9e-13f271ce0ba4",
+    "name": "9ba93f22-6d3e-6251-bd9e-13f271ce0ba4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firewalls and Virtual Networks / Issues with connecting to storage account over Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/e53770d3-839b-d205-01f3-6e97479d1cf9",
+    "name": "e53770d3-839b-d205-01f3-6e97479d1cf9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firewalls and Virtual Networks / VNet Service Endpoint and Service Endpoint Policies",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/b5e468d4-9f42-5edf-941d-5ea8b3d9d723",
+    "name": "b5e468d4-9f42-5edf-941d-5ea8b3d9d723",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Immutable Storage",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/2fdf0307-cea4-1d0a-d49c-56f060c1cef1",
+    "name": "2fdf0307-cea4-1d0a-d49c-56f060c1cef1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with SFTP / Authentication and Connectivity",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/9e0c129d-5d95-a64b-ad13-f25e58d6dbaf",
+    "name": "9e0c129d-5d95-a64b-ad13-f25e58d6dbaf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with SFTP / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/de5f314f-32b1-281c-ca7b-f8754147b3d9",
+    "name": "de5f314f-32b1-281c-ca7b-f8754147b3d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with SFTP / Performance",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/b20e5c39-09c0-0152-734a-85bf7423109f",
+    "name": "b20e5c39-09c0-0152-734a-85bf7423109f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with SFTP / User management",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/ef14459a-de8d-833b-1dc9-a94b1e71f561",
+    "name": "ef14459a-de8d-833b-1dc9-a94b1e71f561",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Storage Tiers / Issues moving data to Archive tier",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/e0b89ae6-0c06-79a7-9a27-5b000cbe7317",
+    "name": "e0b89ae6-0c06-79a7-9a27-5b000cbe7317",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Storage Tiers / Issues rehydrating a blob from Archive tier",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/6e6f0cc2-481e-e71e-8744-5d239087aa89",
+    "name": "6e6f0cc2-481e-e71e-8744-5d239087aa89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Storage Tiers / Issues with moving between Storage Tiers",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/19614cc0-6fba-317d-b77d-15755fb02341",
+    "name": "19614cc0-6fba-317d-b77d-15755fb02341",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lifecycle Management / Issues with Blob Lifecycle Management (BLM) Policy",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/208c6aae-f504-d223-c7e5-36e739faacde",
+    "name": "208c6aae-f504-d223-c7e5-36e739faacde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "LiveData Platform for Azure / Issues with LiveData Migrator for Azure",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/23df5af2-543b-b7d6-7df7-a11cb96f6ee8",
+    "name": "23df5af2-543b-b7d6-7df7-a11cb96f6ee8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "LiveData Platform for Azure / Issues with LiveData Plane for Azure",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/affd2d0a-26f3-34fd-4f4e-0ffafaf781ac",
+    "name": "affd2d0a-26f3-34fd-4f4e-0ffafaf781ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / High latency",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/59a01120-7d1d-a644-09b7-b80b6be82c93",
+    "name": "59a01120-7d1d-a644-09b7-b80b6be82c93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Throughput / Low throughput",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/0691af7f-51b0-0ab4-538c-90534b9c2cde",
+    "name": "0691af7f-51b0-0ab4-538c-90534b9c2cde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Static website",
+    "id": "/providers/Microsoft.Support/services/a95c4ceb-9637-4484-2205-d1162a7d2249/problemClassifications/bd212294-a26d-27d4-9e58-d08c11662b1e",
+    "name": "bd212294-a26d-27d4-9e58-d08c11662b1e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

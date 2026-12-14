@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "B2C Configuration",
+    "id": "/providers/Microsoft.Support/services/a39b9b14-4aaa-dfe8-6f47-b9c80f5a4784/problemClassifications/b2fea874-9609-5842-28fb-cf88026e2abd",
+    "name": "b2fea874-9609-5842-28fb-cf88026e2abd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration Organizations settings and domains",
+    "id": "/providers/Microsoft.Support/services/a39b9b14-4aaa-dfe8-6f47-b9c80f5a4784/problemClassifications/9b59c86d-d216-80f6-9e7b-a174052a4f04",
+    "name": "9b59c86d-d216-80f6-9e7b-a174052a4f04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring application registration for Verified IDs",
+    "id": "/providers/Microsoft.Support/services/a39b9b14-4aaa-dfe8-6f47-b9c80f5a4784/problemClassifications/1c520c55-cd4c-2a77-7f32-62850d53f273",
+    "name": "1c520c55-cd4c-2a77-7f32-62850d53f273",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring key Vault for Verified ID",
+    "id": "/providers/Microsoft.Support/services/a39b9b14-4aaa-dfe8-6f47-b9c80f5a4784/problemClassifications/3ac9aafe-2a24-08ff-4630-e901f7100da3",
+    "name": "3ac9aafe-2a24-08ff-4630-e901f7100da3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring VC Issuer and Verifier Web app",
+    "id": "/providers/Microsoft.Support/services/a39b9b14-4aaa-dfe8-6f47-b9c80f5a4784/problemClassifications/e9b995e4-dcea-8725-8774-39f89b27b4fb",
+    "name": "e9b995e4-dcea-8725-8774-39f89b27b4fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing Verified IDs",
+    "id": "/providers/Microsoft.Support/services/a39b9b14-4aaa-dfe8-6f47-b9c80f5a4784/problemClassifications/82c88db8-2e84-bccd-7a24-9f310836188c",
+    "name": "82c88db8-2e84-bccd-7a24-9f310836188c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors in Authenticator App",
+    "id": "/providers/Microsoft.Support/services/a39b9b14-4aaa-dfe8-6f47-b9c80f5a4784/problemClassifications/be43b793-3246-0ed7-c838-b062ce58a02b",
+    "name": "be43b793-3246-0ed7-c838-b062ce58a02b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using APIs",
+    "id": "/providers/Microsoft.Support/services/a39b9b14-4aaa-dfe8-6f47-b9c80f5a4784/problemClassifications/d91c3bfc-3e1a-7848-592c-cb364d6491d7",
+    "name": "d91c3bfc-3e1a-7848-592c-cb364d6491d7",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "displayName": "Configuration and setup of Nexus Platform / Cluster Manager",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/3c8952d7-02a0-efc4-a5b1-3d0f620bc1d0",
+    "name": "3c8952d7-02a0-efc4-a5b1-3d0f620bc1d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Platform / Infrastructure/Compute Cluster",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/3eb381ab-5866-0b86-8937-abe15894e8fc",
+    "name": "3eb381ab-5866-0b86-8937-abe15894e8fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Platform / Network Fabric commit",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/f6425890-7181-06db-f1ec-d8676c978b48",
+    "name": "f6425890-7181-06db-f1ec-d8676c978b48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Platform / Network fabric controller provisioning",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/9d24a518-80b1-78f7-405e-18102c60f821",
+    "name": "9d24a518-80b1-78f7-405e-18102c60f821",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Platform / Network fabric instance provisioning",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/aaf90788-fc90-8f35-ce92-e8f246816ff9",
+    "name": "aaf90788-fc90-8f35-ce92-e8f246816ff9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Platform / Peering with network fabric",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/96c226b7-f717-cbe1-9f73-3378a023de2b",
+    "name": "96c226b7-f717-cbe1-9f73-3378a023de2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Platform / Storage Pool Volumes",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/c1b23be1-880e-1e12-5197-20bf846605c0",
+    "name": "c1b23be1-880e-1e12-5197-20bf846605c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Tenant Workloads / Isolation Domain",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/55cde309-4f03-6517-f891-192713e9e21f",
+    "name": "55cde309-4f03-6517-f891-192713e9e21f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Tenant Workloads / Network resources",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/56c6e34d-aa35-e27e-328c-a5e319cd37e7",
+    "name": "56c6e34d-aa35-e27e-328c-a5e319cd37e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Tenant Workloads / Nexus Kubernetes cluster",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/785c4428-858d-1c6c-3435-65312f8be16a",
+    "name": "785c4428-858d-1c6c-3435-65312f8be16a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup of Nexus Tenant Workloads / Virtual Machines",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/b5063798-ec2f-f317-04cc-4b93a9554ad6",
+    "name": "b5063798-ec2f-f317-04cc-4b93a9554ad6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnosing Connectivity Issues / Connectivity with Azure",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/9f4d7cb1-081f-d231-3d00-24ca4b983382",
+    "name": "9f4d7cb1-081f-d231-3d00-24ca4b983382",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnosing Connectivity Issues / Connectivity within Instance",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/0864f2ab-739e-67e6-9bf7-b4fae443b32f",
+    "name": "0864f2ab-739e-67e6-9bf7-b4fae443b32f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Compute server/bare-metal machine (BMM)",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/7c421a94-4fd0-b5d2-264e-d717946320a8",
+    "name": "7c421a94-4fd0-b5d2-264e-d717946320a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Customer Edge (CE) routers, Top of Rack (ToR) or management switches",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/61eaba05-d055-4b94-3ad5-7589fc72f28f",
+    "name": "61eaba05-d055-4b94-3ad5-7589fc72f28f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Network Fabric upgrade",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/50fbfad4-772f-f81f-320c-863953b76ac5",
+    "name": "50fbfad4-772f-f81f-320c-863953b76ac5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Network Packet Broker",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/0f096cab-6d43-4016-1635-4522de3ed65a",
+    "name": "0f096cab-6d43-4016-1635-4522de3ed65a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Route policies and ACLs",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/36f0a076-668b-dc3f-f8a3-b72520dd083c",
+    "name": "36f0a076-668b-dc3f-f8a3-b72520dd083c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Secret management",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/120f4c6a-b026-3dae-7b1b-7ce62909f8ad",
+    "name": "120f4c6a-b026-3dae-7b1b-7ce62909f8ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Storage",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/7e550b01-0b99-35b0-c6b4-97f64801c735",
+    "name": "7e550b01-0b99-35b0-c6b4-97f64801c735",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Terminal server",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/e06ef465-b7ed-cb89-8f37-614cc0d594b9",
+    "name": "e06ef465-b7ed-cb89-8f37-614cc0d594b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Topology and cabling",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/104bd815-0f48-d75e-9b77-5495f92e2aa7",
+    "name": "104bd815-0f48-d75e-9b77-5495f92e2aa7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fabric and Cluster physical deployment / Zero-Touch Provisioning (ZTP)",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/1ba575e0-573e-75cc-bf4f-49517ecb0228",
+    "name": "1ba575e0-573e-75cc-bf4f-49517ecb0228",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring Nexus / Alerts",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/d4bc34dc-ce1f-32e8-9d60-6ca213660db0",
+    "name": "d4bc34dc-ce1f-32e8-9d60-6ca213660db0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring Nexus / Log Analytics Workspace (LAW)",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/62f4f851-9832-21b4-6e61-cfa36b2b39f3",
+    "name": "62f4f851-9832-21b4-6e61-cfa36b2b39f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring Nexus / Logs",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/97cd8fef-e33c-a252-5603-02bc5bbb942b",
+    "name": "97cd8fef-e33c-a252-5603-02bc5bbb942b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring Nexus / Metrics",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/bdeba40e-dc55-18e7-fa8e-30002ac55638",
+    "name": "bdeba40e-dc55-18e7-fa8e-30002ac55638",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring Nexus / Workbooks",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/9914586a-89a8-1cfa-11ee-b935faa62385",
+    "name": "9914586a-89a8-1cfa-11ee-b935faa62385",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other issue or question",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/754746e0-6899-63b7-a06f-5b67ec2c45f6",
+    "name": "754746e0-6899-63b7-a06f-5b67ec2c45f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Compute",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/d4c283b7-0fa2-8087-e249-9c011d13dee1",
+    "name": "d4c283b7-0fa2-8087-e249-9c011d13dee1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Network",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/2436c6ee-12b6-69ac-4692-c02c3a143ddc",
+    "name": "2436c6ee-12b6-69ac-4692-c02c3a143ddc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Storage",
+    "id": "/providers/Microsoft.Support/services/88f7fa12-ffd2-e080-ab1f-16aa954adbfb/problemClassifications/04f7b3af-192f-232c-c8be-e0b6375b00a3",
+    "name": "04f7b3af-192f-232c-c8be-e0b6375b00a3",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

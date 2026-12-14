@@ -1,0 +1,98 @@
+[
+  {
+    "displayName": "Configuration and Setup / Legal Tags",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/b2be17b2-2455-bb68-3169-316394cd6aef",
+    "name": "b2be17b2-2455-bb68-3169-316394cd6aef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Private Links",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/8c1019e0-7ab3-9342-05cd-0002b7eabfad",
+    "name": "8c1019e0-7ab3-9342-05cd-0002b7eabfad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Setting up Logs",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/2c152361-588d-399a-d120-fcf30c4387e7",
+    "name": "2c152361-588d-399a-d120-fcf30c4387e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Setting up Policies",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/82820c00-7149-afc4-42a3-be77509bb98b",
+    "name": "82820c00-7149-afc4-42a3-be77509bb98b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / User Creation",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/9be4c9ec-041b-c5c6-247b-4b24cef00001",
+    "name": "9be4c9ec-041b-c5c6-247b-4b24cef00001",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Custom Data Ingestion Failure",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/e5504c25-6b20-e1cd-1132-7e30474211d8",
+    "name": "e5504c25-6b20-e1cd-1132-7e30474211d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Standard Data ingestion Failure",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/3a245315-a363-b936-af12-9f81383dc450",
+    "name": "3a245315-a363-b936-af12-9f81383dc450",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Partitions",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/3012f8a3-98db-f480-74fa-f40fba4fa119",
+    "name": "3012f8a3-98db-f480-74fa-f40fba4fa119",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and access / Access issues",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/57a52fd9-037b-3551-71c1-11ec8d3c5f37",
+    "name": "57a52fd9-037b-3551-71c1-11ec8d3c5f37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment and access / Deployment failure",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/dee48002-5e96-16be-bf0f-504a155bdfa7",
+    "name": "dee48002-5e96-16be-bf0f-504a155bdfa7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Domain Data Management System (DDMS) / Authorization",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/6ceae61f-07c3-fc1a-d3b1-9308ca50e54e",
+    "name": "6ceae61f-07c3-fc1a-d3b1-9308ca50e54e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Domain Data Management System (DDMS) / DDMS Data Format Conversion",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/49bbd911-ed22-aad3-6f63-785ef2a06c17",
+    "name": "49bbd911-ed22-aad3-6f63-785ef2a06c17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Domain Data Management System (DDMS) / DDMS Data Ingestion",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/bb9f27c0-8468-b8f6-30b4-997a25f8e94e",
+    "name": "bb9f27c0-8468-b8f6-30b4-997a25f8e94e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Domain Data Management System (DDMS) / Queries",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/35242de6-64fb-1b91-6ae3-f47fbf0f6558",
+    "name": "35242de6-64fb-1b91-6ae3-f47fbf0f6558",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Problem is not listed here",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/5a2e796c-f4e2-ec1a-9b0e-3fbced207006",
+    "name": "5a2e796c-f4e2-ec1a-9b0e-3fbced207006",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance",
+    "id": "/providers/Microsoft.Support/services/6d7a548d-93fe-2d06-23d6-8a7f7c9981d1/problemClassifications/940e611b-c854-5e83-f390-d81d1e425cd5",
+    "name": "940e611b-c854-5e83-f390-d81d1e425cd5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

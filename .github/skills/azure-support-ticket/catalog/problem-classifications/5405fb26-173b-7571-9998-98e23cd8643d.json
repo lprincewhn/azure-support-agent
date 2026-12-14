@@ -1,0 +1,98 @@
+[
+  {
+    "displayName": "Artifacts / Applying artifacts",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/93f150d6-6803-2526-14eb-feda70d388f0",
+    "name": "93f150d6-6803-2526-14eb-feda70d388f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifacts / Connecting artifacts repository",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/6f017b51-330c-b7d4-422f-a79180fe5a42",
+    "name": "6f017b51-330c-b7d4-422f-a79180fe5a42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifacts / Custom artifacts",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/6595d7fc-5f6e-8157-a9e1-5e9eed9f34b5",
+    "name": "6595d7fc-5f6e-8157-a9e1-5e9eed9f34b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Artifacts / Mandatory artifacts",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/87534cea-8fc7-2d9a-26f5-d412d329bdc7",
+    "name": "87534cea-8fc7-2d9a-26f5-d412d329bdc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Automation",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/2e39ceda-5d29-216c-1260-953e3240abc7",
+    "name": "2e39ceda-5d29-216c-1260-953e3240abc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Claiming or Unclaiming VM",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/bd86e56d-b2a6-c0b5-8af4-18b45be54e02",
+    "name": "bd86e56d-b2a6-c0b5-8af4-18b45be54e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connecting to VM",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/bd20d854-af7e-6f6a-de30-8668fff27672",
+    "name": "bd20d854-af7e-6f6a-de30-8668fff27672",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DevTest Labs DevOps Tasks",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/8c4218c0-49b3-052b-865b-f121ffe01d0d",
+    "name": "8c4218c0-49b3-052b-865b-f121ffe01d0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Lab management, policies or configurations",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/0509116a-ae06-b671-169a-95af7353b14d",
+    "name": "0509116a-ae06-b671-169a-95af7353b14d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace image not available",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/16f20be1-2aa6-f2f9-0f31-cfe6578335c3",
+    "name": "16f20be1-2aa6-f2f9-0f31-cfe6578335c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem creating an Azure Resource Manager (ARM) Environment",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/844a2a20-c7de-d16d-a37c-ac0b84b78f8e",
+    "name": "844a2a20-c7de-d16d-a37c-ac0b84b78f8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem creating or using formulas",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/3549df06-41c0-bc18-d703-0fe9453bc369",
+    "name": "3549df06-41c0-bc18-d703-0fe9453bc369",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem creating VM",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/3a234b52-25f4-c9db-52a7-6171f87e5f17",
+    "name": "3a234b52-25f4-c9db-52a7-6171f87e5f17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem deleting resources - labs, VMs, etc.",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/2fef83fd-5c3c-4f21-7382-959a999ec44e",
+    "name": "2fef83fd-5c3c-4f21-7382-959a999ec44e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role assignments or limits",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/01bb5352-9502-fa35-9cb2-5d6b696f7a9e",
+    "name": "01bb5352-9502-fa35-9cb2-5d6b696f7a9e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Schedule is not running",
+    "id": "/providers/Microsoft.Support/services/5405fb26-173b-7571-9998-98e23cd8643d/problemClassifications/1aa97e6b-3c17-26d4-cfe7-854ec27b00d5",
+    "name": "1aa97e6b-3c17-26d4-cfe7-854ec27b00d5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

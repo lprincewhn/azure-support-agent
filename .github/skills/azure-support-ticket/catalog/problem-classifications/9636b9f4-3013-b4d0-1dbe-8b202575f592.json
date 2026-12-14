@@ -1,0 +1,284 @@
+[
+  {
+    "displayName": "Configuring collection of metrics or sending metrics using API / Collecting Linux machine hosted outside of Azure",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/1968ef16-573e-75d4-0e79-a5b511e32e7c",
+    "name": "1968ef16-573e-75d4-0e79-a5b511e32e7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring collection of metrics or sending metrics using API / Collecting Linux VM metrics hosted in Azure",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/05279548-8f21-4f48-ae0f-ecd890b66452",
+    "name": "05279548-8f21-4f48-ae0f-ecd890b66452",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring collection of metrics or sending metrics using API / Collecting metrics from Windows VM hosted in Azure",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/f00ff592-5ec6-c39d-1544-1912733638a8",
+    "name": "f00ff592-5ec6-c39d-1544-1912733638a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring collection of metrics or sending metrics using API / Collecting Windows machine metrics hosted outside of Azure",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/8069e644-8ca5-04b9-4f2c-2f43f533992e",
+    "name": "8069e644-8ca5-04b9-4f2c-2f43f533992e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring collection of metrics or sending metrics using API / I need to increase retention of my metrics",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/1f28d475-b07c-bc27-4bd1-f5f8c815bdc4",
+    "name": "1f28d475-b07c-bc27-4bd1-f5f8c815bdc4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring collection of metrics or sending metrics using API / Sending metrics from Telegraf agent",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/79e2213e-c1fc-22bc-e31c-6254d0d13fdf",
+    "name": "79e2213e-c1fc-22bc-e31c-6254d0d13fdf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring collection of metrics or sending metrics using API / Sending metrics using Application Insights SDK",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/3df77e30-1cbb-2e66-b1f0-a318bf4bb209",
+    "name": "3df77e30-1cbb-2e66-b1f0-a318bf4bb209",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring collection of metrics or sending metrics using API / Sending metrics using REST API",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/746a5081-60b5-6524-8e0c-1d583fb29db3",
+    "name": "746a5081-60b5-6524-8e0c-1d583fb29db3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring metric-based alerts or autoscale / Issues with autoscale",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/019e51e6-e3e7-4eb5-337c-dfb3fb3ad07a",
+    "name": "019e51e6-e3e7-4eb5-337c-dfb3fb3ad07a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring metric-based alerts or autoscale / Issues with metric-based alerts",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/676b70a3-fae1-67b8-3a75-c679902f7ccd",
+    "name": "676b70a3-fae1-67b8-3a75-c679902f7ccd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I don't have an option to view AMW metrics for a resource",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/8842353e-a4b6-f011-bbd2-6045bdd4833d",
+    "name": "8842353e-a4b6-f011-bbd2-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help authoring PromQL query",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/8a42353e-a4b6-f011-bbd2-6045bdd4833d",
+    "name": "8a42353e-a4b6-f011-bbd2-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / My resource is Application Gateway",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/12b024ae-5c6b-8dcc-75d3-0227e612992a",
+    "name": "12b024ae-5c6b-8dcc-75d3-0227e612992a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / My resource is Application Insights",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/0f25fc28-cce3-bc49-5399-4f413f94cae3",
+    "name": "0f25fc28-cce3-bc49-5399-4f413f94cae3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / My resource is Azure Cosmos DB",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/362dc83f-2f0a-d758-ae15-a5e9e24cf132",
+    "name": "362dc83f-2f0a-d758-ae15-a5e9e24cf132",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / My resource is Event Hub",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/d052857a-6326-cb87-0cc9-edf339a16408",
+    "name": "d052857a-6326-cb87-0cc9-edf339a16408",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / My resource is Load Balancer",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/45aa6879-112c-6b90-a011-6a1b575688fe",
+    "name": "45aa6879-112c-6b90-a011-6a1b575688fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / My resource is SQL Database",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/b84bafd9-76fe-1cd0-d48d-a58fd85e57be",
+    "name": "b84bafd9-76fe-1cd0-d48d-a58fd85e57be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / My resource is Storage Account",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/faed1c6e-df01-d2b6-0377-daf6598bdf56",
+    "name": "faed1c6e-df01-d2b6-0377-daf6598bdf56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / My resource is VM or VMSS",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/5fefe0e9-5aa3-b904-ca3a-2ab9047a0da0",
+    "name": "5fefe0e9-5aa3-b904-ca3a-2ab9047a0da0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / My resource is Web App",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/0ce146a1-bc39-0e8c-31f3-7f7c9c5095d6",
+    "name": "0ce146a1-bc39-0e8c-31f3-7f7c9c5095d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with understanding specific metrics / Other/My resource type is not listed",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/d297b87b-669e-b11e-ecce-26e20f88713b",
+    "name": "d297b87b-669e-b11e-ecce-26e20f88713b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues exporting metrics / Issue with exporting to Event Hub",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/746cfd55-ba5f-897a-4f85-7d0bed022875",
+    "name": "746cfd55-ba5f-897a-4f85-7d0bed022875",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues exporting metrics / Issue with exporting to Log Analytics",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/84986b3f-9792-9e67-9d9a-27673999e81a",
+    "name": "84986b3f-9792-9e67-9d9a-27673999e81a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues exporting metrics / Issue with exporting to Storage account",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/a860aaea-37bc-7c11-5915-fa5a8070de71",
+    "name": "a860aaea-37bc-7c11-5915-fa5a8070de71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues querying Metrics / I can’t query metrics using CLI",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/a9b56aa6-3e9d-30a4-0159-8fa964211f26",
+    "name": "a9b56aa6-3e9d-30a4-0159-8fa964211f26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues querying Metrics / I can’t query metrics using PowerShell",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/ed4d1027-f89f-8bcb-3ee8-fd4b32422221",
+    "name": "ed4d1027-f89f-8bcb-3ee8-fd4b32422221",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues querying Metrics / I can’t query metrics using REST API",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/2781494b-69a2-b685-408c-5f79ac0442f2",
+    "name": "2781494b-69a2-b685-408c-5f79ac0442f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues specific to Application Insights metrics / I can’t use filtering or splitting on dimensions",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/8d495599-aeb8-e299-0b97-21d59df5a12b",
+    "name": "8d495599-aeb8-e299-0b97-21d59df5a12b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues specific to Application Insights metrics / I don’t understand the difference between Log-based and Standard metrics",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/e83d70ba-719e-cd35-c81d-2b867c52f5d5",
+    "name": "e83d70ba-719e-cd35-c81d-2b867c52f5d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues specific to Application Insights metrics / My metric charts show gaps",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/3f20b34a-1244-e6b1-37c8-3a6479eea84d",
+    "name": "3f20b34a-1244-e6b1-37c8-3a6479eea84d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues specific to Application Insights metrics / My metric charts show inaccurate values",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/18233552-2501-ed85-2d28-5845ccc498c7",
+    "name": "18233552-2501-ed85-2d28-5845ccc498c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues specific to VM Guest OS metrics / I can’t configure diagnostic agent or extension to collect metrics",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/534ddc71-fd67-16e3-4431-0b7bbea437c0",
+    "name": "534ddc71-fd67-16e3-4431-0b7bbea437c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues specific to VM Guest OS metrics / I can’t select Guest OS metric in Metrics Explorer",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/461735c0-0742-6aa4-c634-04274145242e",
+    "name": "461735c0-0742-6aa4-c634-04274145242e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues specific to VM Guest OS metrics / I don’t know how to view Memory (or other Guest OS) metric",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/32b651e9-fccc-1b31-6957-f711eebddd6f",
+    "name": "32b651e9-fccc-1b31-6957-f711eebddd6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues specific to VM Guest OS metrics / I don’t understand the difference between Guest and Host metrics",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/9f81f0c6-9727-bfbd-0db0-a34c682053a4",
+    "name": "9f81f0c6-9727-bfbd-0db0-a34c682053a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues specific to VM Guest OS metrics / My chart with Guest OS metric (i.e. Available memory) is blank",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/b4bbcd54-d5db-a9cd-50ac-0eb9addddc5e",
+    "name": "b4bbcd54-d5db-a9cd-50ac-0eb9addddc5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues visualizing metrics and creating charts / I can't find my resource to select it in metrics explorer",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/40119dd2-ab0d-bb25-d3c3-66cde264c56e",
+    "name": "40119dd2-ab0d-bb25-d3c3-66cde264c56e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues visualizing metrics and creating charts / I can't pick Guest OS metrics (i.e. Memory metric) for VM or VMSS",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/bed69768-2e86-4a45-c62c-1a0b25a0c6e2",
+    "name": "bed69768-2e86-4a45-c62c-1a0b25a0c6e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues visualizing metrics and creating charts / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/1a2b0bc9-d760-b799-aa6a-35b5715022da",
+    "name": "1a2b0bc9-d760-b799-aa6a-35b5715022da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues visualizing metrics and creating charts / My metric chart shows dashed line",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/f87b5535-7c88-da94-fbb8-975fa2e9b5b2",
+    "name": "f87b5535-7c88-da94-fbb8-975fa2e9b5b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues visualizing metrics and creating charts / My metric chart shows Error Retrieving Data message",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/c5e1bf30-07a8-0038-60ad-ec985938d7a4",
+    "name": "c5e1bf30-07a8-0038-60ad-ec985938d7a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues visualizing metrics and creating charts / My metric chart shows no data",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/e3c7401c-0f3a-91f6-6297-677c98051f33",
+    "name": "e3c7401c-0f3a-91f6-6297-677c98051f33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues visualizing metrics and creating charts / My metric chart shows unexpected drop in values",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/e3451167-427c-7bfe-b0a4-6c9b02c86449",
+    "name": "e3451167-427c-7bfe-b0a4-6c9b02c86449",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with quota, metrics retention, or throttling limits / I hit quota limits in Autoscale",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/224cb6f9-ebf1-050a-3357-4da6b8e25196",
+    "name": "224cb6f9-ebf1-050a-3357-4da6b8e25196",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with quota, metrics retention, or throttling limits / I need to increase quota to configure more alerts",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/be64a63b-6411-e56f-b949-2c18e5743090",
+    "name": "be64a63b-6411-e56f-b949-2c18e5743090",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with quota, metrics retention, or throttling limits / Metric API calls are being throttled",
+    "id": "/providers/Microsoft.Support/services/9636b9f4-3013-b4d0-1dbe-8b202575f592/problemClassifications/8f8e5f88-8902-9a53-0303-9c1978ddccf9",
+    "name": "8f8e5f88-8902-9a53-0303-9c1978ddccf9",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

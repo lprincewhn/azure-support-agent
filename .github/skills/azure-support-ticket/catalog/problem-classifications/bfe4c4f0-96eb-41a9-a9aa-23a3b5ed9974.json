@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Development Issues",
+    "id": "/providers/Microsoft.Support/services/bfe4c4f0-96eb-41a9-a9aa-23a3b5ed9974/problemClassifications/0e9f115e-94e8-c802-c6be-4bbe2eeee3ff",
+    "name": "0e9f115e-94e8-c802-c6be-4bbe2eeee3ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Issues / Azure Resource Manager and PowerShell issues",
+    "id": "/providers/Microsoft.Support/services/bfe4c4f0-96eb-41a9-a9aa-23a3b5ed9974/problemClassifications/5d08618b-50fa-0b6c-1550-4a669beeb7b5",
+    "name": "5d08618b-50fa-0b6c-1550-4a669beeb7b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Issues / Portal issues",
+    "id": "/providers/Microsoft.Support/services/bfe4c4f0-96eb-41a9-a9aa-23a3b5ed9974/problemClassifications/bbfe4b86-3ded-0b2a-a4d5-757f391b5389",
+    "name": "bbfe4b86-3ded-0b2a-a4d5-757f391b5389",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other",
+    "id": "/providers/Microsoft.Support/services/bfe4c4f0-96eb-41a9-a9aa-23a3b5ed9974/problemClassifications/b3b740e0-48d3-9b25-d01f-92f4e7df7bf6",
+    "name": "b3b740e0-48d3-9b25-d01f-92f4e7df7bf6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime Issues / Issue calling webhook",
+    "id": "/providers/Microsoft.Support/services/bfe4c4f0-96eb-41a9-a9aa-23a3b5ed9974/problemClassifications/4a506150-1076-9221-6753-379046850cac",
+    "name": "4a506150-1076-9221-6753-379046850cac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime Issues / Latency calling webhook",
+    "id": "/providers/Microsoft.Support/services/bfe4c4f0-96eb-41a9-a9aa-23a3b5ed9974/problemClassifications/e4db8857-caa5-f477-ad58-d498415c2489",
+    "name": "e4db8857-caa5-f477-ad58-d498415c2489",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime Issues / Publisher issues",
+    "id": "/providers/Microsoft.Support/services/bfe4c4f0-96eb-41a9-a9aa-23a3b5ed9974/problemClassifications/6ca540ca-1bca-888a-1715-c8514a8671dd",
+    "name": "6ca540ca-1bca-888a-1715-c8514a8671dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Runtime Issues / Subscriber issues",
+    "id": "/providers/Microsoft.Support/services/bfe4c4f0-96eb-41a9-a9aa-23a3b5ed9974/problemClassifications/0914247c-c195-e7a3-9967-e6abefdc0198",
+    "name": "0914247c-c195-e7a3-9967-e6abefdc0198",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

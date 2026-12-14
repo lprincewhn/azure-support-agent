@@ -1,0 +1,596 @@
+[
+  {
+    "displayName": "ADF to Fabric Data Factory Migration issue / Mapping Data Flow migration issues",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/56f81b78-bb27-f111-8342-70a8a541f1d8",
+    "name": "56f81b78-bb27-f111-8342-70a8a541f1d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ADF to Fabric Data Factory Migration issue / Pipeline migration issues",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/53f81b78-bb27-f111-8342-70a8a541f1d8",
+    "name": "53f81b78-bb27-f111-8342-70a8a541f1d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring or Development Issues / Activities (DataSets, Linked Service, and IR)",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/004fb5da-a720-4ce3-54ce-c00408db1495",
+    "name": "004fb5da-a720-4ce3-54ce-c00408db1495",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring or Development Issues / ADF Portal not Loading",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/c12519c3-9dea-c17e-2bc4-1ef0760a143b",
+    "name": "c12519c3-9dea-c17e-2bc4-1ef0760a143b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring or Development Issues / ARM Template and CI-CD Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/163f5e85-34ee-230e-f9a9-1796c687b59b",
+    "name": "163f5e85-34ee-230e-f9a9-1796c687b59b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring or Development Issues / Authentication Failure",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/03fe495f-0c5a-46ff-4f9d-04904a22bef9",
+    "name": "03fe495f-0c5a-46ff-4f9d-04904a22bef9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring or Development Issues / Cannot Publish Changes",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/6ac8a135-e35e-cffd-671e-aea852e63377",
+    "name": "6ac8a135-e35e-cffd-671e-aea852e63377",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring or Development Issues / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/6a4051c3-db17-5396-df23-2a1ede7fd8c0",
+    "name": "6a4051c3-db17-5396-df23-2a1ede7fd8c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authoring or Development Issues / SDK, CLI or Powershell errors",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/cef46e63-4ac9-cbfe-ca0d-fa59e116286c",
+    "name": "cef46e63-4ac9-cbfe-ca0d-fa59e116286c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/bb084cc8-01f6-8768-5a07-0a808f3ef7e7",
+    "name": "bb084cc8-01f6-8768-5a07-0a808f3ef7e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS / IR Management - Customized Setup",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/0fc7f8f7-fea0-404c-28c0-af0df96cda04",
+    "name": "0fc7f8f7-fea0-404c-28c0-af0df96cda04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS / IR Management - General start and stop",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/8befda32-b955-428f-518a-f681a3d55310",
+    "name": "8befda32-b955-428f-518a-f681a3d55310",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS / IR Management - IR join VNet",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/3e969af0-f5aa-9db1-2c28-87ecc916ae0a",
+    "name": "3e969af0-f5aa-9db1-2c28-87ecc916ae0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS / Package Execution - Customized Component",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/80324501-a9d7-d29b-8ef8-c89306e0dd4f",
+    "name": "80324501-a9d7-d29b-8ef8-c89306e0dd4f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS / Package Execution - Data Connectivity",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/edd04c49-b968-6692-68c8-c8679a2a1cfa",
+    "name": "edd04c49-b968-6692-68c8-c8679a2a1cfa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS / Package Execution - Data Connectivity VNet",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/352a8029-b8bd-8915-ecbf-d8d341acdb03",
+    "name": "352a8029-b8bd-8915-ecbf-d8d341acdb03",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS / Package Execution - Performance",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/6dcd0d09-3352-5392-b801-cf8a7257228d",
+    "name": "6dcd0d09-3352-5392-b801-cf8a7257228d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CDC Mapper / Destinations",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/f17c10a8-6321-1821-9f23-c3355c5f2a62",
+    "name": "f17c10a8-6321-1821-9f23-c3355c5f2a62",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CDC Mapper / Frequency",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/ae1c7478-ca8c-9b16-c571-fe7c54336702",
+    "name": "ae1c7478-ca8c-9b16-c571-fe7c54336702",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CDC Mapper / Mapping",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/078066c9-8c8a-0732-9f29-405dd32b8ef8",
+    "name": "078066c9-8c8a-0732-9f29-405dd32b8ef8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CDC Mapper / Monitoring",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/4b158aa4-862e-6544-de52-96aa18e823bc",
+    "name": "4b158aa4-862e-6544-de52-96aa18e823bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "CDC Mapper / Source",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/f175b251-acee-52b8-ab44-66b035b4b0b1",
+    "name": "f175b251-acee-52b8-ab44-66b035b4b0b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / Azure Storage source or sink errors",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/a79a0d28-cbb7-f409-738c-a10258736df1",
+    "name": "a79a0d28-cbb7-f409-738c-a10258736df1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / Copy source or sink issues",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/b2fbf650-64ed-2deb-7805-f406b8250ba1",
+    "name": "b2fbf650-64ed-2deb-7805-f406b8250ba1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / Errors or Unexpected results",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/71457544-edba-c598-c0fe-77a632c87ff1",
+    "name": "71457544-edba-c598-c0fe-77a632c87ff1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/24f37f63-6f1d-3604-2d20-8743d6187130",
+    "name": "24f37f63-6f1d-3604-2d20-8743d6187130",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / SQL source or SQL sink errors",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/9811c88b-f333-3522-741e-c1e03b9a3343",
+    "name": "9811c88b-f333-3522-741e-c1e03b9a3343",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / Stuck and Slow Performance",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/308446a9-a518-442c-43e1-a5c0822a2b6d",
+    "name": "308446a9-a518-442c-43e1-a5c0822a2b6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Factory Administration (Factory Creation, Move, Limits, Backup or Restore, etc.) / ADF Extension for Azure Storage Explorer",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/98df8d0d-08a3-f007-b366-18ed57756a98",
+    "name": "98df8d0d-08a3-f007-b366-18ed57756a98",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Factory Administration (Factory Creation, Move, Limits, Backup or Restore, etc.) / How do I create a backup or restore an accidentally deleted Factory or Pipeline",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/8b1887e3-1ee2-0005-4525-8241bcfeaf91",
+    "name": "8b1887e3-1ee2-0005-4525-8241bcfeaf91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Factory Administration (Factory Creation, Move, Limits, Backup or Restore, etc.) / I need to increase a Data Factory Limit",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/06ae18f4-9b5c-81c8-9b37-5322ca94f940",
+    "name": "06ae18f4-9b5c-81c8-9b37-5322ca94f940",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Factory Administration (Factory Creation, Move, Limits, Backup or Restore, etc.) / Moving Data Factory across resource groups, subscriptions or tenants",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/e1419084-210f-f420-fcb7-97b19bc8f63d",
+    "name": "e1419084-210f-f420-fcb7-97b19bc8f63d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Factory Administration (Factory Creation, Move, Limits, Backup or Restore, etc.) / Unable to create or delete a Data Factory",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/261233f9-be3d-3949-c03f-6ebc02d4ab40",
+    "name": "261233f9-be3d-3949-c03f-6ebc02d4ab40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Git Repository and Version Control / Cannot Publish Changes",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/5ab5d4a8-b676-079a-9907-cad97ee15280",
+    "name": "5ab5d4a8-b676-079a-9907-cad97ee15280",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Git Repository and Version Control / CI-CD Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/4184191b-abc0-4472-99d4-f5ee06cda885",
+    "name": "4184191b-abc0-4472-99d4-f5ee06cda885",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Git Repository and Version Control / Connect to Git Repository",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/c63066b6-1074-d379-40de-098496427ba1",
+    "name": "c63066b6-1074-d379-40de-098496427ba1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Git Repository and Version Control / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/7cd57f4d-3bc4-3df2-15ee-3a669d979219",
+    "name": "7cd57f4d-3bc4-3df2-15ee-3a669d979219",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed Airflow / Airflow DAG Import Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/0471e70b-8455-6a8c-8f0a-7bb501aee18b",
+    "name": "0471e70b-8455-6a8c-8f0a-7bb501aee18b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed Airflow / Airflow IR setup Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/b7274391-8361-45bb-78b0-40f915f349a8",
+    "name": "b7274391-8361-45bb-78b0-40f915f349a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed Airflow / Airflow Monitoring Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/d9e06e87-ce75-c6d7-2d97-4213551b06aa",
+    "name": "d9e06e87-ce75-c6d7-2d97-4213551b06aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed VNet IR / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/a3f91712-0608-1d73-5543-ce0aae9408b4",
+    "name": "a3f91712-0608-1d73-5543-ce0aae9408b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed VNet IR / Managed Private Endpoint",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/e47fa543-ba54-19f4-4f87-e6f915b1c1b4",
+    "name": "e47fa543-ba54-19f4-4f87-e6f915b1c1b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed VNet IR / Managed VNET Configuration",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/27400bfe-b46a-c019-3e92-a28fc54f1c52",
+    "name": "27400bfe-b46a-c019-3e92-a28fc54f1c52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed VNet IR / Managed VNet IR performance Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/4be7d28a-0ee3-9844-6e46-f57a75231f13",
+    "name": "4be7d28a-0ee3-9844-6e46-f57a75231f13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed VNet IR / Private Endpoint or Private Link Configuration",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/35909495-144f-aa35-78f9-ca9b6ea732ef",
+    "name": "35909495-144f-aa35-78f9-ca9b6ea732ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mapping Data Flow / Data Flow Activity (in Data Factory Pipeline)",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/67fc79fa-a431-01d8-6b3d-7b4c5fc868e1",
+    "name": "67fc79fa-a431-01d8-6b3d-7b4c5fc868e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mapping Data Flow / Data Flow Libraries",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/ed92bcb3-1304-51e7-4790-3b5d4b634972",
+    "name": "ed92bcb3-1304-51e7-4790-3b5d4b634972",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mapping Data Flow / Data Transformation Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/ddf63812-035a-915c-d189-49a826dbb90a",
+    "name": "ddf63812-035a-915c-d189-49a826dbb90a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mapping Data Flow / Debugging and Data Preview",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/669d8a5f-171c-975e-6e33-e9e2a064e6cc",
+    "name": "669d8a5f-171c-975e-6e33-e9e2a064e6cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mapping Data Flow / Flowlet Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/5d3746f5-5063-c2fb-81ea-43a1f0db835e",
+    "name": "5d3746f5-5063-c2fb-81ea-43a1f0db835e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mapping Data Flow / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/e7d9f697-9dae-92be-5faf-58bff2ad6194",
+    "name": "e7d9f697-9dae-92be-5faf-58bff2ad6194",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mapping Data Flow / Performance Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/d2dd47c8-44fe-cb0e-813e-7bf038a035af",
+    "name": "d2dd47c8-44fe-cb0e-813e-7bf038a035af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mapping Data Flow / Sink Format and Connector Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/b01f5bca-de85-f700-b0e9-998b6f48b5ad",
+    "name": "b01f5bca-de85-f700-b0e9-998b6f48b5ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Mapping Data Flow / Source Format and Connector Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/a82cfb79-0556-e8ba-2ff6-dd2e9326124b",
+    "name": "a82cfb79-0556-e8ba-2ff6-dd2e9326124b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor, Alerts and Metrics / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/ab329e23-2b7d-4658-fa5b-ca856901a344",
+    "name": "ab329e23-2b7d-4658-fa5b-ca856901a344",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor, Alerts and Metrics / Integrate with Azure Monitor",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/d37ef5bd-dd05-f9a8-6875-200e63f05b2b",
+    "name": "d37ef5bd-dd05-f9a8-6875-200e63f05b2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor, Alerts and Metrics / Metrics and Alerts",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/0c35af36-8a94-aa4e-95a7-ad48cfbf2e17",
+    "name": "0c35af36-8a94-aa4e-95a7-ad48cfbf2e17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitor, Alerts and Metrics / Resource Health or Service Health notifications",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/45e72d85-352d-fcde-dc81-3e37039912e8",
+    "name": "45e72d85-352d-fcde-dc81-3e37039912e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Activity is stuck in Queued or InProgress",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/c8871a29-d621-dcb6-311e-c99b2d8886ca",
+    "name": "c8871a29-d621-dcb6-311e-c99b2d8886ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Azure Function, Data Explorer or ML Activities",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/ea8c5117-54e2-e251-e5e5-5250bf1d035e",
+    "name": "ea8c5117-54e2-e251-e5e5-5250bf1d035e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Batch Service (Custom Activity)",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/d3608b98-9f7c-2d1a-5e31-a0c4e19bc623",
+    "name": "d3608b98-9f7c-2d1a-5e31-a0c4e19bc623",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Data Lake Analytics (U-SQL)",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/63eea62e-0dae-3260-523c-3e16abb9f72d",
+    "name": "63eea62e-0dae-3260-523c-3e16abb9f72d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Databricks (Notebook, Jar, Python)",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/bc4952e7-8d58-4bfd-0e6e-c9d358d5c393",
+    "name": "bc4952e7-8d58-4bfd-0e6e-c9d358d5c393",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Delete Activity",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/ab028c86-8942-1c9a-01c8-159d5adb63cf",
+    "name": "ab028c86-8942-1c9a-01c8-159d5adb63cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / ForEach Degree of Parallelism",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/4322b631-85db-dde5-becf-8c22d8fdb8d5",
+    "name": "4322b631-85db-dde5-becf-8c22d8fdb8d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / GetMetadata and Lookup",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/774c9cc3-4be5-06c5-b7e7-b8690a4292ef",
+    "name": "774c9cc3-4be5-06c5-b7e7-b8690a4292ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / HDInsight (Hive, MapReduce, Pig, Spark, Streaming)",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/3c36ef0c-0e7c-e51d-6beb-b700ec7b4b68",
+    "name": "3c36ef0c-0e7c-e51d-6beb-b700ec7b4b68",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/431ea6b6-aad7-3e46-687e-5a5e598422af",
+    "name": "431ea6b6-aad7-3e46-687e-5a5e598422af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Iteration and Conditions (Filter, ForEach, If, Until, Switch)",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/a9a790fc-1588-b480-9500-52cd10146011",
+    "name": "a9a790fc-1588-b480-9500-52cd10146011",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Power Query",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/6cd71293-bd7c-daec-d7e2-9b04e89e7294",
+    "name": "6cd71293-bd7c-daec-d7e2-9b04e89e7294",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Script Activity",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/8301a09b-9064-9d2a-f42f-acde64cad9c1",
+    "name": "8301a09b-9064-9d2a-f42f-acde64cad9c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Stored Procedure",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/71c9fd8b-ee84-d8a1-f8d3-3fd6f259d0d8",
+    "name": "71c9fd8b-ee84-d8a1-f8d3-3fd6f259d0d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Synapse Activities",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/7aa4f767-f193-a7df-f75d-7a0222241397",
+    "name": "7aa4f767-f193-a7df-f75d-7a0222241397",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Validation, Append or Set Variable, Wait and Fail Activities",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/7c7a1822-2a03-4471-dd5b-a564ecfd596d",
+    "name": "7c7a1822-2a03-4471-dd5b-a564ecfd596d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activity (Control flow and transform data) / Web or Webhook Activity",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/93ae5151-9f85-b140-f4ac-06dca1f16f9b",
+    "name": "93ae5151-9f85-b140-f4ac-06dca1f16f9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Operations and Execution / Cancel Runs",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/395bb069-1d9c-6e49-6300-40aa8a2e38ca",
+    "name": "395bb069-1d9c-6e49-6300-40aa8a2e38ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Operations and Execution / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/8a3ff00c-9cc6-867c-2a88-7e68ab9f1a9a",
+    "name": "8a3ff00c-9cc6-867c-2a88-7e68ab9f1a9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Operations and Execution / Pipeline Concurrency",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/8f2b50b3-1a7e-7f00-0ff8-f500ad1d608f",
+    "name": "8f2b50b3-1a7e-7f00-0ff8-f500ad1d608f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Operations and Execution / Pipeline Stuck in Progress or Queued",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/dad82336-bf9e-b2df-9f5f-f4f031b8c03a",
+    "name": "dad82336-bf9e-b2df-9f5f-f4f031b8c03a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Operations and Execution / Rerun Pipelines",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/f411e363-8866-c3af-0692-7d31fa6c8218",
+    "name": "f411e363-8866-c3af-0692-7d31fa6c8218",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security (Permission, Firewall, and etc.) / Data Encryption",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/d506b8cc-54ad-f144-5249-7585e491774f",
+    "name": "d506b8cc-54ad-f144-5249-7585e491774f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security (Permission, Firewall, and etc.) / Firewall Configurations and IP Allowlist",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/b7058071-9fe4-9432-055e-7d38430cab9d",
+    "name": "b7058071-9fe4-9432-055e-7d38430cab9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security (Permission, Firewall, and etc.) / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/1176eb2b-f328-c420-da71-0f44bbe0fc57",
+    "name": "1176eb2b-f328-c420-da71-0f44bbe0fc57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security (Permission, Firewall, and etc.) / Key Management - Azure Key Vault",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/05c50644-1c4a-3b78-6bd3-1b82d0df6bed",
+    "name": "05c50644-1c4a-3b78-6bd3-1b82d0df6bed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security (Permission, Firewall, and etc.) / Managed Identity and Service Identity",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/d54db4a1-0ba2-1980-b1ca-b8ecd6ba602d",
+    "name": "d54db4a1-0ba2-1980-b1ca-b8ecd6ba602d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security (Permission, Firewall, and etc.) / Policies",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/3efb6a89-7193-ec06-b1da-35751bdaf740",
+    "name": "3efb6a89-7193-ec06-b1da-35751bdaf740",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security (Permission, Firewall, and etc.) / Roles and Permissions for Data Factory",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/89d217be-f73a-436d-f97b-188ebc5d34db",
+    "name": "89d217be-f73a-436d-f97b-188ebc5d34db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security (Permission, Firewall, and etc.) / Sharing Self-hosted Integration Runtime",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/800fb2b1-6d72-6cbf-e5bc-0707533b40a3",
+    "name": "800fb2b1-6d72-6cbf-e5bc-0707533b40a3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Self-Hosted IR / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/b0d116a9-5066-646e-033c-5cf187eb5021",
+    "name": "b0d116a9-5066-646e-033c-5cf187eb5021",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Self-Hosted IR / Self-Hosted IR - IR Sharing",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/d947154a-582c-b767-f5d1-b7c1f576ffb1",
+    "name": "d947154a-582c-b767-f5d1-b7c1f576ffb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Self-Hosted IR / Self-Hosted IR Connectivity",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/a2b218dc-519f-01dd-1097-feb142e16fb4",
+    "name": "a2b218dc-519f-01dd-1097-feb142e16fb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Self-Hosted IR / Self-Hosted IR General Failure or Error",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/e592f40c-36ee-6bd3-020e-69a397560617",
+    "name": "e592f40c-36ee-6bd3-020e-69a397560617",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Self-Hosted IR / Self-Hosted IR Setup",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/368fa530-eba8-fce2-7c9e-0b226304bafe",
+    "name": "368fa530-eba8-fce2-7c9e-0b226304bafe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / Event Trigger Execution Issue",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/9a31af50-a273-4c65-176b-da5e4e69aeed",
+    "name": "9a31af50-a273-4c65-176b-da5e4e69aeed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / Execution of Schedule or Tumbling Window Trigger",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/01a508f6-baac-e932-28d1-22f09071efae",
+    "name": "01a508f6-baac-e932-28d1-22f09071efae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / How to",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/4c6d0fa8-1dc1-37e5-db47-4da87b706ddf",
+    "name": "4c6d0fa8-1dc1-37e5-db47-4da87b706ddf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / Trigger Rerun or Cancel Runs",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/fb054716-78e6-acfc-3a8d-2d6289464ca4",
+    "name": "fb054716-78e6-acfc-3a8d-2d6289464ca4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / Unable to Start or Stop trigger",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/3c548106-a9aa-535d-c0f4-6e1b4171b297",
+    "name": "3c548106-a9aa-535d-c0f4-6e1b4171b297",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / Unexpected or Missing run",
+    "id": "/providers/Microsoft.Support/services/113715b9-70c6-3019-fa70-5d9f0c15c610/problemClassifications/a97e9968-5bf7-7bbd-5f0d-7345ae14d7fa",
+    "name": "a97e9968-5bf7-7bbd-5f0d-7345ae14d7fa",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

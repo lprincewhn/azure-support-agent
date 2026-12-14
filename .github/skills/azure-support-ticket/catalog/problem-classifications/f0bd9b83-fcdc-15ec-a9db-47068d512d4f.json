@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Issue related to data collection endpoint (DCE)",
+    "id": "/providers/Microsoft.Support/services/f0bd9b83-fcdc-15ec-a9db-47068d512d4f/problemClassifications/5c983cfd-b28c-9c33-5116-6d5bf422d8bf",
+    "name": "5c983cfd-b28c-9c33-5116-6d5bf422d8bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a transformation using DCR / Agent Transform is not producing the correct data",
+    "id": "/providers/Microsoft.Support/services/f0bd9b83-fcdc-15ec-a9db-47068d512d4f/problemClassifications/73713315-3f03-528a-95c9-9e9e7046c36e",
+    "name": "73713315-3f03-528a-95c9-9e9e7046c36e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating a transformation using DCR / Ingestion Time Transform is not producing the correct data",
+    "id": "/providers/Microsoft.Support/services/f0bd9b83-fcdc-15ec-a9db-47068d512d4f/problemClassifications/fd8890f9-0234-6b74-7185-134288bd6111",
+    "name": "fd8890f9-0234-6b74-7185-134288bd6111",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating and editing data collection rules (DCR) / Creating a DCR using CLI, Powershell, API, or ARM",
+    "id": "/providers/Microsoft.Support/services/f0bd9b83-fcdc-15ec-a9db-47068d512d4f/problemClassifications/724847f7-9fef-5075-2e2a-e06d5ca3610e",
+    "name": "724847f7-9fef-5075-2e2a-e06d5ca3610e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating and editing data collection rules (DCR) / Creating a DCR using the Azure portal",
+    "id": "/providers/Microsoft.Support/services/f0bd9b83-fcdc-15ec-a9db-47068d512d4f/problemClassifications/091c8132-3e35-c130-c888-b37cc05dc38b",
+    "name": "091c8132-3e35-c130-c888-b37cc05dc38b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating and editing data collection rules (DCR) / Editing a DCR using CLI, Powershell, API, or ARM",
+    "id": "/providers/Microsoft.Support/services/f0bd9b83-fcdc-15ec-a9db-47068d512d4f/problemClassifications/413e89f0-c4cb-22c3-dc68-160b81296163",
+    "name": "413e89f0-c4cb-22c3-dc68-160b81296163",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating and editing data collection rules (DCR) / Editing a DCR using the Azure portal",
+    "id": "/providers/Microsoft.Support/services/f0bd9b83-fcdc-15ec-a9db-47068d512d4f/problemClassifications/f9df1d2c-0435-069e-cd48-21fb7ee9eea9",
+    "name": "f9df1d2c-0435-069e-cd48-21fb7ee9eea9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues viewing data collection rules (DCR)",
+    "id": "/providers/Microsoft.Support/services/f0bd9b83-fcdc-15ec-a9db-47068d512d4f/problemClassifications/fbf5c2ab-41a1-b251-81a9-2fb5bd0907ba",
+    "name": "fbf5c2ab-41a1-b251-81a9-2fb5bd0907ba",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

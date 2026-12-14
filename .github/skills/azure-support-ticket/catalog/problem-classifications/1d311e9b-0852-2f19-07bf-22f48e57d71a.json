@@ -1,0 +1,146 @@
+[
+  {
+    "displayName": "Direct Upload",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/c79e6677-a5ce-05d9-ce81-234b308149e1",
+    "name": "c79e6677-a5ce-05d9-ce81-234b308149e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Attaching and Detaching",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/3435896b-654a-97cf-3304-2cdc3532cc1a",
+    "name": "3435896b-654a-97cf-3304-2cdc3532cc1a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Creation",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/8e58555d-9085-8465-761d-f29e3c98933f",
+    "name": "8e58555d-9085-8465-761d-f29e3c98933f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Deletion / Assistance with Disk Deletion",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/c1481d3a-4299-37bf-65bd-31f6e1f4a210",
+    "name": "c1481d3a-4299-37bf-65bd-31f6e1f4a210",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Deletion / Unable to Delete Disk",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/37024c72-47fb-3ed7-88ec-abf6878d86a6",
+    "name": "37024c72-47fb-3ed7-88ec-abf6878d86a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Encryption / Issue Azure Disk Encryption",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/48095aec-2d53-9b78-2e62-fbcabc14105f",
+    "name": "48095aec-2d53-9b78-2e62-fbcabc14105f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Encryption / Issue with Azure Disk Storage Server-Side Encryption",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/55e277ef-316d-ed66-fb34-a99acbc3d171",
+    "name": "55e277ef-316d-ed66-fb34-a99acbc3d171",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Encryption / Issue with Azure Key Vault configuration, permissions, or keys",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/ccb4fcf7-d1f7-4066-460e-514cea676e6c",
+    "name": "ccb4fcf7-d1f7-4066-460e-514cea676e6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Encryption / Issue with Confidential disk encryption",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/0fa219cc-6bf3-d6d9-aa84-00b7b6a58d58",
+    "name": "0fa219cc-6bf3-d6d9-aa84-00b7b6a58d58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Encryption / Issue with Disk Encryption Set",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/39bf84a8-fb6a-d3af-1b69-665cfae81451",
+    "name": "39bf84a8-fb6a-d3af-1b69-665cfae81451",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Encryption / Issue with Encryption at host",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/889616c9-4fe7-19b0-120d-1dbe05a39a0c",
+    "name": "889616c9-4fe7-19b0-120d-1dbe05a39a0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Exporting (Managed Disks)",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/a371ac87-b6d0-0d05-f644-9701ff773efe",
+    "name": "a371ac87-b6d0-0d05-f644-9701ff773efe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Migration",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/7af74743-b566-6667-2349-a738eb0cf802",
+    "name": "7af74743-b566-6667-2349-a738eb0cf802",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Performance / Disk Bursting",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/1a946686-722c-83c9-5afe-e2fbd075210b",
+    "name": "1a946686-722c-83c9-5afe-e2fbd075210b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Performance / Disk Caching",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/fdc7635a-f576-c6e5-702f-be58cca6ffcf",
+    "name": "fdc7635a-f576-c6e5-702f-be58cca6ffcf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Performance / Disk Latency",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/a2eed140-fff2-ad03-88ee-3028c5163928",
+    "name": "a2eed140-fff2-ad03-88ee-3028c5163928",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Performance / Disk Metrics (Host)",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/4c0b010f-af7e-399e-fbb3-da30f2a90d41",
+    "name": "4c0b010f-af7e-399e-fbb3-da30f2a90d41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Performance / Disk throughput or IOPS are lower than expected",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/3f808112-5078-08e5-b95a-10427629dfd4",
+    "name": "3f808112-5078-08e5-b95a-10427629dfd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Recovery",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/c417921f-8744-647a-13cc-1d7a35125a23",
+    "name": "c417921f-8744-647a-13cc-1d7a35125a23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Resizing",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/2339e465-022c-86b2-9465-75dadf907ca1",
+    "name": "2339e465-022c-86b2-9465-75dadf907ca1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Retirement / Standard HDD OS Disks Retirement",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/026e9f0f-750e-f111-8406-7ced8ddc0046",
+    "name": "026e9f0f-750e-f111-8406-7ced8ddc0046",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Retirement / Unmanaged Disks Retirement",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/ff6d9f0f-750e-f111-8406-7ced8ddc0046",
+    "name": "ff6d9f0f-750e-f111-8406-7ced8ddc0046",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Sharing (shared disks)",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/841a1fc7-2f9a-3c82-bb7d-ee72eaa05fe6",
+    "name": "841a1fc7-2f9a-3c82-bb7d-ee72eaa05fe6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Disk Snapshot",
+    "id": "/providers/Microsoft.Support/services/1d311e9b-0852-2f19-07bf-22f48e57d71a/problemClassifications/8311777f-9041-5b1d-3ed8-a69e7171e47b",
+    "name": "8311777f-9041-5b1d-3ed8-a69e7171e47b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

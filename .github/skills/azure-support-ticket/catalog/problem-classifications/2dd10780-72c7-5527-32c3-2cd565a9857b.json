@@ -1,0 +1,26 @@
+[
+  {
+    "displayName": "Building a JRE from the Microsoft build of OpenJDK (jlink)",
+    "id": "/providers/Microsoft.Support/services/2dd10780-72c7-5527-32c3-2cd565a9857b/problemClassifications/7a8c434c-8ed1-44e8-197c-0406293c9e95",
+    "name": "7a8c434c-8ed1-44e8-197c-0406293c9e95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installing, Uninstalling, or Updating the Microsoft build of OpenJDK",
+    "id": "/providers/Microsoft.Support/services/2dd10780-72c7-5527-32c3-2cd565a9857b/problemClassifications/cd85dfbf-b72f-2ba4-b7f9-196429fc30bc",
+    "name": "cd85dfbf-b72f-2ba4-b7f9-196429fc30bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/2dd10780-72c7-5527-32c3-2cd565a9857b/problemClassifications/4874c347-a91e-1e6a-6c73-fe6175b5b19f",
+    "name": "4874c347-a91e-1e6a-6c73-fe6175b5b19f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using the Microsoft build of OpenJDK in IDEs",
+    "id": "/providers/Microsoft.Support/services/2dd10780-72c7-5527-32c3-2cd565a9857b/problemClassifications/fd8d33d8-01dc-895f-c944-873f812d46c9",
+    "name": "fd8d33d8-01dc-895f-c944-873f812d46c9",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

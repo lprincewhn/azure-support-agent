@@ -1,0 +1,140 @@
+[
+  {
+    "displayName": "Azure features and services / Azure Policy Guest Configuration",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/97e9c022-ed94-8c7d-1d8b-4a271d2127b4",
+    "name": "97e9c022-ed94-8c7d-1d8b-4a271d2127b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Agent Upgrade",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/17fe1197-5ad4-f011-8544-6045bda970d3",
+    "name": "17fe1197-5ad4-f011-8544-6045bda970d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Cannot install the Connected Machine agent on Linux",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/2f827ca4-a802-4efc-8c47-4efb62653f9a",
+    "name": "2f827ca4-a802-4efc-8c47-4efb62653f9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Cannot install the Connected Machine agent on Windows",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/713a3912-6407-da65-6774-1657c2db58b2",
+    "name": "713a3912-6407-da65-6774-1657c2db58b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Cannot remove my server from Azure Arc",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/6bc2cd9b-9c80-b9c0-3344-cb6c65ad6b9f",
+    "name": "6bc2cd9b-9c80-b9c0-3344-cb6c65ad6b9f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Proxy server, private endpoint and other networking issues",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/20a095ed-306a-4248-855f-e74d72c2a3f5",
+    "name": "20a095ed-306a-4248-855f-e74d72c2a3f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enrollment in Windows Server Hotpatching",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/edcfbc18-a06b-d8e2-4987-7014253778a8",
+    "name": "edcfbc18-a06b-d8e2-4987-7014253778a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions / Arc enabled SQL server extension",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/2ef6ad75-fde4-6f5c-6c45-8de646397bee",
+    "name": "2ef6ad75-fde4-6f5c-6c45-8de646397bee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions / Azure Monitor Agent(AMA)",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/0950c39e-efe8-6a03-44bb-82d0328caac8",
+    "name": "0950c39e-efe8-6a03-44bb-82d0328caac8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions / Azure VM Insights",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/1d39e555-6ca8-c39d-5a9b-850c1015dc49",
+    "name": "1d39e555-6ca8-c39d-5a9b-850c1015dc49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions / Entra ID Login extension issue",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/8227b4b4-6914-c689-384e-6604884a4be1",
+    "name": "8227b4b4-6914-c689-384e-6604884a4be1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions / Microsoft Defender for Endpoint Extension",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/93db854e-43a7-47d8-8030-d54eb2dbf210",
+    "name": "93db854e-43a7-47d8-8030-d54eb2dbf210",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions / Problems with multiple extensions or other extensions not listed above",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/0dc39723-2a39-c441-5101-de5fcf8d5c50",
+    "name": "0dc39723-2a39-c441-5101-de5fcf8d5c50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cloud connector / Issues creating connector or solution",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/29574702-236d-2689-1972-53b9bd453f81",
+    "name": "29574702-236d-2689-1972-53b9bd453f81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cloud connector / Issues deleting resources or connector",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/4d31a81d-2f09-f433-3a01-1abc706dc289",
+    "name": "4d31a81d-2f09-f433-3a01-1abc706dc289",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cloud connector / Issues onboarding Arc agent",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/f0d840ea-1aaf-29f0-ec78-8f7eff71e94c",
+    "name": "f0d840ea-1aaf-29f0-ec78-8f7eff71e94c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cloud connector / Issues related to authentication with AWS",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/381da2a4-490d-d163-867c-cf1ab5682482",
+    "name": "381da2a4-490d-d163-867c-cf1ab5682482",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cloud connector / Issues syncing resources",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/fa4abebb-57ef-6d44-2fd1-44cf554a0101",
+    "name": "fa4abebb-57ef-6d44-2fd1-44cf554a0101",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote access to the server with SSH",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/c11a2967-9210-68c9-bf03-adec833d205b",
+    "name": "c11a2967-9210-68c9-bf03-adec833d205b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote access with Windows Admin Center",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/d9b68096-60c9-b845-ae76-e60adf46c1ac",
+    "name": "d9b68096-60c9-b845-ae76-e60adf46c1ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trusted Platform Module (TPM) / Entra ID",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/64d36555-8627-f111-8341-70a8a541f1c6",
+    "name": "64d36555-8627-f111-8341-70a8a541f1c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trusted Platform Module (TPM) / Managed Identity",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/61d36555-8627-f111-8341-70a8a541f1c6",
+    "name": "61d36555-8627-f111-8341-70a8a541f1c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Server Extended Security Updates (ESU)",
+    "id": "/providers/Microsoft.Support/services/17318db1-cfda-52da-b65f-68e53ba89e64/problemClassifications/6388ce33-be6f-935b-e881-1df4c9f2ae49",
+    "name": "6388ce33-be6f-935b-e881-1df4c9f2ae49",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "displayName": "Issue or guidance using Tags",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/8dd32dd4-fb78-dc32-0c14-f49b66c770d4",
+    "name": "8dd32dd4-fb78-dc32-0c14-f49b66c770d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue or guidance with throttling limits",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/8804b32a-c56f-e321-006c-cabe01911691",
+    "name": "8804b32a-c56f-e321-006c-cabe01911691",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with ARM templates",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/5d5c4009-e88f-4301-3a83-5710e7fdae27",
+    "name": "5d5c4009-e88f-4301-3a83-5710e7fdae27",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Dashboard Loading or Refreshing",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/dd32aaa9-f462-56d5-9701-e6b467f317d9",
+    "name": "dd32aaa9-f462-56d5-9701-e6b467f317d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Support Ticket Experience",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/a7c22b05-3c5b-0955-135a-6d0763671538",
+    "name": "a7c22b05-3c5b-0955-135a-6d0763671538",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing resources",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/1bedb8a4-da85-7960-94ca-b091abde060f",
+    "name": "1bedb8a4-da85-7960-94ca-b091abde060f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance Issue with Portal",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/12358724-1042-63e6-4618-4c7ad68b51ec",
+    "name": "12358724-1042-63e6-4618-4c7ad68b51ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem Filtering Subscriptions or Directory",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/63146370-6915-fc16-a01e-bafdc9976d4f",
+    "name": "63146370-6915-fc16-a01e-bafdc9976d4f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Recovering deleted Resource Group",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/57ae760f-6e19-a089-5e7d-ae76e5201d4c",
+    "name": "57ae760f-6e19-a089-5e7d-ae76e5201d4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Blade Does Not Load or Refresh",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/391e442b-a9cf-cdc3-86f8-967b6ef46be9",
+    "name": "391e442b-a9cf-cdc3-86f8-967b6ef46be9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Move or Validation Failed",
+    "id": "/providers/Microsoft.Support/services/6d3f465f-843e-e142-40aa-fd1eda4c80c8/problemClassifications/b4b3147f-685c-2467-ce07-2e520b693340",
+    "name": "b4b3147f-685c-2467-ce07-2e520b693340",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

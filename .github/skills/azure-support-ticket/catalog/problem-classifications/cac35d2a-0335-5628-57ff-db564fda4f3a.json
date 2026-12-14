@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "My problem is not described in any other topics",
+    "id": "/providers/Microsoft.Support/services/cac35d2a-0335-5628-57ff-db564fda4f3a/problemClassifications/9eece125-7c07-8885-bc7d-cce4a863c157",
+    "name": "9eece125-7c07-8885-bc7d-cce4a863c157",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem Accessing Azure Resources",
+    "id": "/providers/Microsoft.Support/services/cac35d2a-0335-5628-57ff-db564fda4f3a/problemClassifications/7d1d67a9-cda8-da7e-5948-52a19963d0d9",
+    "name": "7d1d67a9-cda8-da7e-5948-52a19963d0d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with developer tool chain and AI toolkits",
+    "id": "/providers/Microsoft.Support/services/cac35d2a-0335-5628-57ff-db564fda4f3a/problemClassifications/0d800cc0-fb1c-bfc3-b56a-45d68ebd0617",
+    "name": "0d800cc0-fb1c-bfc3-b56a-45d68ebd0617",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with Network Operations and Architecture",
+    "id": "/providers/Microsoft.Support/services/cac35d2a-0335-5628-57ff-db564fda4f3a/problemClassifications/d59f9134-d4f5-25e7-5f0c-6f9e831f352e",
+    "name": "d59f9134-d4f5-25e7-5f0c-6f9e831f352e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with OS/drivers",
+    "id": "/providers/Microsoft.Support/services/cac35d2a-0335-5628-57ff-db564fda4f3a/problemClassifications/b63217a3-b49e-a94c-acf4-58c054e0f9bc",
+    "name": "b63217a3-b49e-a94c-acf4-58c054e0f9bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems with system operations and Orchestration (Kubernetes and Bright)",
+    "id": "/providers/Microsoft.Support/services/cac35d2a-0335-5628-57ff-db564fda4f3a/problemClassifications/828fca87-03da-f2fb-841a-f22cbba86c93",
+    "name": "828fca87-03da-f2fb-841a-f22cbba86c93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow performance",
+    "id": "/providers/Microsoft.Support/services/cac35d2a-0335-5628-57ff-db564fda4f3a/problemClassifications/1461d0c9-a63e-6f7a-b2c2-b212168ab6f0",
+    "name": "1461d0c9-a63e-6f7a-b2c2-b212168ab6f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to Connect",
+    "id": "/providers/Microsoft.Support/services/cac35d2a-0335-5628-57ff-db564fda4f3a/problemClassifications/7ae255f1-78cf-9a44-3d0d-1952b0f4774e",
+    "name": "7ae255f1-78cf-9a44-3d0d-1952b0f4774e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

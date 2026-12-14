@@ -1,0 +1,200 @@
+[
+  {
+    "displayName": "Connection monitor / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/d97b73cb-d129-69ee-166b-0c36210d1e89",
+    "name": "d97b73cb-d129-69ee-166b-0c36210d1e89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection monitor / Issues with Connection Monitor logs or metrics",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/650d2bdb-80da-bb3d-09b3-a09b86dd8934",
+    "name": "650d2bdb-80da-bb3d-09b3-a09b86dd8934",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection monitor / Status is failed, indeterminate, or not running",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/16821818-b1e9-e60c-fa94-1086c393af21",
+    "name": "16821818-b1e9-e60c-fa94-1086c393af21",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Flow logging / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/8431b814-19fd-c140-e356-4fdfe03b1a2e",
+    "name": "8431b814-19fd-c140-e356-4fdfe03b1a2e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Flow logging / Logs not populating",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/2a4dcc30-5ea1-dfb6-b0e5-5b916632357e",
+    "name": "2a4dcc30-5ea1-dfb6-b0e5-5b916632357e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Diagnostic Tools / Connection troubleshooting",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/89f8c020-9909-a244-c90a-90d30d08bcaf",
+    "name": "89f8c020-9909-a244-c90a-90d30d08bcaf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Diagnostic Tools / Effective security rules",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/2af01cdc-2cae-d664-1c30-8bf7232d37d2",
+    "name": "2af01cdc-2cae-d664-1c30-8bf7232d37d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Diagnostic Tools / IP flow verification",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/48360e1d-f927-7c07-2ffd-4c7f98928e66",
+    "name": "48360e1d-f927-7c07-2ffd-4c7f98928e66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Diagnostic Tools / Next hop",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/61eff90a-1954-4cca-eb98-871684064332",
+    "name": "61eff90a-1954-4cca-eb98-871684064332",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Diagnostic Tools / NSG diagnostics",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/27bfd745-6ad7-d14b-4aba-0aae5f859b0f",
+    "name": "27bfd745-6ad7-d14b-4aba-0aae5f859b0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Diagnostic Tools / VPN diagnostics",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/e8d093aa-cab1-e82d-c28d-70827b61f606",
+    "name": "e8d093aa-cab1-e82d-c28d-70827b61f606",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Insights / Application Gateway",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/2e42b2c4-3de8-625c-905c-c92d042bbc63",
+    "name": "2e42b2c4-3de8-625c-905c-c92d042bbc63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Insights / Express Route",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/1db544df-8b6d-b318-1b97-674c94d899cd",
+    "name": "1db544df-8b6d-b318-1b97-674c94d899cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Insights / Load Balancer",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/1b959e40-9b93-b548-8b8c-9559351c5d93",
+    "name": "1b959e40-9b93-b548-8b8c-9559351c5d93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Insights / Network Interface",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/d56db006-4990-12da-a558-1c58abe1780b",
+    "name": "d56db006-4990-12da-a558-1c58abe1780b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Insights / Other",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/54f1287b-93c2-1ea1-36cb-4a0c79b63ccd",
+    "name": "54f1287b-93c2-1ea1-36cb-4a0c79b63ccd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Insights / Public IP Addresses",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/b1f44df1-4db0-770a-e487-a2e863f97e20",
+    "name": "b1f44df1-4db0-770a-e487-a2e863f97e20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Insights / Topology",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/cffed9db-6f61-a053-f0a6-fea6e5c5d730",
+    "name": "cffed9db-6f61-a053-f0a6-fea6e5c5d730",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Insights / Virtual NAT",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/a4f9e80f-7a52-f672-499b-8f0755183ac8",
+    "name": "a4f9e80f-7a52-f672-499b-8f0755183ac8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Insights / Virtual Network",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/09e1f0a6-856e-fb6a-55bb-ca2f65de24c1",
+    "name": "09e1f0a6-856e-fb6a-55bb-ca2f65de24c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Watcher legacy features",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/60755e12-c4eb-e0c2-cd56-c5c9b4bb6fb2",
+    "name": "60755e12-c4eb-e0c2-cd56-c5c9b4bb6fb2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Watcher resource and agents / Configuration and setup",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/ac0b0d85-26ca-1608-5c3e-d48dc13eb4ae",
+    "name": "ac0b0d85-26ca-1608-5c3e-d48dc13eb4ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Watcher resource and agents / Disabling Network Watcher",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/ee22c06b-31cd-a169-0695-9d5e22e22adb",
+    "name": "ee22c06b-31cd-a169-0695-9d5e22e22adb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Watcher resource and agents / Issues with extension or agent - Linux",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/8d966310-d09c-f6b2-1ad0-00863dad7b51",
+    "name": "8d966310-d09c-f6b2-1ad0-00863dad7b51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Watcher resource and agents / Issues with extension or agent - Windows",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/f30d7eb5-cc99-87e5-3cd8-765d8f898a6c",
+    "name": "f30d7eb5-cc99-87e5-3cd8-765d8f898a6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Packet Capture / Cannot retrieve packet capture",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/ccd7cc1a-dd02-89e4-5c98-3104baf0e415",
+    "name": "ccd7cc1a-dd02-89e4-5c98-3104baf0e415",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Packet Capture / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/ca548343-d53f-df85-9c9c-020f75271805",
+    "name": "ca548343-d53f-df85-9c9c-020f75271805",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Topology (classic)",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/a49b4a9b-4a4d-e3ce-744d-4982e821db9c",
+    "name": "a49b4a9b-4a4d-e3ce-744d-4982e821db9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Analytics / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/d90278a0-b6d0-4b4a-ba86-48e7ea380ddf",
+    "name": "d90278a0-b6d0-4b4a-ba86-48e7ea380ddf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Analytics / Data is not populating",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/1ac7425d-a307-4280-c1e2-c3d60cebde37",
+    "name": "1ac7425d-a307-4280-c1e2-c3d60cebde37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Analytics / Disabling Traffic Analytics",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/39d7c9ae-0c07-9456-0b84-08013b429edf",
+    "name": "39d7c9ae-0c07-9456-0b84-08013b429edf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Analytics / Malicious IP questions",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/0e7d2f7a-c703-942e-a028-cce4ffff679d",
+    "name": "0e7d2f7a-c703-942e-a028-cce4ffff679d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Analytics / Other",
+    "id": "/providers/Microsoft.Support/services/29297681-a8c0-eaa9-341f-f72630a5b9c3/problemClassifications/38466d8d-b285-f4e0-4828-492ad70e3b8b",
+    "name": "38466d8d-b285-f4e0-4828-492ad70e3b8b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Cannot onboard customer",
+    "id": "/providers/Microsoft.Support/services/b0882e3d-d09c-ca61-725b-b5d318365454/problemClassifications/c6a13e6e-9227-23b7-f3e6-83ca114d5659",
+    "name": "c6a13e6e-9227-23b7-f3e6-83ca114d5659",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot view, access, manage delegated resources",
+    "id": "/providers/Microsoft.Support/services/b0882e3d-d09c-ca61-725b-b5d318365454/problemClassifications/02aec9c7-431f-adb8-ee6f-ee7af8b7bf26",
+    "name": "02aec9c7-431f-adb8-ee6f-ee7af8b7bf26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/b0882e3d-d09c-ca61-725b-b5d318365454/problemClassifications/94638f59-95dd-91d3-b301-93439a202ce4",
+    "name": "94638f59-95dd-91d3-b301-93439a202ce4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to delegate resources",
+    "id": "/providers/Microsoft.Support/services/b0882e3d-d09c-ca61-725b-b5d318365454/problemClassifications/0ae92c46-c05e-9fd8-aefc-6c9b75508907",
+    "name": "0ae92c46-c05e-9fd8-aefc-6c9b75508907",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to see customers or partners",
+    "id": "/providers/Microsoft.Support/services/b0882e3d-d09c-ca61-725b-b5d318365454/problemClassifications/45a98899-615b-2ad7-90a3-4a6fd2f2836a",
+    "name": "45a98899-615b-2ad7-90a3-4a6fd2f2836a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

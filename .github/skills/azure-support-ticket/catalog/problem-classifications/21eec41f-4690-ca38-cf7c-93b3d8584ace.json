@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Performance / Cache node not performing as expected.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/5b9972f9-88f2-cfa6-7477-dd83ebfa0d84",
+    "name": "5b9972f9-88f2-cfa6-7477-dd83ebfa0d84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Configured client to use DHCP server, not downloading.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/308743a7-5744-5c91-fa92-20d60cc681b9",
+    "name": "308743a7-5744-5c91-fa92-20d60cc681b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Configured clients, not serving content.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/8469d137-b64a-d7d0-7f9f-8a9d832c7ed9",
+    "name": "8469d137-b64a-d7d0-7f9f-8a9d832c7ed9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Provisioned cache node, local download test failing.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/398b97a8-f003-4166-7150-e78912b82939",
+    "name": "398b97a8-f003-4166-7150-e78912b82939",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning / Changed proxy configuration, not taking effect.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/948fc391-2813-512d-327a-36000faeda00",
+    "name": "948fc391-2813-512d-327a-36000faeda00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning / Provisioned MCC for the first time, not working.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/c19bc445-7888-0261-a438-69b77b584e49",
+    "name": "c19bc445-7888-0261-a438-69b77b584e49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning / Trouble with initial configuration and provisioning.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/3dbefb23-9c14-bfe3-7cc3-59fbbbafec96",
+    "name": "3dbefb23-9c14-bfe3-7cc3-59fbbbafec96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning / Trouble with prerequisites (e.g., local runtime account) to install MCC on Windows.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/8592886a-2ce0-54c2-9757-91bdee667dcc",
+    "name": "8592886a-2ce0-54c2-9757-91bdee667dcc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Can't see cache node metrics in the portal.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/1af6daf6-fbf1-ebd9-86cc-a63500d1eecb",
+    "name": "1af6daf6-fbf1-ebd9-86cc-a63500d1eecb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Can't tell if MCC is being used.",
+    "id": "/providers/Microsoft.Support/services/21eec41f-4690-ca38-cf7c-93b3d8584ace/problemClassifications/0c55b5cc-f7ce-65ac-4a6f-4ee5e9180503",
+    "name": "0c55b5cc-f7ce-65ac-4a6f-4ee5e9180503",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

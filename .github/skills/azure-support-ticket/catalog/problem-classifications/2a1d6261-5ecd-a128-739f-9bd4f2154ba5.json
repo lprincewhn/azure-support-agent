@@ -1,0 +1,224 @@
+[
+  {
+    "displayName": "Configuration and setup / Configure caching",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/1d595b2d-b24b-aed4-bda2-a174808dbb08",
+    "name": "1d595b2d-b24b-aed4-bda2-a174808dbb08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure Certificates",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/cb1e0e16-a21e-44b7-f4ae-06255e29c5bb",
+    "name": "cb1e0e16-a21e-44b7-f4ae-06255e29c5bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure Compression",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/c95e7195-d2bb-854e-1009-260aad76fac9",
+    "name": "c95e7195-d2bb-854e-1009-260aad76fac9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure Cookies-based session affinity",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/70d4353b-dafd-9daf-44a2-de7649ecafaa",
+    "name": "70d4353b-dafd-9daf-44a2-de7649ecafaa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure domains",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/e1e62d92-c6e1-c6c4-e0d4-4d2b984dc270",
+    "name": "e1e62d92-c6e1-c6c4-e0d4-4d2b984dc270",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure health probes",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/f1297d82-7236-c511-875c-3581de7b2299",
+    "name": "f1297d82-7236-c511-875c-3581de7b2299",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure mTLS",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/35e2eacc-0037-31e9-a022-c946f191293b",
+    "name": "35e2eacc-0037-31e9-a022-c946f191293b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure Origin or Origin Groups",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/e9576f81-6282-f7fb-f591-75d55ab8e3dd",
+    "name": "e9576f81-6282-f7fb-f591-75d55ab8e3dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure routing",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/d66a6911-a4f4-9745-31ce-f6c96f417586",
+    "name": "d66a6911-a4f4-9745-31ce-f6c96f417586",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure Secret Management",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/3784f51a-1642-e0d3-18b3-15220843fcbb",
+    "name": "3784f51a-1642-e0d3-18b3-15220843fcbb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure TLS policy",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/7e5348f1-a1b5-3588-a528-6455de348935",
+    "name": "7e5348f1-a1b5-3588-a528-6455de348935",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Other",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/15d5a4ef-42ff-5219-1046-66758634ad53",
+    "name": "15d5a4ef-42ff-5219-1046-66758634ad53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / Configure custom error response",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/e96d1b7d-274d-29aa-56c3-7c4290474224",
+    "name": "e96d1b7d-274d-29aa-56c3-7c4290474224",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / Configure routing rules",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/b604c565-49d7-3f51-4fb1-56c0e68b22c1",
+    "name": "b604c565-49d7-3f51-4fb1-56c0e68b22c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / Header Actions",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/895232a8-6031-1823-6ee4-ad04faadc38b",
+    "name": "895232a8-6031-1823-6ee4-ad04faadc38b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / Signed URL",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/3bee9d70-02ee-351d-2641-4a5e2d5bdd7b",
+    "name": "3bee9d70-02ee-351d-2641-4a5e2d5bdd7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / URL path-based routing",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/40a2de7e-9866-849b-39b3-b096947ef193",
+    "name": "40a2de7e-9866-849b-39b3-b096947ef193",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / URL Rewrite",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/4b9242f9-94b4-71e3-563b-8f3bb4d682b5",
+    "name": "4b9242f9-94b4-71e3-563b-8f3bb4d682b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / 4xx and 5xx errors",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/2c9d4e5b-183f-af1f-9b18-eba350d9c033",
+    "name": "2c9d4e5b-183f-af1f-9b18-eba350d9c033",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Other",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/e7fdd57c-db93-3542-41d2-7327dc75c21a",
+    "name": "e7fdd57c-db93-3542-41d2-7327dc75c21a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics, Logs, Analytics / Analytics",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/31aeb666-46a3-a8ef-94c2-886e44ed57b3",
+    "name": "31aeb666-46a3-a8ef-94c2-886e44ed57b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics, Logs, Analytics / Logs",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/2d4eecdc-49c8-265f-7148-5ae9f2468ec1",
+    "name": "2d4eecdc-49c8-265f-7148-5ae9f2468ec1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics, Logs, Analytics / Metrics",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/e10b8916-055b-c026-7500-ee6c8198cf15",
+    "name": "e10b8916-055b-c026-7500-ee6c8198cf15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Buffering while streaming",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/d8763c84-9405-bc3d-8482-42c56bbf664b",
+    "name": "d8763c84-9405-bc3d-8482-42c56bbf664b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / CDN Analytics",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/88ef4a51-3042-5555-63a1-f9b56802ab04",
+    "name": "88ef4a51-3042-5555-63a1-f9b56802ab04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / CDN does not cache content",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/43ccc452-923f-5256-f8f6-c3bb2531fa9c",
+    "name": "43ccc452-923f-5256-f8f6-c3bb2531fa9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / CDN URL does not respond",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/340e12eb-43ad-8d34-40b4-124c6c64b855",
+    "name": "340e12eb-43ad-8d34-40b4-124c6c64b855",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Failover performance",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/f71c0d29-e150-0e5e-b414-fb43615ea8ea",
+    "name": "f71c0d29-e150-0e5e-b414-fb43615ea8ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / File does not update",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/a255af84-9d61-bc9b-fdf2-e25e39e57ab6",
+    "name": "a255af84-9d61-bc9b-fdf2-e25e39e57ab6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Latency or Throughput performance",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/c0dfff91-c7a8-1924-ce15-172874be597c",
+    "name": "c0dfff91-c7a8-1924-ce15-172874be597c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Low-definition streaming",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/1b64eb24-c767-3a3d-347e-4ad00abb7782",
+    "name": "1b64eb24-c767-3a3d-347e-4ad00abb7782",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Other",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/3b35d0a6-470c-93ad-f587-a51049d0137c",
+    "name": "3b35d0a6-470c-93ad-f587-a51049d0137c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Slow transfer",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/743f8a57-8ba4-9958-86e1-386474f3f3a9",
+    "name": "743f8a57-8ba4-9958-86e1-386474f3f3a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Routing / Capacity based load balancing",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/db404303-af3d-c289-303b-7b4c55f5a6fd",
+    "name": "db404303-af3d-c289-303b-7b4c55f5a6fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Routing / Priority based load balancing",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/3268afee-91e7-839b-2f8a-3a654396da2d",
+    "name": "3268afee-91e7-839b-2f8a-3a654396da2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Routing / Session Affinity",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/e0accb7a-92e5-e69b-3d92-ea2d55bbc6ae",
+    "name": "e0accb7a-92e5-e69b-3d92-ea2d55bbc6ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Routing / URL Rewrite",
+    "id": "/providers/Microsoft.Support/services/2a1d6261-5ecd-a128-739f-9bd4f2154ba5/problemClassifications/6d601a82-6830-bb82-fef1-0ea8868f9c05",
+    "name": "6d601a82-6830-bb82-fef1-0ea8868f9c05",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "displayName": "Configuration and Setup / ACI stalls during creation",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/c60f7d25-8527-92aa-3a3f-6dccf6558102",
+    "name": "c60f7d25-8527-92aa-3a3f-6dccf6558102",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Cannot access metrics, logs, or events",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/db7bfbfb-6da6-d785-aa01-514e869d113d",
+    "name": "db7bfbfb-6da6-d785-aa01-514e869d113d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Managed Identity Integration",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/251c259a-5d65-e310-0800-a55b81eed1cf",
+    "name": "251c259a-5d65-e310-0800-a55b81eed1cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Unable to deploy Confidential Containers on ACI",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/7abf8749-7a86-3af0-301c-612200eef560",
+    "name": "7abf8749-7a86-3af0-301c-612200eef560",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Unable to deploy Linux ACI",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/8e95a918-0b7b-b8d6-697f-7aa21e199cb0",
+    "name": "8e95a918-0b7b-b8d6-697f-7aa21e199cb0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Unable to deploy Spot Containers on ACI",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/6528a99c-f60a-4edb-acb3-30b967cdae47",
+    "name": "6528a99c-f60a-4edb-acb3-30b967cdae47",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Unable to deploy Windows ACI",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/4948ca48-68c9-74b7-c74a-73133f75c9ef",
+    "name": "4948ca48-68c9-74b7-c74a-73133f75c9ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Volume Mount integration",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/9c3c0e99-7b37-fdcf-f3f1-441e1d555026",
+    "name": "9c3c0e99-7b37-fdcf-f3f1-441e1d555026",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Network connectivity problems",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/a3e2f6d1-77d2-8a21-7edd-55eca2fc05fb",
+    "name": "a3e2f6d1-77d2-8a21-7edd-55eca2fc05fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Unable to connect to ACI",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/3d8c0ed1-0c16-7f7a-efb4-275df0061f37",
+    "name": "3d8c0ed1-0c16-7f7a-efb4-275df0061f37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / ACI does not start, stop, or restart",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/93ca2a6e-e6b4-995a-a0bc-39703967b2c8",
+    "name": "93ca2a6e-e6b4-995a-a0bc-39703967b2c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cannot change ACI configuration",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/f737c45a-e3e6-1c3b-57b9-9faf0fd6a46e",
+    "name": "f737c45a-e3e6-1c3b-57b9-9faf0fd6a46e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cannot delete ACI",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/299be332-6cd5-23e6-6b87-2d2217d6bc2f",
+    "name": "299be332-6cd5-23e6-6b87-2d2217d6bc2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Standby Pool Configuration",
+    "id": "/providers/Microsoft.Support/services/fd718335-8143-4759-bb14-cf7cff4f585e/problemClassifications/c6dcd286-d896-7416-3a0a-842bf5ecf0de",
+    "name": "c6dcd286-d896-7416-3a0a-842bf5ecf0de",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

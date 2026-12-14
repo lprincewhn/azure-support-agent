@@ -1,0 +1,302 @@
+[
+  {
+    "displayName": "Azure-SSIS (Preview) / How to (Preview)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/89298a15-0f59-4ed9-6d97-df52671d06dd",
+    "name": "89298a15-0f59-4ed9-6d97-df52671d06dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS (Preview) / IR Management - Customized Setup (Preview)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/2e5f5f18-ad92-c842-1b12-f9a685b404d1",
+    "name": "2e5f5f18-ad92-c842-1b12-f9a685b404d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS (Preview) / IR Management - General start and stop (Preview)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/758ea4a3-9eef-35e5-3952-c922d650826a",
+    "name": "758ea4a3-9eef-35e5-3952-c922d650826a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS (Preview) / IR Management - IR join VNet (Preview)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/70230377-25b2-c659-5304-3e524b500a99",
+    "name": "70230377-25b2-c659-5304-3e524b500a99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS (Preview) / Package Execution - Customized Component (Preview)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/732b7276-1fa6-eaf2-e8ef-a0f1ccc28821",
+    "name": "732b7276-1fa6-eaf2-e8ef-a0f1ccc28821",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS (Preview) / Package Execution - Data Connectivity (Preview)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/a85ff90f-4655-39a1-eafc-9d27c5227e59",
+    "name": "a85ff90f-4655-39a1-eafc-9d27c5227e59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS (Preview) / Package Execution - Data Connectivity VNet (Preview)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/60281e9d-feb7-6c42-99f4-1a430dfab425",
+    "name": "60281e9d-feb7-6c42-99f4-1a430dfab425",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure-SSIS (Preview) / Package Execution - Performance (Preview)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/e77e33cf-5aad-e862-2cac-568a2e38c9fb",
+    "name": "e77e33cf-5aad-e862-2cac-568a2e38c9fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectors, Connectivity and Security / 403, authorization, read or write permission errors",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/b8acb8c4-68d8-fda8-4b2a-f43fc5377148",
+    "name": "b8acb8c4-68d8-fda8-4b2a-f43fc5377148",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectors, Connectivity and Security / Authentication Errors",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/047c8a55-42a2-6ab8-2c76-a4623627ea54",
+    "name": "047c8a55-42a2-6ab8-2c76-a4623627ea54",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectors, Connectivity and Security / Cannot connect to source or sink server",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/20738e4f-ae84-8de8-c2e3-60e6aae43dd3",
+    "name": "20738e4f-ae84-8de8-c2e3-60e6aae43dd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectors, Connectivity and Security / Common Data Model",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/17edd030-da8a-7324-b6c1-93a3e7aefa67",
+    "name": "17edd030-da8a-7324-b6c1-93a3e7aefa67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectors, Connectivity and Security / Connector unexpected behaviour or errors",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/4ee19ea9-84a8-9671-4989-77ff35ff6e3d",
+    "name": "4ee19ea9-84a8-9671-4989-77ff35ff6e3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectors, Connectivity and Security / Key Management - Azure Key Vault",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/383991dc-aa90-c1f6-fa36-15712166bddb",
+    "name": "383991dc-aa90-c1f6-fa36-15712166bddb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectors, Connectivity and Security / SQL connectivity errors",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/5dbb02a3-c3d3-b9df-2f3b-398db942515f",
+    "name": "5dbb02a3-c3d3-b9df-2f3b-398db942515f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectors, Connectivity and Security / Timeout errors",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/e95c0a2a-9442-60ae-08ca-b722adf6b340",
+    "name": "e95c0a2a-9442-60ae-08ca-b722adf6b340",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / Copy data tool (Copy Wizard)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/770be220-a3f4-fdf7-1c26-3998b47a3c59",
+    "name": "770be220-a3f4-fdf7-1c26-3998b47a3c59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / Errors or Unexpected results",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/f0dcc2d5-dc7c-a858-ac66-a5132998df24",
+    "name": "f0dcc2d5-dc7c-a858-ac66-a5132998df24",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / Issues reading or writing data",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/f270d235-ca9f-999c-d7eb-fe5099057498",
+    "name": "f270d235-ca9f-999c-d7eb-fe5099057498",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copy Activity / Slow Performance",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/e67727b7-f700-caef-7b4d-8e23366c9475",
+    "name": "e67727b7-f700-caef-7b4d-8e23366c9475",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Flow / Data Flow Activity (in Data Factory Pipeline)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/9d95f77e-9477-c868-95ae-60a0a0a21d8b",
+    "name": "9d95f77e-9477-c868-95ae-60a0a0a21d8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Flow / Data Transformation Issue",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/a830d80c-9128-b87e-ed18-efe6068e54fe",
+    "name": "a830d80c-9128-b87e-ed18-efe6068e54fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Flow / Debugging and Data Preview",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/e1499cff-19b5-7a33-0e9a-1ab97e7d451a",
+    "name": "e1499cff-19b5-7a33-0e9a-1ab97e7d451a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Flow / Performance Issue",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/126d7e3d-9119-57a3-7a84-b4814582ab6b",
+    "name": "126d7e3d-9119-57a3-7a84-b4814582ab6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Flow / Sink Format and Connector Issue",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/4b9c3fc2-7bfd-2ef4-4638-9e9d2329b817",
+    "name": "4b9c3fc2-7bfd-2ef4-4638-9e9d2329b817",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Flow / Source Format and Connector Issue",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/d9a0a1f8-9d07-44da-d751-ba2d1177eb65",
+    "name": "d9a0a1f8-9d07-44da-d751-ba2d1177eb65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration Runtime and Self-Hosted IR / Integration Runtime",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/6dda798b-56eb-b5bc-a494-79206089d9dc",
+    "name": "6dda798b-56eb-b5bc-a494-79206089d9dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration Runtime and Self-Hosted IR / Self-Hosted IR - IR Sharing",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/694ab779-ca44-fcdd-5c21-d8517d681094",
+    "name": "694ab779-ca44-fcdd-5c21-d8517d681094",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration Runtime and Self-Hosted IR / Self-Hosted IR Connectivity",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/705bfd9b-2b73-ae8c-1389-3680a635a180",
+    "name": "705bfd9b-2b73-ae8c-1389-3680a635a180",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration Runtime and Self-Hosted IR / Self-Hosted IR General Failure or Error",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/19c20588-8ba9-7585-d7a2-1a198215ff13",
+    "name": "19c20588-8ba9-7585-d7a2-1a198215ff13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration Runtime and Self-Hosted IR / Self-Hosted IR Setup",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/578114d0-4a99-f6a0-e664-50aa6f5b5f22",
+    "name": "578114d0-4a99-f6a0-e664-50aa6f5b5f22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Activity is stuck in Queued or InProgress",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/614e3630-d287-a455-ec1a-18bd42f0e049",
+    "name": "614e3630-d287-a455-ec1a-18bd42f0e049",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Azure Function, Data Explorer or ML Activities",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/e8513ff3-32fa-c425-82b2-30340774e305",
+    "name": "e8513ff3-32fa-c425-82b2-30340774e305",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Batch Service (Custom Activity)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/f43bf633-cb6b-c5a1-74c4-f79f2be06a20",
+    "name": "f43bf633-cb6b-c5a1-74c4-f79f2be06a20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Data Lake Analytics (U-SQL)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/dd5cc4af-1018-9677-f7c3-ae80379faa43",
+    "name": "dd5cc4af-1018-9677-f7c3-ae80379faa43",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Databricks (Notebook, Jar, Python)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/54d015b6-1b52-0b03-5169-4ef0a4e96787",
+    "name": "54d015b6-1b52-0b03-5169-4ef0a4e96787",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Delete Activity",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/bd86cf9e-492e-f805-4d0a-7804b0f774c1",
+    "name": "bd86cf9e-492e-f805-4d0a-7804b0f774c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / GetMetadata and Lookup",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/ffc34925-6ecb-a862-90bb-ca499635b2a3",
+    "name": "ffc34925-6ecb-a862-90bb-ca499635b2a3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / HDInsight (Hive, MapReduce, Pig, Spark, Streaming)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/fa17be7c-8d0c-0351-b51e-b1618882502c",
+    "name": "fa17be7c-8d0c-0351-b51e-b1618882502c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Iteration and Conditions (Filter, ForEach, If, Until)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/aa5d2677-b0fb-f39a-2b1c-3f3cb25f8d9f",
+    "name": "aa5d2677-b0fb-f39a-2b1c-3f3cb25f8d9f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Stored Procedure",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/3fd1cd97-405f-0566-e00d-0721f97133ad",
+    "name": "3fd1cd97-405f-0566-e00d-0721f97133ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Synapse (Notebook, Spark job, SQL pool stored procedure)",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/c8e46a63-9999-b009-a93b-994be71a4b4a",
+    "name": "c8e46a63-9999-b009-a93b-994be71a4b4a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Validation, Append or Set Variable, Wait Activities",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/5ee20fbe-6712-2ce8-0282-f18c63f336b8",
+    "name": "5ee20fbe-6712-2ce8-0282-f18c63f336b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Activities / Web or Webhook Activity",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/2f85e41b-85f0-dd1e-41ac-ab823f5cd05d",
+    "name": "2f85e41b-85f0-dd1e-41ac-ab823f5cd05d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Operations and Execution / Pipeline Stuck in Progress or Queued",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/5b2138b8-e794-2793-104e-28f195b60883",
+    "name": "5b2138b8-e794-2793-104e-28f195b60883",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pipeline Operations and Execution / Rerun Pipelines",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/e406c45a-4b6d-27d2-c17d-493283d67a5e",
+    "name": "e406c45a-4b6d-27d2-c17d-493283d67a5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / Event Trigger Execution Issue",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/c9ff1fd2-2a7b-7503-4166-82c2ffc8f08c",
+    "name": "c9ff1fd2-2a7b-7503-4166-82c2ffc8f08c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / Execution of Schedule or Tumbling Window Trigger",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/4067e2ec-4905-22a0-cc6a-60cd793199e7",
+    "name": "4067e2ec-4905-22a0-cc6a-60cd793199e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / Unable to Start or Stop trigger",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/dbd69699-75a0-a284-576c-d8b12a13193d",
+    "name": "dbd69699-75a0-a284-576c-d8b12a13193d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Trigger Operations and Execution / Unexpected or Missing run",
+    "id": "/providers/Microsoft.Support/services/b25ffe84-5478-16e3-3427-00fdf5a5cd91/problemClassifications/60bc2684-f6b4-9375-3ae6-daf065bda3a4",
+    "name": "60bc2684-f6b4-9375-3ae6-daf065bda3a4",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

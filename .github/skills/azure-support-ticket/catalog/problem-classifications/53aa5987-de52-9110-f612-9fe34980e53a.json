@@ -1,0 +1,194 @@
+[
+  {
+    "displayName": "Getting access denied errors (Authorization) / Consent Issues",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/3d1c3ebd-2d3d-24a8-89b9-5ef318984ded",
+    "name": "3d1c3ebd-2d3d-24a8-89b9-5ef318984ded",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Getting access denied errors (Authorization) / Flow Not Supported",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/0ba82d6f-f7a1-3cf6-f854-b64157ec11fa",
+    "name": "0ba82d6f-f7a1-3cf6-f854-b64157ec11fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Getting access denied errors (Authorization) / Least Privilge Not Available",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/7e582800-90c7-81a0-3198-55d42a22e870",
+    "name": "7e582800-90c7-81a0-3198-55d42a22e870",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Getting access denied errors (Authorization) / Password Reset Issue",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/651b4927-34ac-998d-0f5c-d70216006e9c",
+    "name": "651b4927-34ac-998d-0f5c-d70216006e9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Getting access denied errors (Authorization) / Permission Issues",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/ba5fbf1f-e847-4360-3bd2-9b24da7a6639",
+    "name": "ba5fbf1f-e847-4360-3bd2-9b24da7a6639",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Getting access denied errors (Authorization) / Policy Exception",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/037bee23-d094-9deb-bf64-60d80a6bc196",
+    "name": "037bee23-d094-9deb-bf64-60d80a6bc196",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Getting access denied errors (Authorization) / Resource Specific Permissions",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/ae52f9cb-b54b-a064-6e2a-5159e92d6bda",
+    "name": "ae52f9cb-b54b-a064-6e2a-5159e92d6bda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft MCP Server for Enterprise / Configuration",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/e34aee7f-eeb8-f011-bbd3-6045bdef3e02",
+    "name": "e34aee7f-eeb8-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft MCP Server for Enterprise / Prompt or API not working as expected",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/e94aee7f-eeb8-f011-bbd3-6045bdef3e02",
+    "name": "e94aee7f-eeb8-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem using Bicep templates to deploy Graph resources",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/12f4381e-a20d-b343-90ae-00a2a4f9db19",
+    "name": "12f4381e-a20d-b343-90ae-00a2a4f9db19",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / 403 Error",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/c7f18413-3f6f-4dec-f936-935f62c6c67f",
+    "name": "c7f18413-3f6f-4dec-f936-935f62c6c67f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / AAD Graph to MS Graph",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/963ef203-d561-c9e1-2e4e-e096ded6a7c1",
+    "name": "963ef203-d561-c9e1-2e4e-e096ded6a7c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Access Denied",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/c8ad72b2-c81d-02b9-3495-86e93a6dd28d",
+    "name": "c8ad72b2-c81d-02b9-3495-86e93a6dd28d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Attribute Related",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/7c693cec-d22c-2c6d-765b-8a3fd74c41d6",
+    "name": "7c693cec-d22c-2c6d-765b-8a3fd74c41d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / BadRequest Error (400)",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/47e745e5-17d0-129e-2a33-1b76070c56cf",
+    "name": "47e745e5-17d0-129e-2a33-1b76070c56cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Change notification",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/e926652d-3aa6-ee90-325f-224e5d346cb1",
+    "name": "e926652d-3aa6-ee90-325f-224e5d346cb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Extension Related",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/86607c34-7d3e-49b0-e2af-2071e5df4a6f",
+    "name": "86607c34-7d3e-49b0-e2af-2071e5df4a6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Gateway Timeout (504)",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/5eda45be-d417-8023-f2f2-19fa09f7d99b",
+    "name": "5eda45be-d417-8023-f2f2-19fa09f7d99b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Incomplete Results",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/172a057f-0e92-c420-6403-e3bbfb7430d3",
+    "name": "172a057f-0e92-c420-6403-e3bbfb7430d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Internal Server Error (500)",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/99b120f8-83b3-262c-198c-4384cf5245e6",
+    "name": "99b120f8-83b3-262c-198c-4384cf5245e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / MS Graph PowerShell",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/da266c1c-f5fb-8e8e-4443-37d7fca3b7a4",
+    "name": "da266c1c-f5fb-8e8e-4443-37d7fca3b7a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / MSOL to MS Graph",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/a156cd3c-b32f-a710-87c6-398f7f072958",
+    "name": "a156cd3c-b32f-a710-87c6-398f7f072958",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Other Query Parameter",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/c2f6a894-7f2e-9052-da4b-e85107eb928b",
+    "name": "c2f6a894-7f2e-9052-da4b-e85107eb928b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Query Parameter - $expand",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/4c6e66a6-43bd-3c09-9c43-2d4091cfe3d5",
+    "name": "4c6e66a6-43bd-3c09-9c43-2d4091cfe3d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Query Parameter - $filter",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/16975fb5-7ae4-e4ab-4e9b-59b52931bdab",
+    "name": "16975fb5-7ae4-e4ab-4e9b-59b52931bdab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Query Parameter - $search",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/fb0793ff-bccd-5bb9-d847-158e08b71a6b",
+    "name": "fb0793ff-bccd-5bb9-d847-158e08b71a6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Service Unavailable",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/01b8d7b7-1165-705b-4095-2d5b4e55bb7a",
+    "name": "01b8d7b7-1165-705b-4095-2d5b4e55bb7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Signin Activity",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/73c07c7a-7cf9-c43a-7172-4359c1630176",
+    "name": "73c07c7a-7cf9-c43a-7172-4359c1630176",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Slow Response",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/61287299-8f04-5978-e26b-9c57dfae5463",
+    "name": "61287299-8f04-5978-e26b-9c57dfae5463",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources / Throttling Error (429)",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/d65bdcda-9cd4-0570-56e3-86fa6ca2a30f",
+    "name": "d65bdcda-9cd4-0570-56e3-86fa6ca2a30f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with using the Graph samples and getting started",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/7c70d616-b923-3c79-4600-24de8174bd99",
+    "name": "7c70d616-b923-3c79-4600-24de8174bd99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with using the Graph SDK - libraries",
+    "id": "/providers/Microsoft.Support/services/53aa5987-de52-9110-f612-9fe34980e53a/problemClassifications/e290e3eb-4c63-63ba-7a96-998b27bbd8ad",
+    "name": "e290e3eb-4c63-63ba-7a96-998b27bbd8ad",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

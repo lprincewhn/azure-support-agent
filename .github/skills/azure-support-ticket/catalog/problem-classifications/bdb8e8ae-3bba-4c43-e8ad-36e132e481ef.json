@@ -1,0 +1,230 @@
+[
+  {
+    "displayName": "I have issues when enabling Guest management for SCVMM Arc VM(s) / Issue when enabling guest management at scale",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/beafdcfc-24e1-dd68-0f04-7a77c0dec633",
+    "name": "beafdcfc-24e1-dd68-0f04-7a77c0dec633",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have issues when enabling Guest management for SCVMM Arc VM(s) / Issue when enabling guest management in an individual VM",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/1df5196e-fcc8-25c5-c1ea-ab986265a642",
+    "name": "1df5196e-fcc8-25c5-c1ea-ab986265a642",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have issues when enabling Guest management for SCVMM Arc VM(s) / Issue when enabling guest management through script",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/143d6c9a-3d36-4a75-69c5-7a988c601c8a",
+    "name": "143d6c9a-3d36-4a75-69c5-7a988c601c8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have problems creating a SCVMM Arc VM in Azure",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/e26265e9-d8e8-04eb-eb8d-5be89692397b",
+    "name": "e26265e9-d8e8-04eb-eb8d-5be89692397b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have problems with Azure Active Directory RBAC settings",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/cf7dc400-4237-609b-36cb-ed9632608251",
+    "name": "cf7dc400-4237-609b-36cb-ed9632608251",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have problems with managing a SCVMM Arc VM in Azure / I cannot create/edit/remove Availability sets",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/cfdc687e-560b-96f9-bb5e-d4c386844a74",
+    "name": "cfdc687e-560b-96f9-bb5e-d4c386844a74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have problems with managing a SCVMM Arc VM in Azure / I cannot create/edit/remove tags or custom properties",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/b519fb57-f9fd-6206-1da5-f9428b30d789",
+    "name": "b519fb57-f9fd-6206-1da5-f9428b30d789",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have problems with managing a SCVMM Arc VM in Azure / I cannot create/update/remove Disk Settings",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/6e1b057a-828d-b50b-1169-d8798f27af6a",
+    "name": "6e1b057a-828d-b50b-1169-d8798f27af6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have problems with managing a SCVMM Arc VM in Azure / I cannot create/update/remove Networking settings",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/50a17e75-cfad-cae4-221e-c30927a64a93",
+    "name": "50a17e75-cfad-cae4-221e-c30927a64a93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have problems with managing a SCVMM Arc VM in Azure / I cannot edit  computer names",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/50651d00-c723-c9b8-387e-7f21fe742f63",
+    "name": "50651d00-c723-c9b8-387e-7f21fe742f63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have problems with managing a SCVMM Arc VM in Azure / I cannot edit VM size",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/ef4670e5-0cea-43fa-23b8-d8f9e96b06bc",
+    "name": "ef4670e5-0cea-43fa-23b8-d8f9e96b06bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I have problems with managing a SCVMM Arc VM in Azure / I cannot start/stop/restart VMs",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/35ae31af-ad57-8ed1-8736-43fa1f03149c",
+    "name": "35ae31af-ad57-8ed1-8736-43fa1f03149c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Arc Appliance run command failed during deployment with an error",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/c2d32978-0b6a-f5b0-53ca-fea9e86c4174",
+    "name": "c2d32978-0b6a-f5b0-53ca-fea9e86c4174",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Error: DeployKVAError - Failed to create ISO for Appliance VM",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/63a526ea-04f9-3a33-4eb7-9d8059e786b4",
+    "name": "63a526ea-04f9-3a33-4eb7-9d8059e786b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Error: KvaTimeoutError - Appliance Deploy timed out",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/09d84e25-b2c8-8630-e4bf-141383407929",
+    "name": "09d84e25-b2c8-8630-e4bf-141383407929",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Error: ValidateKVAError",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/41298ae4-aa18-705e-7efb-8e23f193eb09",
+    "name": "41298ae4-aa18-705e-7efb-8e23f193eb09",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Error: when connecting resource bridge to SCVMM server.",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/329241bc-ba75-5693-8437-f81a5d4d2954",
+    "name": "329241bc-ba75-5693-8437-f81a5d4d2954",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Error: when creating custom location.",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/ccb2ed8c-fcde-ecbc-61de-5ff9a5416725",
+    "name": "ccb2ed8c-fcde-ecbc-61de-5ff9a5416725",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Error: when registering providers",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/c9e91d55-71ba-b89d-f192-5bc71a05e538",
+    "name": "c9e91d55-71ba-b89d-f192-5bc71a05e538",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/bd6d9b28-05ef-2ebf-33c5-9c9dcc3e9983",
+    "name": "bd6d9b28-05ef-2ebf-33c5-9c9dcc3e9983",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Issue specific to placement ratings",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/2ad3af68-ba5a-8d79-88a2-d66a38f2fb69",
+    "name": "2ad3af68-ba5a-8d79-88a2-d66a38f2fb69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Issue with downloading the script",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/612b585c-a855-2748-dc0d-c1319d1d2647",
+    "name": "612b585c-a855-2748-dc0d-c1319d1d2647",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Linux) / Issue with Proxy server configuration",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/c80c8fe0-851e-6d48-fe8e-a42ecba47dde",
+    "name": "c80c8fe0-851e-6d48-fe8e-a42ecba47dde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Arc Appliance run command failed during deployment with an error",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/1cf78823-533f-1533-6d03-4725a87d96a0",
+    "name": "1cf78823-533f-1533-6d03-4725a87d96a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Error: DeployKVAError - Failed to create ISO for Appliance VM",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/5236342e-d7a6-055b-7b6b-60dfc4c306df",
+    "name": "5236342e-d7a6-055b-7b6b-60dfc4c306df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Error: KvaTimeoutError - Appliance Deploy timed out",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/2072d182-8975-fac2-86d6-5759b38a6a48",
+    "name": "2072d182-8975-fac2-86d6-5759b38a6a48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Error: ValidateKVAError",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/b4c3e8c3-1126-f193-239b-a9484619cf95",
+    "name": "b4c3e8c3-1126-f193-239b-a9484619cf95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Error: when connecting resource bridge to SCVMM server.",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/a2cd29e5-806f-1006-e27e-fb7eca2a3546",
+    "name": "a2cd29e5-806f-1006-e27e-fb7eca2a3546",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Error: when creating custom location.",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/13ccd5df-a06c-fd5d-98d8-4b758145a623",
+    "name": "13ccd5df-a06c-fd5d-98d8-4b758145a623",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Error: when registering providers",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/da5e781c-58d3-2a1b-6104-7e25bc0e82f3",
+    "name": "da5e781c-58d3-2a1b-6104-7e25bc0e82f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Issue is not listed above",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/c4cc8b14-a88e-bdf4-e4c3-858e94d890b8",
+    "name": "c4cc8b14-a88e-bdf4-e4c3-858e94d890b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Issue specific to placement ratings",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/37ca1132-a76d-a24d-80f6-8f6298e185fd",
+    "name": "37ca1132-a76d-a24d-80f6-8f6298e185fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Issue with downloading the script",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/18ae34c4-2788-2369-e68a-fde8069a6d76",
+    "name": "18ae34c4-2788-2369-e68a-fde8069a6d76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue when using the onboarding script error (Windows) / Issue with Proxy server configuration",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/802a6e51-50ad-f75e-809e-68469e0a1db1",
+    "name": "802a6e51-50ad-f75e-809e-68469e0a1db1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private clouds in SCVMM resource inventory is not correct.",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/72c74eff-ee52-d9e7-a63f-77d02dbb487d",
+    "name": "72c74eff-ee52-d9e7-a63f-77d02dbb487d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine Templates in SCVMM resource inventory is not correct.",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/72577a67-33af-6509-f95c-e72ea2cd1b8e",
+    "name": "72577a67-33af-6509-f95c-e72ea2cd1b8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machines in SCVMM resource inventory is not correct.",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/2b16c43e-ab8d-e5cd-0885-b0f02805a5b9",
+    "name": "2b16c43e-ab8d-e5cd-0885-b0f02805a5b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Networks in SCVMM resource inventory is not correct.",
+    "id": "/providers/Microsoft.Support/services/bdb8e8ae-3bba-4c43-e8ad-36e132e481ef/problemClassifications/15b373fc-deef-b9a2-fa77-161898d904aa",
+    "name": "15b373fc-deef-b9a2-fa77-161898d904aa",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "displayName": "Cannot access Extended Zone",
+    "id": "/providers/Microsoft.Support/services/241a8d97-9cbe-5533-c147-f9d3f6c5441f/problemClassifications/76380b25-5dbc-4889-c5fa-3808efe81e5d",
+    "name": "76380b25-5dbc-4889-c5fa-3808efe81e5d",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

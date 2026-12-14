@@ -1,0 +1,74 @@
+[
+  {
+    "displayName": "Experiment execution / Agent issues during execution",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/5800388a-cfab-7538-d842-271d5cb21c18",
+    "name": "5800388a-cfab-7538-d842-271d5cb21c18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Experiment execution / Create/Update/Delete an Experiment",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/a1613efd-17d6-6b47-7e10-aa82709a0d26",
+    "name": "a1613efd-17d6-6b47-7e10-aa82709a0d26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Experiment execution / Faults",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/9b0d8afc-5a1b-dd39-5087-343bc4786658",
+    "name": "9b0d8afc-5a1b-dd39-5087-343bc4786658",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Experiment execution / Parameters",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/219765fb-21d8-0085-0e69-8057e4a0e620",
+    "name": "219765fb-21d8-0085-0e69-8057e4a0e620",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Experiment execution / Portal experiment designer",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/29efd1f5-7495-7ae1-697d-2d6f99d87842",
+    "name": "29efd1f5-7495-7ae1-697d-2d6f99d87842",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/a5e9dd16-9fc8-13e1-de72-ff6c9bab3215",
+    "name": "a5e9dd16-9fc8-13e1-de72-ff6c9bab3215",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/3840b12c-c287-f2ab-d9d9-2e3e1ec518c1",
+    "name": "3840b12c-c287-f2ab-d9d9-2e3e1ec518c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Automation",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/95e3bce0-ee57-0c63-8d7e-ae95f7b10511",
+    "name": "95e3bce0-ee57-0c63-8d7e-ae95f7b10511",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Install Agent and VM Extension",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/dfbbb070-cf5c-ae41-58c1-14564ec05d7f",
+    "name": "dfbbb070-cf5c-ae41-58c1-14564ec05d7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Managing resources",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/0ee462a8-17d5-de6a-54f3-64103b1b1627",
+    "name": "0ee462a8-17d5-de6a-54f3-64103b1b1627",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Permissions, security, or Azure policy",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/e2e09062-cd47-9ccd-7eb2-aed7c9e13c04",
+    "name": "e2e09062-cd47-9ccd-7eb2-aed7c9e13c04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Setup and Configuration / Targets and capabilities",
+    "id": "/providers/Microsoft.Support/services/70e113c2-39fd-2640-f1f5-fd5a6beaefa7/problemClassifications/953136fb-2e03-6c93-0820-52277cb789bb",
+    "name": "953136fb-2e03-6c93-0820-52277cb789bb",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

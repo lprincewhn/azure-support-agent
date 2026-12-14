@@ -1,0 +1,476 @@
+[
+  {
+    "displayName": "Application Insights portal experiences / Application Map",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/e48b96f3-0632-a723-d58b-4894150344c7",
+    "name": "e48b96f3-0632-a723-d58b-4894150344c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights portal experiences / End-to-end transaction details and search",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/fe928db7-4e43-ed39-b4b1-302146592229",
+    "name": "fe928db7-4e43-ed39-b4b1-302146592229",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights portal experiences / Failures investigation",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/6b12699b-d5f2-301b-d479-006a486cb33f",
+    "name": "6b12699b-d5f2-301b-d479-006a486cb33f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights portal experiences / Live Metrics",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/42e884b5-d8d7-235c-a66d-f283eb93eaaf",
+    "name": "42e884b5-d8d7-235c-a66d-f283eb93eaaf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights portal experiences / Logs investigation (Kusto queries)",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/1286e83d-94a9-92f8-02c1-1e836a89dbea",
+    "name": "1286e83d-94a9-92f8-02c1-1e836a89dbea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights portal experiences / Metrics investigation",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/161020d4-f8bf-4fe2-e6e7-4d742e39f1fa",
+    "name": "161020d4-f8bf-4fe2-e6e7-4d742e39f1fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights portal experiences / My symptom not listed",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/4d23fc40-a813-ba14-5f33-77520e791be6",
+    "name": "4d23fc40-a813-ba14-5f33-77520e791be6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights portal experiences / Performance investigation",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/b815ae16-be59-3d9e-b386-a201e2d8cf97",
+    "name": "b815ae16-be59-3d9e-b386-a201e2d8cf97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights portal experiences / User behavior analytics",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/898c21ec-65ea-e11d-11aa-b8c6e5666924",
+    "name": "898c21ec-65ea-e11d-11aa-b8c6e5666924",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / Browser telemetry",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/2a625d70-7217-c25b-6b41-60647f70491d",
+    "name": "2a625d70-7217-c25b-6b41-60647f70491d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / Classic SDK to OpenTelemetry migration",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/d55408b2-d01a-c2da-7827-5ebda02c8555",
+    "name": "d55408b2-d01a-c2da-7827-5ebda02c8555",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / Create custom telemetry",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/4cbd85aa-9591-84d6-5748-0023e4ff68e2",
+    "name": "4cbd85aa-9591-84d6-5748-0023e4ff68e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / Filter or modify collected telemetry",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/04c1cf82-cfb1-e31e-3e0b-1395219ea81e",
+    "name": "04c1cf82-cfb1-e31e-3e0b-1395219ea81e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / Getting started",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/50deb52d-48c0-b8b5-92e7-243fd19cf57b",
+    "name": "50deb52d-48c0-b8b5-92e7-243fd19cf57b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / IDE setup (Visual Studio, Maven)",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/3652704d-6f41-4c07-da02-ad36cfd8331b",
+    "name": "3652704d-6f41-4c07-da02-ad36cfd8331b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / Metrics and performance counters",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/b61abe34-84d2-a63f-0ea5-ef5ae0a4b7b9",
+    "name": "b61abe34-84d2-a63f-0ea5-ef5ae0a4b7b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / Multiple Application Insights resources",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/0f679503-81f8-8f38-208a-83b31f8e9ef3",
+    "name": "0f679503-81f8-8f38-208a-83b31f8e9ef3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / My symptom not listed",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/b12c6ee3-5cdb-effa-530a-ae955a066e97",
+    "name": "b12c6ee3-5cdb-effa-530a-ae955a066e97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / Sampling",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/4f238be3-6679-7361-c68f-31721ee06bcd",
+    "name": "4f238be3-6679-7361-c68f-31721ee06bcd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / SDK stats",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/0ce29424-2460-d8b8-23df-6ae1814185f7",
+    "name": "0ce29424-2460-d8b8-23df-6ae1814185f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights setup and customization / Telemetry through proxy or firewall",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/20337a09-e36b-f8cb-9ec4-fd6073953407",
+    "name": "20337a09-e36b-f8cb-9ec4-fd6073953407",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Tests / Alerts and notifications",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/d67a7cea-ae7f-a9dc-1a92-9dc0720a2564",
+    "name": "d67a7cea-ae7f-a9dc-1a92-9dc0720a2564",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Tests / Availability test limits",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/dd8c84f5-f31c-1683-eae4-3d9e90896769",
+    "name": "dd8c84f5-f31c-1683-eae4-3d9e90896769",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Tests / Create or manage availability tests",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/13edc8c4-bdb2-d88b-1d76-70240b640d95",
+    "name": "13edc8c4-bdb2-d88b-1d76-70240b640d95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Tests / Firewall and network",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/c50629c5-3507-e69b-0a56-7a6ea8c4aa9d",
+    "name": "c50629c5-3507-e69b-0a56-7a6ea8c4aa9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Tests / Monitor internal or on-premises sites (TrackAvailability)",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/ce3bc857-95e8-1167-178e-54a916e54fbd",
+    "name": "ce3bc857-95e8-1167-178e-54a916e54fbd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Tests / SLA Report workbook",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/1a649472-d6d2-4522-49aa-a64ca37998b9",
+    "name": "1a649472-d6d2-4522-49aa-a64ca37998b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Tests / SSL certificate monitoring",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/d1917140-1e56-a313-165a-2563bc9fb6c1",
+    "name": "d1917140-1e56-a313-165a-2563bc9fb6c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Tests / Tests show failure, but site is healthy",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/25b3830b-1bee-a00e-ae3f-42780455fb99",
+    "name": "25b3830b-1bee-a00e-ae3f-42780455fb99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability Tests / Tests show success, but site is down",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/9f9665c0-dfc1-35d1-239e-9c4f5d153ca6",
+    "name": "9f9665c0-dfc1-35d1-239e-9c4f5d153ca6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Access and permissions (RBAC)",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/30b504f6-fe78-2645-7313-e5a3f662fe9b",
+    "name": "30b504f6-fe78-2645-7313-e5a3f662fe9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Billing and cost management",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/606b4293-fc12-83b8-e30d-1e6e01211b2b",
+    "name": "606b4293-fc12-83b8-e30d-1e6e01211b2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Daily cap, data retention, service limits",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/69bdb5ea-4fee-2186-e251-c8c37fcad439",
+    "name": "69bdb5ea-4fee-2186-e251-c8c37fcad439",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Deploy or update resources",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/03b80eb3-9d2f-3064-33e2-dc8a960be63d",
+    "name": "03b80eb3-9d2f-3064-33e2-dc8a960be63d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Managed Log Analytics workspaces",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/c67339a8-0251-c2f3-2943-cf39d53f88cf",
+    "name": "c67339a8-0251-c2f3-2943-cf39d53f88cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Move, rename, delete resources",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/8d1abc1a-5405-dece-f4b5-0c3597f77029",
+    "name": "8d1abc1a-5405-dece-f4b5-0c3597f77029",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Network isolation and Private Link (AMPLS)",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/02fb9a9d-e7e5-1bf4-389c-a5a6f1db7f61",
+    "name": "02fb9a9d-e7e5-1bf4-389c-a5a6f1db7f61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Purge telemetry",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/3d9f28d4-3169-a78f-78e4-385e76523c75",
+    "name": "3d9f28d4-3169-a78f-78e4-385e76523c75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Recover deleted resource",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/92df32f7-6d17-1533-07b8-50616a1f178d",
+    "name": "92df32f7-6d17-1533-07b8-50616a1f178d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy or manage Application Insights resources / Secure ingestion with Entra ID",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/33cb9836-5fd5-5831-3735-2f2c1e9d976c",
+    "name": "33cb9836-5fd5-5831-3735-2f2c1e9d976c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecated features / Classic Application Insights retirement",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/d06efbcc-10bb-d1db-0a29-4e041332304c",
+    "name": "d06efbcc-10bb-d1db-0a29-4e041332304c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecated features / Classic availability test retirement",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/36eeb81a-6a65-bea2-433f-748e88239a4d",
+    "name": "36eeb81a-6a65-bea2-433f-748e88239a4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecated features / Data Access API key retirement",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/8d1db14d-198e-d4e2-1d64-acc20dc1c426",
+    "name": "8d1db14d-198e-d4e2-1d64-acc20dc1c426",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecated features / Instrumentation keys retirement",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/5eee86dc-7a22-4615-2b3a-527054998321",
+    "name": "5eee86dc-7a22-4615-2b3a-527054998321",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecated features / Legacy SDK support",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/bd25f63a-dd9d-77b7-817c-e5437ff23b64",
+    "name": "bd25f63a-dd9d-77b7-817c-e5437ff23b64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecated features / Live Metrics API key retirement",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/c6391c73-78cc-3627-b632-6e4ebf70b44a",
+    "name": "c6391c73-78cc-3627-b632-6e4ebf70b44a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecated features / Migrating from App Center to Azure Monitor",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/1ae7679f-c12e-f111-88b4-7c1e526905e6",
+    "name": "1ae7679f-c12e-f111-88b4-7c1e526905e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic settings / Configure diagnostic settings",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/90f71d88-a6d6-41e3-1121-b2617abd6aac",
+    "name": "90f71d88-a6d6-41e3-1121-b2617abd6aac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic settings / Duplicate data after enabling",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/d6fc1d28-6200-f62a-5dcd-00a77271697f",
+    "name": "d6fc1d28-6200-f62a-5dcd-00a77271697f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic settings / No data at export destination",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/7d02bf8d-260c-c1db-052d-e8a36d6f1408",
+    "name": "7d02bf8d-260c-c1db-052d-e8a36d6f1408",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic settings / Recover or backfill exported data",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/fdf4cf00-e739-a64d-35e7-c8a32d7c63a0",
+    "name": "fdf4cf00-e739-a64d-35e7-c8a32d7c63a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations and data access / Azure dashboards",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/1fccec24-004b-f13d-11ee-5ca8184c5d37",
+    "name": "1fccec24-004b-f13d-11ee-5ca8184c5d37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations and data access / Azure Data Explorer (ADX)",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/dc63bd2c-5986-b2ae-70fd-0b4b5fff8b32",
+    "name": "dc63bd2c-5986-b2ae-70fd-0b4b5fff8b32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations and data access / Azure DevOps or GitHub",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/c9f46eab-2c87-8d12-4b50-6473debe4fde",
+    "name": "c9f46eab-2c87-8d12-4b50-6473debe4fde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations and data access / Built-in workbooks",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/14ba1dc2-fb03-34b9-8208-ed8a984ce753",
+    "name": "14ba1dc2-fb03-34b9-8208-ed8a984ce753",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations and data access / Custom workbooks",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/5b11f5ec-f34b-ea6c-1c3d-f73fc160aeb4",
+    "name": "5b11f5ec-f34b-ea6c-1c3d-f73fc160aeb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations and data access / Grafana",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/f8d48730-759d-343f-d3c7-045fdb6e8982",
+    "name": "f8d48730-759d-343f-d3c7-045fdb6e8982",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations and data access / Logic Apps",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/d0356f8e-0b1e-5f1d-6d09-c7e6e1ed6e47",
+    "name": "d0356f8e-0b1e-5f1d-6d09-c7e6e1ed6e47",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations and data access / Power BI",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/4357920f-2967-4dcd-8efb-8d5a2f1c7acc",
+    "name": "4357920f-2967-4dcd-8efb-8d5a2f1c7acc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integrations and data access / REST API access",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/0ef8573a-ee91-4943-0b1a-2ae4ce392e49",
+    "name": "0ef8573a-ee91-4943-0b1a-2ae4ce392e49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / Client IP and geolocation",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/c191b4b7-58a0-44c9-9b95-ed2cd1116eaf",
+    "name": "c191b4b7-58a0-44c9-9b95-ed2cd1116eaf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / Crashes or slowness after enabling",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/39c103ae-4c09-0c23-4a29-b13ad05693f1",
+    "name": "39c103ae-4c09-0c23-4a29-b13ad05693f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / Delayed telemetry",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/5b0b8349-ba1d-1c1f-64fe-33f5847e371a",
+    "name": "5b0b8349-ba1d-1c1f-64fe-33f5847e371a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / Distributed tracing or correlation issues",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/4af6e37f-19a8-3732-8ec4-b61cece4321a",
+    "name": "4af6e37f-19a8-3732-8ec4-b61cece4321a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / Duplicate telemetry",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/ba4b0b92-47cc-12c4-9b65-2b11175f6f48",
+    "name": "ba4b0b92-47cc-12c4-9b65-2b11175f6f48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / High telemetry volume",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/4c53dc83-0067-aea4-953f-8f554c96c203",
+    "name": "4c53dc83-0067-aea4-953f-8f554c96c203",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / Incorrect telemetry values (fields, metrics, counters)",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/1db82dbb-bb4a-1d4b-9a7d-ba9ea4af06a6",
+    "name": "1db82dbb-bb4a-1d4b-9a7d-ba9ea4af06a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / Intermittent telemetry",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/b2a2fa37-13b3-63f7-f84f-2dc57ac95312",
+    "name": "b2a2fa37-13b3-63f7-f84f-2dc57ac95312",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / Missing all telemetry",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/514717b4-9362-b49a-73fc-15900301c543",
+    "name": "514717b4-9362-b49a-73fc-15900301c543",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / Missing telemetry types",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/8ace0683-7fbc-78f3-232c-b2c3df46e896",
+    "name": "8ace0683-7fbc-78f3-232c-b2c3df46e896",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing or incorrect telemetry and performance issues / My symptom not listed",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/4c15efbc-34ba-c374-0b59-cdee37c6c7f0",
+    "name": "4c15efbc-34ba-c374-0b59-cdee37c6c7f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler and Snapshot Debugger / Profiler - Analyzing traces",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/119745e1-7df9-b99b-43cb-9deb843595d6",
+    "name": "119745e1-7df9-b99b-43cb-9deb843595d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler and Snapshot Debugger / Profiler - Configuration or performance impact",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/40e27c64-62ee-6926-0838-0717473785a0",
+    "name": "40e27c64-62ee-6926-0838-0717473785a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler and Snapshot Debugger / Profiler - Traces not collected",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/3b080c7c-d8ee-6165-2edf-073fec57d287",
+    "name": "3b080c7c-d8ee-6165-2edf-073fec57d287",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler and Snapshot Debugger / Snapshot Debugger - Analyzing snapshots",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/1e4b3790-74f3-b400-8b87-8e5c4365853f",
+    "name": "1e4b3790-74f3-b400-8b87-8e5c4365853f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler and Snapshot Debugger / Snapshot Debugger - Configuration or performance impact",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/7327f097-e0c2-83f1-3998-0f0ae30ba5bc",
+    "name": "7327f097-e0c2-83f1-3998-0f0ae30ba5bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Profiler and Snapshot Debugger / Snapshot Debugger - Snapshots not collected",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/789654ec-aeb8-cac8-937c-a8159cb9d151",
+    "name": "789654ec-aeb8-cac8-937c-a8159cb9d151",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Smart Detection and Alerts / Alerts",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/dfc77b79-d4d8-cf1d-c594-ad6fbaa93ad0",
+    "name": "dfc77b79-d4d8-cf1d-c594-ad6fbaa93ad0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Smart Detection and Alerts / Smart Detection",
+    "id": "/providers/Microsoft.Support/services/63df7848-ce1c-06d4-517f-2a62983372c6/problemClassifications/51ce29c6-1828-6ff5-67aa-2d8443ca2ae5",
+    "name": "51ce29c6-1828-6ff5-67aa-2d8443ca2ae5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Installation and configuration / Cache drive path setup issue",
+    "id": "/providers/Microsoft.Support/services/01576e56-6662-d99f-3032-384fd97e95bc/problemClassifications/47ea0a3b-50a4-4d9d-45e8-86e503301bea",
+    "name": "47ea0a3b-50a4-4d9d-45e8-86e503301bea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and configuration / How do I reinstall Microsoft Connected Cache?",
+    "id": "/providers/Microsoft.Support/services/01576e56-6662-d99f-3032-384fd97e95bc/problemClassifications/592678f3-1888-ec47-d2ca-11a1072389b7",
+    "name": "592678f3-1888-ec47-d2ca-11a1072389b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and configuration / I provisioned my Microsoft Connected Cache for the 1st time and it is not starting",
+    "id": "/providers/Microsoft.Support/services/01576e56-6662-d99f-3032-384fd97e95bc/problemClassifications/32f75a16-81b3-cf16-c510-656432150950",
+    "name": "32f75a16-81b3-cf16-c510-656432150950",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and configuration / My prefix count or IP space is showing 0 after configuring BGP",
+    "id": "/providers/Microsoft.Support/services/01576e56-6662-d99f-3032-384fd97e95bc/problemClassifications/ba4a007d-2cf0-8370-11c7-cb95bd066bd0",
+    "name": "ba4a007d-2cf0-8370-11c7-cb95bd066bd0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and configuration / Simple download verification test fails",
+    "id": "/providers/Microsoft.Support/services/01576e56-6662-d99f-3032-384fd97e95bc/problemClassifications/ac9f2d47-fe25-daa1-c1ac-7a78ae0f7b57",
+    "name": "ac9f2d47-fe25-daa1-c1ac-7a78ae0f7b57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / I am seeing 0 hits or no egress from the cache server",
+    "id": "/providers/Microsoft.Support/services/01576e56-6662-d99f-3032-384fd97e95bc/problemClassifications/eba8b1f1-5699-afb0-907d-e8a58b61b62a",
+    "name": "eba8b1f1-5699-afb0-907d-e8a58b61b62a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / My egress appears to be throttled or capped",
+    "id": "/providers/Microsoft.Support/services/01576e56-6662-d99f-3032-384fd97e95bc/problemClassifications/ba44a1e4-9c62-da66-dfa6-2c3eeab712f8",
+    "name": "ba44a1e4-9c62-da66-dfa6-2c3eeab712f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / The portal shows my Microsoft Connected Cache is unhealthy",
+    "id": "/providers/Microsoft.Support/services/01576e56-6662-d99f-3032-384fd97e95bc/problemClassifications/59bf5409-a95b-54db-1bb3-62c084809a05",
+    "name": "59bf5409-a95b-54db-1bb3-62c084809a05",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

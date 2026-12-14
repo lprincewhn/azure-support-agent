@@ -1,0 +1,146 @@
+[
+  {
+    "displayName": "A solution I use is being retired / ContainerLog table retirement",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/9e29ef8b-fe9c-414b-074b-aa067a1bdb9d",
+    "name": "9e29ef8b-fe9c-414b-074b-aa067a1bdb9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "A solution I use is being retired / Custom metric recommended alerts retirement",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/b551ee33-2ea9-ce5c-2551-f27c61db8b92",
+    "name": "b551ee33-2ea9-ce5c-2551-f27c61db8b92",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see data or my data is missing / CPU or Memory charts don’t match what I see in Log Analytics",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/89af66f0-84d0-c049-1cfe-787ff4aa1374",
+    "name": "89af66f0-84d0-c049-1cfe-787ff4aa1374",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see data or my data is missing / Data from private AKS cluster isn't shown",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/7116af63-94c4-9164-b9eb-5a1c16645e28",
+    "name": "7116af63-94c4-9164-b9eb-5a1c16645e28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see data or my data is missing / Missing data in Log Analytics",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/1e08bc12-168c-4dae-35a9-61bacb556d20",
+    "name": "1e08bc12-168c-4dae-35a9-61bacb556d20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see data or my data is missing / Missing Image and Name property values in ContainerLog table",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/16b2dfe7-bde6-c07f-c97e-4458d986505b",
+    "name": "16b2dfe7-bde6-c07f-c97e-4458d986505b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see data or my data is missing / Missing metrics in Grafana chart",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/2e1c00e2-9671-358e-20e1-554b8659fb5b",
+    "name": "2e1c00e2-9671-358e-20e1-554b8659fb5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see data or my data is missing / Performance data is missing on Cluster, Node, or Container tab",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/32939925-0d6a-0a7e-7a47-c2d7980314e6",
+    "name": "32939925-0d6a-0a7e-7a47-c2d7980314e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't see data or my data is missing / Workbook isn't showing any data",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/481b9d2f-1985-d357-f789-60c9cb7e1fd8",
+    "name": "481b9d2f-1985-d357-f789-60c9cb7e1fd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with managing cost of monitoring / I need help optimizing cost and reducing log ingestion",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/2a3cda93-0815-b207-2827-119a13636972",
+    "name": "2a3cda93-0815-b207-2827-119a13636972",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I see an error message or other indication of a problem / Authorization error during onboarding or update operation",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/f2ed8b2e-d718-3ff4-b15e-3933da684e13",
+    "name": "f2ed8b2e-d718-3ff4-b15e-3933da684e13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I see an error message or other indication of a problem / I see an Azure AD error when enabling live log feature",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/4d3fffcd-55f5-1c69-5ac2-0e00da6fa161",
+    "name": "4d3fffcd-55f5-1c69-5ac2-0e00da6fa161",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I see an error message or other indication of a problem / I see Missing Subscription Registration error message",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/a3cec0a7-71f5-8c9a-0210-537ebd6af292",
+    "name": "a3cec0a7-71f5-8c9a-0210-537ebd6af292",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I see an error message or other indication of a problem / My cluster shows 'Not found' status in the monitoring view",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/895172ed-d48b-4fbb-e0fe-0f239887ce67",
+    "name": "895172ed-d48b-4fbb-e0fe-0f239887ce67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue disabling Container Insights",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/652a222d-6978-0d17-ca3f-dd4e269f6f3e",
+    "name": "652a222d-6978-0d17-ca3f-dd4e269f6f3e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue enabling container insights / I am having trouble updating the agent",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/16f7833a-47f7-4bf8-a460-33bc8d73533d",
+    "name": "16f7833a-47f7-4bf8-a460-33bc8d73533d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue enabling container insights / I can't deploy agent to AKS cluster",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/f6053c75-a62d-be8a-6262-e414d3698bfb",
+    "name": "f6053c75-a62d-be8a-6262-e414d3698bfb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue enabling container insights / I can't deploy agent to self-managed k8s cluster on Azure",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/94c09073-45a1-76bd-c4c1-5051f0ca354a",
+    "name": "94c09073-45a1-76bd-c4c1-5051f0ca354a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue enabling container insights / I can't deploy agent to self-managed kubernetes on-prem or non-Azure cloud",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/d797bfe4-fb20-039a-66f3-22f9141d9be3",
+    "name": "d797bfe4-fb20-039a-66f3-22f9141d9be3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue enabling container insights / I need help with opening ports or domains for the agent",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/e9117354-e56f-6072-6a27-a7da3141db70",
+    "name": "e9117354-e56f-6072-6a27-a7da3141db70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue setting-up alerts / I need help with authoring custom alerts query",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/73ef40ee-25f8-d3b4-49ea-f6eb46e4e0eb",
+    "name": "73ef40ee-25f8-d3b4-49ea-f6eb46e4e0eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Prometheus integration / I need help with Prometheus integration",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/3879504b-3d89-959a-3996-beda8dce036e",
+    "name": "3879504b-3d89-959a-3996-beda8dce036e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Prometheus integration / Issue related to Managed Prometheus configuration",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/7ff0df33-f9ee-2388-264d-dea10cf86e81",
+    "name": "7ff0df33-f9ee-2388-264d-dea10cf86e81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues related to multi-tenant container log",
+    "id": "/providers/Microsoft.Support/services/44557205-b0ce-df77-a5b5-5e145323f4a1/problemClassifications/427ba6a0-9521-d89c-3707-344e71fccc4c",
+    "name": "427ba6a0-9521-d89c-3707-344e71fccc4c",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

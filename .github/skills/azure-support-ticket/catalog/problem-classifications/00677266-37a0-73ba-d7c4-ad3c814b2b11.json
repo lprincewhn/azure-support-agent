@@ -1,0 +1,314 @@
+[
+  {
+    "displayName": "Analyze image / Accuracy or quality of results",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/c3b50a7d-2728-ec04-f9e1-654ded6b0a7e",
+    "name": "c3b50a7d-2728-ec04-f9e1-654ded6b0a7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze image / Background removal",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/a53b31ed-857b-5abe-6805-d3c029df39b8",
+    "name": "a53b31ed-857b-5abe-6805-d3c029df39b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze image / Client SDK issues",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/4cda9588-55c1-2f0a-0889-5dd20233dc20",
+    "name": "4cda9588-55c1-2f0a-0889-5dd20233dc20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze image / Dense captions",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/c4981faf-2a59-4814-0110-5945c79e09c9",
+    "name": "c4981faf-2a59-4814-0110-5945c79e09c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze image / Image descriptions",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/171f3819-bf20-bd4d-5c2c-dbf97937d817",
+    "name": "171f3819-bf20-bd4d-5c2c-dbf97937d817",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze image / Image retrieval",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/3dfa17c7-7500-8aa6-54fe-67da397739a5",
+    "name": "3dfa17c7-7500-8aa6-54fe-67da397739a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze image / Input data issues",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/2b1f4003-6769-e5dd-8c77-df3f5ac75623",
+    "name": "2b1f4003-6769-e5dd-8c77-df3f5ac75623",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze image / Object detection",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/e5b7ff1d-f2d1-9eb1-8de1-6355efe6433e",
+    "name": "e5b7ff1d-f2d1-9eb1-8de1-6355efe6433e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Analyze image / Product Recognition",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/d63eaed4-e2b1-69e5-d0c3-5279809f235f",
+    "name": "d63eaed4-e2b1-69e5-d0c3-5279809f235f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 400 Invalid Request",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/490fa384-4ad1-18bf-126b-f43f7d151025",
+    "name": "490fa384-4ad1-18bf-126b-f43f7d151025",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 401 Authentication or key issues",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/8e5bfdfa-7a4c-5e68-8679-2a1c37e15d3f",
+    "name": "8e5bfdfa-7a4c-5e68-8679-2a1c37e15d3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 403 Quota Exceeded",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/da3de803-4249-9295-2d20-2c1965b99957",
+    "name": "da3de803-4249-9295-2d20-2c1965b99957",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 404 Operation Not Found",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/d68b3bee-465c-eada-d5fe-97c240f97033",
+    "name": "d68b3bee-465c-eada-d5fe-97c240f97033",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 408 Timeout errors",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/e0f72d13-979b-6e86-51e5-964da2189178",
+    "name": "e0f72d13-979b-6e86-51e5-964da2189178",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 429 Rate Limit Exceeded",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/9ba0455b-7f90-1e55-2936-7a5c4388606f",
+    "name": "9ba0455b-7f90-1e55-2936-7a5c4388606f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 500 Internal Server Error",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/c4239b30-9c80-9d74-a763-830133494839",
+    "name": "c4239b30-9c80-9d74-a763-830133494839",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 503 Service Unavailable Error",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/05e3cb87-5031-c624-2913-3f19e11a87d1",
+    "name": "05e3cb87-5031-c624-2913-3f19e11a87d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Poor performance",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/5d2650b8-74be-d0cf-df79-2cc3dbdb80a8",
+    "name": "5d2650b8-74be-d0cf-df79-2cc3dbdb80a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Problem related to a region",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/a2ee869b-de5d-eae6-c4fa-a5ca5b6f0cd9",
+    "name": "a2ee869b-de5d-eae6-c4fa-a5ca5b6f0cd9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Service unavailable",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/c5d959cd-917b-77e8-a098-39dc68e29e27",
+    "name": "c5d959cd-917b-77e8-a098-39dc68e29e27",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extract text / Accuracy or quality of results",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/ae7d8109-50f3-5d31-844e-74d1d05ee316",
+    "name": "ae7d8109-50f3-5d31-844e-74d1d05ee316",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extract text / Client SDK issues",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/9dc9173d-762a-065c-1ffc-f11ee5faabaa",
+    "name": "9dc9173d-762a-065c-1ffc-f11ee5faabaa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extract text / Containers",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/77acf75b-a546-cc22-aa1a-024cef365fd4",
+    "name": "77acf75b-a546-cc22-aa1a-024cef365fd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extract text / Demo portal vs API endpoint results",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/d16ed3f2-41b0-b9f8-e65e-0c391d08c5d9",
+    "name": "d16ed3f2-41b0-b9f8-e65e-0c391d08c5d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extract text / Input data issues",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/b2c5ab5f-0cb7-d831-dbba-173182331408",
+    "name": "b2c5ab5f-0cb7-d831-dbba-173182331408",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extract text / OCR",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/2e24c487-91fe-f443-c0aa-b90096a67c7a",
+    "name": "2e24c487-91fe-f443-c0aa-b90096a67c7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extract text / Read API",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/a3e65424-a94b-78bf-5247-a36b70853aaa",
+    "name": "a3e65424-a94b-78bf-5247-a36b70853aaa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extract text / Recognize Text API",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/4009d1fc-9372-e0f5-f359-cbec9c31a0c7",
+    "name": "4009d1fc-9372-e0f5-f359-cbec9c31a0c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / GDPR compliance",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/261ada09-af61-651b-d0eb-ee67d48482f9",
+    "name": "261ada09-af61-651b-d0eb-ee67d48482f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / ISO, HIPAA, PCI and other certification issues",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/a4a74f0b-c381-a567-769c-6d4ceee35b78",
+    "name": "a4a74f0b-c381-a567-769c-6d4ceee35b78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Subscription issues / Quota or transactions per second (TPS) increase",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/ab8b6464-ef21-13a4-51b5-a191295f33b0",
+    "name": "ab8b6464-ef21-13a4-51b5-a191295f33b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Subscription issues / Quota or usage validation",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/6f002e04-8e51-aad0-d2d2-4bf3dfa46922",
+    "name": "6f002e04-8e51-aad0-d2d2-4bf3dfa46922",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Customer Managed Keys",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/bd3b7e21-c4d6-8ef5-81a7-04aa6798cc62",
+    "name": "bd3b7e21-c4d6-8ef5-81a7-04aa6798cc62",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Virtual Network Configuration",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/62a33fdc-978b-0a35-a5e5-fa8ffd19d470",
+    "name": "62a33fdc-978b-0a35-a5e5-fa8ffd19d470",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Spatial Analysis / AI skill output",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/f49a652a-4bb9-23ce-4473-8270cfbdfe3e",
+    "name": "f49a652a-4bb9-23ce-4473-8270cfbdfe3e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Spatial Analysis / Azure Stack Edge machine setup",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/997fa6d5-433b-9e65-3460-e239a25c237b",
+    "name": "997fa6d5-433b-9e65-3460-e239a25c237b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Spatial Analysis / Camera placement and configuration",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/fb58e668-32e6-3d93-7640-00ee727cc5b4",
+    "name": "fb58e668-32e6-3d93-7640-00ee727cc5b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Spatial Analysis / Container deployment",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/235288f0-b30e-f736-5221-0d4b6323680f",
+    "name": "235288f0-b30e-f736-5221-0d4b6323680f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Spatial Analysis / Desktop host machine setup",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/53a92698-a164-8375-253a-070312f502e6",
+    "name": "53a92698-a164-8375-253a-070312f502e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Spatial Analysis / System Health, Logging, and Telemetry",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/7cd25d42-87e8-b2c6-92db-43555e41c55c",
+    "name": "7cd25d42-87e8-b2c6-92db-43555e41c55c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Spatial Analysis / Zone and Line configuration",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/d93ebb65-20bc-93cc-32e0-a09b9213a271",
+    "name": "d93ebb65-20bc-93cc-32e0-a09b9213a271",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Creating a dataset",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/ec338c82-1574-6726-ecc2-c89e2032497f",
+    "name": "ec338c82-1574-6726-ecc2-c89e2032497f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Evaluation / Accuracy of prediction",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/38488f10-9c13-9d62-74be-d4aaf4bbeead",
+    "name": "38488f10-9c13-9d62-74be-d4aaf4bbeead",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Face",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/b52c19f7-ce38-9261-5b79-68ac515e0041",
+    "name": "b52c19f7-ce38-9261-5b79-68ac515e0041",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Image Analysis",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/0d0ce517-f3a8-0563-7200-35c4b570622c",
+    "name": "0d0ce517-f3a8-0563-7200-35c4b570622c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Importing coco files",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/96249521-2b2c-7ef0-ae23-7583bd15d122",
+    "name": "96249521-2b2c-7ef0-ae23-7583bd15d122",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Linking a dataset",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/2a7b7395-c86b-3eea-f82a-ab4fefb417e8",
+    "name": "2a7b7395-c86b-3eea-f82a-ab4fefb417e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / OCR",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/ed52c63c-f25c-bf47-3ef7-4c84bb98c91c",
+    "name": "ed52c63c-f25c-bf47-3ef7-4c84bb98c91c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Setup and Configuration",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/fd191255-73f1-1726-6fdc-fcce75fc2623",
+    "name": "fd191255-73f1-1726-6fdc-fcce75fc2623",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Spatial Analysis",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/55337d1c-7c6e-0abf-59b2-d4c4fc15636d",
+    "name": "55337d1c-7c6e-0abf-59b2-d4c4fc15636d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Training did not complete or failed",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/3867c53d-43db-b70f-5cdd-fd15af07a89a",
+    "name": "3867c53d-43db-b70f-5cdd-fd15af07a89a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Vision Studio / Unable to sign in or unresponsive portal",
+    "id": "/providers/Microsoft.Support/services/00677266-37a0-73ba-d7c4-ad3c814b2b11/problemClassifications/1c1629f6-0920-67ff-0467-097bfaf65c72",
+    "name": "1c1629f6-0920-67ff-0467-097bfaf65c72",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

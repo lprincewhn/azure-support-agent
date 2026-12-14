@@ -1,0 +1,20 @@
+[
+  {
+    "displayName": "Initial service configuration and Onboarding",
+    "id": "/providers/Microsoft.Support/services/66ea76c9-5d31-568e-cf01-919415d2756c/problemClassifications/547ab22f-2c59-7b82-5552-407ea27b6ac5",
+    "name": "547ab22f-2c59-7b82-5552-407ea27b6ac5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing data or incomplete report data",
+    "id": "/providers/Microsoft.Support/services/66ea76c9-5d31-568e-cf01-919415d2756c/problemClassifications/cf08fab3-15c2-6ad0-d851-a025b69f3e00",
+    "name": "cf08fab3-15c2-6ad0-d851-a025b69f3e00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Workbook visualizations and queries",
+    "id": "/providers/Microsoft.Support/services/66ea76c9-5d31-568e-cf01-919415d2756c/problemClassifications/67917bcf-73ad-c1f7-0c49-d79b7c1d9402",
+    "name": "67917bcf-73ad-c1f7-0c49-d79b7c1d9402",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

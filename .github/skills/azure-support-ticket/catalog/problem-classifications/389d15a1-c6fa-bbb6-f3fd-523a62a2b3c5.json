@@ -1,0 +1,2138 @@
+[
+  {
+    "displayName": "Advanced Analytics (IS) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e6e9dc1f-1d23-1ebb-dce6-f79b80974c5a",
+    "name": "e6e9dc1f-1d23-1ebb-dce6-f79b80974c5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advanced Analytics (IS) / Anomaly Detections",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/66f8aacd-8ade-f525-3db4-28d2912eda0d",
+    "name": "66f8aacd-8ade-f525-3db4-28d2912eda0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advanced Analytics (IS) / DeviceTimeline",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/07045ce3-247b-71f0-3ba6-63d1697ec077",
+    "name": "07045ce3-247b-71f0-3ba6-63d1697ec077",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Advanced Analytics (IS) / Scopetags",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/6b6ffcbb-93fa-0a14-8a3f-117631d84361",
+    "name": "6b6ffcbb-93fa-0a14-8a3f-117631d84361",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Configprofiles - Android / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7a39534a-d008-e52b-e649-37c78b32dc7b",
+    "name": "7a39534a-d008-e52b-e649-37c78b32dc7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Configprofiles - Android / ManagedApps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/475e838d-4ac5-e597-8279-a7d89b62a616",
+    "name": "475e838d-4ac5-e597-8279-a7d89b62a616",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Configprofiles - Android / ManagedDevices",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b717d287-6fbb-aa3e-f4fc-cbe32c5f36ee",
+    "name": "b717d287-6fbb-aa3e-f4fc-cbe32c5f36ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Configprofiles - iOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/62270137-10cd-8807-6f55-d2728ccecc66",
+    "name": "62270137-10cd-8807-6f55-d2728ccecc66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Configprofiles - iOS / ManagedApps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/52d26996-f2bc-d385-7906-a8cc4efb7e69",
+    "name": "52d26996-f2bc-d385-7906-a8cc4efb7e69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Configprofiles - iOS / ManagedDevices",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/4da432a0-3c23-4938-fed2-e46bef9bf1d4",
+    "name": "4da432a0-3c23-4938-fed2-e46bef9bf1d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Configprofiles - Windows / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/debf62f8-6353-8d1f-e1e8-fe00518cacff",
+    "name": "debf62f8-6353-8d1f-e1e8-fe00518cacff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Configprofiles - Windows / ManagedApps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/44857c95-2b00-b46d-6153-9179d313fd1c",
+    "name": "44857c95-2b00-b46d-6153-9179d313fd1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "App Configprofiles - Windows / ManagedDevices",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/a1e36422-fd77-4e43-2500-1b1409169503",
+    "name": "a1e36422-fd77-4e43-2500-1b1409169503",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Android / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/82b0b08a-8ead-6607-4b2a-c1809fe6bf58",
+    "name": "82b0b08a-8ead-6607-4b2a-c1809fe6bf58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Android / Android Store",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1e250206-f743-1677-a655-01daa7a36552",
+    "name": "1e250206-f743-1677-a655-01daa7a36552",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Android / EnterpriseSystem",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e7d44535-869c-98e2-246a-7fc31ce08503",
+    "name": "e7d44535-869c-98e2-246a-7fc31ce08503",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Android / LOB",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/6171a65a-4336-383d-e1d9-3df0c2dfe326",
+    "name": "6171a65a-4336-383d-e1d9-3df0c2dfe326",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Android / ManagedGooglePlay",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/6f9e5862-c9cb-620f-e015-93c7735a14fc",
+    "name": "6f9e5862-c9cb-620f-e015-93c7735a14fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Android / WebLink",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/2f5f9197-4a05-0560-ab0c-53c527c507bc",
+    "name": "2f5f9197-4a05-0560-ab0c-53c527c507bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - iOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/66585acc-a4cf-ed23-b56b-c1389491e373",
+    "name": "66585acc-a4cf-ed23-b56b-c1389491e373",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - iOS / Apple Store",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1722c08e-3239-ca6f-1497-57248b66ef82",
+    "name": "1722c08e-3239-ca6f-1497-57248b66ef82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - iOS / LOB",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/80dd06fc-cfa9-5eb8-a60c-59080fc9f35d",
+    "name": "80dd06fc-cfa9-5eb8-a60c-59080fc9f35d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - iOS / VPP",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/453c071e-fa1b-356f-ed6d-2ef51652c705",
+    "name": "453c071e-fa1b-356f-ed6d-2ef51652c705",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - iOS / WebLink",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/bcaea6ac-5298-520e-a2cf-832a0ef14934",
+    "name": "bcaea6ac-5298-520e-a2cf-832a0ef14934",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - MacOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ef138627-7064-47be-33aa-f5b942e167c6",
+    "name": "ef138627-7064-47be-33aa-f5b942e167c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - MacOS / AppConfiguration",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/39ea799f-c1b1-31d5-7617-d50a5f7bdb88",
+    "name": "39ea799f-c1b1-31d5-7617-d50a5f7bdb88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - MacOS / Defender",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ae46a7c7-8d93-89ac-83c3-683aa427965b",
+    "name": "ae46a7c7-8d93-89ac-83c3-683aa427965b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - MacOS / Edge",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/49b67899-f412-a924-fda2-32b8cfbcae78",
+    "name": "49b67899-f412-a924-fda2-32b8cfbcae78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - MacOS / LOB",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ac21989c-398b-48fa-c2c6-8ab89e00ae97",
+    "name": "ac21989c-398b-48fa-c2c6-8ab89e00ae97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - MacOS / MacoS(DMG",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/9dc1d0cf-bcc4-d138-e76f-b59c75a31988",
+    "name": "9dc1d0cf-bcc4-d138-e76f-b59c75a31988",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - MacOS / WebLink",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/658fbebb-ecac-c544-e885-71700738141c",
+    "name": "658fbebb-ecac-c544-e885-71700738141c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Windows / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/52b8e2a8-99e9-9ea6-65d5-951cfe4622c1",
+    "name": "52b8e2a8-99e9-9ea6-65d5-951cfe4622c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Windows / LOB",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e3a6bd79-65e6-7848-3ec3-02da2a827f2b",
+    "name": "e3a6bd79-65e6-7848-3ec3-02da2a827f2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Windows / MSI",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/eebd445e-f765-6172-c738-a92d98c242c6",
+    "name": "eebd445e-f765-6172-c738-a92d98c242c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Windows / Store",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7b083a4b-88f3-f272-3ca7-574eb7d5db6f",
+    "name": "7b083a4b-88f3-f272-3ca7-574eb7d5db6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Windows / Win32",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8ae3cc44-a1c8-76a6-bd52-c1a5f292655a",
+    "name": "8ae3cc44-a1c8-76a6-bd52-c1a5f292655a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "AppDeployment - Windows / Win32 Wrapping",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7f0269a6-c1fd-19c3-ecca-ae97efef56cd",
+    "name": "7f0269a6-c1fd-19c3-ecca-ae97efef56cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Deployment",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/93f32a32-0637-e575-06db-79d2cc51d793",
+    "name": "93f32a32-0637-e575-06db-79d2cc51d793",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e0daca58-573b-931f-6d1e-715aacb43a4c",
+    "name": "e0daca58-573b-931f-6d1e-715aacb43a4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Android / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ac95824a-36e2-5c97-8377-90562ae2127d",
+    "name": "ac95824a-36e2-5c97-8377-90562ae2127d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Android / Conditional Launch",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1ff93b76-f8dd-d360-eafe-254ecfe714a0",
+    "name": "1ff93b76-f8dd-d360-eafe-254ecfe714a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Android / Data transfer from other apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7da4ca6f-f259-895b-e3bf-ec460268d95c",
+    "name": "7da4ca6f-f259-895b-e3bf-ec460268d95c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Android / Data transfer to other apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b8d8c793-518a-f7ed-ac64-937ae8f2def6",
+    "name": "b8d8c793-518a-f7ed-ac64-937ae8f2def6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Android / Encryption",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1d6ef19a-0504-fb82-8be8-72e4cd0d7f50",
+    "name": "1d6ef19a-0504-fb82-8be8-72e4cd0d7f50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Android / Selectively wipe apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e153ae8a-9d02-41f8-f9f4-c2af3c8116d3",
+    "name": "e153ae8a-9d02-41f8-f9f4-c2af3c8116d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Android / Sync Data & Printing",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8a985a9b-68e3-d396-bdc0-8568da7b9c77",
+    "name": "8a985a9b-68e3-d396-bdc0-8568da7b9c77",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Android / Unversal Links",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/9800ccc7-dc75-9ad8-cfc0-213be1fa3484",
+    "name": "9800ccc7-dc75-9ad8-cfc0-213be1fa3484",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - iOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/612af794-78d9-0105-c32f-f7c8610bb59f",
+    "name": "612af794-78d9-0105-c32f-f7c8610bb59f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - iOS / Conditional Launch",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e9f7ea3c-a2ef-69f4-a281-79e10a4d81b8",
+    "name": "e9f7ea3c-a2ef-69f4-a281-79e10a4d81b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - iOS / Data transfer from other apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/63b76880-033b-b3c2-9203-1a23048b05ea",
+    "name": "63b76880-033b-b3c2-9203-1a23048b05ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - iOS / Data transfer to other apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e70e273e-9f28-d17d-4b54-25c59fab8ae1",
+    "name": "e70e273e-9f28-d17d-4b54-25c59fab8ae1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - iOS / Encryption",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c1821584-cb40-a855-d642-324f88be4f22",
+    "name": "c1821584-cb40-a855-d642-324f88be4f22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - iOS / Selectively wipe apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f51d871a-be24-33c3-0194-0c323a65cce5",
+    "name": "f51d871a-be24-33c3-0194-0c323a65cce5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - iOS / Sync Data & Printing",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/3e52ed54-8605-f8bc-8ef9-152de578c36f",
+    "name": "3e52ed54-8605-f8bc-8ef9-152de578c36f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - iOS / Universal Links",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e45a2406-dd0e-8326-bac4-55b6d102f535",
+    "name": "e45a2406-dd0e-8326-bac4-55b6d102f535",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Windows / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/2eac05fa-a318-81f1-6d9a-99a45ef5dda4",
+    "name": "2eac05fa-a318-81f1-6d9a-99a45ef5dda4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Windows / Conditional Launch",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/282872cc-0c3e-13d8-3770-fa64b83c8720",
+    "name": "282872cc-0c3e-13d8-3770-fa64b83c8720",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Windows / Data transfer from other apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5b4bc1fe-e51a-aeba-4794-dae2c86841b0",
+    "name": "5b4bc1fe-e51a-aeba-4794-dae2c86841b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Windows / Data transfer to other apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/4edf374e-6e18-a9f9-e347-a3834ef14011",
+    "name": "4edf374e-6e18-a9f9-e347-a3834ef14011",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Windows / Encryption",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b6198fe4-da89-4df1-3066-5b9f36d94632",
+    "name": "b6198fe4-da89-4df1-3066-5b9f36d94632",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Windows / Saving Files",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5ea1c2aa-fbc5-a7cd-4a44-78836404341d",
+    "name": "5ea1c2aa-fbc5-a7cd-4a44-78836404341d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Windows / Selectively wipe apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/306c7d73-38ce-4bc7-f470-5950d5885940",
+    "name": "306c7d73-38ce-4bc7-f470-5950d5885940",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Windows / Sync Data & Printing",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/39604f24-f72e-9384-bbb9-c5dc3e54de2c",
+    "name": "39604f24-f72e-9384-bbb9-c5dc3e54de2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Protection - Windows / Unversal Links",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/82ac9ce4-d4dc-5e18-4242-cc880cfe74a7",
+    "name": "82ac9ce4-d4dc-5e18-4242-cc880cfe74a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f746715e-1edd-77c6-1f2a-2a5f0616a608",
+    "name": "f746715e-1edd-77c6-1f2a-2a5f0616a608",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / Device Deregistration",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8b35cf56-fd72-c5ec-345c-cb68df6b6889",
+    "name": "8b35cf56-fd72-c5ec-345c-cb68df6b6889",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / DevicePrep",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/fd2370d9-729a-bbfb-cdef-98148915124f",
+    "name": "fd2370d9-729a-bbfb-cdef-98148915124f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / ESP - AccountSetup - Apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/61e7d7d5-4bfb-e925-ee5e-6bb3573dfe5f",
+    "name": "61e7d7d5-4bfb-e925-ee5e-6bb3573dfe5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / ESP - AccountSetup - General",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/800f5d7c-07ee-aefe-b2fc-34e7b5a70a4d",
+    "name": "800f5d7c-07ee-aefe-b2fc-34e7b5a70a4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / ESP - AccountSetup - SecPolicy",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e7b5aac4-de69-f3f3-e0e0-0fd6563c92c4",
+    "name": "e7b5aac4-de69-f3f3-e0e0-0fd6563c92c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / ESP - DeviceSetup - Apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f1c72a84-5c53-b9dd-a1e2-882e2c141767",
+    "name": "f1c72a84-5c53-b9dd-a1e2-882e2c141767",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / ESP - DeviceSetup - General",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/693c3252-34c9-cb9b-5318-89cab3372179",
+    "name": "693c3252-34c9-cb9b-5318-89cab3372179",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / ESP - DeviceSetup - SecPolicy",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1a05c3e8-fbbd-94b4-89d6-e033c1ad9236",
+    "name": "1a05c3e8-fbbd-94b4-89d6-e033c1ad9236",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / ODJ Connector",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/910e7c14-3906-7ff7-aa7c-4753c337b76a",
+    "name": "910e7c14-3906-7ff7-aa7c-4753c337b76a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / Profile Assignment",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c7225a4a-a1d4-a63f-4f0c-23b106d5e504",
+    "name": "c7225a4a-a1d4-a63f-4f0c-23b106d5e504",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Autopilot / Reset",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/00066ae7-c20b-36d2-6ef3-09b502bc856e",
+    "name": "00066ae7-c20b-36d2-6ef3-09b502bc856e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Co-management with Configuration Manager / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b12dc0c0-1f4e-d155-d2d5-c0657bc5636b",
+    "name": "b12dc0c0-1f4e-d155-d2d5-c0657bc5636b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Co-management with Configuration Manager / Prepare Windows devices for co-management",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0400c4a8-36dc-4a0d-233e-7f25bec41137",
+    "name": "0400c4a8-36dc-4a0d-233e-7f25bec41137",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Co-management with Configuration Manager / Switch Configuration Manager workloads to Intune",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0ffcc460-4872-0de0-9faa-6327f0fdd9e9",
+    "name": "0ffcc460-4872-0de0-9faa-6327f0fdd9e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Conditional Access",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/970475e7-fe99-0e9b-2739-ddf33ce81f76",
+    "name": "970475e7-fe99-0e9b-2739-ddf33ce81f76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0e020ede-2e3e-c513-c9bd-056a4260b28b",
+    "name": "0e020ede-2e3e-c513-c9bd-056a4260b28b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7ef42b4c-68d3-9414-d950-355b2cb54437",
+    "name": "7ef42b4c-68d3-9414-d950-355b2cb54437",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Assign profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ee11c6a8-1460-ed25-96f4-06dd596d4998",
+    "name": "ee11c6a8-1460-ed25-96f4-06dd596d4998",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / CloudPKI (IS)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7dd19370-5d84-9529-9bc7-36e7ca6a1c6d",
+    "name": "7dd19370-5d84-9529-9bc7-36e7ca6a1c6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Derived Credentials",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/2c1e61d5-79d4-f24c-21d8-51a565c657ce",
+    "name": "2c1e61d5-79d4-f24c-21d8-51a565c657ce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Device features",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/cd08fe80-67b0-24ea-228a-d34cf7fa65c8",
+    "name": "cd08fe80-67b0-24ea-228a-d34cf7fa65c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Device profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/165214d9-8e3e-cbc7-d752-5b3b5d9e3144",
+    "name": "165214d9-8e3e-cbc7-d752-5b3b5d9e3144",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Device restrictions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/2fde655d-07ba-60cd-dfcf-cc59a019e904",
+    "name": "2fde655d-07ba-60cd-dfcf-cc59a019e904",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Imported PKCS Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8bf30cc5-31ef-c6a0-2b36-334edaa94d4d",
+    "name": "8bf30cc5-31ef-c6a0-2b36-334edaa94d4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Monitor profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b90a9219-0260-29ea-809d-085dd21e8d81",
+    "name": "b90a9219-0260-29ea-809d-085dd21e8d81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / MS Tunnel",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/3a55eccf-5975-c7c0-eb75-06ee3303bc95",
+    "name": "3a55eccf-5975-c7c0-eb75-06ee3303bc95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / PKCS Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/21595a52-3b57-19f1-2455-6442ea53c23f",
+    "name": "21595a52-3b57-19f1-2455-6442ea53c23f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / SCEP Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/bb112be2-12f1-33e1-fe87-ae899bda8900",
+    "name": "bb112be2-12f1-33e1-fe87-ae899bda8900",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Trusted Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5a1a639c-8c4d-f4f9-32aa-3d935e430414",
+    "name": "5a1a639c-8c4d-f4f9-32aa-3d935e430414",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / VPN settings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7cf499bc-0b14-8df0-0609-8eeedbfa3bdf",
+    "name": "7cf499bc-0b14-8df0-0609-8eeedbfa3bdf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Android / Wi-Fi settings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d73a6cc1-d9dc-857b-52d4-8fd5a3d1bbc5",
+    "name": "d73a6cc1-d9dc-857b-52d4-8fd5a3d1bbc5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0145031e-dc12-ebbb-6e43-c9932213f2b1",
+    "name": "0145031e-dc12-ebbb-6e43-c9932213f2b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Assign profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f3290cf3-2e81-86ce-f176-b37aa0fb41c2",
+    "name": "f3290cf3-2e81-86ce-f176-b37aa0fb41c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / CloudPKI (IS)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7fc821d0-5b3d-ddcb-cbe5-c148408d902e",
+    "name": "7fc821d0-5b3d-ddcb-cbe5-c148408d902e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Custom profile",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/864339a7-e1d8-c2ec-5970-23073d0e4066",
+    "name": "864339a7-e1d8-c2ec-5970-23073d0e4066",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Derived Credentials",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7ede848c-c504-7268-c306-afc1328c6c7a",
+    "name": "7ede848c-c504-7268-c306-afc1328c6c7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Device features",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/fbc83e6a-b329-7675-419c-7bed76992fc8",
+    "name": "fbc83e6a-b329-7675-419c-7bed76992fc8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Device profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0f25c2f2-abfa-404b-b675-7e895f5934fd",
+    "name": "0f25c2f2-abfa-404b-b675-7e895f5934fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Device restrictions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/4d62ef4b-37e4-4adf-204d-6ba9322981fb",
+    "name": "4d62ef4b-37e4-4adf-204d-6ba9322981fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Imported PKCS Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ac8cad3c-8735-737f-61a5-c578191b1912",
+    "name": "ac8cad3c-8735-737f-61a5-c578191b1912",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / ios Update Policy",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/85cc1554-8688-b8cf-0de6-fd3d4d8f8498",
+    "name": "85cc1554-8688-b8cf-0de6-fd3d4d8f8498",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Monitor profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/67ed8ba2-c6b2-d419-e5f3-3577273e3925",
+    "name": "67ed8ba2-c6b2-d419-e5f3-3577273e3925",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / MS Tunnel",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/202947de-b8b8-3f16-d3f6-c1d77b02e915",
+    "name": "202947de-b8b8-3f16-d3f6-c1d77b02e915",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / PKCS Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/6f2d1de7-d662-455c-915d-687253901f3f",
+    "name": "6f2d1de7-d662-455c-915d-687253901f3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / SCEP Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5dcc3c55-9ab4-b361-9d57-21d125a79795",
+    "name": "5dcc3c55-9ab4-b361-9d57-21d125a79795",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Trusted Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0048743e-2bec-ac9d-f3a2-ca807e4a93cc",
+    "name": "0048743e-2bec-ac9d-f3a2-ca807e4a93cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / VPN settings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/3bb9be6f-b657-5fca-f044-7910653711bb",
+    "name": "3bb9be6f-b657-5fca-f044-7910653711bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - iOS / Wi-Fi settings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f9ece22b-371f-d612-f75c-69cb1476c4ba",
+    "name": "f9ece22b-371f-d612-f75c-69cb1476c4ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/9f65d6bc-24cb-d1be-20e6-4007710e0274",
+    "name": "9f65d6bc-24cb-d1be-20e6-4007710e0274",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Assign profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/134ba424-97e8-2346-53ba-5797923a065f",
+    "name": "134ba424-97e8-2346-53ba-5797923a065f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / CloudPKI (IS)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b9ace573-9115-6bc3-2827-52b5966ecca6",
+    "name": "b9ace573-9115-6bc3-2827-52b5966ecca6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Custom Profile",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/45627a95-0bad-e791-507b-b3e3c6bfdae3",
+    "name": "45627a95-0bad-e791-507b-b3e3c6bfdae3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Derived Credentials",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b39126d7-fc68-32fb-3cc0-0c274fc32123",
+    "name": "b39126d7-fc68-32fb-3cc0-0c274fc32123",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Device features",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5a48cd02-854d-52d1-04ce-06a2a8e9c9f8",
+    "name": "5a48cd02-854d-52d1-04ce-06a2a8e9c9f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Device profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7bd56d98-c18a-edd3-c50e-ea31408e1281",
+    "name": "7bd56d98-c18a-edd3-c50e-ea31408e1281",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Device restrictions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/14b1c46a-68bc-30ef-5c25-39b8cae5b7a5",
+    "name": "14b1c46a-68bc-30ef-5c25-39b8cae5b7a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Endpoint Protection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/76f96fb7-5bc5-9399-9be6-a36ff440dfec",
+    "name": "76f96fb7-5bc5-9399-9be6-a36ff440dfec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Extensions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/16da7085-93ef-abdf-3c56-872108d19e51",
+    "name": "16da7085-93ef-abdf-3c56-872108d19e51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Monitor profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/46b8dac3-1b4b-3d66-2139-bbf646ce7972",
+    "name": "46b8dac3-1b4b-3d66-2139-bbf646ce7972",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / MS Tunnel",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/3b69cead-74f8-9968-bd2a-c57670bdfbd8",
+    "name": "3b69cead-74f8-9968-bd2a-c57670bdfbd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / PKCS Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b8d3fe52-ce55-c2ba-ec1f-e6b8b5903cb4",
+    "name": "b8d3fe52-ce55-c2ba-ec1f-e6b8b5903cb4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Platform SSO",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/9ada4f3d-641b-aa2e-b9ca-f73d0cde420e",
+    "name": "9ada4f3d-641b-aa2e-b9ca-f73d0cde420e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / SCEP Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/dab19469-e5b2-7b47-81c7-291ee8783316",
+    "name": "dab19469-e5b2-7b47-81c7-291ee8783316",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Scripting",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/fd745827-1a69-3ee7-9e5c-67f236fa5c6a",
+    "name": "fd745827-1a69-3ee7-9e5c-67f236fa5c6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Trusted Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/bdadfdd6-bd83-1ce0-05eb-74c2290d81d2",
+    "name": "bdadfdd6-bd83-1ce0-05eb-74c2290d81d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / VPN settings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/95d18c75-d086-aed6-0564-1907dee6c422",
+    "name": "95d18c75-d086-aed6-0564-1907dee6c422",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Wi-Fi settings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/080ea761-912e-5799-ff1c-fae34fb6c5d8",
+    "name": "080ea761-912e-5799-ff1c-fae34fb6c5d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - MacOS / Wired Network",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8ea8f7b0-f924-389d-1e93-d29302a1ef6f",
+    "name": "8ea8f7b0-f924-389d-1e93-d29302a1ef6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Admin templates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/dfe2da34-8410-c13f-f061-046267644791",
+    "name": "dfe2da34-8410-c13f-f061-046267644791",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/a62b3e75-be7a-e98f-a2e2-4c8547862466",
+    "name": "a62b3e75-be7a-e98f-a2e2-4c8547862466",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Assign profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/25c68c38-45f9-7eec-4a10-23a17554eb1e",
+    "name": "25c68c38-45f9-7eec-4a10-23a17554eb1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / CloudPKI (IS)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/fe8e227c-2297-24e0-cbb3-fb7499a52358",
+    "name": "fe8e227c-2297-24e0-cbb3-fb7499a52358",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Custom",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c18a07e5-9e02-b577-2b1e-3e523c504ee9",
+    "name": "c18a07e5-9e02-b577-2b1e-3e523c504ee9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Delivery Optimization",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/72c4394f-c05e-8227-a174-8b261f04adc6",
+    "name": "72c4394f-c05e-8227-a174-8b261f04adc6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Device profiles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/27f3f7c6-237f-dd27-d346-a95661966169",
+    "name": "27f3f7c6-237f-dd27-d346-a95661966169",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Device restrictions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/edd44f63-89cf-74d3-0338-a3a0fdd7f156",
+    "name": "edd44f63-89cf-74d3-0338-a3a0fdd7f156",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Domain Join",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ce490c94-9e3e-3891-a589-1b5828e98c3d",
+    "name": "ce490c94-9e3e-3891-a589-1b5828e98c3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Edition Upgrade",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/95631781-7cf1-5de7-5b55-2b90df941d28",
+    "name": "95631781-7cf1-5de7-5b55-2b90df941d28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Email",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1e3a0d6e-8a65-2d1a-2568-a70b8cac1ccd",
+    "name": "1e3a0d6e-8a65-2d1a-2568-a70b8cac1ccd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Endpoint Protection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8fa9f41e-cc40-d32c-1026-0f576bda4376",
+    "name": "8fa9f41e-cc40-d32c-1026-0f576bda4376",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Identity Protection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/835009f6-b773-34bf-a441-ddf1bb0fbb34",
+    "name": "835009f6-b773-34bf-a441-ddf1bb0fbb34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Kiosk",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f6c82e7b-66aa-f8b3-66f9-fc8d24fba304",
+    "name": "f6c82e7b-66aa-f8b3-66f9-fc8d24fba304",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / MS Defender",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/bb395a9c-4a97-494d-001d-a0956f7943c3",
+    "name": "bb395a9c-4a97-494d-001d-a0956f7943c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / MS Tunnel",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e2a30598-e3c9-c587-6564-68ebe60415cb",
+    "name": "e2a30598-e3c9-c587-6564-68ebe60415cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / PKCS Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e992e125-429b-e8d3-5774-b948f851085e",
+    "name": "e992e125-429b-e8d3-5774-b948f851085e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Powershell Scripts",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8e0f18ba-a1ba-9ee8-57a7-c64935df8d2c",
+    "name": "8e0f18ba-a1ba-9ee8-57a7-c64935df8d2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Properties Catalog",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8f905780-7f66-a4f2-e43b-e162fb333b79",
+    "name": "8f905780-7f66-a4f2-e43b-e162fb333b79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / SCEP Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c9add245-5452-2714-72f8-59541a088a4e",
+    "name": "c9add245-5452-2714-72f8-59541a088a4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Secure Assessment",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b3bb0425-45b7-223f-2f01-de812889d6db",
+    "name": "b3bb0425-45b7-223f-2f01-de812889d6db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Settings Catalog",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8d6f6218-cabc-a8b8-6e5d-8a7e6b495b41",
+    "name": "8d6f6218-cabc-a8b8-6e5d-8a7e6b495b41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Trusted Certificates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/270ef6d0-e549-2824-f6e7-fd87028b3434",
+    "name": "270ef6d0-e549-2824-f6e7-fd87028b3434",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Updates - Drivers",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/079ec5ef-150e-b520-56fb-ebc676e9fd2b",
+    "name": "079ec5ef-150e-b520-56fb-ebc676e9fd2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Updates - Feature",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1697fdfd-5383-c28a-6eb4-fcd9a0739229",
+    "name": "1697fdfd-5383-c28a-6eb4-fcd9a0739229",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Updates - Quality",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/029c8ab3-4bd4-3df0-e5fd-eea24f2304a0",
+    "name": "029c8ab3-4bd4-3df0-e5fd-eea24f2304a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / VPN settings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d362c7b5-8eac-6128-b6c7-5c1b403048d0",
+    "name": "d362c7b5-8eac-6128-b6c7-5c1b403048d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Devices - Windows / Wi-Fi settings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/47a88a85-d84e-a704-0591-15e9026eea1c",
+    "name": "47a88a85-d84e-a704-0591-15e9026eea1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Copilot",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/582d5d66-3521-9a82-dfdf-df1dbda1c74c",
+    "name": "582d5d66-3521-9a82-dfdf-df1dbda1c74c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Develop and Customize - Android / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b3ce3afc-f9a4-a8b6-d301-c0fe55e68291",
+    "name": "b3ce3afc-f9a4-a8b6-d301-c0fe55e68291",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Develop and Customize - Android / Intune App SDK",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5459a93c-8b75-aba9-b8d5-8df93db68a0c",
+    "name": "5459a93c-8b75-aba9-b8d5-8df93db68a0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Develop and Customize - Android / Intune Graph API",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f28e6301-5f7a-1320-c72d-65ef9bdc6270",
+    "name": "f28e6301-5f7a-1320-c72d-65ef9bdc6270",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Develop and Customize - Android / Prepare LOB apps for app protection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/6d75a0d1-8a76-c417-5173-adea29ce5682",
+    "name": "6d75a0d1-8a76-c417-5173-adea29ce5682",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Develop and Customize - iOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c58f27fb-d1ee-1f70-ca5e-120f28c534c6",
+    "name": "c58f27fb-d1ee-1f70-ca5e-120f28c534c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Develop and Customize - iOS / Intune App SDK",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/dd0c8c20-ba68-50d6-e734-95a68cd121ee",
+    "name": "dd0c8c20-ba68-50d6-e734-95a68cd121ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Develop and Customize - iOS / Prepare LOB apps for app protection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/18c331c1-f91c-6435-54a7-ef1a29512aaa",
+    "name": "18c331c1-f91c-6435-54a7-ef1a29512aaa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Develop and Customize - iOS / Wrapping Apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b177e363-4303-37d2-9e9b-9bd68f973525",
+    "name": "b177e363-4303-37d2-9e9b-9bd68f973525",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Develop and Customize / Microsoft Graph Device Management (Intune)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/2ce48e9f-ae81-d90b-de18-e4c2b1368427",
+    "name": "2ce48e9f-ae81-d90b-de18-e4c2b1368427",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions (Generic)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c6e38ace-c448-4941-2c43-c7e10284a934",
+    "name": "c6e38ace-c448-4941-2c43-c7e10284a934",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Android / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ba7806c7-2c44-868d-a308-a661afbac9e1",
+    "name": "ba7806c7-2c44-868d-a308-a661afbac9e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Android / Device inventory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/a47a6feb-c26d-6748-549f-bd5484a924a8",
+    "name": "a47a6feb-c26d-6748-549f-bd5484a924a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Android / Locate lost  device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e5d28253-4687-0517-be90-c25c90f5b37d",
+    "name": "e5d28253-4687-0517-be90-c25c90f5b37d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Android / Lock device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/73874ebd-cea8-3dc0-f2a8-4494fa1bc06c",
+    "name": "73874ebd-cea8-3dc0-f2a8-4494fa1bc06c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Android / Remote control (TeamViewer)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0458472a-66d3-8da8-5547-5b97ef2f6e58",
+    "name": "0458472a-66d3-8da8-5547-5b97ef2f6e58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Android / Remove devices",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/031afa28-4a4f-9203-0c4c-608795c9405d",
+    "name": "031afa28-4a4f-9203-0c4c-608795c9405d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Android / Reset passcode",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/83011739-f48f-09d8-3078-88c3d7ff55a1",
+    "name": "83011739-f48f-09d8-3078-88c3d7ff55a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Android / Restart device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/cbd34cba-7a79-99b6-6789-1dbed82d1f31",
+    "name": "cbd34cba-7a79-99b6-6789-1dbed82d1f31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Android / Synchronize device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/85708f2e-7d9a-2c8f-1fae-10c98276385a",
+    "name": "85708f2e-7d9a-2c8f-1fae-10c98276385a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/2effffe3-1a0f-014a-40ed-eb6033a4b4ba",
+    "name": "2effffe3-1a0f-014a-40ed-eb6033a4b4ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Bypass activation lock",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/50864ae5-564f-1b65-be7f-c3aa6340274e",
+    "name": "50864ae5-564f-1b65-be7f-c3aa6340274e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Device inventory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d5f8e659-b164-255b-5dd8-7a91a9824bc3",
+    "name": "d5f8e659-b164-255b-5dd8-7a91a9824bc3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Enable iOS lost mode",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/de77434b-b53f-ec4f-7bf9-302f45111a92",
+    "name": "de77434b-b53f-ec4f-7bf9-302f45111a92",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Locate lost  device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1fa2a07c-b907-8e42-39d8-4c94833ad16b",
+    "name": "1fa2a07c-b907-8e42-39d8-4c94833ad16b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Lock device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/11b40a16-a9f3-90cb-dfca-e35e7db8634f",
+    "name": "11b40a16-a9f3-90cb-dfca-e35e7db8634f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Log out current user",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/00da1194-e74f-3168-2878-b489ef65afc7",
+    "name": "00da1194-e74f-3168-2878-b489ef65afc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Remote control (TeamViewer)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0c17e271-cf3f-896f-3398-eb0b5a477ef7",
+    "name": "0c17e271-cf3f-896f-3398-eb0b5a477ef7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Remove devices",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5c59e333-4313-f4ff-9257-a03040350c08",
+    "name": "5c59e333-4313-f4ff-9257-a03040350c08",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Remove user",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/19902d45-772d-d68f-923d-53ca0504c3e5",
+    "name": "19902d45-772d-d68f-923d-53ca0504c3e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Reset passcode",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d5333643-ca9a-da44-5e84-4aec081a2b4d",
+    "name": "d5333643-ca9a-da44-5e84-4aec081a2b4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Restart device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d5509770-5c4e-819c-3ab0-5c50c2e8e6be",
+    "name": "d5509770-5c4e-819c-3ab0-5c50c2e8e6be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - iOS / Synchronize device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/25b05fe4-1517-3ca3-9d0e-5180629eb405",
+    "name": "25b05fe4-1517-3ca3-9d0e-5180629eb405",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/821cb8e1-c796-e8d6-c1bd-a84f37ccc36b",
+    "name": "821cb8e1-c796-e8d6-c1bd-a84f37ccc36b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Autopilot Reset",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e865cdf6-88f5-901a-d14b-92c665a75eed",
+    "name": "e865cdf6-88f5-901a-d14b-92c665a75eed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Delete Devices",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/58af0f4a-909f-6397-e126-7862c8346bed",
+    "name": "58af0f4a-909f-6397-e126-7862c8346bed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Device inventory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/afc9a848-3a6c-570c-b262-e446d5738d49",
+    "name": "afc9a848-3a6c-570c-b262-e446d5738d49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Locate lost iOS device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/38407177-3c69-b93e-3c69-faaf3d66a96d",
+    "name": "38407177-3c69-b93e-3c69-faaf3d66a96d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Lock device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/72bbb664-c116-ed9a-58d6-2752ce35948f",
+    "name": "72bbb664-c116-ed9a-58d6-2752ce35948f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Manage Windows Fresh Start",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d012aa65-5bc9-cb5b-8280-cfde8efc9dd7",
+    "name": "d012aa65-5bc9-cb5b-8280-cfde8efc9dd7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Remote control (TeamViewer)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/16057d3c-e193-6f9e-1a1a-9f809025ac0e",
+    "name": "16057d3c-e193-6f9e-1a1a-9f809025ac0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Reset passcode",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/37e6a308-9b34-dcaf-9ad2-c8d772c64809",
+    "name": "37e6a308-9b34-dcaf-9ad2-c8d772c64809",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Restart device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/2dfb15de-4b62-c801-57ea-1390c2ff0945",
+    "name": "2dfb15de-4b62-c801-57ea-1390c2ff0945",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Retire Device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/357ae687-6b9f-154a-2f4e-5b02a00bfc6e",
+    "name": "357ae687-6b9f-154a-2f4e-5b02a00bfc6e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Sync",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c83a65b1-d599-cd77-a3cd-730444fbf8f9",
+    "name": "c83a65b1-d599-cd77-a3cd-730444fbf8f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Synchronize device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8cae6e87-45fd-7967-e903-74355444e502",
+    "name": "8cae6e87-45fd-7967-e903-74355444e502",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Windows PIN reset",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/572ac9b5-7eca-c4b0-761c-f2d99c41c3e2",
+    "name": "572ac9b5-7eca-c4b0-761c-f2d99c41c3e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Actions - Windows / Wipe Device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/717c7ff4-61c7-d036-314f-ea5ee17145d3",
+    "name": "717c7ff4-61c7-d036-314f-ea5ee17145d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Compliance / Actions for noncompliance",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/a26a6f02-8cc8-e808-d14c-9476fa30ac70",
+    "name": "a26a6f02-8cc8-e808-d14c-9476fa30ac70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Compliance / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/38b2acb4-1b6d-d4c5-54fa-faf58bcc6b9f",
+    "name": "38b2acb4-1b6d-d4c5-54fa-faf58bcc6b9f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Compliance / Compliance Issue - Android",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ccc09793-5f39-500b-b350-9c251fb9bdd3",
+    "name": "ccc09793-5f39-500b-b350-9c251fb9bdd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Compliance / Compliance Issue - iOS",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/30dda81c-a4ea-18a3-f862-d6713e477b50",
+    "name": "30dda81c-a4ea-18a3-f862-d6713e477b50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Compliance / Compliance Issue - Windows",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ec688be0-bb77-1b10-4acb-5b2f81c37fd3",
+    "name": "ec688be0-bb77-1b10-4acb-5b2f81c37fd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Compliance / Monitor device compliance",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/894ac2be-9269-14b3-d9e8-0d1aaa2aed38",
+    "name": "894ac2be-9269-14b3-d9e8-0d1aaa2aed38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Compliance / Notifications",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/65f61782-c335-c137-3406-8e34b353e96f",
+    "name": "65f61782-c335-c137-3406-8e34b353e96f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Compliance / RetireNonCompliant Devices",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/3914286c-901d-3e07-2d0a-fbddef1c1c89",
+    "name": "3914286c-901d-3e07-2d0a-fbddef1c1c89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Endpoint Analytics / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1d21f865-e3e7-6dbc-488e-9742f9a64762",
+    "name": "1d21f865-e3e7-6dbc-488e-9742f9a64762",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Endpoint Analytics / Reporting",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/547c6d69-b2a7-32fb-0ea8-a668e641aef1",
+    "name": "547c6d69-b2a7-32fb-0ea8-a668e641aef1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Endpoint Analytics / Setup",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d43e7deb-bec4-fbca-6186-f694b4eab2df",
+    "name": "d43e7deb-bec4-fbca-6186-f694b4eab2df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Linux) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/bfc1cedb-11b5-f011-bbd2-6045bdd4833d",
+    "name": "bfc1cedb-11b5-f011-bbd2-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Linux) / AntiVirus",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/575f13b5-8d40-25db-c3a9-1ffb5fcaedaa",
+    "name": "575f13b5-8d40-25db-c3a9-1ffb5fcaedaa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Linux) / EndpointDetection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e040e019-4605-d250-42f6-2116f47b5bd2",
+    "name": "e040e019-4605-d250-42f6-2116f47b5bd2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (macOS) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c3c1cedb-11b5-f011-bbd2-6045bdd4833d",
+    "name": "c3c1cedb-11b5-f011-bbd2-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (macOS) / AntiVirus",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f6ec606b-ff28-5b8f-4146-7b2aa9caaf85",
+    "name": "f6ec606b-ff28-5b8f-4146-7b2aa9caaf85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (macOS) / DiskEncryption",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/4bf84547-02c8-981c-87ae-823f07bc78ef",
+    "name": "4bf84547-02c8-981c-87ae-823f07bc78ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (macOS) / EndpointDetection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c5c1cedb-11b5-f011-bbd2-6045bdd4833d",
+    "name": "c5c1cedb-11b5-f011-bbd2-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (macOS) / Firewall",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/4cfc3578-83dd-8955-50eb-02e666743e50",
+    "name": "4cfc3578-83dd-8955-50eb-02e666743e50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / Account Protection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/be9150e6-d439-cbee-3867-5e0cc3319d98",
+    "name": "be9150e6-d439-cbee-3867-5e0cc3319d98",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c1c1cedb-11b5-f011-bbd2-6045bdd4833d",
+    "name": "c1c1cedb-11b5-f011-bbd2-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / AntiVirus",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/922f1257-44c7-e175-b67e-5d8ddc8b08a1",
+    "name": "922f1257-44c7-e175-b67e-5d8ddc8b08a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / App Control",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/623941b2-9ab8-ed5d-bf9f-1040f5f7c8f8",
+    "name": "623941b2-9ab8-ed5d-bf9f-1040f5f7c8f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / ASR",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/47aed7cb-3738-b794-80d4-c2ad6d09e77e",
+    "name": "47aed7cb-3738-b794-80d4-c2ad6d09e77e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / DiskEncryption",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/95573ad3-ce99-6bab-aaee-629ccdd7e905",
+    "name": "95573ad3-ce99-6bab-aaee-629ccdd7e905",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / EndpointDetection",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e3c2c15e-9c8f-4d51-5518-47446ee496dc",
+    "name": "e3c2c15e-9c8f-4d51-5518-47446ee496dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / EPM (IS)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f4f5e915-b720-2f1d-62b3-f9f81f0ccc59",
+    "name": "f4f5e915-b720-2f1d-62b3-f9f81f0ccc59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / Firewall",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/3b8786d8-fab8-9a46-3517-2bb6d3debfb5",
+    "name": "3b8786d8-fab8-9a46-3517-2bb6d3debfb5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / LAPS",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/70c7d562-374b-d2b0-ad01-a6d3bfa1e76d",
+    "name": "70c7d562-374b-d2b0-ad01-a6d3bfa1e76d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "EndPointSecurity - (Windows) / Security Baselines",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/29db6d71-ccf7-b0ee-1696-95e3f1afafd8",
+    "name": "29db6d71-ccf7-b0ee-1696-95e3f1afafd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Device",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c6ef1c64-067e-8741-b9b3-0b4c9a1b39b0",
+    "name": "c6ef1c64-067e-8741-b9b3-0b4c9a1b39b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Device - Chrome / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b5356612-f093-cd21-38f8-587d650dcf73",
+    "name": "b5356612-f093-cd21-38f8-587d650dcf73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Device - Windows / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ef1fb0ca-771c-3ef4-c4b3-e6bec35d1e97",
+    "name": "ef1fb0ca-771c-3ef4-c4b3-e6bec35d1e97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Device - Windows / AutoEnrollment",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/21286d3a-65bd-b594-1444-1d837d5ac27d",
+    "name": "21286d3a-65bd-b594-1444-1d837d5ac27d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Device - Windows / Enrollment Restrictions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/cab12bc5-a372-aadf-d86b-77f5f4e29e50",
+    "name": "cab12bc5-a372-aadf-d86b-77f5f4e29e50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Device - Windows / EnrollmentStatusPage",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/4bc41609-bffd-23a2-b42f-a76aed05238e",
+    "name": "4bc41609-bffd-23a2-b42f-a76aed05238e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Device - Windows / HybridJoin",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/07c85402-0d9c-9eaf-fb31-3e28ddf07c71",
+    "name": "07c85402-0d9c-9eaf-fb31-3e28ddf07c71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Device - Windows / MDM only",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/a2f5f3b4-7517-b064-0c8a-c45c80eaaeff",
+    "name": "a2f5f3b4-7517-b064-0c8a-c45c80eaaeff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Android / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8845669d-b5a6-274c-dc56-300f8489e3d2",
+    "name": "8845669d-b5a6-274c-dc56-300f8489e3d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Android / Android  Enterprise - COPE",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/257cbb20-cbee-60dd-a804-f673795b289a",
+    "name": "257cbb20-cbee-60dd-a804-f673795b289a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Android / Android  Enterprise - Dedicated",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e3922151-48ca-2270-856b-1931d8b6f1a7",
+    "name": "e3922151-48ca-2270-856b-1931d8b6f1a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Android / Android  Enterprise - FullyManaged",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/12c01bcc-1caf-7ae3-5a2a-c45e6bf1f38a",
+    "name": "12c01bcc-1caf-7ae3-5a2a-c45e6bf1f38a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Android / Android  Enterprise - WorkProfile",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5fca7aff-a06b-42ad-0b71-dbdf5b64eb64",
+    "name": "5fca7aff-a06b-42ad-0b71-dbdf5b64eb64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Android / Android Device Owner",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1e9a60cb-1092-f875-3dbb-31f96557613c",
+    "name": "1e9a60cb-1092-f875-3dbb-31f96557613c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Android / AOSP",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/73f6cf4d-dd9c-2314-d656-3ef35640503c",
+    "name": "73f6cf4d-dd9c-2314-d656-3ef35640503c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Android / Enrollment Restrictions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/83db4ddb-2864-4de1-2277-b3f72a688cc1",
+    "name": "83db4ddb-2864-4de1-2277-b3f72a688cc1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - iOS / ADE / ABM",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e3f9b710-64db-1eeb-6919-1a177b8cb8ed",
+    "name": "e3f9b710-64db-1eeb-6919-1a177b8cb8ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - iOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8a9b59e4-9781-930c-19ce-40b13876a4ba",
+    "name": "8a9b59e4-9781-930c-19ce-40b13876a4ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - iOS / APNS",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f1b50a86-7569-65f9-9e36-6dfc9fa82aff",
+    "name": "f1b50a86-7569-65f9-9e36-6dfc9fa82aff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - iOS / Enrollment Restrictions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/2ae63d4e-b874-335e-f74f-9a85c2b771f6",
+    "name": "2ae63d4e-b874-335e-f74f-9a85c2b771f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - iOS / Enrollment Type",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/12833315-6594-b3f9-7707-8cb14739e01e",
+    "name": "12833315-6594-b3f9-7707-8cb14739e01e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - iOS / Personal",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/31e02978-acd3-e37d-f0e4-7c5cddcc7ca4",
+    "name": "31e02978-acd3-e37d-f0e4-7c5cddcc7ca4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Linux / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/9d210b0a-cd76-2c1a-ef3b-b8dcfdf3136d",
+    "name": "9d210b0a-cd76-2c1a-ef3b-b8dcfdf3136d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - Linux / Enrollment Restrictions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0dedbc25-e91d-3a12-60e3-bd32452f12a5",
+    "name": "0dedbc25-e91d-3a12-60e3-bd32452f12a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - macOS / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ebe2e0a4-6d67-cfa9-bf90-01105efdf62a",
+    "name": "ebe2e0a4-6d67-cfa9-bf90-01105efdf62a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enroll Devices - macOS / Enrollment Restrictions",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c458a9b6-88c7-b57a-57b0-8ffeb821916c",
+    "name": "c458a9b6-88c7-b57a-57b0-8ffeb821916c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise App Management (IS) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/95280019-38ec-eb3c-d5f4-a1410c1ba599",
+    "name": "95280019-38ec-eb3c-d5f4-a1410c1ba599",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise App Management (IS) / AppCatalog",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e001c0c2-40f9-78c3-2ca7-f0cdb42fd019",
+    "name": "e001c0c2-40f9-78c3-2ca7-f0cdb42fd019",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise App Management (IS) / Packaging",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/74b60f57-ab91-5466-a17d-24f039d3a20e",
+    "name": "74b60f57-ab91-5466-a17d-24f039d3a20e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Enterprise App Management (IS) / Supercedence",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/689a2a67-4bb6-4224-a483-c1b623548cdd",
+    "name": "689a2a67-4bb6-4224-a483-c1b623548cdd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Intune for Education / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ac1dcc5f-5bb7-4ca5-1ee4-05d7b5cd88ab",
+    "name": "ac1dcc5f-5bb7-4ca5-1ee4-05d7b5cd88ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Intune for Education / Applying settings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/592211d9-3528-7ccc-db06-4c85b2e6b3bc",
+    "name": "592211d9-3528-7ccc-db06-4c85b2e6b3bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Intune for Education / Express configuration",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/84767967-4ca1-0662-85f1-9bf7a96dc5b6",
+    "name": "84767967-4ca1-0662-85f1-9bf7a96dc5b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Intune for Education / Managing apps",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e22df84d-b43d-9ff8-a965-e28b6a050ec6",
+    "name": "e22df84d-b43d-9ff8-a965-e28b6a050ec6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Intune for Education / Running reports",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/011a2b80-4fbf-eb28-0645-e48444587f1a",
+    "name": "011a2b80-4fbf-eb28-0645-e48444587f1a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Intune for Education / School data sync",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8cfe7bf7-8f5b-4b81-e3de-ed9aaa36b617",
+    "name": "8cfe7bf7-8f5b-4b81-e3de-ed9aaa36b617",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Intune for Education / Setting up devices",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5274e0d5-ff1a-c564-951a-bb3357809eeb",
+    "name": "5274e0d5-ff1a-c564-951a-bb3357809eeb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Intune for Education / Setting up groups",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/5d705682-8be4-0ac8-ccb8-cf2a291d17aa",
+    "name": "5d705682-8be4-0ac8-ccb8-cf2a291d17aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Intune for Education / Taking tests",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/68f9b227-4210-df12-753b-e10ed233057b",
+    "name": "68f9b227-4210-df12-753b-e10ed233057b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Software Updates / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/49e31d37-c4fe-9a69-d711-1dafd4eccba1",
+    "name": "49e31d37-c4fe-9a69-d711-1dafd4eccba1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Software Updates / iOS update policies",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b35a061f-f1ff-c5e0-1e2b-2c5246f0a442",
+    "name": "b35a061f-f1ff-c5e0-1e2b-2c5246f0a442",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Software Updates / Monitor software updates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/83c19a60-45b8-4715-c0b0-7248b7137914",
+    "name": "83c19a60-45b8-4715-c0b0-7248b7137914",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Software Updates / Windows feature Updates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/608fae11-3038-97a2-f2b1-f85c3b40601e",
+    "name": "608fae11-3038-97a2-f2b1-f85c3b40601e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Software Updates / Windows Quality Updates",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1ed7c360-5d76-a2fb-98e2-3f1a6650e5f1",
+    "name": "1ed7c360-5d76-a2fb-98e2-3f1a6650e5f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage Software Updates / Windows update rings",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0345d167-8ed3-79ad-9916-313473da5c51",
+    "name": "0345d167-8ed3-79ad-9916-313473da5c51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MDM Authority",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c0f0a8e2-1679-0c95-70d2-a098f66fb027",
+    "name": "c0f0a8e2-1679-0c95-70d2-a098f66fb027",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Defender for Endpoint (MDE) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7921274f-b6a5-de7e-bd9a-48133225934f",
+    "name": "7921274f-b6a5-de7e-bd9a-48133225934f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Defender for Endpoint (MDE) / Reporting",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/07b27af1-4282-cdaf-09d7-17824fc06046",
+    "name": "07b27af1-4282-cdaf-09d7-17824fc06046",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Defender for Endpoint (MDE) / Setup",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8246b80a-9795-d1b1-1509-3d55b7ce1fda",
+    "name": "8246b80a-9795-d1b1-1509-3d55b7ce1fda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Tunnel / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/93f9c048-36cd-960c-347d-1b4d9338b740",
+    "name": "93f9c048-36cd-960c-347d-1b4d9338b740",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Tunnel / Reporting",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f574d88a-b1f6-f0f2-d5d2-f21ee9a2393e",
+    "name": "f574d88a-b1f6-f0f2-d5d2-f21ee9a2393e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Tunnel / Setup",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ea30bb84-4ce8-7bc8-d581-2809db736dde",
+    "name": "ea30bb84-4ce8-7bc8-d581-2809db736dde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MS Tunnel MAM - Android (IS) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/3b53f3c6-15c7-91b4-ae28-36acbaea45ee",
+    "name": "3b53f3c6-15c7-91b4-ae28-36acbaea45ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MS Tunnel MAM - Android (IS) / SDK Integration",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/16c119cf-d531-f212-7470-c61661985d0d",
+    "name": "16c119cf-d531-f212-7470-c61661985d0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MS Tunnel MAM - Android (IS) / Setup",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8d93c8d1-9a63-f356-8ab3-742fc4bd5b29",
+    "name": "8d93c8d1-9a63-f356-8ab3-742fc4bd5b29",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MS Tunnel MAM - iOS (IS) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1bb55f39-aa98-4864-bcfc-29fdbecb8d79",
+    "name": "1bb55f39-aa98-4864-bcfc-29fdbecb8d79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MS Tunnel MAM - iOS (IS) / SDK Integration",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0150ae9d-6f46-241e-6350-f20f3a4c9223",
+    "name": "0150ae9d-6f46-241e-6350-f20f3a4c9223",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MS Tunnel MAM - iOS (IS) / Setup",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d46e97da-e9a5-cc5a-237a-7dce4f03b11f",
+    "name": "d46e97da-e9a5-cc5a-237a-7dce4f03b11f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protect Devices / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1ffc629b-c787-3aaf-990a-a9c5a90b9657",
+    "name": "1ffc629b-c787-3aaf-990a-a9c5a90b9657",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protect Devices / Mobile Threat Defense",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/a7a15f16-9822-cf0f-7f4d-dc23e5daca22",
+    "name": "a7a15f16-9822-cf0f-7f4d-dc23e5daca22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protect Devices / Network access control",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b86d27db-da8e-b3ff-a4a9-f60fa0db2b53",
+    "name": "b86d27db-da8e-b3ff-a4a9-f60fa0db2b53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protect Devices / Set up Windows Hello",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/18d0e3a1-6048-bd11-da85-c97a68396e9a",
+    "name": "18d0e3a1-6048-bd11-da85-c97a68396e9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protect Devices / Windows Defender (Quick Scan, Full Scan, Signatures)",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/68a89988-c27c-2e19-6222-3d9deef9f1ac",
+    "name": "68a89988-c27c-2e19-6222-3d9deef9f1ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Android (IS) / AppInstall",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7b138223-8c98-19fa-9608-21714dd03cf5",
+    "name": "7b138223-8c98-19fa-9608-21714dd03cf5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Android (IS) / Connect / Launch",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/3c57d413-7540-7582-a6f5-19e5eb9a9edb",
+    "name": "3c57d413-7540-7582-a6f5-19e5eb9a9edb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Android (IS) / Elevate",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/95832470-9c47-cc6b-ae1b-f8d49628e6ea",
+    "name": "95832470-9c47-cc6b-ae1b-f8d49628e6ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Android (IS) / Licensing",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ddfbb7eb-ab1a-96fc-9cc8-f48544e78814",
+    "name": "ddfbb7eb-ab1a-96fc-9cc8-f48544e78814",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Android (IS) / Reporting",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/3f1accbe-f32c-bf15-5d31-faf436fed5ae",
+    "name": "3f1accbe-f32c-bf15-5d31-faf436fed5ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Android (IS) / Screen Sharing",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/63bdef9c-a2c9-2206-059d-03c8fe2f065e",
+    "name": "63bdef9c-a2c9-2206-059d-03c8fe2f065e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Android (IS) / Setup",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/17f27c3b-5b37-c220-c410-a8b95595bfba",
+    "name": "17f27c3b-5b37-c220-c410-a8b95595bfba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - macOS (IS) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/0cc702df-4fab-5405-8fa8-2936d6e66a65",
+    "name": "0cc702df-4fab-5405-8fa8-2936d6e66a65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - macOS (IS) / AppInstall",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/94286d26-513b-23e5-7ed6-3b37e9843f4e",
+    "name": "94286d26-513b-23e5-7ed6-3b37e9843f4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - macOS (IS) / Connect / Launch",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f741b7db-91bd-784b-95ec-97dcafa0cb63",
+    "name": "f741b7db-91bd-784b-95ec-97dcafa0cb63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - macOS (IS) / Elevate",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7ddbe95e-0194-3e68-f453-485dfd8347c1",
+    "name": "7ddbe95e-0194-3e68-f453-485dfd8347c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - macOS (IS) / Licensing",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/6f6c8eb7-b816-dc18-450d-c2909da6c5ab",
+    "name": "6f6c8eb7-b816-dc18-450d-c2909da6c5ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - macOS (IS) / Reporting",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/2d4270a9-cf0b-fea1-8ea6-3f8bf9b32b1f",
+    "name": "2d4270a9-cf0b-fea1-8ea6-3f8bf9b32b1f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - macOS (IS) / Screen Sharing",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e7218d14-b0f6-ab2b-3153-3f30272c17e4",
+    "name": "e7218d14-b0f6-ab2b-3153-3f30272c17e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - macOS (IS) / Setup",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/fa3e77f5-75ff-692e-ed9f-5d38a7b6c53a",
+    "name": "fa3e77f5-75ff-692e-ed9f-5d38a7b6c53a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Windows (IS) / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/6d6326eb-d340-32d1-fa74-bbf8e9fbe853",
+    "name": "6d6326eb-d340-32d1-fa74-bbf8e9fbe853",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Windows (IS) / AppInstall",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/090ab9af-f9af-9d6d-b3a6-e35630cef1a9",
+    "name": "090ab9af-f9af-9d6d-b3a6-e35630cef1a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Windows (IS) / Connect / Launch",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/4c94f9a7-081d-e22c-90c9-2583efbeed83",
+    "name": "4c94f9a7-081d-e22c-90c9-2583efbeed83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Windows (IS) / Elevate",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/438ec575-916d-0899-366e-4534300ad07a",
+    "name": "438ec575-916d-0899-366e-4534300ad07a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Windows (IS) / Licensing",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ea4f3f8d-0167-aee6-b959-ea587ca2bff1",
+    "name": "ea4f3f8d-0167-aee6-b959-ea587ca2bff1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Windows (IS) / Reporting",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/55473a06-237d-eb62-566a-c90ef6acf9f4",
+    "name": "55473a06-237d-eb62-566a-c90ef6acf9f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Windows (IS) / Screen Sharing",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7dcf20e5-c643-3881-264d-0f0f612297b6",
+    "name": "7dcf20e5-c643-3881-264d-0f0f612297b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Remote Help - Windows (IS) / Setup",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/f01210d5-277d-5c38-c6d3-3209d78e066d",
+    "name": "f01210d5-277d-5c38-c6d3-3209d78e066d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1732073a-2356-2821-2e51-cf9de83981b4",
+    "name": "1732073a-2356-2821-2e51-cf9de83981b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Intune Data Warehouse",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/74827217-99e7-36af-a18e-086f589ae3da",
+    "name": "74827217-99e7-36af-a18e-086f589ae3da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Reporting / Intune reporting",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/02da47f1-4d12-ceee-3ef6-28ce6c524ed1",
+    "name": "02da47f1-4d12-ceee-3ef6-28ce6c524ed1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Access",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d2badd44-4d13-4a1f-78a1-4e09ebed198f",
+    "name": "d2badd44-4d13-4a1f-78a1-4e09ebed198f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Conditional Access / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/b669e119-8d7f-5862-c0a2-0119914abed6",
+    "name": "b669e119-8d7f-5862-c0a2-0119914abed6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Conditional Access / Configure and monitor device compliance",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/555e6be0-6d1c-cdf8-f81d-5fe07074c72c",
+    "name": "555e6be0-6d1c-cdf8-f81d-5fe07074c72c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Conditional Access / Enforce compliance on Macs managed by Jamf Pro",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/9fdc373b-6126-eb28-b1f0-353b53c0bad0",
+    "name": "9fdc373b-6126-eb28-b1f0-353b53c0bad0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / Add groups",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d00c2a12-24d3-fb90-32a9-7b0cc6523e74",
+    "name": "d00c2a12-24d3-fb90-32a9-7b0cc6523e74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / Add users",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/e24c5996-0c8e-aa96-0055-4d336d6cb196",
+    "name": "e24c5996-0c8e-aa96-0055-4d336d6cb196",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / Advisory",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/18bcfa4c-bc9d-aa67-221c-feca8ab8cca4",
+    "name": "18bcfa4c-bc9d-aa67-221c-feca8ab8cca4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / Assign licenses",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/8ad27a11-7051-8f76-6d00-faa0e76e16bc",
+    "name": "8ad27a11-7051-8f76-6d00-faa0e76e16bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / Configure domains",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/037706eb-4f59-121c-4ebd-f4f2d0ef7ce2",
+    "name": "037706eb-4f59-121c-4ebd-f4f2d0ef7ce2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / Integrate Jamf Pro with Intune for Compliance",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/13701f78-42b8-e7cf-750e-c7a30d5e0f5e",
+    "name": "13701f78-42b8-e7cf-750e-c7a30d5e0f5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / MDM authority",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1cb59c3e-4503-cab0-e944-ed445549e298",
+    "name": "1cb59c3e-4503-cab0-e944-ed445549e298",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / Network configuration",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/059c2d51-0061-14c7-670c-5796f4d4643c",
+    "name": "059c2d51-0061-14c7-670c-5796f4d4643c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / Prerequisites",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d1006513-0cf4-2829-cd56-bf168deada56",
+    "name": "d1006513-0cf4-2829-cd56-bf168deada56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Up Intune / Set up administrators and manage roles",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d2ce1896-f8ba-e500-6aa6-15fc6061bf33",
+    "name": "d2ce1896-f8ba-e500-6aa6-15fc6061bf33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / API / SDK",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/373321d4-3d8e-989e-7945-54d2ab4d9985",
+    "name": "373321d4-3d8e-989e-7945-54d2ab4d9985",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Cisco ISE",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/bfd39bc7-6cbc-6c43-a5dc-4d9dd03b2807",
+    "name": "bfd39bc7-6cbc-6c43-a5dc-4d9dd03b2807",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Citrix Netscaler",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/a8f97257-9911-76f9-a338-3140888f7f2c",
+    "name": "a8f97257-9911-76f9-a338-3140888f7f2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Citrix Netscaler Gateway",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ed2da48d-0be6-0e3d-b1f4-c6786861d638",
+    "name": "ed2da48d-0be6-0e3d-b1f4-c6786861d638",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Jamf Pro",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c103775b-8cb8-83e5-cff1-f7158f8ea048",
+    "name": "c103775b-8cb8-83e5-cff1-f7158f8ea048",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Lookout Mobile Endpoint",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/4180dd69-e419-9676-cad0-3b407a5e000e",
+    "name": "4180dd69-e419-9676-cad0-3b407a5e000e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / MobileIron",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/1918006e-4fda-1444-988c-0d5cda4d88eb",
+    "name": "1918006e-4fda-1444-988c-0d5cda4d88eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Partner Compliance",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/78241739-7845-21d9-a6c7-6b81664698cb",
+    "name": "78241739-7845-21d9-a6c7-6b81664698cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Platform SSO",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/7d4dff65-6939-e2ac-97c7-fe7852954eba",
+    "name": "7d4dff65-6939-e2ac-97c7-fe7852954eba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Saaswedo",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/6a3ea339-88d7-7b58-db63-7f159cdbd055",
+    "name": "6a3ea339-88d7-7b58-db63-7f159cdbd055",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Sandblast Mobile",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/ed3a8af6-2e30-1e83-9f3d-63c34426f904",
+    "name": "ed3a8af6-2e30-1e83-9f3d-63c34426f904",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / SEP Mobile",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/d9115b01-5956-eb91-3b31-c3a571024f74",
+    "name": "d9115b01-5956-eb91-3b31-c3a571024f74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Sign in to Intune",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/c225c794-4a7e-38e1-5cc7-eea01a33466c",
+    "name": "c225c794-4a7e-38e1-5cc7-eea01a33466c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Third Party Integration / Zebra MX",
+    "id": "/providers/Microsoft.Support/services/389d15a1-c6fa-bbb6-f3fd-523a62a2b3c5/problemClassifications/221db275-61e7-0269-68fc-b5a01e6f18cc",
+    "name": "221db275-61e7-0269-68fc-b5a01e6f18cc",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

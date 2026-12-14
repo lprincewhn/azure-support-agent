@@ -1,0 +1,14 @@
+[
+  {
+    "displayName": "Issues setting up Storage Discovery workspace",
+    "id": "/providers/Microsoft.Support/services/51ae87cd-eac0-46f6-def2-a9a2311a9b1e/problemClassifications/8048e3a9-a8e9-c2ff-756f-7fe473e617c2",
+    "name": "8048e3a9-a8e9-c2ff-756f-7fe473e617c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with reports - Missing or Incorrect information",
+    "id": "/providers/Microsoft.Support/services/51ae87cd-eac0-46f6-def2-a9a2311a9b1e/problemClassifications/f1f9e1fe-1b63-ea58-64ea-e847080f59e7",
+    "name": "f1f9e1fe-1b63-ea58-64ea-e847080f59e7",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

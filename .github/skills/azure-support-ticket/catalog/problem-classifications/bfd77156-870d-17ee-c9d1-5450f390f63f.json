@@ -1,0 +1,272 @@
+[
+  {
+    "displayName": "Azure service integration / I have issue using SignalR together with Azure Functions",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/5c6c9f76-3cb9-8226-dcd2-e6211542ebfc",
+    "name": "5c6c9f76-3cb9-8226-dcd2-e6211542ebfc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure service integration / I have issue using SignalR together with Event Grid",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/f6d32a44-c7fb-ac4f-014b-8bb4f23decd2",
+    "name": "f6d32a44-c7fb-ac4f-014b-8bb4f23decd2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure service integration / I have issue using SignalR together with Web App",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/dfd7f27e-64a9-902e-29ab-f4e01d2c38e7",
+    "name": "dfd7f27e-64a9-902e-29ab-f4e01d2c38e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure service integration / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/7a71f455-0462-c1b1-a16d-dfe0b9acab34",
+    "name": "7a71f455-0462-c1b1-a16d-dfe0b9acab34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I cannot delete SignalR resource",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/136bbea4-d8f8-542a-4926-384f2af6f4a7",
+    "name": "136bbea4-d8f8-542a-4926-384f2af6f4a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue creating SignalR resource",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/548380f2-b3d7-acfe-05a7-05b777c203a6",
+    "name": "548380f2-b3d7-acfe-05a7-05b777c203a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue restarting SignalR resource",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/8589a5a5-636a-a003-3f80-46a6e86e5abf",
+    "name": "8589a5a5-636a-a003-3f80-46a6e86e5abf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue scaling SignalR resource",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/2a2e0822-2136-c49c-e992-5f9931e5c2d8",
+    "name": "2a2e0822-2136-c49c-e992-5f9931e5c2d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue with access key and connection string",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/5164eef1-605e-4696-3067-38188469aca8",
+    "name": "5164eef1-605e-4696-3067-38188469aca8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue with CORS setting",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/069c6e4b-e583-4f2a-93a9-0e731ece5821",
+    "name": "069c6e4b-e583-4f2a-93a9-0e731ece5821",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue with service mode",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/e7e7b269-0d45-5e6a-11af-3c3609db4cdd",
+    "name": "e7e7b269-0d45-5e6a-11af-3c3609db4cdd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/66224494-023c-a9ca-244d-05f4952db8f2",
+    "name": "66224494-023c-a9ca-244d-05f4952db8f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I cannot connect to SignalR resource",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/bad96bd8-6636-5dc1-2583-2f621b8e6a4c",
+    "name": "bad96bd8-6636-5dc1-2583-2f621b8e6a4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I cannot get connection events on app server",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/137809b6-648d-82e1-5209-7a66f9aec4b5",
+    "name": "137809b6-648d-82e1-5209-7a66f9aec4b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I cannot send or receive messages",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/b4f5b097-523e-c25f-10ff-20ac8e510390",
+    "name": "b4f5b097-523e-c25f-10ff-20ac8e510390",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I experience latency",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/e7042c29-3e4c-7408-30f5-efe6ddebe160",
+    "name": "e7042c29-3e4c-7408-30f5-efe6ddebe160",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I have issue with client-server authentication",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/2507fe12-5c24-5d4a-929c-c61f56bebd73",
+    "name": "2507fe12-5c24-5d4a-929c-c61f56bebd73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / Messages received are not in correct order",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/2af176c1-dd8a-faae-d720-cab0ce0cf6cc",
+    "name": "2af176c1-dd8a-faae-d720-cab0ce0cf6cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / My connections drop unexpectedly",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/61909b69-d026-08c3-a0fe-9971f9f389d5",
+    "name": "61909b69-d026-08c3-a0fe-9971f9f389d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/71fc4e95-7e34-46e7-2d0a-25729f488a0e",
+    "name": "71fc4e95-7e34-46e7-2d0a-25729f488a0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see client connection disconnected with error",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/8d26dffb-4c53-f351-6431-1e6391f7ef40",
+    "name": "8d26dffb-4c53-f351-6431-1e6391f7ef40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see HTTP 400 error",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/34a50d89-fc9c-cf59-1a62-c086f0014915",
+    "name": "34a50d89-fc9c-cf59-1a62-c086f0014915",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see HTTP 401 error",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/11e3c2aa-db6d-316d-34aa-c86bced98419",
+    "name": "11e3c2aa-db6d-316d-34aa-c86bced98419",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see HTTP 404 error",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/85e58166-f826-6814-c618-0fbdf850bf3f",
+    "name": "85e58166-f826-6814-c618-0fbdf850bf3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see HTTP 429 error",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/6a20ca22-a0d2-eaec-4ab7-2c3561eb9be0",
+    "name": "6a20ca22-a0d2-eaec-4ab7-2c3561eb9be0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see server SDK throw exception",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/1c728a19-0232-0b6e-6388-e5a61c3cb01e",
+    "name": "1c728a19-0232-0b6e-6388-e5a61c3cb01e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/c95de7b7-a8fa-a6b3-adf2-27ea3dcafad3",
+    "name": "c95de7b7-a8fa-a6b3-adf2-27ea3dcafad3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / I have question on client for a particular platform or programming language",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/0c018cc2-f15c-4444-47a3-556c8fedef02",
+    "name": "0c018cc2-f15c-4444-47a3-556c8fedef02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / I have question on message delivery",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/7d83a3d3-198e-7668-6e1e-1bf31eaa52e5",
+    "name": "7d83a3d3-198e-7668-6e1e-1bf31eaa52e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / I have question on performance and capacity",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/8b835963-71bd-b20b-b9c8-c56bae4fccd3",
+    "name": "8b835963-71bd-b20b-b9c8-c56bae4fccd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / I have question on pricing",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/40fb3771-27de-b86f-9ab3-94f35bd46003",
+    "name": "40fb3771-27de-b86f-9ab3-94f35bd46003",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / I need to find some best practice guidance",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/5975e640-3fd1-f1cc-0c0f-e5adf91369e8",
+    "name": "5975e640-3fd1-f1cc-0c0f-e5adf91369e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/236505f6-d5e2-70aa-d99a-3e585ef13b18",
+    "name": "236505f6-d5e2-70aa-d99a-3e585ef13b18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics / I am seeing unexpected metrics of SignalR resource",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/a3f06679-176e-b7d1-d5f9-c3c00f6dfe66",
+    "name": "a3f06679-176e-b7d1-d5f9-c3c00f6dfe66",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics / I have issue getting metrics of SignalR resource",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/b3fd14e6-b894-faf6-086f-02d211e52e32",
+    "name": "b3fd14e6-b894-faf6-086f-02d211e52e32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/a2d15493-f7ef-b904-61b8-bad6ea82c9cb",
+    "name": "a2d15493-f7ef-b904-61b8-bad6ea82c9cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / I encounter authentication issues when using REST API",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/988c1bb0-a5be-dcc7-054b-3ac4a57b663a",
+    "name": "988c1bb0-a5be-dcc7-054b-3ac4a57b663a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / I encounter errors when calling REST API",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/e181bc61-f9a1-cec5-8cf0-0999ddfd4eb6",
+    "name": "e181bc61-f9a1-cec5-8cf0-0999ddfd4eb6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / I encounter performance issue with REST API",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/21391b7a-0d80-7a95-1456-cb2145f86a46",
+    "name": "21391b7a-0d80-7a95-1456-cb2145f86a46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/802e6222-ec78-bba9-a456-ba5407caff46",
+    "name": "802e6222-ec78-bba9-a456-ba5407caff46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK / I have issues using multiple endpoints",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/66978ac5-ab06-d581-e48a-2924ea243be7",
+    "name": "66978ac5-ab06-d581-e48a-2924ea243be7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK / I have issues with logging",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/80d0be68-e74b-6545-17cd-0c45048524e3",
+    "name": "80d0be68-e74b-6545-17cd-0c45048524e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK / I have issues with management SDK",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/64c5b5d8-8a0a-e98e-f3bc-82ebef73945b",
+    "name": "64c5b5d8-8a0a-e98e-f3bc-82ebef73945b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK / I see unexpected exceptions thrown from SDK",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/9598c97c-a183-caec-6181-5ca4b6ff2530",
+    "name": "9598c97c-a183-caec-6181-5ca4b6ff2530",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/bfd77156-870d-17ee-c9d1-5450f390f63f/problemClassifications/079792a2-cf50-3e6e-d76d-1ec73461d467",
+    "name": "079792a2-cf50-3e6e-d76d-1ec73461d467",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

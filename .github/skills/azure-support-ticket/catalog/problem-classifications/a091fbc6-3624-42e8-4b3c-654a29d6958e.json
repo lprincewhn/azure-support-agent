@@ -1,0 +1,176 @@
+[
+  {
+    "displayName": "Data Box - Data copy and validation / 'Prepare to ship' is slow",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/20721a25-3cad-dbd0-8e55-6ef6bdbaf9b5",
+    "name": "20721a25-3cad-dbd0-8e55-6ef6bdbaf9b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Data copy and validation / Can't access the NFS shares",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/d104b424-095f-c5a8-735f-8b5eec38cb88",
+    "name": "d104b424-095f-c5a8-735f-8b5eec38cb88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Data copy and validation / Can't access the SMB shares",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/9080d83c-4c7b-1554-a203-31e80edb3a24",
+    "name": "9080d83c-4c7b-1554-a203-31e80edb3a24",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Data copy and validation / Can't download the list of files copied to the device",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/aed23860-68c5-0968-64fe-fcc4431dd9ba",
+    "name": "aed23860-68c5-0968-64fe-fcc4431dd9ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Data copy and validation / Can't use the device, only 'Prepare to ship' is available",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/1627e4ef-2c7d-7bc6-d1ab-89df599f5f82",
+    "name": "1627e4ef-2c7d-7bc6-d1ab-89df599f5f82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Data copy and validation / Copy is slow",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/2bd589dc-ad99-f95c-20bb-36732b697300",
+    "name": "2bd589dc-ad99-f95c-20bb-36732b697300",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Data copy and validation / Device is noisy",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/c3db556a-eddd-81f2-88f8-418247f50a42",
+    "name": "c3db556a-eddd-81f2-88f8-418247f50a42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Data copy and validation / Issue with exported data",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/5bc887f2-8dfc-b1a2-df3c-d7a11c8dc95b",
+    "name": "5bc887f2-8dfc-b1a2-df3c-d7a11c8dc95b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Data copy and validation / The device reboots continually or is unresponsive",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/34c1a19e-274c-5e28-13f3-59ac74e9fcad",
+    "name": "34c1a19e-274c-5e28-13f3-59ac74e9fcad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Encryption / Order is halted due to customer managed key error",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/b8583da1-75dd-bfc0-3529-6efa8fafb074",
+    "name": "b8583da1-75dd-bfc0-3529-6efa8fafb074",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Setup and configuration / Can't configure network for my Data Box",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/58c27a90-ef6c-52ca-ea12-d2167468ee3e",
+    "name": "58c27a90-ef6c-52ca-ea12-d2167468ee3e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Setup and configuration / Can't unlock the Data Box",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/7f579f35-2595-9ff7-2bcf-31099d400c3f",
+    "name": "7f579f35-2595-9ff7-2bcf-31099d400c3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Setup and configuration / My Data Box doesn't power up",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/3ecd5b7b-e928-03c6-e96b-f0cd682ea56a",
+    "name": "3ecd5b7b-e928-03c6-e96b-f0cd682ea56a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box - Setup and configuration / The e-Ink display has an issue",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/d02f3780-4360-fe5c-b55e-23d0086156a3",
+    "name": "d02f3780-4360-fe5c-b55e-23d0086156a3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box Disk - Unlock and data copy / Can't unlock the Data Box Disk",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/cb564d7b-a849-63a5-4c07-6fe8da46fd99",
+    "name": "cb564d7b-a849-63a5-4c07-6fe8da46fd99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box Disk - Unlock and data copy / Can't write to the disks",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/63a377b0-6d0a-a8ce-27c4-476f1dd4c824",
+    "name": "63a377b0-6d0a-a8ce-27c4-476f1dd4c824",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box Disk - Unlock and data copy / Copy is slow",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/fcdf60ae-0eef-398b-1d63-3ab7b0da6805",
+    "name": "fcdf60ae-0eef-398b-1d63-3ab7b0da6805",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box Disk - Unlock and data copy / I formatted the disk or deleted existing folders on the disk by mistake",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/8569ec70-d80a-94f8-75d6-6af6b115f410",
+    "name": "8569ec70-d80a-94f8-75d6-6af6b115f410",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box Disk - Unlock and data copy / I see errors with DataBoxDiskValidation.cmd",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/b9e79783-de12-1c74-a242-f2614fd8b529",
+    "name": "b9e79783-de12-1c74-a242-f2614fd8b529",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Box Disk - Unlock and data copy / My disk isn't detected",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/af639f2b-35ca-19c8-680a-a7119ef0def3",
+    "name": "af639f2b-35ca-19c8-680a-a7119ef0def3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data copy at Azure / Data copy has failed or completed with errors.",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/061eeef7-ead7-18d7-7dd7-5e9248355a46",
+    "name": "061eeef7-ead7-18d7-7dd7-5e9248355a46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data copy at Azure / Data copy is slow or halted",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/491c562f-dd15-fc61-74cf-d011d8a785f9",
+    "name": "491c562f-dd15-fc61-74cf-d011d8a785f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Order creation / Can't create an order",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/6ecfb9c4-318c-100d-4bbd-6681ec4e1fc2",
+    "name": "6ecfb9c4-318c-100d-4bbd-6681ec4e1fc2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Order creation / When will I receive my order?",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/ce3d4f11-af29-87d1-28b1-749aa6acc0fb",
+    "name": "ce3d4f11-af29-87d1-28b1-749aa6acc0fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shipping and tracking / Can't find the authorization code for self-managed shipping pick up or drop off",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/8972879e-8133-29da-ed26-f71012f371bc",
+    "name": "8972879e-8133-29da-ed26-f71012f371bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shipping and tracking / Can't schedule a pick-up",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/a83d7a6a-4c6a-f5f9-77e7-5374ed30a7fc",
+    "name": "a83d7a6a-4c6a-f5f9-77e7-5374ed30a7fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shipping and tracking / I need a shipping label to return my device",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/e671bff5-0210-10dc-29e2-56edf1acde84",
+    "name": "e671bff5-0210-10dc-29e2-56edf1acde84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shipping and tracking / My shipment is damaged or tampered on arrival",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/80d46a20-9e79-9946-7831-567bb0295efb",
+    "name": "80d46a20-9e79-9946-7831-567bb0295efb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Shipping and tracking / My shipment is delayed or missing",
+    "id": "/providers/Microsoft.Support/services/a091fbc6-3624-42e8-4b3c-654a29d6958e/problemClassifications/c002d951-1829-0ead-6214-504b021cc64b",
+    "name": "c002d951-1829-0ead-6214-504b021cc64b",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

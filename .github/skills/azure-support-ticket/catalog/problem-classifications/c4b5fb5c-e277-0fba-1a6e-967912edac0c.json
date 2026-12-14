@@ -1,0 +1,206 @@
+[
+  {
+    "displayName": "Configuration and Setup Related Issue / Certificate Configuration",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/d3e2c348-0f18-1b44-cd07-6415f8f63378",
+    "name": "d3e2c348-0f18-1b44-cd07-6415f8f63378",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup Related Issue / Keyvault Configuration",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/e988febf-4a81-3e57-010b-fd752ce1f8e1",
+    "name": "e988febf-4a81-3e57-010b-fd752ce1f8e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup Related Issue / Managing, Moving, or Migrating",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/dfc40b24-f645-29c7-5345-966da54f3fc1",
+    "name": "dfc40b24-f645-29c7-5345-966da54f3fc1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup Related Issue / Monitoring and Logging Settings",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/e55023ca-abc9-8bbf-1a38-f236a9336966",
+    "name": "e55023ca-abc9-8bbf-1a38-f236a9336966",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup Related Issue / Network Configuration",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/fe6d7a80-8d0a-946e-da94-e8708b1509f5",
+    "name": "fe6d7a80-8d0a-946e-da94-e8708b1509f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup Related Issue / Other issues not listed",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/9337e85d-68a4-fad2-7037-9622cdbd39e0",
+    "name": "9337e85d-68a4-fad2-7037-9622cdbd39e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup Related Issue / RBAC Roles",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/db17fd59-bc29-018d-b90c-fc1284fb1a20",
+    "name": "db17fd59-bc29-018d-b90c-fc1284fb1a20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup Related Issue / Remote Desktop (RDP) Configuration",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/bbb59999-1fdf-0180-1425-c038392fec6d",
+    "name": "bbb59999-1fdf-0180-1425-c038392fec6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup Related Issue / Scaling Configuration",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/63274da7-dbc9-1353-dd16-3b2a3da597a5",
+    "name": "63274da7-dbc9-1353-dd16-3b2a3da597a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Cloud Service Application Development / Questions Related To Application Development",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/afb16f1d-888a-c8b4-91b3-19ccb96a09ad",
+    "name": "afb16f1d-888a-c8b4-91b3-19ccb96a09ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Cloud Service Application Development / SDK Related Issues",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/dbf18277-f52f-c8d2-b477-b459b4ea8d90",
+    "name": "dbf18277-f52f-c8d2-b477-b459b4ea8d90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Cloud Service Application Development / Visual Studio, IDE or Emulators Related Issues",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/991593a9-ebfa-48af-50c7-a0cdd9b9c81b",
+    "name": "991593a9-ebfa-48af-50c7-a0cdd9b9c81b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration From Old Cloud Service",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/368b62d5-2f89-cb81-f445-1e0cdcbe77b4",
+    "name": "368b62d5-2f89-cb81-f445-1e0cdcbe77b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem Connecting To or From Cloud Service / Problem Accessing Cloud Services",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/e10bfd1e-fa5e-f764-f39d-f582d3f00e8c",
+    "name": "e10bfd1e-fa5e-f764-f39d-f582d3f00e8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem Connecting To or From Cloud Service / Problem Accessing Resources From Cloud Services",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/93c54342-b28b-2f04-e6a8-43aec2b23ac2",
+    "name": "93c54342-b28b-2f04-e6a8-43aec2b23ac2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem Connecting To or From Cloud Service / Unable Tto Connect Using RDP",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/5a51ac2b-22ea-df29-b3ca-98ff0e313324",
+    "name": "5a51ac2b-22ea-df29-b3ca-98ff0e313324",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem Connecting To or From Cloud Service / Vnet, Public IPs, Load Balancer Related Issues",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/a1b60f02-78aa-ba56-1b2d-ba045228235d",
+    "name": "a1b60f02-78aa-ba56-1b2d-ba045228235d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / Allocation Failures",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/98899cbd-8e8d-bb38-19f7-16a4119358c8",
+    "name": "98899cbd-8e8d-bb38-19f7-16a4119358c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / Deployment Taking Longer",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/488677ff-4a27-7e06-313f-69e5be923fd4",
+    "name": "488677ff-4a27-7e06-313f-69e5be923fd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / Other issues not listed",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/7bf9a8ce-564a-ac0c-43cb-2993958362a2",
+    "name": "7bf9a8ce-564a-ac0c-43cb-2993958362a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / PowerShell or CLI Related Issues",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/40a4c221-2675-e153-8b94-137f1e551396",
+    "name": "40a4c221-2675-e153-8b94-137f1e551396",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / Role Recycles or Stuck During Deployment",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/47a76ed3-a04a-1cbc-9da7-01e128d84a28",
+    "name": "47a76ed3-a04a-1cbc-9da7-01e128d84a28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / Unable to Create, Compile or Update Package Files",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/19fc969a-0359-1255-48c5-d5cfea47313b",
+    "name": "19fc969a-0359-1255-48c5-d5cfea47313b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / Unable To Update or Deploy Using REST APIs",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/0d6c2b46-566c-57ce-7d36-f070931e2e69",
+    "name": "0d6c2b46-566c-57ce-7d36-f070931e2e69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / Unable to Update or Deploy Using Template",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/a70d4856-8948-906a-3c3d-f58b370a4869",
+    "name": "a70d4856-8948-906a-3c3d-f58b370a4869",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / Unable to Update or Deploy Using Visual Studio",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/7532c4c3-e68c-9ce4-6f55-3a5317d59410",
+    "name": "7532c4c3-e68c-9ce4-6f55-3a5317d59410",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problems Deploying Cloud Services / VIP Swap Failures",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/77093fbc-76e4-2bd3-5c69-accdfa8df510",
+    "name": "77093fbc-76e4-2bd3-5c69-accdfa8df510",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Retirement / General Questions about Cloud services (extended support) Retirement",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/0d957013-c4f9-a2fa-b24f-d350f83f2168",
+    "name": "0d957013-c4f9-a2fa-b24f-d350f83f2168",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Retirement / Questions relating to transition to Service Fabric managed clusters",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/6b8ba065-8354-9f42-a034-0e07240d11da",
+    "name": "6b8ba065-8354-9f42-a034-0e07240d11da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Availability and Performance / Other issues not listed",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/8a188dba-1b66-1f83-360d-12e8eed4fc96",
+    "name": "8a188dba-1b66-1f83-360d-12e8eed4fc96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Availability and Performance / Performance or Slowness Within My Application",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/034ffc5d-97f0-10cf-c095-dbf1d065b7b0",
+    "name": "034ffc5d-97f0-10cf-c095-dbf1d065b7b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Availability and Performance / Resource Health Shows My Service Was Degraded",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/1e1207ed-eea9-b2a2-55f1-5cd9c9526d35",
+    "name": "1e1207ed-eea9-b2a2-55f1-5cd9c9526d35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Availability and Performance / Role Instance Recycling, Busy or Unknown",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/6f51f242-bb70-c817-202d-9f59773616fc",
+    "name": "6f51f242-bb70-c817-202d-9f59773616fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Availability and Performance / Service Inaccessible",
+    "id": "/providers/Microsoft.Support/services/c4b5fb5c-e277-0fba-1a6e-967912edac0c/problemClassifications/690543c9-c858-5eac-1f4c-834aa9a61c37",
+    "name": "690543c9-c858-5eac-1f4c-834aa9a61c37",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

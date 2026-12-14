@@ -1,0 +1,14 @@
+[
+  {
+    "displayName": "Linux Agents / Migrate to Azure Monitor Agent(AMA)",
+    "id": "/providers/Microsoft.Support/services/908d4c6f-e217-fecc-1fd8-284779c5aaf5/problemClassifications/1f924231-0e2c-06b2-ecda-bcf70dfc57bd",
+    "name": "1f924231-0e2c-06b2-ecda-bcf70dfc57bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Agents / Migrate to Azure Monitor Agent(AMA)",
+    "id": "/providers/Microsoft.Support/services/908d4c6f-e217-fecc-1fd8-284779c5aaf5/problemClassifications/8a5104b9-7973-a560-631d-88b564464c16",
+    "name": "8a5104b9-7973-a560-631d-88b564464c16",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

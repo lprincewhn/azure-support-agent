@@ -1,0 +1,1376 @@
+[
+  {
+    "displayName": "Assistance with disk operations / Assistance with recovering a deleted disk",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8876f24e-9f13-7678-c9de-7b0a6be2e38c",
+    "name": "8876f24e-9f13-7678-c9de-7b0a6be2e38c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with disk operations / Attaching",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f2c93aaf-0c94-ece2-5132-0928df128c9e",
+    "name": "f2c93aaf-0c94-ece2-5132-0928df128c9e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with disk operations / Creating",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f06cd76c-e9cd-a801-a22b-375695b6977a",
+    "name": "f06cd76c-e9cd-a801-a22b-375695b6977a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with disk operations / Deleting",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/26754843-3b14-c666-91bb-f6cba772551c",
+    "name": "26754843-3b14-c666-91bb-f6cba772551c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with disk operations / Detaching",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/79e26800-144d-fd0b-de98-ac79a901aa93",
+    "name": "79e26800-144d-fd0b-de98-ac79a901aa93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with disk operations / Disk swapping",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8405b058-d0f7-d724-1534-3a0d0fccff9b",
+    "name": "8405b058-d0f7-d724-1534-3a0d0fccff9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing a disk / Convert from MBR to GPT",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/d879c23d-60a2-46de-8435-d4e49a681da6",
+    "name": "d879c23d-60a2-46de-8435-d4e49a681da6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing a disk / Disk is resized but still not expanded",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/7c008838-8c67-513d-4c51-e16e937f56af",
+    "name": "7c008838-8c67-513d-4c51-e16e937f56af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing a disk / Unable to downsize the disk",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/b461b469-8b44-99e9-ca37-9f11d91d265f",
+    "name": "b461b469-8b44-99e9-ca37-9f11d91d265f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing a disk / Unable to extend/increase non-primary disk",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/ab47c194-7fc7-5981-fab2-f7d0fe6b0fdc",
+    "name": "ab47c194-7fc7-5981-fab2-f7d0fe6b0fdc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing a disk / Unable to extend/increase primary disk",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/2e5bb136-f5c1-9d1b-b5d4-dbb5a33da9bb",
+    "name": "2e5bb136-f5c1-9d1b-b5d4-dbb5a33da9bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing a disk / Unable to upsize the disk",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/878f6dba-0697-1106-80a3-7b63f9abaf89",
+    "name": "878f6dba-0697-1106-80a3-7b63f9abaf89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing my VM / Issue with resizing a VM in an Availability Set/Availability Zone",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/a8b42882-96cd-9594-ad03-68ffa2551485",
+    "name": "a8b42882-96cd-9594-ad03-68ffa2551485",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing my VM / My desired size is unavailable",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/bd35d89f-7d09-99c7-7ff3-e974c1bf6266",
+    "name": "bd35d89f-7d09-99c7-7ff3-e974c1bf6266",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing my VM / Need guidance resizing my VM to improve CPU performance",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6fca1d70-8570-7958-5e51-df5025769a7c",
+    "name": "6fca1d70-8570-7958-5e51-df5025769a7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing my VM / Need guidance resizing my VM to improve disk performance",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/bbe3cd94-2bc5-e797-e933-e29014dfcf7d",
+    "name": "bbe3cd94-2bc5-e797-e933-e29014dfcf7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing my VM / Need guidance resizing my VM to improve memory performance",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/2e659261-667f-f062-a236-3e29d6a86677",
+    "name": "2e659261-667f-f062-a236-3e29d6a86677",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Assistance with resizing my VM / Trying to resize my VM but the portal is greyed out (unavailable)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/613c7ae2-1070-e122-f1e3-924699dcc439",
+    "name": "613c7ae2-1070-e122-f1e3-924699dcc439",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Encryption (ADE) not operating correctly / Cannot encrypt my VM",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/82f35c49-1169-e1cd-6192-406cb7335127",
+    "name": "82f35c49-1169-e1cd-6192-406cb7335127",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Encryption (ADE) not operating correctly / Current status of encryption is incorrect for my VM (Portal, CLI, PS)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/af987d76-3ad6-c91a-5050-24712c6edc1f",
+    "name": "af987d76-3ad6-c91a-5050-24712c6edc1f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Encryption (ADE) not operating correctly / Encrypting the OS disk not supported",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/3cd0b841-0192-fcb7-f056-cccdb669cd4a",
+    "name": "3cd0b841-0192-fcb7-f056-cccdb669cd4a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Encryption (ADE) not operating correctly / Issue with Azure Key Vault configuration, permissions, or keys",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/77622630-5414-5a0b-15b2-84be742163e5",
+    "name": "77622630-5414-5a0b-15b2-84be742163e5",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Encryption (ADE) not operating correctly / Issue with Migration from Azure Disk Encryption",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/00516097-03d2-f011-bbd3-7c1e524704e6",
+    "name": "00516097-03d2-f011-bbd3-7c1e524704e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Encryption (ADE) not operating correctly / Issue with unlocking or decrypting my VM",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/746bb33b-0df1-fb25-6a24-44d424dd389a",
+    "name": "746bb33b-0df1-fb25-6a24-44d424dd389a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Encryption (ADE) not operating correctly / Issues encrypting data disks",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/4fd92dc9-c9d7-64cc-200b-f0537804041b",
+    "name": "4fd92dc9-c9d7-64cc-200b-f0537804041b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Encryption (ADE) not operating correctly / My VM is not booting after enabling Azure Disk Encryption",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6322d0b2-1b5c-129b-ea42-cace57e14805",
+    "name": "6322d0b2-1b5c-129b-ea42-cace57e14805",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Accelerated Networking",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/b368046a-5444-7112-29c5-02725c7b93f8",
+    "name": "b368046a-5444-7112-29c5-02725c7b93f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Automatic VM Guest Patching",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5d47430c-d9a5-fcf5-e4e1-c36dcd562921",
+    "name": "5d47430c-d9a5-fcf5-e4e1-c36dcd562921",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Automanage",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/43ae6622-f970-1e95-f9d1-ba635fd162a7",
+    "name": "43ae6622-f970-1e95-f9d1-ba635fd162a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Bastion",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/4b362c21-0486-a298-2bda-d1ea9f1ef484",
+    "name": "4b362c21-0486-a298-2bda-d1ea9f1ef484",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Compute Gallery",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/dde26058-7ed2-550e-0095-663e912a3d3f",
+    "name": "dde26058-7ed2-550e-0095-663e912a3d3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure ExpressRoute",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/4f1c2d64-915e-4898-182a-fb0b64657e7f",
+    "name": "4f1c2d64-915e-4898-182a-fb0b64657e7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Hybrid Use Benefit (HUB)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/78665244-fee8-8a47-fc35-d87703af2ee5",
+    "name": "78665244-fee8-8a47-fc35-d87703af2ee5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Image Builder",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/ef64d754-4abe-3465-b745-7e0fab9ea45e",
+    "name": "ef64d754-4abe-3465-b745-7e0fab9ea45e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Load Balancer",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8a9d5289-30f4-b8fd-208b-5f40cd171615",
+    "name": "8a9d5289-30f4-b8fd-208b-5f40cd171615",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Network Virtual Appliance (NVA)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8b52ac0f-0e9c-e7ff-d3f9-78f007774a0d",
+    "name": "8b52ac0f-0e9c-e7ff-d3f9-78f007774a0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Networking",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/fb069bf8-9dab-02d8-f104-4f4da9ab8a38",
+    "name": "fb069bf8-9dab-02d8-f104-4f4da9ab8a38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Spot",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/ff7f2e56-7d33-4131-38aa-7a6e131e24b9",
+    "name": "ff7f2e56-7d33-4131-38aa-7a6e131e24b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure Virtual Network NAT",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/4a5049a0-e97d-5221-c174-86eac83009dd",
+    "name": "4a5049a0-e97d-5221-c174-86eac83009dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Azure VPN Gateway",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/bc0a22ab-3d47-3572-4b79-705534ecd9f1",
+    "name": "bc0a22ab-3d47-3572-4b79-705534ecd9f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Capacity Reservation Group",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/d331125e-83b6-e812-878c-8ca8d3078b43",
+    "name": "d331125e-83b6-e812-878c-8ca8d3078b43",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Configurable Constrained Cores and Hyper-threading",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/249cc708-f7ea-48e1-ce74-99d6e725aa70",
+    "name": "249cc708-f7ea-48e1-ce74-99d6e725aa70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / High Performance Computing (HPC)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/2f4c71ea-0de5-151e-69cc-8c2222140f2e",
+    "name": "2f4c71ea-0de5-151e-69cc-8c2222140f2e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Instance Metadata Service",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/81c1cd1f-e247-53fa-f05f-5a233ef7550e",
+    "name": "81c1cd1f-e247-53fa-f05f-5a233ef7550e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Issue with Azure Update Management patching",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/562e521d-18a8-126f-4366-43be749e52a7",
+    "name": "562e521d-18a8-126f-4366-43be749e52a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Managed Identity Integration",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/0b50b522-9214-852a-7d0e-bd6ec0dd17d2",
+    "name": "0b50b522-9214-852a-7d0e-bd6ec0dd17d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Request to enable Port 25 email flow (SMTP)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/07f91b09-648e-416a-7daa-58c66a68c47e",
+    "name": "07f91b09-648e-416a-7daa-58c66a68c47e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Trusted Launch",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8a3e3a8f-642a-7d02-e4a5-17cb0fce8a9c",
+    "name": "8a3e3a8f-642a-7d02-e4a5-17cb0fce8a9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / Virtual Machine Restore Points",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/81c291df-0699-a3f3-1afb-58602c1dd441",
+    "name": "81c291df-0699-a3f3-1afb-58602c1dd441",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / VM Hibernate",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/362f18d7-fa76-17da-2540-760a8b01a23e",
+    "name": "362f18d7-fa76-17da-2540-760a8b01a23e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Features / VM Insights",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/71427026-5db3-848c-4bfc-c81537fa128b",
+    "name": "71427026-5db3-848c-4bfc-c81537fa128b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot activate my Windows VM / My Express Route configuration is causing issues with Windows activation",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e587028f-8d91-4c0f-a265-b1f08a6d22cf",
+    "name": "e587028f-8d91-4c0f-a265-b1f08a6d22cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot activate my Windows VM / My key or license isn't working properly",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/1ceb0742-9626-0670-452f-e853aa789deb",
+    "name": "1ceb0742-9626-0670-452f-e853aa789deb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot activate my Windows VM / My KMS server is located on-premises and activation fails",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/d36debab-2411-5fcc-6fcc-f28b5a18a804",
+    "name": "d36debab-2411-5fcc-6fcc-f28b5a18a804",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot activate my Windows VM / My VM has never been successfully activated",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/ebd329a3-fb2f-0895-7d80-e944994bcfab",
+    "name": "ebd329a3-fb2f-0895-7d80-e944994bcfab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot activate my Windows VM / My VM is reporting a specific activation error",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f55ae157-8eae-55e0-db62-d976220c3b4b",
+    "name": "f55ae157-8eae-55e0-db62-d976220c3b4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot activate my Windows VM / My VM was previously activated and now isn't",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5c13b65d-2d3c-a335-d7a0-fac839d34d2b",
+    "name": "5c13b65d-2d3c-a335-d7a0-fac839d34d2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot activate my Windows VM / Windows activation watermark visible despite successful activation",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e77cdbde-2cbe-1d92-dcaf-36be4c8adf35",
+    "name": "e77cdbde-2cbe-1d92-dcaf-36be4c8adf35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot backup or restore my VM (Azure Backup)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/140159b4-cf4f-69a4-ce90-bad0a4f3a2e8",
+    "name": "140159b4-cf4f-69a4-ce90-bad0a4f3a2e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my VM / Failure to connect using RDP or SSH port",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/92c2396d-b703-973f-1bca-2eea9425b21a",
+    "name": "92c2396d-b703-973f-1bca-2eea9425b21a",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my VM / I have an issue with my public IP",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e5c307e3-50ff-5dc9-c8ae-7d35051f88c9",
+    "name": "e5c307e3-50ff-5dc9-c8ae-7d35051f88c9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my VM / I need guidance with serial console access",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f44a2b74-6a5c-a93f-a259-81e756e8cc27",
+    "name": "f44a2b74-6a5c-a93f-a259-81e756e8cc27",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my VM / I need to reset my password",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f325e249-4f10-e5bd-28f6-a466704826da",
+    "name": "f325e249-4f10-e5bd-28f6-a466704826da",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my VM / Issues connecting to my VM using Bastion",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6168c6ba-9c41-01fc-2fe6-ba7d6e4fce64",
+    "name": "6168c6ba-9c41-01fc-2fe6-ba7d6e4fce64",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my VM / My configuration change impacted connectivity",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/923d6b56-d573-f943-b65d-d69ba79ea21a",
+    "name": "923d6b56-d573-f943-b65d-d69ba79ea21a",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my VM / Troubleshoot my network security group (NSG)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/9e9faedb-7764-448b-244a-14eca26f5362",
+    "name": "9e9faedb-7764-448b-244a-14eca26f5362",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot connect to my VM / Troubleshoot my VM firewall",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/a0456e7c-3e84-2bd5-63e9-2fc8ba7cff73",
+    "name": "a0456e7c-3e84-2bd5-63e9-2fc8ba7cff73",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / I am unable to deploy a captured or generalized image",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/296a2f1f-4e0e-0a47-b057-408c061a7c58",
+    "name": "296a2f1f-4e0e-0a47-b057-408c061a7c58",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / I need guidance deploying with managed disks",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/9cbf3cf0-08ae-c0ee-838d-0e478fd1db59",
+    "name": "9cbf3cf0-08ae-c0ee-838d-0e478fd1db59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / I need guidance preparing an image",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/0aa484ee-9ff4-730b-4712-db435e6379b1",
+    "name": "0aa484ee-9ff4-730b-4712-db435e6379b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / I received a provisioning or deployment timeout error",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/7fabc8c8-2ca8-a148-3713-a4708abc6626",
+    "name": "7fabc8c8-2ca8-a148-3713-a4708abc6626",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / Image deprecation",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/b5670b27-dfc5-cda9-3e13-8140e3d53808",
+    "name": "b5670b27-dfc5-cda9-3e13-8140e3d53808",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / My desired region or VM size is unavailable",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/40e11b22-ffdb-7bab-0ffe-5afe1f671257",
+    "name": "40e11b22-ffdb-7bab-0ffe-5afe1f671257",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / Size retirement",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/93265d9e-57bf-5081-54e3-a2c281a73af4",
+    "name": "93265d9e-57bf-5081-54e3-a2c281a73af4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / Troubleshoot custom image deployment failures",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f0ee0e3f-41b3-3911-fff5-cc68d7853c1e",
+    "name": "f0ee0e3f-41b3-3911-fff5-cc68d7853c1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / Troubleshoot marketplace image deployment failures",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e2212b28-7a50-21a0-2346-d238a1010cfb",
+    "name": "e2212b28-7a50-21a0-2346-d238a1010cfb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot create a VM / Troubleshoot my ARM template error",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/cda07234-3a2f-2362-0f26-1228beb5e938",
+    "name": "cda07234-3a2f-2362-0f26-1228beb5e938",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my VM / I received a disk related error",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/240605e1-1510-255d-b490-cb95f582b1dc",
+    "name": "240605e1-1510-255d-b490-cb95f582b1dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my VM / Issue with Auto Actions",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/23e12dbc-e430-c378-85f3-ab5f79c21137",
+    "name": "23e12dbc-e430-c378-85f3-ab5f79c21137",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my VM / My start or stop operation failed",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/57f62030-d8ca-14f0-21d8-d13a38da9b44",
+    "name": "57f62030-d8ca-14f0-21d8-d13a38da9b44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my VM / My VM is unresponsive to start or stop operations",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/c330d1a5-2f80-c72f-9bf5-df862a6629c3",
+    "name": "c330d1a5-2f80-c72f-9bf5-df862a6629c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my VM / My VM will not start after a configuration change",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/83e6afa6-4ecd-e1c6-ef63-de73e96d0842",
+    "name": "83e6afa6-4ecd-e1c6-ef63-de73e96d0842",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my VM / Networking Internal Operation Error",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5b266bd6-f05a-878e-8667-6e0c594a82e2",
+    "name": "5b266bd6-f05a-878e-8667-6e0c594a82e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my VM / Unable to delete a resource group",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/ac49fc5f-cc3d-46d7-78e1-8156d2f8994a",
+    "name": "ac49fc5f-cc3d-46d7-78e1-8156d2f8994a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot start or stop my VM / Unable to delete virtual machine",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/fcc8678d-5fe8-e491-84de-c4bdce7561e5",
+    "name": "fcc8678d-5fe8-e491-84de-c4bdce7561e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Compute-VM (cores-vCPUs) subscription limit increases",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/4d78b174-3203-a3ac-9e08-41fb35de6354",
+    "name": "4d78b174-3203-a3ac-9e08-41fb35de6354",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Azure Virtual Desktop / Issue with Azure Virtual Desktop licenses",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/49c6557e-46fa-ad0f-c980-4e3ce0b93089",
+    "name": "49c6557e-46fa-ad0f-c980-4e3ce0b93089",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Azure Virtual Desktop / Issue with connectivity using Azure Virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/615cba4d-560a-c720-5034-9b745b9a9a7f",
+    "name": "615cba4d-560a-c720-5034-9b745b9a9a7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Azure Virtual Desktop / Issue with deployment of Azure Virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/9c28c4c9-db23-c7e7-1edc-3e5abca575dd",
+    "name": "9c28c4c9-db23-c7e7-1edc-3e5abca575dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Azure Virtual Desktop / Issue with management of Azure Virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6fa2b14c-d769-1357-43f0-7c1d3d34b4f8",
+    "name": "6fa2b14c-d769-1357-43f0-7c1d3d34b4f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Azure Virtual Desktop / Issue with performance of Azure Virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/71811321-ac31-699a-5a47-1e0adcf8046f",
+    "name": "71811321-ac31-699a-5a47-1e0adcf8046f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Remote Desktop Service (RDS) on Azure / Issue with apps running on Remote Desktop Gateway",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/272a4a7e-cf2b-e9ff-adf5-47f5fe54b24a",
+    "name": "272a4a7e-cf2b-e9ff-adf5-47f5fe54b24a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Remote Desktop Service (RDS) on Azure / Issue with configuration of RDS",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6e11612e-05ee-0c14-bc3c-78fe46db75e1",
+    "name": "6e11612e-05ee-0c14-bc3c-78fe46db75e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Remote Desktop Service (RDS) on Azure / Issue with connectivity using RDS",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/fa660bf8-8e6e-5ca3-de97-3dcecfb2728d",
+    "name": "fa660bf8-8e6e-5ca3-de97-3dcecfb2728d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Remote Desktop Service (RDS) on Azure / Issue with RDS licenses",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/0fdaae12-46cc-098a-a3af-0ec5cbb14ac4",
+    "name": "0fdaae12-46cc-098a-a3af-0ec5cbb14ac4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Remote Desktop Service (RDS) on Azure / Issue with Remote Desktop Gateway",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/38a9b5df-6f90-cfe6-a061-8691c1fcb5d5",
+    "name": "38a9b5df-6f90-cfe6-a061-8691c1fcb5d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Server Side Encryption (PMK & CMK) / Cannot enable CMK on my disks",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/849157ee-e35d-b91b-f6b2-0ca17fce5c4d",
+    "name": "849157ee-e35d-b91b-f6b2-0ca17fce5c4d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Server Side Encryption (PMK & CMK) / Issue with Azure Key Vault configuration, permissions, or keys",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/26cb807a-20ed-11f6-59ad-0cd86117cbcb",
+    "name": "26cb807a-20ed-11f6-59ad-0cd86117cbcb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Server Side Encryption (PMK & CMK) / Issue with disabling encryption",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/52aa0386-6371-22f2-3e54-dcfd3bb23c39",
+    "name": "52aa0386-6371-22f2-3e54-dcfd3bb23c39",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Server Side Encryption (PMK & CMK) / Issue with Disk Encryption Set",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/0b9cb9d3-8c21-3b17-d481-9085645e4df1",
+    "name": "0b9cb9d3-8c21-3b17-d481-9085645e4df1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Server Side Encryption (PMK & CMK) / Issue with Encryption at Host",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/be6ed963-31d3-7912-7bed-3856cdcf85c3",
+    "name": "be6ed963-31d3-7912-7bed-3856cdcf85c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with Server Side Encryption (PMK & CMK) / Issue with migrating to different encryption types",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/7223671c-a08b-cf25-c0a4-647cf589817f",
+    "name": "7223671c-a08b-cf25-c0a4-647cf589817f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious activity suspected or detected / Account, Machine, or Domain compromise",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5b4020ed-dae8-acc2-acfc-6816333220b4",
+    "name": "5b4020ed-dae8-acc2-acfc-6816333220b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious activity suspected or detected / Azure Safeguards",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/76a90465-0ea8-7bbd-9152-049a574834dd",
+    "name": "76a90465-0ea8-7bbd-9152-049a574834dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious activity suspected or detected / Malicious Azure AD Activity Detected",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5cee40a0-f599-6ff3-d26c-21ac7dfdf7d9",
+    "name": "5cee40a0-f599-6ff3-d26c-21ac7dfdf7d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious activity suspected or detected / Other indicators of attack/compromise",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/d3c04a2e-5bdb-b2e6-19cf-dab6526ec332",
+    "name": "d3c04a2e-5bdb-b2e6-19cf-dab6526ec332",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious activity suspected or detected / Other malware",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/58fed9c6-04c5-7aeb-695b-e80e5f6b08f4",
+    "name": "58fed9c6-04c5-7aeb-695b-e80e5f6b08f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious activity suspected or detected / Ransomware",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/9dda9d64-b45c-0fbd-fe84-e1a3077d2b67",
+    "name": "9dda9d64-b45c-0fbd-fe84-e1a3077d2b67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration and Move / Azure Resource Mover (between regions)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e99d3660-70d7-d2f6-29a2-8571fe13516d",
+    "name": "e99d3660-70d7-d2f6-29a2-8571fe13516d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration and Move / Managed disks migration",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/df1436d9-bc4b-555b-eeda-7b5150c974fa",
+    "name": "df1436d9-bc4b-555b-eeda-7b5150c974fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration and Move / Migrate virtual machines from on-premises to Azure using Azure Site Recovery",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/82d8b2f0-bd7e-d0b7-35a0-2d8072acd0bc",
+    "name": "82d8b2f0-bd7e-d0b7-35a0-2d8072acd0bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration and Move / Migrate virtual machines from third-party provider to Azure using Azure Site Recovery",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/d82aa2c5-a0cf-ae56-a486-220246791212",
+    "name": "d82aa2c5-a0cf-ae56-a486-220246791212",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration and Move / Move Regional Virtual Machines to Availability Zones (within same region)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/ccfd895a-b572-f800-3b35-9882cd95eb84",
+    "name": "ccfd895a-b572-f800-3b35-9882cd95eb84",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration and Move / Move resources between resource groups",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/aaa925f8-bbc6-997b-e8e2-35d9b6c78b2b",
+    "name": "aaa925f8-bbc6-997b-e8e2-35d9b6c78b2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration and Move / Move resources between subscriptions",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/579bb510-ba46-26a3-19c7-3ce5e37bf1c5",
+    "name": "579bb510-ba46-26a3-19c7-3ce5e37bf1c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration and Move / Move resources between VNets",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/54838670-39fb-d33e-efb1-f404c425ac4e",
+    "name": "54838670-39fb-d33e-efb1-f404c425ac4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration and Move / Single Instance  Regional VM to Zonal VM Migration",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8a3f01d7-7021-f111-8342-0022482a9710",
+    "name": "8a3f01d7-7021-f111-8342-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My VM is not booting / I applied updates and my VM will not boot",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e677e41f-3296-1eef-cce6-5f4418dd9a15",
+    "name": "e677e41f-3296-1eef-cce6-5f4418dd9a15",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My VM is not booting / I received a failure when starting my VM",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/08e5ecaa-db9a-f0c3-880e-8b19993c5693",
+    "name": "08e5ecaa-db9a-f0c3-880e-8b19993c5693",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My VM is not booting / My VMs OS is not booting",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5aed3921-4198-0d81-c999-f9c878ac00c8",
+    "name": "5aed3921-4198-0d81-c999-f9c878ac00c8",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My VM is not booting / My VMs OS is on a reboot loop",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/fac9b6c8-5fe8-1380-aac2-beca088aa4f9",
+    "name": "fac9b6c8-5fe8-1380-aac2-beca088aa4f9",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure Platform) / Questions on Azure-Maintenance-Control feature",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/a03ae538-98f7-7aad-75ed-c849c652c25d",
+    "name": "a03ae538-98f7-7aad-75ed-c849c652c25d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure Platform) / Questions on Service Health Dashboard(Maintenance)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/80fb1144-b8a2-7cd6-8e6d-496cca3c4967",
+    "name": "80fb1144-b8a2-7cd6-8e6d-496cca3c4967",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure Platform) / Questions on VM Maintenance schedule(no TrackingID)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f665b309-8a0b-db6c-f887-cef07cf6142d",
+    "name": "f665b309-8a0b-db6c-f887-cef07cf6142d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (Azure Platform) / Questions on VMs Scheduled in Maintenance window",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/62fd1a89-25ca-f8c7-ca6f-a0dd31615fb7",
+    "name": "62fd1a89-25ca-f8c7-ca6f-a0dd31615fb7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Received an Allocation Failure / Allocation Failed - Error not listed above",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/ff2584c8-708a-c04f-38c8-9f67804b2056",
+    "name": "ff2584c8-708a-c04f-38c8-9f67804b2056",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Received an Allocation Failure / Allocation Failed - Not enough capacity in a region",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/0a04e21e-db3b-def6-80fb-507b6ba4b0c6",
+    "name": "0a04e21e-db3b-def6-80fb-507b6ba4b0c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Received an Allocation Failure / Impacted by an outage in a region",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/a1aefb3f-3405-47dc-e3b8-43c38a5e6891",
+    "name": "a1aefb3f-3405-47dc-e3b8-43c38a5e6891",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Received an Allocation Failure / Need help finding a new region or size",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/c0109de5-9bda-7008-ba20-44fd6e947891",
+    "name": "c0109de5-9bda-7008-ba20-44fd6e947891",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Received an Allocation Failure / Need help with Availability Set",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/b748565d-1033-ede0-045c-079c3641af1f",
+    "name": "b748565d-1033-ede0-045c-079c3641af1f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Received an Allocation Failure / Need help with Availability Zone",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/b1c65b89-ce7f-349b-796b-fd98bf60fb71",
+    "name": "b1c65b89-ce7f-349b-796b-fd98bf60fb71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with Apache",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f96207fa-dc2a-05b2-1c2d-3e9393a8132a",
+    "name": "f96207fa-dc2a-05b2-1c2d-3e9393a8132a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with certificates",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/c07c3bb5-6c65-7a54-8ae3-2e283101e93b",
+    "name": "c07c3bb5-6c65-7a54-8ae3-2e283101e93b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with DC Promo",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8701e03c-0a01-4ba2-6020-f4f566077ae4",
+    "name": "8701e03c-0a01-4ba2-6020-f4f566077ae4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with Disk Mounting",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/9f1e55b3-3625-ce54-98b4-bf42da26fe62",
+    "name": "9f1e55b3-3625-ce54-98b4-bf42da26fe62",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with DNS",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/b1233e27-59b4-dbd1-2df9-93b97ee68b0f",
+    "name": "b1233e27-59b4-dbd1-2df9-93b97ee68b0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with Domain Join",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5afba92d-b884-64b4-5e8e-975a92253d04",
+    "name": "5afba92d-b884-64b4-5e8e-975a92253d04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with File or Folders (Access issues)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5890f162-8f1c-61aa-365c-a605455956bc",
+    "name": "5890f162-8f1c-61aa-365c-a605455956bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with file system (within the VM)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/cfb33b8d-11b7-2d7d-3535-4976d4b04154",
+    "name": "cfb33b8d-11b7-2d7d-3535-4976d4b04154",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with File System resizing",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/3e53c559-5ca8-8c4b-3928-6eac699a790d",
+    "name": "3e53c559-5ca8-8c4b-3928-6eac699a790d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with File Transfer Protocol (FTP)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/971d7200-b5b5-0f81-a2cf-191d9a0835c7",
+    "name": "971d7200-b5b5-0f81-a2cf-191d9a0835c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with IIS/W3WP issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/53a65ed4-0fb1-207f-0485-1685abbeed65",
+    "name": "53a65ed4-0fb1-207f-0485-1685abbeed65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with log rotation",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/33b0f9a9-95b9-9a78-3532-c8a044423345",
+    "name": "33b0f9a9-95b9-9a78-3532-c8a044423345",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with mounting Network Share",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/1bd174ce-3996-81d4-be06-6a1ffb6686c8",
+    "name": "1bd174ce-3996-81d4-be06-6a1ffb6686c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with Network File System (NFS)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/98c663e3-b4d7-c430-6b17-7c6df967a196",
+    "name": "98c663e3-b4d7-c430-6b17-7c6df967a196",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with Network Time Protocol (NTP) or time sync",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/df17dee4-c551-5390-0374-233f012d802f",
+    "name": "df17dee4-c551-5390-0374-233f012d802f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with permissions within the VM",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/9abd96a8-4ac1-47ee-b25d-11ff5a9e93e6",
+    "name": "9abd96a8-4ac1-47ee-b25d-11ff5a9e93e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with printer configuration or service",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/34ea1574-e4fb-a4fe-2640-2e74667aa3a0",
+    "name": "34ea1574-e4fb-a4fe-2640-2e74667aa3a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with Python",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/01a58740-b74b-5708-3f79-eb03fe2fcba3",
+    "name": "01a58740-b74b-5708-3f79-eb03fe2fcba3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with SMB (Server Message Block)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/ba79d64c-ea1d-a521-cc08-bb5267a1dc2c",
+    "name": "ba79d64c-ea1d-a521-cc08-bb5267a1dc2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with SQL Instance",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/a5fd783b-fb4a-0bca-8055-b2a170f5769a",
+    "name": "a5fd783b-fb4a-0bca-8055-b2a170f5769a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with SSL",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/4c23b6a9-6d54-67cc-add2-e548aee0d2cd",
+    "name": "4c23b6a9-6d54-67cc-add2-e548aee0d2cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with Windows failover cluster in Azure",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/1f4b3a8f-c497-4408-c6df-05ee7030fee4",
+    "name": "1f4b3a8f-c497-4408-c6df-05ee7030fee4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Issue with Windows Registry",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/41f12b5a-5207-4c39-b884-65616a32dbe0",
+    "name": "41f12b5a-5207-4c39-b884-65616a32dbe0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Admin - Windows (Guest OS) / Local account rights issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/38acd653-fd62-c0d5-89c4-3e3dc4a13666",
+    "name": "38acd653-fd62-c0d5-89c4-3e3dc4a13666",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / 3rd Party (non-Microsoft) extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/9e321fdf-ef72-e1ec-3ce7-790cd3966086",
+    "name": "9e321fdf-ef72-e1ec-3ce7-790cd3966086",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Azure Active Directory Login extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/0969c3f5-eae0-7620-93c2-609254bcac83",
+    "name": "0969c3f5-eae0-7620-93c2-609254bcac83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Azure Custom Script (CSE) extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/134405f7-3ab8-50a5-3f68-2b87855f74f6",
+    "name": "134405f7-3ab8-50a5-3f68-2b87855f74f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Azure Desired State Configuration (DSC) extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/7f5b5671-3461-1fce-84e5-36eeb0a6f235",
+    "name": "7f5b5671-3461-1fce-84e5-36eeb0a6f235",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Azure Diagnostics Extension issue (VM)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/22e49208-4a54-ddb9-7b39-23cad009afc3",
+    "name": "22e49208-4a54-ddb9-7b39-23cad009afc3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Azure Disk Encryption (ADE) extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5f941c9f-e41a-2d35-7719-2f2f0bc72408",
+    "name": "5f941c9f-e41a-2d35-7719-2f2f0bc72408",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Azure Monitor Agent (AMA) extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/fc4d4b63-7ee7-78c1-fc99-ffe694b9f8a2",
+    "name": "fc4d4b63-7ee7-78c1-fc99-ffe694b9f8a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Compute Gallery VM applications extension",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/89ef4e09-f3dc-eb2b-32bf-f308c8d2b102",
+    "name": "89ef4e09-f3dc-eb2b-32bf-f308c8d2b102",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / GPU Driver extension issue (AMD)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/62e3cd36-8683-2540-7b90-7a890e8560f2",
+    "name": "62e3cd36-8683-2540-7b90-7a890e8560f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / GPU Driver extension issue (NVIDIA)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/5a105230-54e6-b09a-5667-764d781026a1",
+    "name": "5a105230-54e6-b09a-5667-764d781026a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Issues with Performance Diagnostics Extension (PerfInsights tool)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/58c30bdc-c7cf-f011-bbd3-7c1e52470a12",
+    "name": "58c30bdc-c7cf-f011-bbd3-7c1e52470a12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Microsoft Antimalware (security) extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/43b0be02-be8c-ac5a-af46-ab0516762feb",
+    "name": "43b0be02-be8c-ac5a-af46-ab0516762feb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Network Watcher agent extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f8c2e1e4-fa16-52f7-5569-10c956934600",
+    "name": "f8c2e1e4-fa16-52f7-5569-10c956934600",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Qualys Extension (non-Microsoft) extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/163708dd-1fdf-92e1-1614-2f65013649ee",
+    "name": "163708dd-1fdf-92e1-1614-2f65013649ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Run-Command extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/d42578be-b968-1d01-2927-d8d8663bd4b3",
+    "name": "d42578be-b968-1d01-2927-d8d8663bd4b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / Update Management extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/4d0458f2-335f-decc-813c-3a70929463df",
+    "name": "4d0458f2-335f-decc-813c-3a70929463df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / VM Access (enablevmaccess) extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/501cfa71-4c26-0615-c60e-c800d605e049",
+    "name": "501cfa71-4c26-0615-c60e-c800d605e049",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / VM Guest Agent is not upgrading",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/b630f1df-61b8-18c1-ca24-25a9a4d6c2a1",
+    "name": "b630f1df-61b8-18c1-ca24-25a9a4d6c2a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / VM Guest Agent not installing properly",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8bb09262-fb03-8a55-7048-64a9e64f58c0",
+    "name": "8bb09262-fb03-8a55-7048-64a9e64f58c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / VM Guest Agent not supported for the OS/Distro",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6330926d-6aaf-a865-e0ee-0cfd762ed95e",
+    "name": "6330926d-6aaf-a865-e0ee-0cfd762ed95e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / VM Guest Agent not working due to a networking issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6889f962-b36e-e79c-cf80-a3163051d550",
+    "name": "6889f962-b36e-e79c-cf80-a3163051d550",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / VM GuestProxyAgent issue (Metadata Security Protocol)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/b3a304d0-a4b6-b084-bb4e-cd49e2892c61",
+    "name": "b3a304d0-a4b6-b084-bb4e-cd49e2892c61",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Extensions not operating correctly / VM Snapshot (Azure Backup) extension issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/52e4c0d8-bfe7-721a-315d-c930b5e33f4f",
+    "name": "52e4c0d8-bfe7-721a-315d-c930b5e33f4f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / Azure Virtual Desktop performance issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/fb6c232b-5177-2ee4-4b67-0523238aaac0",
+    "name": "fb6c232b-5177-2ee4-4b67-0523238aaac0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / CPU usage is higher than expected",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8b618100-f5cd-7ad5-1c69-72aaf37d801d",
+    "name": "8b618100-f5cd-7ad5-1c69-72aaf37d801d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / Disk Bursting",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6399c8c5-e68e-2783-64e1-1dc5fbfe8c8a",
+    "name": "6399c8c5-e68e-2783-64e1-1dc5fbfe8c8a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / Disk Caching",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/d7479213-09aa-7460-ae9a-7d8a5afccf12",
+    "name": "d7479213-09aa-7460-ae9a-7d8a5afccf12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / Disk Latency",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/2de41385-437b-90a5-7117-78e55eb33181",
+    "name": "2de41385-437b-90a5-7117-78e55eb33181",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / Disk Metrics (Host)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6945d7c5-a57c-f83f-a16e-0b10154cf61c",
+    "name": "6945d7c5-a57c-f83f-a16e-0b10154cf61c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / Disk throughput or IOPS are lower than expected",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/ad87fcbe-dbe1-5757-c644-b5511f27f5c4",
+    "name": "ad87fcbe-dbe1-5757-c644-b5511f27f5c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / GPU processing is slower than expected",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/899926d6-8586-6c43-100d-a363420f10ad",
+    "name": "899926d6-8586-6c43-100d-a363420f10ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / Memory usage is higher than expected",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/0cb121be-61df-48e4-5faa-b34f01c7aa16",
+    "name": "0cb121be-61df-48e4-5faa-b34f01c7aa16",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM Performance / SQL Instance is slower than expected",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/20e98c4a-ad27-441f-a4f1-ba5641b207d7",
+    "name": "20e98c4a-ad27-441f-a4f1-ba5641b207d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM restarted or stopped unexpectedly / Cause of issue - Compute (Internal)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/a6d5dcc7-14db-0fc7-bda9-4cb1f38505ad",
+    "name": "a6d5dcc7-14db-0fc7-bda9-4cb1f38505ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM restarted or stopped unexpectedly / Cause of issue - Networking (Internal)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/42d46e51-dd4e-b9c7-d159-4750f84a0d90",
+    "name": "42d46e51-dd4e-b9c7-d159-4750f84a0d90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM restarted or stopped unexpectedly / Cause of issue - Storage (Internal)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/53abd3e1-2435-9fab-c24f-adc48fdfd887",
+    "name": "53abd3e1-2435-9fab-c24f-adc48fdfd887",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM restarted or stopped unexpectedly / Customer Initiated Restart detected and need more details",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/1530836f-b8b3-6284-f9bf-bdcdf2b5435f",
+    "name": "1530836f-b8b3-6284-f9bf-bdcdf2b5435f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM restarted or stopped unexpectedly / Help diagnose my VM restart issue",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/fd32c173-79fe-462d-bfff-aeef92800055",
+    "name": "fd32c173-79fe-462d-bfff-aeef92800055",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM restarted or stopped unexpectedly / My resource has been stopped unexpectedly",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/d89b4f25-9ac0-338d-031a-6c2593e3e627",
+    "name": "d89b4f25-9ac0-338d-031a-6c2593e3e627",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM restarted or stopped unexpectedly / Provided RCA was insufficient and need more details",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8c7f0c41-c156-9c61-4479-bb82941eda26",
+    "name": "8c7f0c41-c156-9c61-4479-bb82941eda26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VM restarted or stopped unexpectedly / RCAs needed for multiple resources or time spans",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/884521d2-9dc2-384d-8e94-fd569c5aeee9",
+    "name": "884521d2-9dc2-384d-8e94-fd569c5aeee9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Extended Security Updates (ESU) - Windows 10",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/4e739777-7783-00d0-f80f-d004dae80b9a",
+    "name": "4e739777-7783-00d0-f80f-d004dae80b9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Extended Security Updates (ESU) - Windows Server 2008 (R2)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e172e0bb-b53e-f801-c119-951b257a8d19",
+    "name": "e172e0bb-b53e-f801-c119-951b257a8d19",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Extended Security Updates (ESU) - Windows Server 2012 (R2)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/6b2c7c40-08d6-0c4b-5d19-c0aa50362548",
+    "name": "6b2c7c40-08d6-0c4b-5d19-c0aa50362548",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Issue enabling HotPatching",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/39548d82-df91-a3d7-2e09-11a8ba32a31d",
+    "name": "39548d82-df91-a3d7-2e09-11a8ba32a31d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Issue with Azure Automatic VM guest patching",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e565bd13-86f0-ecb3-d2b7-0a7501ae8839",
+    "name": "e565bd13-86f0-ecb3-d2b7-0a7501ae8839",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Issue with Azure Update Management patching",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/8d686480-ef41-5005-358e-12b9be9608fe",
+    "name": "8d686480-ef41-5005-358e-12b9be9608fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / OS Upgrade Issues (IPU) - Windows Client",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/7128978d-be55-2a89-8263-57eac28896ba",
+    "name": "7128978d-be55-2a89-8263-57eac28896ba",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / OS Upgrade Issues (IPU) - Windows Server",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/894f9c86-11f3-b585-0e6e-319681a27c50",
+    "name": "894f9c86-11f3-b585-0e6e-319681a27c50",
+    "secondaryConsentEnabled": [
+      {
+        "description": "Azure Support may need to access your virtual machine's memory to diagnose the problem. Support may pause it for up to 10 minutes.",
+        "type": "VirtualMachineMemoryDump"
+      }
+    ],
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Windows Update - Configuring and managing client settings",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e7eb5c1c-aeee-43d9-a223-d34d260783d1",
+    "name": "e7eb5c1c-aeee-43d9-a223-d34d260783d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Windows Update - Download of updates failed",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/edf4dede-ecc9-ed68-e37c-664feb3daef5",
+    "name": "edf4dede-ecc9-ed68-e37c-664feb3daef5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Windows Update - Expected update missing or not offered",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/f15ff7ea-9990-8275-8b17-72deaae94e94",
+    "name": "f15ff7ea-9990-8275-8b17-72deaae94e94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Windows Update - Install errors starting with 0x8007 (Error)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/e053cc77-feab-f510-e110-fa49ced4500a",
+    "name": "e053cc77-feab-f510-e110-fa49ced4500a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Windows Update - Install errors starting with 0x800F (CBS E)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/c2dd310b-972a-f428-c32c-25ad4d805b2d",
+    "name": "c2dd310b-972a-f428-c32c-25ad4d805b2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Windows Update - Install errors starting with 0x8024 (WU E Setup)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/c2cd9233-39b1-7f16-4e97-5f5acca89f8c",
+    "name": "c2cd9233-39b1-7f16-4e97-5f5acca89f8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Windows Update - Install errors starting with 0x80D0 (DO E)",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/983bb123-6053-311d-24b8-e5639fb7d4ff",
+    "name": "983bb123-6053-311d-24b8-e5639fb7d4ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Windows Update and OS Upgrades / Windows Update - Install errors unknown or code not listed",
+    "id": "/providers/Microsoft.Support/services/6f16735c-b0ae-b275-ad3a-03479cfa1396/problemClassifications/2eb1d2e6-e646-23a3-c941-4fb1f1e53eb5",
+    "name": "2eb1d2e6-e646-23a3-c941-4fb1f1e53eb5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

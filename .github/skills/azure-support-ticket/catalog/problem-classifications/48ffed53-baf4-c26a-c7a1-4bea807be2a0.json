@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Billing related",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/b0c22c1e-5297-3756-d087-81bf3651b128",
+    "name": "b0c22c1e-5297-3756-d087-81bf3651b128",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / Connectivity and Authorization",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/80c02748-b212-1220-d2a1-0d0e588b8c85",
+    "name": "80c02748-b212-1220-d2a1-0d0e588b8c85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / I am experiencing Throttling (503)",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/6430f099-0ded-ca09-eada-acb89ea7180a",
+    "name": "6430f099-0ded-ca09-eada-acb89ea7180a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / I am getting Internal Server errors (500)",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/f19bf864-da60-4c2a-8d7d-2323477f078e",
+    "name": "f19bf864-da60-4c2a-8d7d-2323477f078e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / I am getting Timeout errors",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/667b1fb6-b133-7620-fc34-e9ba2c820736",
+    "name": "667b1fb6-b133-7620-fc34-e9ba2c820736",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / Secret rotation and Certificate issues",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/33a26e98-2a90-fdd0-4af2-83f09622834f",
+    "name": "33a26e98-2a90-fdd0-4af2-83f09622834f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Install, Uninstall or Update",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/07a98ea0-12b8-3a48-f10c-6421d951adab",
+    "name": "07a98ea0-12b8-3a48-f10c-6421d951adab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics related",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/954e5519-9da8-3eaf-231e-b15c7fd4b094",
+    "name": "954e5519-9da8-3eaf-231e-b15c7fd4b094",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance or Latency related",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/1ed7c79c-2322-2286-6c4e-b3830d705206",
+    "name": "1ed7c79c-2322-2286-6c4e-b3830d705206",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quotas, Capacity or Service Limits related",
+    "id": "/providers/Microsoft.Support/services/48ffed53-baf4-c26a-c7a1-4bea807be2a0/problemClassifications/e3db1324-bb60-80da-4081-de3323a3d8d4",
+    "name": "e3db1324-bb60-80da-4081-de3323a3d8d4",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

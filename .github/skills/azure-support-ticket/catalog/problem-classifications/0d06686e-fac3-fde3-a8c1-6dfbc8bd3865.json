@@ -1,0 +1,470 @@
+[
+  {
+    "displayName": "API and SDK issues / Exceptions in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/be4a3e07-294f-df4e-056a-df77609a9740",
+    "name": "be4a3e07-294f-df4e-056a-df77609a9740",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API and SDK issues / General questions in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/e9fa8190-2c8f-556b-703d-9721c8ecc785",
+    "name": "e9fa8190-2c8f-556b-703d-9721c8ecc785",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Azure Cosmos DB integration in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/4815972b-1edb-c50d-f104-c957a98630a5",
+    "name": "4815972b-1edb-c50d-f104-c957a98630a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Azure Data Factory connector in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/d94e6dc9-15ee-dd09-8973-2a70635b7621",
+    "name": "d94e6dc9-15ee-dd09-8973-2a70635b7621",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Azure Data Share in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/8c3332f2-12ad-7fef-62eb-521301a8a000",
+    "name": "8c3332f2-12ad-7fef-62eb-521301a8a000",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Azure Data Studio in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/7c91e29f-062f-4913-ba48-e2c923792171",
+    "name": "7c91e29f-062f-4913-ba48-e2c923792171",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Azure Databricks in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/e2966bf3-49e7-305f-ea9d-5de2ae24a147",
+    "name": "e2966bf3-49e7-305f-ea9d-5de2ae24a147",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Azure Pipelines CICD in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/f5fb02c1-7dcb-c583-5af8-7f714e04aa49",
+    "name": "f5fb02c1-7dcb-c583-5af8-7f714e04aa49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Grafana connector in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/accffa33-8fd1-ad0a-a7f1-1157b9dcb670",
+    "name": "accffa33-8fd1-ad0a-a7f1-1157b9dcb670",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Kibana connector (K2 Bridge) in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/a266ff93-2fa7-563a-f6d6-09fa9c1a7844",
+    "name": "a266ff93-2fa7-563a-f6d6-09fa9c1a7844",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / KQLMagic for Notebooks in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/a25015a5-7e56-b67d-86ce-0bf86b8c6577",
+    "name": "a25015a5-7e56-b67d-86ce-0bf86b8c6577",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Logic Apps or other Power automate connector in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/46072ad1-2829-78f9-4060-53dc3dfda3a8",
+    "name": "46072ad1-2829-78f9-4060-53dc3dfda3a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Power BI connector in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/1c697b99-fa01-dc7a-f7b2-397cebad031d",
+    "name": "1c697b99-fa01-dc7a-f7b2-397cebad031d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Connectors / Synapse Spark connector in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/da7b5ad9-afeb-5144-cb88-e5294cb5e00c",
+    "name": "da7b5ad9-afeb-5144-cb88-e5294cb5e00c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Explorer Tools / Kusto CLI",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/f9d28d66-bacb-bb22-f72b-78d5808dae0c",
+    "name": "f9d28d66-bacb-bb22-f72b-78d5808dae0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Explorer Tools / Kusto Explorer",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/a2e2d5ca-00c5-e760-5c65-b6d9c74ac39e",
+    "name": "a2e2d5ca-00c5-e760-5c65-b6d9c74ac39e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Explorer Tools / Kusto Web UI",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/35c99a9e-ea4a-3c63-6d2c-eb574e6ba4c7",
+    "name": "35c99a9e-ea4a-3c63-6d2c-eb574e6ba4c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Explorer Tools / Light Ingest in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/f3db3b2d-bcc9-72fb-b91f-7b2ba24ad9eb",
+    "name": "f3db3b2d-bcc9-72fb-b91f-7b2ba24ad9eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Data Explorer Tools / Sync Kusto",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/42db6aea-1417-078b-eed2-3a24f7a77187",
+    "name": "42db6aea-1417-078b-eed2-3a24f7a77187",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Availability / Access issues with cluster or database in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/317405ac-fdce-4d7c-0c4f-8ff88a9ec52f",
+    "name": "317405ac-fdce-4d7c-0c4f-8ff88a9ec52f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Availability / General Cluster Availability Issue in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/62934a78-6500-7a93-92ba-8cc48d211144",
+    "name": "62934a78-6500-7a93-92ba-8cc48d211144",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Availability / Not able to connect to my cluster in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/28332b02-6397-13cf-cafe-4f78dfa4eeaa",
+    "name": "28332b02-6397-13cf-cafe-4f78dfa4eeaa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Availability / Portal Availability in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/f55481da-a703-0493-114b-5aa4aa5ac7e3",
+    "name": "f55481da-a703-0493-114b-5aa4aa5ac7e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Cluster migration between SKUs in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/c390b99f-e195-d340-e88f-fd21387c1340",
+    "name": "c390b99f-e195-d340-e88f-fd21387c1340",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Cluster Scale issues in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/e98ec53c-d049-a1f4-9e6a-08eb011ac6b7",
+    "name": "e98ec53c-d049-a1f4-9e6a-08eb011ac6b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Create data connection in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/b5215b69-b75d-5cd9-b1e9-ac4152f708a2",
+    "name": "b5215b69-b75d-5cd9-b1e9-ac4152f708a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Data Recovery in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/1531e966-bd68-dd13-9afd-9db97dafa357",
+    "name": "1531e966-bd68-dd13-9afd-9db97dafa357",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Failing to start/created due to capacity in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/b9492076-482a-26d6-9b3e-ec9f781355ef",
+    "name": "b9492076-482a-26d6-9b3e-ec9f781355ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Follower Cluster management in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/93fa2ba1-c3ce-3b46-5842-c5a86e07d891",
+    "name": "93fa2ba1-c3ce-3b46-5842-c5a86e07d891",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / Start/Stop/Delete Cluster in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/ef868944-b17d-1618-0262-8c1cbfb76ca4",
+    "name": "ef868944-b17d-1618-0262-8c1cbfb76ca4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Management / V3 Migration in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/25c61b18-dbd1-9cae-4d1f-166688f355ed",
+    "name": "25c61b18-dbd1-9cae-4d1f-166688f355ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Monitoring / Azure Advisor recommendations in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/21d2cf93-3330-df25-e1dc-6a7064760200",
+    "name": "21d2cf93-3330-df25-e1dc-6a7064760200",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Monitoring / Azure Monitor Insights in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/f0f5a5a9-bb7d-4a7f-b238-12f9817f824a",
+    "name": "f0f5a5a9-bb7d-4a7f-b238-12f9817f824a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Monitoring / Cluster Metrics in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/fc4eb9d7-ed11-91b5-ce78-8203c18713c1",
+    "name": "fc4eb9d7-ed11-91b5-ce78-8203c18713c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Monitoring / Diagnostics setting in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/dedc09b0-68a9-83e1-e8df-3412824d5c38",
+    "name": "dedc09b0-68a9-83e1-e8df-3412824d5c38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Monitoring / Resource Health in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/1ca477f9-d0da-0eb6-581a-91f0e68b31b8",
+    "name": "1ca477f9-d0da-0eb6-581a-91f0e68b31b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Provisioning / Engine SKU selection in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/5af983b8-be8c-8bd4-0657-3ceecc078014",
+    "name": "5af983b8-be8c-8bd4-0657-3ceecc078014",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Provisioning / General Provisioning Issue in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/4dd10e3d-cc56-80eb-9477-d7080bf5ef53",
+    "name": "4dd10e3d-cc56-80eb-9477-d7080bf5ef53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cluster Provisioning / SKU or Region Availability in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/32eed91c-37b1-ac12-5e85-0f147baf2449",
+    "name": "32eed91c-37b1-ac12-5e85-0f147baf2449",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dashboards / Azure Data Explorer dashboard issues",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/d961f0f4-f56d-0eb7-5194-6ce645898cc0",
+    "name": "d961f0f4-f56d-0eb7-5194-6ce645898cc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dashboards / Grafana integration issues in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/bb6b1019-b9db-3fcc-0231-8b1b46b19342",
+    "name": "bb6b1019-b9db-3fcc-0231-8b1b46b19342",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dashboards / Kibana Integration issues in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/00e8ab39-b289-abf8-43fd-7c325c33591d",
+    "name": "00e8ab39-b289-abf8-43fd-7c325c33591d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dashboards / Power BI integration issues in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/02ee7ae3-8297-22bc-1e6a-cf7958d80bf6",
+    "name": "02ee7ae3-8297-22bc-1e6a-cf7958d80bf6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Export / Continuous Export in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/53a8ccdc-68cd-acbc-6b6e-26498d6fbd25",
+    "name": "53a8ccdc-68cd-acbc-6b6e-26498d6fbd25",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Export / External table in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/d031c8c7-7993-8353-1414-97a787a12093",
+    "name": "d031c8c7-7993-8353-1414-97a787a12093",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / ADF Ingestion in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/09037a9f-589c-ca66-8af9-1c80da0e9155",
+    "name": "09037a9f-589c-ca66-8af9-1c80da0e9155",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Data duplication, loss or corruption in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/bdababc6-5ba8-80c5-bda8-f924544cee6b",
+    "name": "bdababc6-5ba8-80c5-bda8-f924544cee6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Data latency is high in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/14ff1bcf-b710-7236-b358-752b34ad8e70",
+    "name": "14ff1bcf-b710-7236-b358-752b34ad8e70",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Event Grid ingestion issue in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/928bd43f-3378-db56-3eed-1476efa73a15",
+    "name": "928bd43f-3378-db56-3eed-1476efa73a15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Event Hub ingestion issue in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/3b911206-7476-cd79-1e8b-1bbd6289ebd8",
+    "name": "3b911206-7476-cd79-1e8b-1bbd6289ebd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Ingestion from Logstash pipeline in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/e9d74130-f336-035f-380f-a7e5af3e3c3f",
+    "name": "e9d74130-f336-035f-380f-a7e5af3e3c3f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Ingestion using SDKs in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/6706dc45-bcc4-03fe-eaf1-53629d2d55e1",
+    "name": "6706dc45-bcc4-03fe-eaf1-53629d2d55e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / IoT Hub ingestion issue in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/6621c385-0c7f-0ea6-e76c-b28459aad6e5",
+    "name": "6621c385-0c7f-0ea6-e76c-b28459aad6e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Kafka ingestion issues in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/51398b1d-1897-2b48-6d8f-25ca13de7f36",
+    "name": "51398b1d-1897-2b48-6d8f-25ca13de7f36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Light Ingest in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/cf016cd6-1d04-9872-0c98-2538c5cdf645",
+    "name": "cf016cd6-1d04-9872-0c98-2538c5cdf645",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / One-Click Ingest in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/77c1f2f2-6954-9070-9578-c829d2f7be2b",
+    "name": "77c1f2f2-6954-9070-9578-c829d2f7be2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Ingestion / Streaming ingestion in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/25395adc-f551-154c-87c7-babcbdda5d71",
+    "name": "25395adc-f551-154c-87c7-babcbdda5d71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Policies / Caching Policy in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/96002e91-715f-1e7c-6adb-994262cdcc7a",
+    "name": "96002e91-715f-1e7c-6adb-994262cdcc7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Policies / Enable Plugins in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/acdd8bfe-8f2b-f780-284d-0c883c0cdb69",
+    "name": "acdd8bfe-8f2b-f780-284d-0c883c0cdb69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Policies / Issues related to other policies in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/755211f6-2ec3-5cfb-350c-00aa8ca47b94",
+    "name": "755211f6-2ec3-5cfb-350c-00aa8ca47b94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Policies / Materialized view in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/f73438ba-ac28-fdf4-17a9-e12f085567c0",
+    "name": "f73438ba-ac28-fdf4-17a9-e12f085567c0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Policies / Partitioning Policy in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/02a310bc-e61c-cacc-2648-850a40b9cc9a",
+    "name": "02a310bc-e61c-cacc-2648-850a40b9cc9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Database Policies / Update Policy in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/95ed5ccc-c648-3aad-cb7b-6af30fafb11d",
+    "name": "95ed5ccc-c648-3aad-cb7b-6af30fafb11d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kusto Query Language and Execution / KQL Operators and Functions",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/6aa6c752-0173-dad5-0203-b4aaf83afd39",
+    "name": "6aa6c752-0173-dad5-0203-b4aaf83afd39",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kusto Query Language and Execution / Partial Query Failure in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/192fd13e-69ac-4a44-a3c5-b6ea037d10a7",
+    "name": "192fd13e-69ac-4a44-a3c5-b6ea037d10a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kusto Query Language and Execution / Query throttling in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/03b912dc-951b-2e63-c569-88bf043ee7a5",
+    "name": "03b912dc-951b-2e63-c569-88bf043ee7a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kusto Query Language and Execution / Query timeout or slow running queries in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/3d901e47-2d58-78a6-ea20-643f410bfb64",
+    "name": "3d901e47-2d58-78a6-ea20-643f410bfb64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kusto Query Language and Execution / Query unexpected exception in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/5bd02b16-b546-09bc-0443-05167c78d466",
+    "name": "5bd02b16-b546-09bc-0443-05167c78d466",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Access control - Roles, Users, or permissions in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/2aec9a9a-9e84-091c-7946-5b3bcbef7284",
+    "name": "2aec9a9a-9e84-091c-7946-5b3bcbef7284",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Encryption in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/3c1d0d75-28f7-d87f-cdf0-49e5534a10bd",
+    "name": "3c1d0d75-28f7-d87f-cdf0-49e5534a10bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Firewall and Virtual networks in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/4505c961-5984-f689-043a-0e17a8af2052",
+    "name": "4505c961-5984-f689-043a-0e17a8af2052",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / GDPR (Purge feature) in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/9ba615c1-4060-1496-1168-bd8b6bc8a315",
+    "name": "9ba615c1-4060-1496-1168-bd8b6bc8a315",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Managed encryption keys in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/3254ff0e-1edc-48f5-8b50-aee4397199ab",
+    "name": "3254ff0e-1edc-48f5-8b50-aee4397199ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Managed Private Endpoints in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/4d3d5f40-142f-68b4-51ee-bc6299ec4238",
+    "name": "4d3d5f40-142f-68b4-51ee-bc6299ec4238",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Migration from VNET to Private endpoints in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/aeb9f180-dd4b-cc3c-f4fd-fa49da4ca3bf",
+    "name": "aeb9f180-dd4b-cc3c-f4fd-fa49da4ca3bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Private Endpoints in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/d000dc78-52ce-7c63-d54d-a6468f6da6d9",
+    "name": "d000dc78-52ce-7c63-d54d-a6468f6da6d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Private links in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/6bd72794-6903-5403-3220-0bca74f2a3c9",
+    "name": "6bd72794-6903-5403-3220-0bca74f2a3c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security and Compliance / Security, Certification or Compliance requirements in ADX",
+    "id": "/providers/Microsoft.Support/services/0d06686e-fac3-fde3-a8c1-6dfbc8bd3865/problemClassifications/1c685693-6d5a-3ab5-3060-51529f065489",
+    "name": "1c685693-6d5a-3ab5-3060-51529f065489",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

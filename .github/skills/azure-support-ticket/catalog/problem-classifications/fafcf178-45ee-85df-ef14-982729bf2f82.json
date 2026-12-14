@@ -1,0 +1,128 @@
+[
+  {
+    "displayName": "Configuration and setup / Configure a Routing Rule using front door designer",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/7384559a-5534-1b55-db3c-9cf9ff6f802e",
+    "name": "7384559a-5534-1b55-db3c-9cf9ff6f802e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure backends or backend pools",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/edaaae44-d589-f484-25ab-ce9ea3845473",
+    "name": "edaaae44-d589-f484-25ab-ce9ea3845473",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure caching",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/4fadeca8-4ef8-d136-585b-17b0c3bf482c",
+    "name": "4fadeca8-4ef8-d136-585b-17b0c3bf482c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure custom domains",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/daf977d7-ac5b-f08a-eb71-49292dbe2724",
+    "name": "daf977d7-ac5b-f08a-eb71-49292dbe2724",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure health probes",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/bc74e383-1183-ae79-fa50-0a7d4ffcf013",
+    "name": "bc74e383-1183-ae79-fa50-0a7d4ffcf013",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure SSL or HTTPS",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/a913d830-9805-dfcb-1d5f-618f0f9ec9bd",
+    "name": "a913d830-9805-dfcb-1d5f-618f0f9ec9bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure URL path-based routing",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/1398f630-7227-f890-9e27-2d081db41186",
+    "name": "1398f630-7227-f890-9e27-2d081db41186",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Configure URL Rewrite",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/5a13420a-90f5-62c6-5eee-64ca3ee56447",
+    "name": "5a13420a-90f5-62c6-5eee-64ca3ee56447",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Cookies-based session affinity",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/c86d838a-d6b9-3c8f-166b-0881bb8e53ae",
+    "name": "c86d838a-d6b9-3c8f-166b-0881bb8e53ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / Configure a Routing Rule using Rules Engine",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/6febc430-30ee-c921-196e-bf83e4557f83",
+    "name": "6febc430-30ee-c921-196e-bf83e4557f83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / Configure URL rewrite in rules engine",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/22291ad2-db82-7473-4f5c-bccc64561bf0",
+    "name": "22291ad2-db82-7473-4f5c-bccc64561bf0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / Header Actions",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/a55b4a5b-7322-9a6d-5986-5ae7d7225ad7",
+    "name": "a55b4a5b-7322-9a6d-5986-5ae7d7225ad7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure Rules Engine / URL path-based routing",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/12f2997a-51b0-be38-ba5c-fea7cc397d97",
+    "name": "12f2997a-51b0-be38-ba5c-fea7cc397d97",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / 4xx and 5xx errors",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/b84b0044-215b-661c-218a-b4d0a0be2f2f",
+    "name": "b84b0044-215b-661c-218a-b4d0a0be2f2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Others",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/250a0153-2fed-e210-4c97-0cabe201aac3",
+    "name": "250a0153-2fed-e210-4c97-0cabe201aac3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics and Logs",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/0cd2a6dc-ae5d-bbfc-4188-4d1e13e21834",
+    "name": "0cd2a6dc-ae5d-bbfc-4188-4d1e13e21834",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating Front Door Classic to Front Door Standard or Premium",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/f8084872-ef08-401b-f2ce-16e77e7bc94a",
+    "name": "f8084872-ef08-401b-f2ce-16e77e7bc94a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Failover performance",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/6ff85b50-e48a-f9bd-a2fa-f89b11832aa9",
+    "name": "6ff85b50-e48a-f9bd-a2fa-f89b11832aa9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Latency or Throughput performance",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/f36ad4ca-db24-620d-47df-b8fe7ed87434",
+    "name": "f36ad4ca-db24-620d-47df-b8fe7ed87434",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Routing / Priority based load balancing",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/688d1977-3f1a-551f-6d6b-9cd9d7922690",
+    "name": "688d1977-3f1a-551f-6d6b-9cd9d7922690",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Traffic Routing / Session Affinity",
+    "id": "/providers/Microsoft.Support/services/fafcf178-45ee-85df-ef14-982729bf2f82/problemClassifications/d170d38e-9f18-20c7-19ed-e613f376567e",
+    "name": "d170d38e-9f18-20c7-19ed-e613f376567e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "displayName": "Issues with condition and assignment",
+    "id": "/providers/Microsoft.Support/services/7734555e-bce9-ced8-ea86-02273ebb4919/problemClassifications/e8bb991a-749e-a14c-b700-2c9f2cd0674a",
+    "name": "e8bb991a-749e-a14c-b700-2c9f2cd0674a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with task runs",
+    "id": "/providers/Microsoft.Support/services/7734555e-bce9-ced8-ea86-02273ebb4919/problemClassifications/ce21bb9f-50a3-2094-3d7c-cc2924b1d01a",
+    "name": "ce21bb9f-50a3-2094-3d7c-cc2924b1d01a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

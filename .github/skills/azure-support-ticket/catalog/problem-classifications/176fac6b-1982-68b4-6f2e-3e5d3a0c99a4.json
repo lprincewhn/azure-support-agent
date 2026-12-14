@@ -1,0 +1,20 @@
+[
+  {
+    "displayName": "Open Datasets / Azure Blob Storage SDK",
+    "id": "/providers/Microsoft.Support/services/176fac6b-1982-68b4-6f2e-3e5d3a0c99a4/problemClassifications/589ae3f6-e4a2-de23-1522-86edd35c60fb",
+    "name": "589ae3f6-e4a2-de23-1522-86edd35c60fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open Datasets / Azure Machine Learning Service SDK",
+    "id": "/providers/Microsoft.Support/services/176fac6b-1982-68b4-6f2e-3e5d3a0c99a4/problemClassifications/d06f34a1-0297-6596-ec53-7c4c92fff576",
+    "name": "d06f34a1-0297-6596-ec53-7c4c92fff576",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Open Datasets / Azure Machine Learning Studio",
+    "id": "/providers/Microsoft.Support/services/176fac6b-1982-68b4-6f2e-3e5d3a0c99a4/problemClassifications/c3916c73-59e1-ca0e-a255-708f55960213",
+    "name": "c3916c73-59e1-ca0e-a255-708f55960213",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

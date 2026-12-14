@@ -1,0 +1,92 @@
+[
+  {
+    "displayName": "Custom IP Prefix (BYOIP) / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/7845976f-4aca-714a-1a04-cedae0b6f81c",
+    "name": "7845976f-4aca-714a-1a04-cedae0b6f81c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom IP Prefix (BYOIP) / I'm under attack - Individual IP Plan",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/255b7afe-6cd6-fdb3-80bf-f7972f08cabc",
+    "name": "255b7afe-6cd6-fdb3-80bf-f7972f08cabc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom IP Prefix (BYOIP) / Management Add or Remove IP",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/f2150017-b29b-8d32-8453-df699476db46",
+    "name": "f2150017-b29b-8d32-8453-df699476db46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom IP Prefix (BYOIP) / Need help adding or removing resources to DDoS individual Public IP protection plan",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/81e6313d-a461-df70-0fe3-e21fc45b2b26",
+    "name": "81e6313d-a461-df70-0fe3-e21fc45b2b26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom IP Prefix (BYOIP) / Onboarding Process",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/04045312-dcdb-604b-2cb6-04d85f279fcf",
+    "name": "04045312-dcdb-604b-2cb6-04d85f279fcf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public IP Addresses / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/c33151fd-2bd5-2fa7-e552-55fabf6edf56",
+    "name": "c33151fd-2bd5-2fa7-e552-55fabf6edf56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public IP Addresses / I'm under attack - Individual IP Plan",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/ca7fc492-b0e0-6ca9-c46f-1a2e3ec841b7",
+    "name": "ca7fc492-b0e0-6ca9-c46f-1a2e3ec841b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public IP Addresses / Management Add or Remove",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/775ecd1c-ae09-f1f0-6f9f-e7d6de1faa6f",
+    "name": "775ecd1c-ae09-f1f0-6f9f-e7d6de1faa6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public IP Addresses / Need help adding or removing resources to DDoS individual Public IP protection plan",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/755c66fd-e80a-b95a-8128-9a5ef724e504",
+    "name": "755c66fd-e80a-b95a-8128-9a5ef724e504",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public IP Addresses / Network Insights",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/0c9c97ee-b46d-d01a-961f-a700e62cdade",
+    "name": "0c9c97ee-b46d-d01a-961f-a700e62cdade",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public IP Addresses / Upgrade from Basic to Standard",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/787ee363-16ed-185e-1346-f225d74887d4",
+    "name": "787ee363-16ed-185e-1346-f225d74887d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public IP Prefix / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/6c77a69a-df4c-2307-7255-dbaaf7af7f16",
+    "name": "6c77a69a-df4c-2307-7255-dbaaf7af7f16",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public IP Prefix / Delete IP Prefix",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/9543f610-47d8-d730-c230-aed5d50131ae",
+    "name": "9543f610-47d8-d730-c230-aed5d50131ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Public IP Prefix / Management Add or Remove IP",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/3259ae77-5685-4aa6-602a-5bd5a72397db",
+    "name": "3259ae77-5685-4aa6-602a-5bd5a72397db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Routing Preference",
+    "id": "/providers/Microsoft.Support/services/e7c01763-5374-faf0-d1ac-1719f8da4612/problemClassifications/b397b66f-0100-5ee1-0ffc-0fb57e6c4898",
+    "name": "b397b66f-0100-5ee1-0ffc-0fb57e6c4898",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

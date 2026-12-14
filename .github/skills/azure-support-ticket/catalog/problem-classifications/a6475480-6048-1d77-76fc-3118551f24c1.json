@@ -1,0 +1,116 @@
+[
+  {
+    "displayName": "Building an Application / Connecting to Azure IoT hub",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/08ba8ddd-10d2-3c63-bdd0-78fecdbf8ff4",
+    "name": "08ba8ddd-10d2-3c63-bdd0-78fecdbf8ff4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Building an Application / Connecting to other web services",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/b07bed5e-92f3-bd42-8222-98b283c11587",
+    "name": "b07bed5e-92f3-bd42-8222-98b283c11587",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Building an Application / Running an application on an attached device",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/1d0786a2-d160-1d66-c5db-435008183269",
+    "name": "1d0786a2-d160-1d66-c5db-435008183269",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Building an Application / Using the device APIs",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/3ee60b56-2fa1-339f-be01-df286dacd664",
+    "name": "3ee60b56-2fa1-339f-be01-df286dacd664",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying Over-The-Air Updates / Deploying an app by Wi-Fi",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/83a92f1b-7a15-b0a8-aeab-e639e5551e2c",
+    "name": "83a92f1b-7a15-b0a8-aeab-e639e5551e2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying Over-The-Air Updates / Diagnosing OTA issues",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/3fa50652-591d-9d8f-cf77-511b4d6da089",
+    "name": "3fa50652-591d-9d8f-cf77-511b4d6da089",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying Over-The-Air Updates / Receiving OS updates",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/1e9832df-bd13-967f-317b-6efa842721a7",
+    "name": "1e9832df-bd13-967f-317b-6efa842721a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Developing Hardware Solutions",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/324ae5d2-14d1-a8c6-ce69-6f27087fee90",
+    "name": "324ae5d2-14d1-a8c6-ce69-6f27087fee90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrate from classic CLI to Azure Sphere CLI",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/995d4c86-baa5-61c2-3aa5-66cd8af2efd8",
+    "name": "995d4c86-baa5-61c2-3aa5-66cd8af2efd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity Issues / Can't connect via ethernet",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/5f827fe8-a4ac-db17-894f-c58ab95b7422",
+    "name": "5f827fe8-a4ac-db17-894f-c58ab95b7422",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity Issues / Can't connect via wifi",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/5a9ac80b-0f68-0706-9401-8df0b3bd8e56",
+    "name": "5a9ac80b-0f68-0706-9401-8df0b3bd8e56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity Issues / connecting through a proxy",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/0d2eb345-2850-82d7-bb18-a8809d5b9d7c",
+    "name": "0d2eb345-2850-82d7-bb18-a8809d5b9d7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking and Connectivity Issues / Problems with a certificate",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/94eef0a1-8dc7-1b4e-0fee-ada459b689be",
+    "name": "94eef0a1-8dc7-1b4e-0fee-ada459b689be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Claiming the device",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/944d5912-1a16-cd2c-d1a3-cea85d409314",
+    "name": "944d5912-1a16-cd2c-d1a3-cea85d409314",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Configuring Wi-Fi",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/3350e543-69a5-091b-4f3a-63252b1724d6",
+    "name": "3350e543-69a5-091b-4f3a-63252b1724d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Creating a resource",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/83bff9a5-85ba-5e40-79c7-9c2a144a86db",
+    "name": "83bff9a5-85ba-5e40-79c7-9c2a144a86db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Creating a tenant",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/2e8f1f04-8bee-433c-b1a1-28e22f05936e",
+    "name": "2e8f1f04-8bee-433c-b1a1-28e22f05936e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Monitoring",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/f6f05261-2359-d7b5-d929-c4bace3b4c86",
+    "name": "f6f05261-2359-d7b5-d929-c4bace3b4c86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Role Based Access Control",
+    "id": "/providers/Microsoft.Support/services/a6475480-6048-1d77-76fc-3118551f24c1/problemClassifications/23cd8c69-6ff9-3884-71e9-71a18d98f198",
+    "name": "23cd8c69-6ff9-3884-71e9-71a18d98f198",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

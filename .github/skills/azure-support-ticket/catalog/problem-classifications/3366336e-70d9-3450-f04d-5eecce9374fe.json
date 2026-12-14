@@ -1,0 +1,158 @@
+[
+  {
+    "displayName": "Adding resources / Attribute of resource not supported",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/daec2aa5-0c4c-ff4a-2535-6d8daa2acbaf",
+    "name": "daec2aa5-0c4c-ff4a-2535-6d8daa2acbaf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding resources / Region mismatch issues",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/6f47f7d2-87e3-e6db-03ac-1ed7eabcbf18",
+    "name": "6f47f7d2-87e3-e6db-03ac-1ed7eabcbf18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding resources / Resource type not supported",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/b49fd2bf-0899-e2f4-305e-e824e1545ff8",
+    "name": "b49fd2bf-0899-e2f4-305e-e824e1545ff8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding resources / Scale of resources",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/9648c58d-06e6-ca47-2057-f9e017e4cd9f",
+    "name": "9648c58d-06e6-ca47-2057-f9e017e4cd9f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding resources / SKU not supported on target region",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/09173ab5-dec6-35a4-1175-a0bac68174a2",
+    "name": "09173ab5-dec6-35a4-1175-a0bac68174a2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding resources / Unable to add a resource",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/b42c2812-4541-c4bb-e234-77b07643133e",
+    "name": "b42c2812-4541-c4bb-e234-77b07643133e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Adding resources / Unable to find the Source Resource Group",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/a56874a5-5de1-c774-3055-9292d94c0c2c",
+    "name": "a56874a5-5de1-c774-3055-9292d94c0c2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with authorization and RBAC policies / Issues with authorization and RBAC policies",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/150eb6de-0a6b-af98-0c48-4b14bc81a873",
+    "name": "150eb6de-0a6b-af98-0c48-4b14bc81a873",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Commit step / Commit operation failed",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/9b21b38f-03b5-ab4d-83e6-5fcf8aba4ddc",
+    "name": "9b21b38f-03b5-ab4d-83e6-5fcf8aba4ddc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Discard step / Discard operation failed",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/bc3faf4f-90b7-ddea-f973-5cda102e6001",
+    "name": "bc3faf4f-90b7-ddea-f973-5cda102e6001",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Initiate Move step / Initiate Move operation failed",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/7a4ac4d8-f141-981c-03be-da00e20e5d95",
+    "name": "7a4ac4d8-f141-981c-03be-da00e20e5d95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Initiate Move step / Target region has quota issues",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/530d8102-bb1c-6d46-86a9-543fe5aa0ccb",
+    "name": "530d8102-bb1c-6d46-86a9-543fe5aa0ccb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Initiate Move step / Unable to Initiate Move",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/3238ab0f-f43c-ff86-dd8f-b9fe5dc27556",
+    "name": "3238ab0f-f43c-ff86-dd8f-b9fe5dc27556",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with my subscription / Issues with my subscription",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/6bc756cd-bd45-4653-5162-92ff4362f4b4",
+    "name": "6bc756cd-bd45-4653-5162-92ff4362f4b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Portal / Issues with Portal",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/175a27b8-a0a2-8400-6a38-0a1d74949cc7",
+    "name": "175a27b8-a0a2-8400-6a38-0a1d74949cc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with PowerShell / Issues with PowerShell",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/21755959-18ce-01b1-6a0b-5beb5e066de7",
+    "name": "21755959-18ce-01b1-6a0b-5beb5e066de7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Prepare step / Prepare in progress \"current progress\" is not advancing",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/2770afe7-4833-be43-5aa7-c235ecfc7ceb",
+    "name": "2770afe7-4833-be43-5aa7-c235ecfc7ceb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Prepare step / Prepare operation has failed",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/a8f7e82e-a829-7be0-b675-aba0e4a1fd32",
+    "name": "a8f7e82e-a829-7be0-b675-aba0e4a1fd32",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Prepare step / Prepare step is taking too long",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/5b773c32-1687-2f99-aca8-947fa1c23ce2",
+    "name": "5b773c32-1687-2f99-aca8-947fa1c23ce2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Prepare step / Prepare validation of resource failed",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/1ed7fa8e-e11a-2757-b06b-6f0a9ed3100f",
+    "name": "1ed7fa8e-e11a-2757-b06b-6f0a9ed3100f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Prepare step / Target region has quota issues",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/d16e49f0-b168-8e12-d6b9-a932ae95f280",
+    "name": "d16e49f0-b168-8e12-d6b9-a932ae95f280",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Prepare step / Unable to start Prepare step",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/a4f8a83f-f07a-6f9f-3da4-ca336a0f40bd",
+    "name": "a4f8a83f-f07a-6f9f-3da4-ca336a0f40bd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Remove step / Issues while removing resources",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/739ccbdf-e489-d6eb-5da7-98a4112c391c",
+    "name": "739ccbdf-e489-d6eb-5da7-98a4112c391c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Validate dependencies / Target configuration setting issues",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/ab4e9e8c-6c77-5b9e-68b0-da926ea0bc7e",
+    "name": "ab4e9e8c-6c77-5b9e-68b0-da926ea0bc7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Validate dependencies / Unable to add dependent resource from source region",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/d30b62a3-cdda-0d2a-1dd3-9d7e8aecc61c",
+    "name": "d30b62a3-cdda-0d2a-1dd3-9d7e8aecc61c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Validate dependencies / Unable to select target resources in edit config settings",
+    "id": "/providers/Microsoft.Support/services/3366336e-70d9-3450-f04d-5eecce9374fe/problemClassifications/2121bb2b-15ab-0997-4d84-c725b3984136",
+    "name": "2121bb2b-15ab-0997-4d84-c725b3984136",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

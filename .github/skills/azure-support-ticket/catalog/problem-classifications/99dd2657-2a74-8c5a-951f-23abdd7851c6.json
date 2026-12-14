@@ -1,0 +1,140 @@
+[
+  {
+    "displayName": "Application development using Universal Print APIs",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/ae405e7f-1de5-b09d-a256-8a1631b19cef",
+    "name": "ae405e7f-1de5-b09d-a256-8a1631b19cef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and registering printers / I am having an issue registering a printer that supports Universal Print directly",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/1aa02928-f9bc-33a5-bf7c-0758c2947e7f",
+    "name": "1aa02928-f9bc-33a5-bf7c-0758c2947e7f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and registering printers / I am having an issue registering a printer using a non-Microsoft Connector service",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/1daf7be3-abb1-9ab0-3d05-a750a497038a",
+    "name": "1daf7be3-abb1-9ab0-3d05-a750a497038a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and registering printers / I am having an issue registering a printer using the Microsoft Universal Print Connector",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/98ea4784-9a3d-5ced-b427-0fe26cea193e",
+    "name": "98ea4784-9a3d-5ced-b427-0fe26cea193e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring and registering printers / Printers that were registered now show as \"Available\" in the Connector App",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/d445ddaf-4982-8f90-df36-1d0edae7d4e4",
+    "name": "d445ddaf-4982-8f90-df36-1d0edae7d4e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploying printer via Microsoft Endpoint Manager / Printers are not installing via MEM (Intune)",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/c0b7d688-b6d8-0fe0-cef3-b7a19407c9c2",
+    "name": "c0b7d688-b6d8-0fe0-cef3-b7a19407c9c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installing or discovering printers on client / Some printer options are missing or not working on Windows clients",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/36d5645c-6ab8-ca74-77bb-973e6c469250",
+    "name": "36d5645c-6ab8-ca74-77bb-973e6c469250",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installing or discovering printers on client / Unable to discover or install Universal Print printer on Windows clients",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/16e4b711-defc-06a4-a90c-7279a21c3a2f",
+    "name": "16e4b711-defc-06a4-a90c-7279a21c3a2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installing or discovering printers on client / Universal Print on macOS",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/a721f656-4dfd-588c-8e07-06bde1a79817",
+    "name": "a721f656-4dfd-588c-8e07-06bde1a79817",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Licensing management / I am having an issue activating Universal Print",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/1afafbef-d6fc-c95e-b786-d70787942f51",
+    "name": "1afafbef-d6fc-c95e-b786-d70787942f51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Licensing management / I am having an issue assigning Universal Print licenses",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/24dbaeba-1855-70dd-8e20-7502426e4cc2",
+    "name": "24dbaeba-1855-70dd-8e20-7502426e4cc2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage or troubleshoot Pull Print feature",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/ec0f5346-7755-0333-e305-a40b782c6664",
+    "name": "ec0f5346-7755-0333-e305-a40b782c6664",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Universal Print in Azure Portal / I see an Error code 403 accessing blades in the portal",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/2059ee88-7f0e-2ebf-01c4-a66262f33b3c",
+    "name": "2059ee88-7f0e-2ebf-01c4-a66262f33b3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Universal Print in Azure Portal / I see an Error code 50x accessing blades in the portal",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/faf59b53-e33d-6638-38be-45012fcf374d",
+    "name": "faf59b53-e33d-6638-38be-45012fcf374d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Print jobs / Job status in local queue is \"Error sent to printer\"",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/6133c38e-7c55-dd29-700f-b21dadadc080",
+    "name": "6133c38e-7c55-dd29-700f-b21dadadc080",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Print jobs / Print jobs fail with job status as \" Stopped\"",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/17ea9310-2f47-f6d9-20d8-d003c4d2aaaa",
+    "name": "17ea9310-2f47-f6d9-20d8-d003c4d2aaaa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Print jobs / Print jobs fail with job status as \"Aborted\"",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/44e46875-c96e-7d2e-fd1f-4edeeec271c3",
+    "name": "44e46875-c96e-7d2e-fd1f-4edeeec271c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Print jobs / Print jobs fail with job status as \"Pending\"",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/8bf0678a-b340-0466-3802-443f7458c19c",
+    "name": "8bf0678a-b340-0466-3802-443f7458c19c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Print jobs / Unable to print using the \"Enable AD Hybrid configuration\" with the connector",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/7ec8dbc6-4392-76c8-7512-8d583b9a4c80",
+    "name": "7ec8dbc6-4392-76c8-7512-8d583b9a4c80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sharing printers / Issues related to printer location settings",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/eb94562a-a8eb-0974-60ea-09ed0332d97e",
+    "name": "eb94562a-a8eb-0974-60ea-09ed0332d97e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sharing printers / Issues setting the user permissions to shared printers",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/ab4f4333-f1e5-c9a1-44ea-ec293902916d",
+    "name": "ab4f4333-f1e5-c9a1-44ea-ec293902916d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Universal Print Connector service / issues installing or registering the Microsoft Universal Print Connector",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/f754dcb1-1af7-531d-aa89-30779b913b64",
+    "name": "f754dcb1-1af7-531d-aa89-30779b913b64",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "UP printing on Azure Virtual Desktop",
+    "id": "/providers/Microsoft.Support/services/99dd2657-2a74-8c5a-951f-23abdd7851c6/problemClassifications/bd5cc370-fca6-6c57-3083-9a7baf6e2fad",
+    "name": "bd5cc370-fca6-6c57-3083-9a7baf6e2fad",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

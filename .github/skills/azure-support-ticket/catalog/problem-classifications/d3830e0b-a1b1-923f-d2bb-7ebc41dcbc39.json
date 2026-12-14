@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "Admin Center Portal failing to load or refresh",
+    "id": "/providers/Microsoft.Support/services/d3830e0b-a1b1-923f-d2bb-7ebc41dcbc39/problemClassifications/7bb66ac8-0eec-225b-8f77-a4b90f53b48d",
+    "name": "7bb66ac8-0eec-225b-8f77-a4b90f53b48d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Admin Center Portal issue with Resource Blade loading or refreshing",
+    "id": "/providers/Microsoft.Support/services/d3830e0b-a1b1-923f-d2bb-7ebc41dcbc39/problemClassifications/2b412247-4928-20a0-bfb2-9596a0db2128",
+    "name": "2b412247-4928-20a0-bfb2-9596a0db2128",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Admin Center Portal Performance issue",
+    "id": "/providers/Microsoft.Support/services/d3830e0b-a1b1-923f-d2bb-7ebc41dcbc39/problemClassifications/6f5ba402-642a-3415-b1bc-89fc4712ffa7",
+    "name": "6f5ba402-642a-3415-b1bc-89fc4712ffa7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and health / Health Agent",
+    "id": "/providers/Microsoft.Support/services/d3830e0b-a1b1-923f-d2bb-7ebc41dcbc39/problemClassifications/b29afa7f-f81e-f111-8341-70a8a546a1a8",
+    "name": "b29afa7f-f81e-f111-8341-70a8a546a1a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Support Assistant",
+    "id": "/providers/Microsoft.Support/services/d3830e0b-a1b1-923f-d2bb-7ebc41dcbc39/problemClassifications/a99afa7f-f81e-f111-8341-70a8a546a1a8",
+    "name": "a99afa7f-f81e-f111-8341-70a8a546a1a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "What's new",
+    "id": "/providers/Microsoft.Support/services/d3830e0b-a1b1-923f-d2bb-7ebc41dcbc39/problemClassifications/ac9afa7f-f81e-f111-8341-70a8a546a1a8",
+    "name": "ac9afa7f-f81e-f111-8341-70a8a546a1a8",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

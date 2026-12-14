@@ -1,0 +1,86 @@
+[
+  {
+    "displayName": "Azure Arc Enablement",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/66ca0740-880b-a247-05d0-95ef1fd6ce9d",
+    "name": "66ca0740-880b-a247-05d0-95ef1fd6ce9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Extended Network (AEN) / AEN Deployment",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/67c35089-bbdc-4eba-2634-080631eb8214",
+    "name": "67c35089-bbdc-4eba-2634-080631eb8214",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Extended Network (AEN) / AEN Virtual appliance",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/0c905ea0-81b0-cdae-52e0-2457dc46b09b",
+    "name": "0c905ea0-81b0-cdae-52e0-2457dc46b09b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Extended Network (AEN) / AEN VPN connection",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/0e346a7f-a87f-4e97-53db-04c45d56a9ca",
+    "name": "0e346a7f-a87f-4e97-53db-04c45d56a9ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Certificate Management",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/1fc615ca-3425-1b91-f1e4-bc8adce31163",
+    "name": "1fc615ca-3425-1b91-f1e4-bc8adce31163",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Computer Management",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/72b74579-9b76-48d9-9dc0-c85c98be8732",
+    "name": "72b74579-9b76-48d9-9dc0-c85c98be8732",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Container Management",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/3c806c1f-2b92-ddf4-8da0-5c9da502489d",
+    "name": "3c806c1f-2b92-ddf4-8da0-5c9da502489d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Core Functionality",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/3cc48e39-7c69-1439-cd8b-a8039f60ab6c",
+    "name": "3cc48e39-7c69-1439-cd8b-a8039f60ab6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Management",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/ce7101c8-3253-8fc1-379a-31fe05376a89",
+    "name": "ce7101c8-3253-8fc1-379a-31fe05376a89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Failover Clusters and Storage",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/a7a4a34f-148c-ae06-7991-9ab8f65cdd18",
+    "name": "a7a4a34f-148c-ae06-7991-9ab8f65cdd18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Problem is not described here",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/7e733fbf-fe47-510c-3b1d-fe7faad4a5d5",
+    "name": "7e733fbf-fe47-510c-3b1d-fe7faad4a5d5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network, Firewall, Virtual Switch Management",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/568710a1-5832-3ad0-69d2-f4893fd39142",
+    "name": "568710a1-5832-3ad0-69d2-f4893fd39142",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Process Management",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/f66b600b-ad71-ca0a-b8a9-83fa83884689",
+    "name": "f66b600b-ad71-ca0a-b8a9-83fa83884689",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine Management",
+    "id": "/providers/Microsoft.Support/services/f7eb21eb-eb80-8817-4bd8-c0d89e93833b/problemClassifications/e0d0b738-56fe-0303-d3af-ab91a87524ea",
+    "name": "e0d0b738-56fe-0303-d3af-ab91a87524ea",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

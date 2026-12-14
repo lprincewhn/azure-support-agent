@@ -1,0 +1,14 @@
+[
+  {
+    "displayName": "My Issue is not Listed Here",
+    "id": "/providers/Microsoft.Support/services/bee64be4-e422-0a6d-51b0-322baf2fb3fd/problemClassifications/6ab3a6d9-0886-6a11-7465-ce61143c2802",
+    "name": "6ab3a6d9-0886-6a11-7465-ce61143c2802",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Connectivity",
+    "id": "/providers/Microsoft.Support/services/bee64be4-e422-0a6d-51b0-322baf2fb3fd/problemClassifications/b50728ad-dbed-edad-e8b2-3614ec01a9ae",
+    "name": "b50728ad-dbed-edad-e8b2-3614ec01a9ae",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

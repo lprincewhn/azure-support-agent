@@ -1,0 +1,230 @@
+[
+  {
+    "displayName": "Billing / Dispute charges",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/11cc23dd-1948-d0c5-9ade-ca53cf907831",
+    "name": "11cc23dd-1948-d0c5-9ade-ca53cf907831",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing / Information request",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/0e327358-9732-d48f-0ed2-4aaf682f9255",
+    "name": "0e327358-9732-d48f-0ed2-4aaf682f9255",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Billing / Refunds",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/8853ceb3-f001-6d2e-360a-d5dc84abcc5c",
+    "name": "8853ceb3-f001-6d2e-360a-d5dc84abcc5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring a Test / Accessing secrets/certificates from Key Vault",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/8d37082e-63e9-8605-1d36-e419c7abffb0",
+    "name": "8d37082e-63e9-8605-1d36-e419c7abffb0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring a Test / Configuring App Components",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/501f9bf2-2d3d-c028-eb1c-203af9dcb6f1",
+    "name": "501f9bf2-2d3d-c028-eb1c-203af9dcb6f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring a Test / Configuring Load",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/fd8dc387-8d6d-56ee-ccfa-88b299d90622",
+    "name": "fd8dc387-8d6d-56ee-ccfa-88b299d90622",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring a Test / Configuring Parameters",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/0dc9bbfc-f84c-9a5c-617e-60d8acb5be0a",
+    "name": "0dc9bbfc-f84c-9a5c-617e-60d8acb5be0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring a Test / Configuring Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/a3930c87-5649-4a17-068f-f91d4a04a39a",
+    "name": "a3930c87-5649-4a17-068f-f91d4a04a39a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring a Test / Configuring Resource Monitoring",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/562ebcef-b47d-792d-c8be-4ba1cd6a2656",
+    "name": "562ebcef-b47d-792d-c8be-4ba1cd6a2656",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring a Test / Configuring Test Criteria",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/a96babc7-efc6-9a54-9f88-b5b95462c6d1",
+    "name": "a96babc7-efc6-9a54-9f88-b5b95462c6d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuring a Test / Uploading files",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/18277723-59f0-a617-7999-5ddd7bd59e5a",
+    "name": "18277723-59f0-a617-7999-5ddd7bd59e5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Management / RBAC/Role assignments",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/18c45cc4-e1da-6629-60eb-ff0e1510e3f7",
+    "name": "18c45cc4-e1da-6629-60eb-ff0e1510e3f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Management / System assigned managed identity",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/c4b7508c-c66a-f8e7-ad7e-f3d4773a0af6",
+    "name": "c4b7508c-c66a-f8e7-ad7e-f3d4773a0af6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity Management / User assigned managed identity",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/e7237236-9f84-558a-05ca-023e277e865b",
+    "name": "e7237236-9f84-558a-05ca-023e277e865b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration / Azure CLI/Azure PowerShell/Terraform",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/bc101209-7f23-8af7-cf18-24f7e3b63ad2",
+    "name": "bc101209-7f23-8af7-cf18-24f7e3b63ad2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration / Azure Pipelines tasks",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/08692fce-9d17-166d-51ca-dd7e115ad79d",
+    "name": "08692fce-9d17-166d-51ca-dd7e115ad79d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration / Azure SDK",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/26ebbf35-0c4f-9de7-2e31-fada2a49c4fd",
+    "name": "26ebbf35-0c4f-9de7-2e31-fada2a49c4fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration / GitHub Actions",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/49010745-01d5-071b-f064-6261865eec6c",
+    "name": "49010745-01d5-071b-f064-6261865eec6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration / Rest API",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/010e818e-ebcc-eaeb-a832-f2caab62d486",
+    "name": "010e818e-ebcc-eaeb-a832-f2caab62d486",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/e118cfa7-d126-cb3a-19ec-aba199890d75",
+    "name": "e118cfa7-d126-cb3a-19ec-aba199890d75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Resource creation",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/015f32cd-75c3-bf75-fd92-0e2b6ce7079a",
+    "name": "015f32cd-75c3-bf75-fd92-0e2b6ce7079a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Resource deletion",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/8e2befe8-4a7d-7fd4-b58c-f70663047690",
+    "name": "8e2befe8-4a7d-7fd4-b58c-f70663047690",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Resource encryption",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/6e8e3b98-0716-55b5-69c5-23e6d1f858bb",
+    "name": "6e8e3b98-0716-55b5-69c5-23e6d1f858bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Resource Management / Resource movement across Resource Groups or Subscription",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/6f470c88-1676-9adf-d63c-2ad66d622dc5",
+    "name": "6f470c88-1676-9adf-d63c-2ad66d622dc5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Creation and Deletion / JMeter script validation failed",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/2c61d43b-28ff-94c1-e2aa-90531d57ec88",
+    "name": "2c61d43b-28ff-94c1-e2aa-90531d57ec88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Creation and Deletion / Test Create failed",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/a991a430-7fec-a907-9869-479293b819c3",
+    "name": "a991a430-7fec-a907-9869-479293b819c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Creation and Deletion / Test Delete failed",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/08de508c-ebed-4937-84de-51963196d419",
+    "name": "08de508c-ebed-4937-84de-51963196d419",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Execution / Cannot stop a Test Run",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/3983ee24-5708-2852-8603-0e6c106f01e6",
+    "name": "3983ee24-5708-2852-8603-0e6c106f01e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Execution / Execution stalls or fails",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/4fc2c9af-f7cf-44b9-cfe3-bc88b0d4b465",
+    "name": "4fc2c9af-f7cf-44b9-cfe3-bc88b0d4b465",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Execution / Provisioning stalls or fails",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/fe4f430c-a828-5357-7b17-4e929358b461",
+    "name": "fe4f430c-a828-5357-7b17-4e929358b461",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Results Reporting / Unable to add App Components",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/e2b3e7ee-014f-5aaf-71dd-533842bd83c1",
+    "name": "e2b3e7ee-014f-5aaf-71dd-533842bd83c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Results Reporting / Unable to configure metrics for App Components",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/0ba049f5-893c-30a5-8679-c0df457f0155",
+    "name": "0ba049f5-893c-30a5-8679-c0df457f0155",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Results Reporting / Unable to delete Test Run",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/a1dd6073-4115-1351-6d6e-d987f6508668",
+    "name": "a1dd6073-4115-1351-6d6e-d987f6508668",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Results Reporting / Unable to download artifacts",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/4b83da75-064a-05ec-d85d-3ebea2cb3f24",
+    "name": "4b83da75-064a-05ec-d85d-3ebea2cb3f24",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Results Reporting / Unable to view client side metrics",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/70fb6a2c-d4f6-d9df-7a15-8ba8fd0ce3d8",
+    "name": "70fb6a2c-d4f6-d9df-7a15-8ba8fd0ce3d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Results Reporting / Unable to view engine health metrics",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/e77e327d-3501-e5ee-8baf-ffa1f2708959",
+    "name": "e77e327d-3501-e5ee-8baf-ffa1f2708959",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Results Reporting / Unable to view server side metrics",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/4f9c6573-a619-da22-3e85-04c5dd1e1dbe",
+    "name": "4f9c6573-a619-da22-3e85-04c5dd1e1dbe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Test Results Reporting / Unexpected results",
+    "id": "/providers/Microsoft.Support/services/88a4d9f6-1d66-7b9a-32fe-e5a965e0c099/problemClassifications/42e79e7a-148f-0791-0eff-2463e22fbf50",
+    "name": "42e79e7a-148f-0791-0eff-2463e22fbf50",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "displayName": "Authentication / Access Token",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/c9f4fff1-3a36-a199-924e-6cbe70e390be",
+    "name": "c9f4fff1-3a36-a199-924e-6cbe70e390be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication / Authentication Configuration",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/51442103-a1f8-f1ec-4000-eec7a907d490",
+    "name": "51442103-a1f8-f1ec-4000-eec7a907d490",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication / Azure AD and Azure API for FHIR Overview",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/b6ab9133-93a7-a236-be69-3a6a7d1138e6",
+    "name": "b6ab9133-93a7-a236-be69-3a6a7d1138e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication / Register an application in Azure Active Directory",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/c3bfdaf6-5a7e-b548-5161-dfc2b86dadae",
+    "name": "c3bfdaf6-5a7e-b548-5161-dfc2b86dadae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration for Azure API for FHIR / Configure Cross-Origin Resource Sharing",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/01ea9de1-8955-0fc9-d324-c65ea37bd1f1",
+    "name": "01ea9de1-8955-0fc9-d324-c65ea37bd1f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration for Azure API for FHIR / Configure Customer-Managed Keys",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/ea9e5827-73a6-83db-0045-346d4823b082",
+    "name": "ea9e5827-73a6-83db-0045-346d4823b082",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration for Azure API for FHIR / Configure Database Settings",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/e233b837-372b-b30c-3e56-09367513f541",
+    "name": "e233b837-372b-b30c-3e56-09367513f541",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration for Azure API for FHIR / Configure Private Link",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/5f6bf524-2132-eca6-47b2-9b810ef88590",
+    "name": "5f6bf524-2132-eca6-47b2-9b810ef88590",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration for Azure API for FHIR / Configure RBAC",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/1f685f1c-fcca-7b75-359a-c186ab1df5ca",
+    "name": "1f685f1c-fcca-7b75-359a-c186ab1df5ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Management with Azure API for FHIR / Access FHIR Data",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/3bce33c6-dcd2-34e0-3ab0-4bdb9bd941f3",
+    "name": "3bce33c6-dcd2-34e0-3ab0-4bdb9bd941f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Management with Azure API for FHIR / Export FHIR Data",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/18d3fb9e-615e-2edb-0767-fcf66756b690",
+    "name": "18d3fb9e-615e-2edb-0767-fcf66756b690",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deploy Azure API for FHIR / Deploy Azure API for FHIR",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/f59271e8-8f8f-dae0-352a-f45ff83a1eac",
+    "name": "f59271e8-8f8f-dae0-352a-f45ff83a1eac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General Guidance or Advisory / About Azure API for FHIR",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/020a8253-321a-c050-955e-9778b9540d05",
+    "name": "020a8253-321a-c050-955e-9778b9540d05",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Logging / Custom Logging Information",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/9f36d29a-caec-7584-68a2-e1dcad27ced6",
+    "name": "9f36d29a-caec-7584-68a2-e1dcad27ced6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Logging / Enable Diagnositic or Audit Logs",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/68080593-c5da-698a-3a8b-96d3656f7364",
+    "name": "68080593-c5da-698a-3a8b-96d3656f7364",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating from Azure API for FHIR to Azure Health Data Services FHIR service",
+    "id": "/providers/Microsoft.Support/services/07651e65-958a-0877-36f3-61bbba85d783/problemClassifications/0a1cc260-8404-200d-e891-1eaab1b94828",
+    "name": "0a1cc260-8404-200d-e891-1eaab1b94828",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

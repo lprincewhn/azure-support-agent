@@ -1,0 +1,272 @@
+[
+  {
+    "displayName": "Alerts, Metrics and Logging / ADLS Gen2 Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/8273d9a2-36ce-df08-531d-c227ba565b0a",
+    "name": "8273d9a2-36ce-df08-531d-c227ba565b0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Blob Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/cfd7192b-9ccd-2871-4ff5-8521b8ec89a0",
+    "name": "cfd7192b-9ccd-2871-4ff5-8521b8ec89a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Files Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/2899e265-ba0f-df1e-1cad-1a0c20e08a3c",
+    "name": "2899e265-ba0f-df1e-1cad-1a0c20e08a3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Issues with Alerts",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/399449a7-f9d2-835b-8390-fa59dfc75efd",
+    "name": "399449a7-f9d2-835b-8390-fa59dfc75efd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Queue Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/5dd3eda2-97f0-cb8e-4e70-3a2578612498",
+    "name": "5dd3eda2-97f0-cb8e-4e70-3a2578612498",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Alerts, Metrics and Logging / Table Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/e23a6d6a-a906-c2f9-67a3-0b49889cef36",
+    "name": "e23a6d6a-a906-c2f9-67a3-0b49889cef36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / ADLS Gen2 Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/25f12085-9b4f-3168-bf50-937ca74e7e95",
+    "name": "25f12085-9b4f-3168-bf50-937ca74e7e95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Blobs Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/1e8ff2e9-cf98-b5f2-434c-0d6bdabea27e",
+    "name": "1e8ff2e9-cf98-b5f2-434c-0d6bdabea27e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Files Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/fb0eef50-60e2-b034-d9cb-576028b83c46",
+    "name": "fb0eef50-60e2-b034-d9cb-576028b83c46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Queue Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/c89167b6-d0f6-6c97-5a45-6c172a037c67",
+    "name": "c89167b6-d0f6-6c97-5a45-6c172a037c67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Storage Explorer - Login and Connectivity Issues",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/41d4fb44-b752-a5ee-a1fb-cc027b37e90a",
+    "name": "41d4fb44-b752-a5ee-a1fb-cc027b37e90a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Authentication and Authorization / Table Storage",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/c27f8c42-bdda-5c93-366e-c126e868d8c2",
+    "name": "c27f8c42-bdda-5c93-366e-c126e868d8c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Endpoints / Issues with approving or rejecting Private Endpoint connections",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/e3a6115e-93d7-1c38-ad0f-86bf7b5986ae",
+    "name": "e3a6115e-93d7-1c38-ad0f-86bf7b5986ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Endpoints / Issues with connecting to storage account over Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/dc04deff-adb1-9dfc-9ac9-7ec97b28de1e",
+    "name": "dc04deff-adb1-9dfc-9ac9-7ec97b28de1e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Private Endpoints / Issues with creating or deleting Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/e01ecda2-5178-3319-4a0a-bd89dee67aab",
+    "name": "e01ecda2-5178-3319-4a0a-bd89dee67aab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create new storage account / Failure(s) during new account creation",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/e8b73527-e468-b01a-2eaa-007f3bde589d",
+    "name": "e8b73527-e468-b01a-2eaa-007f3bde589d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create new storage account / Help with choosing an account type",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/0e0c2dfa-9cfd-0b8a-2050-f245fd6eb871",
+    "name": "0e0c2dfa-9cfd-0b8a-2050-f245fd6eb871",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Help me choose a data migration solution",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/97c69694-a6e1-e262-f24c-84240a2a1836",
+    "name": "97c69694-a6e1-e262-f24c-84240a2a1836",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Migrate account to new resource group/subscription/region/tenant",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/e00f8541-8de8-ed91-510e-016e083e6032",
+    "name": "e00f8541-8de8-ed91-510e-016e083e6032",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Migrate to ZRS, GZRS or RA-GZRS",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/c4cc999c-5111-5651-c295-188191bfa7fb",
+    "name": "c4cc999c-5111-5651-c295-188191bfa7fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Problems with using AzCopy",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/08327628-5e61-905b-8ba4-cf3ea7df29a0",
+    "name": "08327628-5e61-905b-8ba4-cf3ea7df29a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Problems with using Storage Explorer",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/8a728f06-cc4c-3143-c43e-0dac4ef018fa",
+    "name": "8a728f06-cc4c-3143-c43e-0dac4ef018fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Migration / Troubleshooting migration issue",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/d03bce5a-5a84-0ba6-80d2-c83887ba781a",
+    "name": "d03bce5a-5a84-0ba6-80d2-c83887ba781a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / ADLS Gen2 Data",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/46b9435b-d2de-5436-9578-43c3f85e79ac",
+    "name": "46b9435b-d2de-5436-9578-43c3f85e79ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Blob or Container Data",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/92f5847f-22ac-0ace-f6c5-8879f0bdb078",
+    "name": "92f5847f-22ac-0ace-f6c5-8879f0bdb078",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Files Data",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/10d7c7ab-a172-8914-a952-8ea48df68890",
+    "name": "10d7c7ab-a172-8914-a952-8ea48df68890",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Recover deleted storage account",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/5bea99a4-5ba9-8f06-ebb9-00ac608021d2",
+    "name": "5bea99a4-5ba9-8f06-ebb9-00ac608021d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / Unable to delete storage account",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/c6a90c27-8da2-e957-e77c-ab20d499b180",
+    "name": "c6a90c27-8da2-e957-e77c-ab20d499b180",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deletion and Recovery / VM Disk",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/060d2b64-654e-f5f6-3416-a89b7bcbe467",
+    "name": "060d2b64-654e-f5f6-3416-a89b7bcbe467",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / Issue encrypting with Customer Managed Keys(CMK)",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/f01d18fd-5a55-14fd-6443-3f88c5190969",
+    "name": "f01d18fd-5a55-14fd-6443-3f88c5190969",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / Issues encrypting with Customer Provided Keys(CPK)",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/efca2989-378e-517d-dbed-5305282574a5",
+    "name": "efca2989-378e-517d-dbed-5305282574a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / Issues with Client-Side Encryption",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/f4add451-3583-380a-6f38-3ea1863e5c54",
+    "name": "f4add451-3583-380a-6f38-3ea1863e5c54",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Encryption / TLS 1.0 and 1.1 retirement",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/d605dd72-9777-e70a-7ae5-cc250225d91f",
+    "name": "d605dd72-9777-e70a-7ae5-cc250225d91f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failover Storage Account / Cannot perform failover",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/7135e85e-0390-1cf4-8beb-83d64b0c679d",
+    "name": "7135e85e-0390-1cf4-8beb-83d64b0c679d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firewalls and Virtual Networks / Connectivity issues after enabling storage firewall",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/dbe5d313-b8cc-b6a0-a972-37addaa06c51",
+    "name": "dbe5d313-b8cc-b6a0-a972-37addaa06c51",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firewalls and Virtual Networks / IPv6 setup issues",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/5e7670c8-0614-f111-8406-70a8a541f1c6",
+    "name": "5e7670c8-0614-f111-8406-70a8a541f1c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firewalls and Virtual Networks / Issues with configuring Network Security Perimeter(NSP)",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/05cdd943-4b2e-8c0f-61fb-8fb330fe9461",
+    "name": "05cdd943-4b2e-8c0f-61fb-8fb330fe9461",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firewalls and Virtual Networks / Issues with connecting to storage account over Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/6ed0cf12-bc67-9f88-8e8c-1ececfa77b55",
+    "name": "6ed0cf12-bc67-9f88-8e8c-1ececfa77b55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Firewalls and Virtual Networks / VNet Service Endpoint and Service Endpoint Policies",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/2439a0be-bf1c-eb8a-b175-82c97e4c24d8",
+    "name": "2439a0be-bf1c-eb8a-b175-82c97e4c24d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrate a classic storage account to Azure Resource Manager",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/12adcfc2-182a-874a-066e-dda77370890a",
+    "name": "12adcfc2-182a-874a-066e-dda77370890a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrade or change account type, tier or replication / Issue with changing replication type",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/4a37cfaf-a791-70ef-915b-0b4f57df2616",
+    "name": "4a37cfaf-a791-70ef-915b-0b4f57df2616",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrade or change account type, tier or replication / Issues with enabling hierarchical namespace",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/0a594b61-55dd-6d71-21ba-93dd37bf48af",
+    "name": "0a594b61-55dd-6d71-21ba-93dd37bf48af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrade or change account type, tier or replication / Migrate to zone redundant storage - ZRS, GZRS or RA-GZRS",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/b2d85048-c4f7-fe96-90a2-6a8867df80c9",
+    "name": "b2d85048-c4f7-fe96-90a2-6a8867df80c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrade or change account type, tier or replication / Upgrade to General Purpose v2 storage account",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/a1cbce50-e904-df9f-9fcd-b93a3e1a5b49",
+    "name": "a1cbce50-e904-df9f-9fcd-b93a3e1a5b49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Upgrade or change account type, tier or replication / Upgrade to Premium tier - Disks, Files, Block Blobs",
+    "id": "/providers/Microsoft.Support/services/6a9c20ed-85c7-c289-d5e2-560da8f2a7c8/problemClassifications/08a687a1-8b61-e298-35e4-790df8323b36",
+    "name": "08a687a1-8b61-e298-35e4-790df8323b36",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

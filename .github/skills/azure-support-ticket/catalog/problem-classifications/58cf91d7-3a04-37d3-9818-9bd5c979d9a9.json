@@ -1,0 +1,152 @@
+[
+  {
+    "displayName": "Availability and Performance / Buffering while streaming",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/bedfb285-06e6-918c-0851-d180769d7078",
+    "name": "bedfb285-06e6-918c-0851-d180769d7078",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance / CDN Analytics",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/69575ec1-bdce-053e-277a-db2611184a85",
+    "name": "69575ec1-bdce-053e-277a-db2611184a85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance / CDN does not cache content",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/27a54e37-5930-2bf0-2437-37a3b46343c9",
+    "name": "27a54e37-5930-2bf0-2437-37a3b46343c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance / CDN URL does not respond",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/ed0ce7dd-2976-1692-02b0-8faabcc7a322",
+    "name": "ed0ce7dd-2976-1692-02b0-8faabcc7a322",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance / File does not update",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/d416b502-466c-d0de-4e45-120ff7206c98",
+    "name": "d416b502-466c-d0de-4e45-120ff7206c98",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance / Low-definition streaming",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/d8ac1fb4-2c36-3b91-dcd0-c3ac2f031667",
+    "name": "d8ac1fb4-2c36-3b91-dcd0-c3ac2f031667",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance / Other",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/a9e06c70-838d-9342-823d-12909d10c3a7",
+    "name": "a9e06c70-838d-9342-823d-12909d10c3a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability and Performance / Slow transfer",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/8b7ff0c4-0578-29ed-5372-141710cf9824",
+    "name": "8b7ff0c4-0578-29ed-5372-141710cf9824",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Compression",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/1c4d6bd2-c78f-85a3-926c-7325c563408d",
+    "name": "1c4d6bd2-c78f-85a3-926c-7325c563408d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Custom domain name (CName)",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/6f8f3814-1ef8-8bc2-f944-7f3c65978dc7",
+    "name": "6f8f3814-1ef8-8bc2-f944-7f3c65978dc7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / HTTPS and SSL configuration",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/9e4a4be2-eed0-b5d1-c537-a50fa8987bc2",
+    "name": "9e4a4be2-eed0-b5d1-c537-a50fa8987bc2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Logs, Alerts, Metrics or Analytics",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/a27f52bd-7032-6a43-1b0c-399d7edfb8e0",
+    "name": "a27f52bd-7032-6a43-1b0c-399d7edfb8e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Multi-Origin",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/1c0ab734-6b1a-de4f-77e5-c103a63ae844",
+    "name": "1c0ab734-6b1a-de4f-77e5-c103a63ae844",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Other",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/9d822e7a-1fc2-ed5a-62f5-e53e1c0923e4",
+    "name": "9d822e7a-1fc2-ed5a-62f5-e53e1c0923e4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Query string configuration",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/aae24ce7-60b1-b6f8-45de-76a90383658c",
+    "name": "aae24ce7-60b1-b6f8-45de-76a90383658c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Raw Logs",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/14b8e04e-ab83-01ab-a553-9845064aaa4e",
+    "name": "14b8e04e-ab83-01ab-a553-9845064aaa4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Standard Rules Engine",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/093c5e98-56a4-1af2-7bc4-d8e2d4e9a48b",
+    "name": "093c5e98-56a4-1af2-7bc4-d8e2d4e9a48b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Streaming configuration",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/b63a35c7-82de-17af-246b-63364b67c89f",
+    "name": "b63a35c7-82de-17af-246b-63364b67c89f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration / Verizon Premium Rules Engine",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/787373c2-656c-c872-b509-6f3c97a41379",
+    "name": "787373c2-656c-c872-b509-6f3c97a41379",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Portal / CDN option is not available in portal",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/89ec5842-bafe-1923-90b2-0c0ca89ed6e2",
+    "name": "89ec5842-bafe-1923-90b2-0c0ca89ed6e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Portal / Error message from portal",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/3405127b-23f1-f9ff-e29c-8bfd260411f8",
+    "name": "3405127b-23f1-f9ff-e29c-8bfd260411f8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Portal / Issue with Verizon Premium Supplemental Portal",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/116a8269-84ee-5546-446e-883ed4f6546c",
+    "name": "116a8269-84ee-5546-446e-883ed4f6546c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management Portal / Other",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/04d0db82-2a9c-181c-0bc7-9175be4e439c",
+    "name": "04d0db82-2a9c-181c-0bc7-9175be4e439c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating Microsoft CDN to Front Door Standard or Premium",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/27704313-0bc4-85b0-1843-f8cb99ce066b",
+    "name": "27704313-0bc4-85b0-1843-f8cb99ce066b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other",
+    "id": "/providers/Microsoft.Support/services/58cf91d7-3a04-37d3-9818-9bd5c979d9a9/problemClassifications/973d44f9-d532-be2e-4772-db84cb0ec00a",
+    "name": "973d44f9-d532-be2e-4772-db84cb0ec00a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "displayName": "Azure service integration / I have issue receiving webhook calls from Web PubSub",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/db9c9cd7-bc5f-322d-76d6-75e0b374072a",
+    "name": "db9c9cd7-bc5f-322d-76d6-75e0b374072a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure service integration / I have issue using Web PubSub together with App Service",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/6f3c4240-5d25-45c8-5f98-cf8b4ff72f0d",
+    "name": "6f3c4240-5d25-45c8-5f98-cf8b4ff72f0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure service integration / I have issue using Web PubSub together with Azure Functions",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/4b355bb3-6c60-9935-22eb-628fb7645e35",
+    "name": "4b355bb3-6c60-9935-22eb-628fb7645e35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure service integration / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/5ccd2551-b05f-fe8c-6964-dbd41dcfd314",
+    "name": "5ccd2551-b05f-fe8c-6964-dbd41dcfd314",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / Access control (IAM)",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/a6c3b3fe-cb58-fbd3-fe60-fd97613f1d49",
+    "name": "a6c3b3fe-cb58-fbd3-fe60-fd97613f1d49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I cannot delete Web PubSub resource",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/3c02b5aa-a76f-80ba-2936-5f80c2d43a82",
+    "name": "3c02b5aa-a76f-80ba-2936-5f80c2d43a82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue creating Web PubSub resource",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/ecdeab78-af66-3e4f-7cc0-d68940a9e2ca",
+    "name": "ecdeab78-af66-3e4f-7cc0-d68940a9e2ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue restarting Web PubSub resource",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/b97af4f6-96e3-5a56-e3dc-c4b487d9010d",
+    "name": "b97af4f6-96e3-5a56-e3dc-c4b487d9010d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue scaling Web PubSub resource",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/b11bf5ad-4338-f7fe-1c00-86112ba35269",
+    "name": "b11bf5ad-4338-f7fe-1c00-86112ba35269",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue with access key and connection string",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/6598301b-85b0-0bd5-6639-c78ebd731086",
+    "name": "6598301b-85b0-0bd5-6639-c78ebd731086",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / I have issue with configuring event handlers",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/2c5d76b2-e4d1-1415-30a2-3997e0dc0941",
+    "name": "2c5d76b2-e4d1-1415-30a2-3997e0dc0941",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Management / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/7c3e69a9-8a1d-e3ee-e043-11069259e3bf",
+    "name": "7c3e69a9-8a1d-e3ee-e043-11069259e3bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I cannot connect to Web PubSub resource",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/9d2712fd-84ff-0d71-6472-e87d873a76de",
+    "name": "9d2712fd-84ff-0d71-6472-e87d873a76de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I cannot send or receive messages",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/7918e151-fd8c-73db-3f2b-d107c36b3c31",
+    "name": "7918e151-fd8c-73db-3f2b-d107c36b3c31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I experience latency",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/ed988420-2d50-7101-1d9a-e9598a625521",
+    "name": "ed988420-2d50-7101-1d9a-e9598a625521",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I have issue receiving events from Web PubSub",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/8b226b81-e779-4547-70f9-87cfb692affa",
+    "name": "8b226b81-e779-4547-70f9-87cfb692affa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / I have issue with client authentication",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/1b71cad3-4d88-d76d-6479-f2c32421278a",
+    "name": "1b71cad3-4d88-d76d-6479-f2c32421278a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / My connections drop unexpectedly",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/5977ca2b-cfec-47bb-b149-733838de7fce",
+    "name": "5977ca2b-cfec-47bb-b149-733838de7fce",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity and message delivery / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/38815fb0-0cd6-6cca-b144-21630cd5cbe7",
+    "name": "38815fb0-0cd6-6cca-b144-21630cd5cbe7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see client connection disconnected with error",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/09363993-2616-f6ec-ae65-765c9313aa11",
+    "name": "09363993-2616-f6ec-ae65-765c9313aa11",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see HTTP 400 error",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/ac5e1a82-e967-91a8-afa6-12f38a933dda",
+    "name": "ac5e1a82-e967-91a8-afa6-12f38a933dda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see HTTP 401 error",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/396b6250-b542-d695-9508-135de23b19a7",
+    "name": "396b6250-b542-d695-9508-135de23b19a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see HTTP 404 error",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/a000b8fe-b164-808b-708a-3393acc65321",
+    "name": "a000b8fe-b164-808b-708a-3393acc65321",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see HTTP 429 error",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/7d1026f9-82dd-6a80-e2c2-4eed3dc6cef9",
+    "name": "7d1026f9-82dd-6a80-e2c2-4eed3dc6cef9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / I see server SDK throw exception",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/3d1db307-9e9a-ab1f-cbf2-d652bf6eb7f4",
+    "name": "3d1db307-9e9a-ab1f-cbf2-d652bf6eb7f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Error codes or Exceptions / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/e9931d72-f137-98b4-fdab-3e66fbf82022",
+    "name": "e9931d72-f137-98b4-fdab-3e66fbf82022",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / I have question on client for a particular platform or programming language",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/698db20a-bb63-3e79-6015-d5b428d49524",
+    "name": "698db20a-bb63-3e79-6015-d5b428d49524",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / I have question on message delivery",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/4339de0f-b38d-586d-0436-f273751ff924",
+    "name": "4339de0f-b38d-586d-0436-f273751ff924",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / I have question on performance and capacity",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/2631261e-2254-0f90-cf38-d6bf5b8a540e",
+    "name": "2631261e-2254-0f90-cf38-d6bf5b8a540e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / I need to find some best practice guidance",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/f4072afa-6213-7a11-108b-6a04d034cd1d",
+    "name": "f4072afa-6213-7a11-108b-6a04d034cd1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "General questions / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/b9e2b236-6c56-ff54-2aac-16bb81608f45",
+    "name": "b9e2b236-6c56-ff54-2aac-16bb81608f45",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics / I am seeing unexpected metrics of Web PubSub resource",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/62ea79b5-4abd-f570-c33f-3680906bff5f",
+    "name": "62ea79b5-4abd-f570-c33f-3680906bff5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics / I have issue getting metrics of Web PubSub resource",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/48a33b6d-a2de-0ea9-c88a-b51c626b5098",
+    "name": "48a33b6d-a2de-0ea9-c88a-b51c626b5098",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/7758bed4-e82a-5db7-16cf-d74733a38b4a",
+    "name": "7758bed4-e82a-5db7-16cf-d74733a38b4a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / I encounter authentication issues when using REST API",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/6faa7a47-d130-a915-15b0-06caa0ad479c",
+    "name": "6faa7a47-d130-a915-15b0-06caa0ad479c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / I encounter errors when calling REST API",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/3a95078c-bf85-31e1-63b0-61ca2a047a4c",
+    "name": "3a95078c-bf85-31e1-63b0-61ca2a047a4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / I encounter performance issue with REST API",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/f7e0e171-1f47-13ff-925e-ccf61c024e93",
+    "name": "f7e0e171-1f47-13ff-925e-ccf61c024e93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/a7079b9f-5828-42a0-a610-06fb30cedf47",
+    "name": "a7079b9f-5828-42a0-a610-06fb30cedf47",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK / I see unexpected exceptions thrown from SDK",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/46fb5bdc-0b85-74e1-b7c4-0bbf5c7c2e3c",
+    "name": "46fb5bdc-0b85-74e1-b7c4-0bbf5c7c2e3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SDK / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/a4ecd5be-8461-dde6-6761-353dc7d7bf54/problemClassifications/7bcb0b47-08c1-3d04-de59-dabce2e83ccd",
+    "name": "7bcb0b47-08c1-3d04-de59-dabce2e83ccd",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

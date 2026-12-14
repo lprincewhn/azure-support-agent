@@ -1,0 +1,104 @@
+[
+  {
+    "displayName": "ADR integration with certificate management (preview)",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/7101cfc1-c0c0-f011-bbd3-7c1e52670273",
+    "name": "7101cfc1-c0c0-f011-bbd3-7c1e52670273",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Provisioning Service Management / Can't create, update, or delete DPS",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/82c252f4-d0fb-b455-95e5-b0d86667235a",
+    "name": "82c252f4-d0fb-b455-95e5-b0d86667235a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Provisioning Service Management / Can't create, update, or delete enrollment group or individual enrollment",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/ed0868b1-74e6-c0e4-ed80-3aca70074808",
+    "name": "ed0868b1-74e6-c0e4-ed80-3aca70074808",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Provisioning Service Management / Can't link IoT Hub",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/b06406cc-db29-c1ca-03e2-c726ec3bd3db",
+    "name": "b06406cc-db29-c1ca-03e2-c726ec3bd3db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Provisioning Service Management / Cannot remove linked IoT Hub from DPS",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/e9ac0a74-06fb-5f7c-da0e-aa3e3ebabb5c",
+    "name": "e9ac0a74-06fb-5f7c-da0e-aa3e3ebabb5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Provisioning Service Management / I have question about metrics, diagnostic logs, and alerts",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/371d59d4-5729-3084-f77a-495cc023148f",
+    "name": "371d59d4-5729-3084-f77a-495cc023148f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Provisioning Service Management / Issues with AD or RBAC authentication and authorization",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/c79f3877-4e1b-2698-e5b4-9d4e9de3914c",
+    "name": "c79f3877-4e1b-2698-e5b4-9d4e9de3914c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Security/Authentication / I have a question about security and authentication",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/f4b28d7a-7c1a-1b4d-99c9-15529b54a9d2",
+    "name": "f4b28d7a-7c1a-1b4d-99c9-15529b54a9d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Device Security/Authentication / Where should the device get X.509 device certificate",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/b0e73f21-5829-fd51-29d3-be434034b1ea",
+    "name": "b0e73f21-5829-fd51-29d3-be434034b1ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / I'm receiving a 429 error",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/e2f74785-91fa-11ef-5a85-3eec2e03e57b",
+    "name": "e2f74785-91fa-11ef-5a85-3eec2e03e57b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / I'm receiving a 4xx error",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/1f495127-941f-6752-d6c1-5e4491cac96d",
+    "name": "1f495127-941f-6752-d6c1-5e4491cac96d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / I'm receiving a 5xx error",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/02513300-9b89-45e6-e6b0-906de5464cbe",
+    "name": "02513300-9b89-45e6-e6b0-906de5464cbe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with connectivity / Device Registration Fails with Disabled Error",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/0e3727b8-3769-a794-1bf6-5936f3309345",
+    "name": "0e3727b8-3769-a794-1bf6-5936f3309345",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with connectivity / My device registration has failed",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/c31b3e85-61c2-b56e-a7a7-fbd44bf68fb7",
+    "name": "c31b3e85-61c2-b56e-a7a7-fbd44bf68fb7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with throttling and performance / I need to increase the limits of IP for IP Filter",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/775bb8e6-d468-9dd6-d4e7-22ab2e59b036",
+    "name": "775bb8e6-d468-9dd6-d4e7-22ab2e59b036",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with throttling and performance / Not sure why I am getting throttled",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/082324c6-148d-be36-def2-5290f75955e8",
+    "name": "082324c6-148d-be36-def2-5290f75955e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Availability and Recovery / Is DPS down? (e.g. errors 5xx)",
+    "id": "/providers/Microsoft.Support/services/ea37799f-166b-c702-e4d1-e17fa52b2984/problemClassifications/39e578e8-c65f-ef50-0e33-9de943e2febc",
+    "name": "39e578e8-c65f-ef50-0e33-9de943e2febc",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

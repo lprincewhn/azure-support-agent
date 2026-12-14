@@ -1,0 +1,278 @@
+[
+  {
+    "displayName": "API errors and exceptions / HTTP 400 Invalid Request",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/204d31b9-f926-0780-20a4-771b1975401b",
+    "name": "204d31b9-f926-0780-20a4-771b1975401b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 401 Authentication or key issues",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/02a575b2-f819-7c04-3bf6-1ceb77d54a75",
+    "name": "02a575b2-f819-7c04-3bf6-1ceb77d54a75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 403 Quota Exceeded",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/1188127b-df8e-55f4-285b-f437c6f26dcf",
+    "name": "1188127b-df8e-55f4-285b-f437c6f26dcf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 404 Operation Not Found",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/0e14c1ce-3a6b-4b21-4bf4-d29db4dbf27e",
+    "name": "0e14c1ce-3a6b-4b21-4bf4-d29db4dbf27e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 408 Timeout errors",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/bcd04048-f021-6dbb-f129-fc367e570615",
+    "name": "bcd04048-f021-6dbb-f129-fc367e570615",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 429 Rate Limit Exceeded",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/e93f55df-fb41-342a-f925-64dfbae2fddd",
+    "name": "e93f55df-fb41-342a-f925-64dfbae2fddd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 500 Internal Server Error",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/81ff5967-f40b-2728-3e0a-16dfecb89b75",
+    "name": "81ff5967-f40b-2728-3e0a-16dfecb89b75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / HTTP 503 Service Unavailable Error",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/522d2124-a6f9-87e0-dd80-d3c567b4e2f2",
+    "name": "522d2124-a6f9-87e0-dd80-d3c567b4e2f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "API errors and exceptions / My error message is not listed here or wasn't useful",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/110c87ee-afc4-0d1f-0630-c43c21a6bdec",
+    "name": "110c87ee-afc4-0d1f-0630-c43c21a6bdec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Poor performance",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/6d654728-b76e-de49-7f46-5bc8d94162e8",
+    "name": "6d654728-b76e-de49-7f46-5bc8d94162e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Problem related to a region",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/55eead73-e324-1b76-6f6a-52b95ac1b61d",
+    "name": "55eead73-e324-1b76-6f6a-52b95ac1b61d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Availability / Service unavailable",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/2eab6b10-e591-15f2-f127-3e3b08583ba8",
+    "name": "2eab6b10-e591-15f2-f127-3e3b08583ba8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / API is not available in Azure Portal",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/103633bd-7dba-6e32-60e6-bb29f071fe88",
+    "name": "103633bd-7dba-6e32-60e6-bb29f071fe88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Azure Monitor or Resource Health",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/361a7e10-7680-99e8-0024-a442fc9d590e",
+    "name": "361a7e10-7680-99e8-0024-a442fc9d590e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Feature or property is not working",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/4d8855dc-3173-51ba-9b34-d3c5f1560ea7",
+    "name": "4d8855dc-3173-51ba-9b34-d3c5f1560ea7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Managing pricing and scale tiers",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/e4376ff1-24b9-ea10-d226-fd35c157eb83",
+    "name": "e4376ff1-24b9-ea10-d226-fd35c157eb83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/70392b9c-30e5-1348-ac92-8747c765600c",
+    "name": "70392b9c-30e5-1348-ac92-8747c765600c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Poor performance",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/4606a9a9-f73c-42c9-995e-8a9673ce5f1a",
+    "name": "4606a9a9-f73c-42c9-995e-8a9673ce5f1a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Sad cloud",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/13d47a8f-75d6-9e72-6ef6-4909c697b9c3",
+    "name": "13d47a8f-75d6-9e72-6ef6-4909c697b9c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Setup and Configuration",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/cb1edabf-0108-7942-9e6a-2fd257d11dec",
+    "name": "cb1edabf-0108-7942-9e6a-2fd257d11dec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Unable to create an account",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/cd2fd6dc-b673-2df6-d895-c9ae7c79d258",
+    "name": "cd2fd6dc-b673-2df6-d895-c9ae7c79d258",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Unable to create an API",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/2148a82a-25f5-44f8-2754-8af9e9f9fa7a",
+    "name": "2148a82a-25f5-44f8-2754-8af9e9f9fa7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Portal / Unable to sign in or unresponsive portal",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/257e62cd-bd96-086b-8499-7b49fcd3aafd",
+    "name": "257e62cd-bd96-086b-8499-7b49fcd3aafd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Accuracy or quality of results",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/3320ab5b-0971-826f-ba41-2fa5c1ef4228",
+    "name": "3320ab5b-0971-826f-ba41-2fa5c1ef4228",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Active URLs",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/e86dbbb8-96ae-a6d2-0100-92689fb69948",
+    "name": "e86dbbb8-96ae-a6d2-0100-92689fb69948",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Blocking URLs",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/66436836-1f01-1ec1-9bc9-f42e0ca522bb",
+    "name": "66436836-1f01-1ec1-9bc9-f42e0ca522bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Configure hosted UI",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/bcfeb717-c68f-e0f3-1c38-3e5474d5048d",
+    "name": "bcfeb717-c68f-e0f3-1c38-3e5474d5048d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Enter a search query",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/268cc1e5-1fa2-4e74-7c30-a83e4a20cfab",
+    "name": "268cc1e5-1fa2-4e74-7c30-a83e4a20cfab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / My companies content isn't being returned in results",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/9cb98e88-05a3-8fc6-3589-ce8f6b05689c",
+    "name": "9cb98e88-05a3-8fc6-3589-ce8f6b05689c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/2ed373b2-ae3a-f953-83f5-f39503683c57",
+    "name": "2ed373b2-ae3a-f953-83f5-f39503683c57",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Page through results",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/d8238071-ade3-75c9-105f-cf2a9a23f3c5",
+    "name": "d8238071-ade3-75c9-105f-cf2a9a23f3c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Pinned URLs",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/eae75c60-0fda-5daf-edfd-f3630ce57468",
+    "name": "eae75c60-0fda-5daf-edfd-f3630ce57468",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Pinning and Demoting sites",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/18543c40-bcb6-8e88-7c1f-d767976ce9c8",
+    "name": "18543c40-bcb6-8e88-7c1f-d767976ce9c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Publish or revert hosted UI configuration",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/22d6b1f9-e301-92e6-24e8-ae2aa390b1d7",
+    "name": "22d6b1f9-e301-92e6-24e8-ae2aa390b1d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bing Custom Search / Using hit highlighting",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/b48679b3-bbd1-7f5f-13df-1dfbfabcec7e",
+    "name": "b48679b3-bbd1-7f5f-13df-1dfbfabcec7e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Search Experiences / Autosuggest Experience",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/da6b2100-2e8d-4c41-7184-6bf25a88e478",
+    "name": "da6b2100-2e8d-4c41-7184-6bf25a88e478",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Search Experiences / Image Search",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/be303f62-a259-2717-9190-88a6bc5ea55c",
+    "name": "be303f62-a259-2717-9190-88a6bc5ea55c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Search Experiences / My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/bd97150f-b3b8-e903-521f-b1058f702c3d",
+    "name": "bd97150f-b3b8-e903-521f-b1058f702c3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Search Experiences / Video Search",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/9abb64c8-87ac-4524-943d-451b583edc53",
+    "name": "9abb64c8-87ac-4524-943d-451b583edc53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / GDPR compliance",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/faf840b3-49a3-3133-f8d7-2b917e9fb038",
+    "name": "faf840b3-49a3-3133-f8d7-2b917e9fb038",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / ISO, HIPAA, PCI and other certification issues",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/35773461-8ca5-5739-f2f8-0cec82dcbacd",
+    "name": "35773461-8ca5-5739-f2f8-0cec82dcbacd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy or Certification / My issue is not listed here",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/7f6e0a26-f9dc-ac5a-b3e4-f51f114401fd",
+    "name": "7f6e0a26-f9dc-ac5a-b3e4-f51f114401fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Subscription issues / Quota or transactions per second (TPS) increase",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/a5051626-1f55-616a-06f3-c8197ae0db30",
+    "name": "a5051626-1f55-616a-06f3-c8197ae0db30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Subscription issues / Quota or usage validation",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/41f01abe-8c55-1597-f922-3a687be6c150",
+    "name": "41f01abe-8c55-1597-f922-3a687be6c150",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Subscription issues / Setting monthly call limits",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/ff5bead1-b00a-96e8-94a3-ed142c52b4f0",
+    "name": "ff5bead1-b00a-96e8-94a3-ed142c52b4f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security",
+    "id": "/providers/Microsoft.Support/services/9e65c540-e7ae-b43c-1e0a-ba8dc860dbbd/problemClassifications/295d04e6-2414-8485-2fb6-0a7ad5d1c4cf",
+    "name": "295d04e6-2414-8485-2fb6-0a7ad5d1c4cf",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

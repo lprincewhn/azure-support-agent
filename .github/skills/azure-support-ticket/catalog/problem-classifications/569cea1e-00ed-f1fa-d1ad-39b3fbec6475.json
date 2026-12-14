@@ -1,0 +1,140 @@
+[
+  {
+    "displayName": "Azure Backup / Backup and recovery failures leading to data loss",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/7413e6d4-8097-aeb6-f2cc-f4a617b62de6",
+    "name": "7413e6d4-8097-aeb6-f2cc-f4a617b62de6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Backup / Backups takes longer",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/72732d77-095c-6ca9-9f02-32567a811ac7",
+    "name": "72732d77-095c-6ca9-9f02-32567a811ac7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Backup / Issues in configuring, enabling, or disabling backups",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/f52cb8be-6b7a-2eb8-8db2-7230b7f7c32b",
+    "name": "f52cb8be-6b7a-2eb8-8db2-7230b7f7c32b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Backup / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/37ebe72e-cc5c-3c0d-dab8-aaadb124e68f",
+    "name": "37ebe72e-cc5c-3c0d-dab8-aaadb124e68f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Storage / Disk Performance issues",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/91179991-da80-97ba-a008-c52b80890418",
+    "name": "91179991-da80-97ba-a008-c52b80890418",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Storage / Disk storage limitations causing VM performance bottlenecks",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/de8f8e5a-e612-cdaf-0043-7296e131c688",
+    "name": "de8f8e5a-e612-cdaf-0043-7296e131c688",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Disk Storage / My Issue is not listed",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/4533436a-a63d-182d-c7a0-30cebd5f8665",
+    "name": "4533436a-a63d-182d-c7a0-30cebd5f8665",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Large Instances (ALI) / Boot, re-boot or root login issues",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/1abf4e01-1921-acc7-5836-b364710d8f2c",
+    "name": "1abf4e01-1921-acc7-5836-b364710d8f2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Large Instances (ALI) / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/6ffc4f95-262f-7075-8861-07873f6df49b",
+    "name": "6ffc4f95-262f-7075-8861-07873f6df49b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Large Instances (ALI) / Maintenance Requests (Active or standby)",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/6e82eb2a-2c16-901a-e06e-ee93485b52af",
+    "name": "6e82eb2a-2c16-901a-e06e-ee93485b52af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Large Instances (ALI) / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/fd97a871-bc62-a041-3e07-4817cf93903d",
+    "name": "fd97a871-bc62-a041-3e07-4817cf93903d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Large Instances (ALI) / Network connectivity issues",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/bd39a87c-7a8b-fd9f-0d10-3233c3c08c7b",
+    "name": "bd39a87c-7a8b-fd9f-0d10-3233c3c08c7b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Large Instances (ALI) / Performance Issues",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/51b0a4c1-1364-be8b-bc19-4d6e6561bb1b",
+    "name": "51b0a4c1-1364-be8b-bc19-4d6e6561bb1b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Large Instances (ALI) / Snapshot backup",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/5caa5852-a39d-1dc0-cf64-6e5c50fbb66d",
+    "name": "5caa5852-a39d-1dc0-cf64-6e5c50fbb66d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Large Instances (ALI) / Storage Configuration issues",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/f77c152f-aced-fc9a-a233-9b9e2fb5c8e9",
+    "name": "f77c152f-aced-fc9a-a233-9b9e2fb5c8e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure NetApp Files",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/d1b19798-5999-6637-b7f5-199c2f597c46",
+    "name": "d1b19798-5999-6637-b7f5-199c2f597c46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking Services / Azure ExpressRoute",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/c14c2cd4-2648-9381-3615-ef0f9680b941",
+    "name": "c14c2cd4-2648-9381-3615-ef0f9680b941",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking Services / Azure Virtual Networks",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/67e44883-d8a8-5416-7de5-d828ce9e9120",
+    "name": "67e44883-d8a8-5416-7de5-d828ce9e9120",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking Services / Load Balancer",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/954a9cc1-c329-5ee7-008e-ecd9dd9b7860",
+    "name": "954a9cc1-c329-5ee7-008e-ecd9dd9b7860",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/5755af08-f152-dfe4-3380-7264a92d4709",
+    "name": "5755af08-f152-dfe4-3380-7264a92d4709",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine / Management",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/90586b4f-0553-c9fb-5fa8-7e621caae9ef",
+    "name": "90586b4f-0553-c9fb-5fa8-7e621caae9ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine / My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/a7a96d4d-622e-eaae-f5f4-3b625d670371",
+    "name": "a7a96d4d-622e-eaae-f5f4-3b625d670371",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Machine / Performance",
+    "id": "/providers/Microsoft.Support/services/569cea1e-00ed-f1fa-d1ad-39b3fbec6475/problemClassifications/b77682a1-cfff-d027-33d7-29718666be8a",
+    "name": "b77682a1-cfff-d027-33d7-29718666be8a",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

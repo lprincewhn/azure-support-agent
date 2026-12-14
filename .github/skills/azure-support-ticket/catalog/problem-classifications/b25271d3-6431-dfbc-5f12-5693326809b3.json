@@ -1,0 +1,362 @@
+[
+  {
+    "displayName": "Application Gateway",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/277faf26-7f2d-6a19-7348-b811a002c2da",
+    "name": "277faf26-7f2d-6a19-7348-b811a002c2da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Firewall",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/e28dbb93-3ba4-7025-5ed9-6a0d6f0f42f4",
+    "name": "e28dbb93-3ba4-7025-5ed9-6a0d6f0f42f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Bastion",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/763179fa-446c-73c1-148c-bef2a705b514",
+    "name": "763179fa-446c-73c1-148c-bef2a705b514",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Connect to and From Internet / Internet to Virtual Appliance (Inbound) connectivity",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/778f3789-04e3-f34d-b5a3-9764d7a0395a",
+    "name": "778f3789-04e3-f34d-b5a3-9764d7a0395a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Connect to and From Internet / Internet to VM (Inbound) connectivity",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/7b5f7fd2-115c-2f7b-0ea8-11aff56f84e2",
+    "name": "7b5f7fd2-115c-2f7b-0ea8-11aff56f84e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot Connect to and From Internet / VM to Internet (Outbound) connectivity",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/ed8dafeb-8429-51f8-c6be-54b4341fdb7a",
+    "name": "ed8dafeb-8429-51f8-c6be-54b4341fdb7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot delete Azure Virtual Network (VNet) / Cannot delete VNet because of Azure App Service integration",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/286a12a1-a61b-b838-f1fd-50d2a03d3c42",
+    "name": "286a12a1-a61b-b838-f1fd-50d2a03d3c42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot delete Azure Virtual Network (VNet) / Cannot delete VNet because of error message mentions ipconfigprofile",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/1a11bee0-326c-e04c-35af-e54f1f19f84c",
+    "name": "1a11bee0-326c-e04c-35af-e54f1f19f84c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot delete Azure Virtual Network (VNet) / Cannot delete VNet because of other resources",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/269905f4-0103-5ef9-4b6e-b8e8745d12b6",
+    "name": "269905f4-0103-5ef9-4b6e-b8e8745d12b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot delete Azure Virtual Network (VNet) / Cannot delete VNet because of VM/NIC/IP",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/59958f36-81d1-ab4e-dcb8-6555a6c992df",
+    "name": "59958f36-81d1-ab4e-dcb8-6555a6c992df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cannot send email (SMTP-Port 25)",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/15583de7-c387-5316-ed7a-c495aa87fc2c",
+    "name": "15583de7-c387-5316-ed7a-c495aa87fc2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Cannot connect to a virtual machine in a peered VNET",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/dc8c50dc-1869-17d0-ca17-6fe715160d0d",
+    "name": "dc8c50dc-1869-17d0-ca17-6fe715160d0d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Cannot connect to another virtual machine in the same VNET",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/bb1e7df7-8fe1-1c7d-a556-b80b86a45fc2",
+    "name": "bb1e7df7-8fe1-1c7d-a556-b80b86a45fc2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Cannot connect to virtual machine using RDP or SSH",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/0b7db99d-769a-3142-30e4-99f28ccb7329",
+    "name": "0b7db99d-769a-3142-30e4-99f28ccb7329",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / My public IP address changed",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/d5ffd03c-056e-94b6-9b6b-543d98840e12",
+    "name": "d5ffd03c-056e-94b6-9b6b-543d98840e12",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Unable to reach a port",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/4f94fc13-46c8-13e1-8f29-808e2ea7958b",
+    "name": "4f94fc13-46c8-13e1-8f29-808e2ea7958b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and troubleshooting Network Security Groups / Configuring and troubleshooting NSG rules",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/270ad133-6afa-5f7d-df20-09837cb7657f",
+    "name": "270ad133-6afa-5f7d-df20-09837cb7657f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and troubleshooting Network Security Groups / Creating scripts and using NSG Flow logs",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/c860dbec-33af-09b9-dd3d-c6cc4ad2a668",
+    "name": "c860dbec-33af-09b9-dd3d-c6cc4ad2a668",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and troubleshooting Network Security Groups / Flush Connections",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/4c35ca78-e9c0-d708-2988-1d7b215046c8",
+    "name": "4c35ca78-e9c0-d708-2988-1d7b215046c8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and troubleshooting Network Security Groups / Understanding NSGs and ASGs",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/c9f2692a-3176-684f-1ee7-912390fb24b4",
+    "name": "c9f2692a-3176-684f-1ee7-912390fb24b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and troubleshooting Network Security Groups / Utilizing Service Tags in NSG rules",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/d883e73b-09b2-b776-d030-29b04be48965",
+    "name": "d883e73b-09b2-b776-d030-29b04be48965",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "ExpressRoute",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/13ace77a-61ab-2bec-b7ee-5f29204d41ae",
+    "name": "13ace77a-61ab-2bec-b7ee-5f29204d41ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue specific to HostNet",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/d5aa8c3d-f214-ef8e-fdcd-d3e4703d4e63",
+    "name": "d5aa8c3d-f214-ef8e-fdcd-d3e4703d4e63",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue specific to PhyNet",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/03fee9f3-300a-90c9-bdb9-aa4be0e285c5",
+    "name": "03fee9f3-300a-90c9-bdb9-aa4be0e285c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue specific to SQL",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/f1bceabf-ed86-b867-68a4-0bd348708125",
+    "name": "f1bceabf-ed86-b867-68a4-0bd348708125",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Network (VNet) Peering / Peering VNets in different subscriptions and AD tenants",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/4f67afea-d937-d3bb-83e1-5ee713a404b0",
+    "name": "4f67afea-d937-d3bb-83e1-5ee713a404b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Network (VNet) Peering / Problems modifying a VNet or Subnet",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/47caeda2-a100-dde1-1f4b-f93fd4d3c55f",
+    "name": "47caeda2-a100-dde1-1f4b-f93fd4d3c55f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Network (VNet) Peering / Service Chaining with Hub and Spoke configurations",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/9fe18852-9894-4a4b-2602-713dc3dc533c",
+    "name": "9fe18852-9894-4a4b-2602-713dc3dc533c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues configuring Azure Virtual Network (VNet) Peering / VNet Peering with on-premises resources",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/4ee08ff4-b3dd-44dc-fe96-07251cfedc86",
+    "name": "4ee08ff4-b3dd-44dc-fe96-07251cfedc86",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cannot create, update, or delete a shared VNET",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/130a2194-79d5-a040-2fc1-db5126ee5f00",
+    "name": "130a2194-79d5-a040-2fc1-db5126ee5f00",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cannot update resources due to failed state",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/abf529ad-07a3-4abc-ffb3-0fca352cfe90",
+    "name": "abf529ad-07a3-4abc-ffb3-0fca352cfe90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Cannot update VMs with Windows Update",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/dce9dfd9-2431-7a2b-26c4-92ff3bcdca74",
+    "name": "dce9dfd9-2431-7a2b-26c4-92ff3bcdca74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Change/Update BGP Community Value",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/48e84c6d-13a4-7642-117c-6b362413f144",
+    "name": "48e84c6d-13a4-7642-117c-6b362413f144",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration for Azure Virtual Network Classic",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/7b487f07-f200-85b5-f3e1-0a2d40b71fef",
+    "name": "7b487f07-f200-85b5-f3e1-0a2d40b71fef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration for classic reserved IP address",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/910d0c2f-6a50-f8cc-af5e-64bd648e3678",
+    "name": "910d0c2f-6a50-f8cc-af5e-64bd648e3678",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Modifying address space and adding and deleting IP addresses / Deleting and adding IPs to or from a NIC",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/5601e704-4de5-09c9-f36b-9107dfd092ae",
+    "name": "5601e704-4de5-09c9-f36b-9107dfd092ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Modifying address space and adding and deleting IP addresses / Modifying Virtual Network and subnet address apace",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/57676e15-0a5f-b35c-fb17-59d72849fb56",
+    "name": "57676e15-0a5f-b35c-fb17-59d72849fb56",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Modifying address space and adding and deleting IP addresses / Multiple IP Prefix on NIC",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/5a915e7e-49b2-9ff5-bafd-30d09a90e62e",
+    "name": "5a915e7e-49b2-9ff5-bafd-30d09a90e62e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Modifying address space and adding and deleting IP addresses / Recovering a deleted IP",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/94d5b9e7-6bec-fb34-5576-c9504b2bfd03",
+    "name": "94d5b9e7-6bec-fb34-5576-c9504b2bfd03",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Virtual Appliance",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/bce14ec8-e8f1-5e41-52e0-ce02c2427234",
+    "name": "bce14ec8-e8f1-5e41-52e0-ce02c2427234",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network Watcher",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/c7b02fb5-5c6a-0108-f064-889057a51970",
+    "name": "c7b02fb5-5c6a-0108-f064-889057a51970",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Bandwidth or latency issues",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/1d71cf56-5c7f-f95a-c9fb-89c976ead9a8",
+    "name": "1d71cf56-5c7f-f95a-c9fb-89c976ead9a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Connection failure",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/0efc95dc-b002-2844-ca83-cbe1f18f7df7",
+    "name": "0efc95dc-b002-2844-ca83-cbe1f18f7df7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Slow connection between VNETs",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/98bd70e0-01ea-4298-c722-4426ce7983d9",
+    "name": "98bd70e0-01ea-4298-c722-4426ce7983d9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Slow connectivity from on-premises",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/4453a764-c837-89b7-ffe1-a832113a32ab",
+    "name": "4453a764-c837-89b7-ffe1-a832113a32ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network Appliance / Bandwidth or Latency Issues",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/e22ff866-ac06-f111-8406-7ced8dcd213f",
+    "name": "e22ff866-ac06-f111-8406-7ced8dcd213f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network Appliance / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/e82ff866-ac06-f111-8406-7ced8dcd213f",
+    "name": "e82ff866-ac06-f111-8406-7ced8dcd213f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network Appliance / Connectivity ",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/e52ff866-ac06-f111-8406-7ced8dcd213f",
+    "name": "e52ff866-ac06-f111-8406-7ced8dcd213f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network Appliance / Routing",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/ee2ff866-ac06-f111-8406-7ced8dcd213f",
+    "name": "ee2ff866-ac06-f111-8406-7ced8dcd213f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network Appliance / Security",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/eb2ff866-ac06-f111-8406-7ced8dcd213f",
+    "name": "eb2ff866-ac06-f111-8406-7ced8dcd213f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network TAP / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/a8498c77-d4bc-1956-add4-4f8fbe5c4afc",
+    "name": "a8498c77-d4bc-1956-add4-4f8fbe5c4afc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network TAP / Connectivity",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/a20c5b23-1753-90e9-971d-c834206056fb",
+    "name": "a20c5b23-1753-90e9-971d-c834206056fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/1d616ed9-1c32-866c-10c6-9c8c63b4f583",
+    "name": "1d616ed9-1c32-866c-10c6-9c8c63b4f583",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VNET Encryption / Bandwidth or latency issues",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/399530d7-326b-41d9-ec0e-2fdb5d18763c",
+    "name": "399530d7-326b-41d9-ec0e-2fdb5d18763c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VNET Encryption / Cannot connect to a virtual machine in a peered VNET",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/69045a0e-6cf5-afc7-d751-1349066e31e8",
+    "name": "69045a0e-6cf5-afc7-d751-1349066e31e8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VNET Encryption / Cannot connect to and from on-premises",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/c58c7a95-3d08-6b47-b258-c95f7ec2e6a1",
+    "name": "c58c7a95-3d08-6b47-b258-c95f7ec2e6a1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VNET Encryption / Cannot connect to another virtual machine in the same VNET",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/b297583d-4960-bf78-830e-aeb200bf00be",
+    "name": "b297583d-4960-bf78-830e-aeb200bf00be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VNET Encryption / Configuration and Setup",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/058da013-9b5f-0eb3-6878-dce0ebea203c",
+    "name": "058da013-9b5f-0eb3-6878-dce0ebea203c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VNET NAT",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/c625ada4-6016-ab63-a77e-74c31d847889",
+    "name": "c625ada4-6016-ab63-a77e-74c31d847889",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "VPN Gateway",
+    "id": "/providers/Microsoft.Support/services/b25271d3-6431-dfbc-5f12-5693326809b3/problemClassifications/4a6b83f3-210c-ca92-ed30-17b224aef896",
+    "name": "4a6b83f3-210c-ca92-ed30-17b224aef896",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

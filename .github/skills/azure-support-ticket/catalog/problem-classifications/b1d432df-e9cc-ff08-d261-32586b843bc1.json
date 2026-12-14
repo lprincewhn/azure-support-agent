@@ -1,0 +1,572 @@
+[
+  {
+    "displayName": "Bedrock",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/4502495d-1335-f111-88b4-000d3a11fe95",
+    "name": "4502495d-1335-f111-88b4-000d3a11fe95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with re-protecting or failing back my machine / Facing issues with failback of Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/0de892c3-2147-026d-adc1-d07d060ca0ac",
+    "name": "0de892c3-2147-026d-adc1-d07d060ca0ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with re-protecting or failing back my machine / Facing issues with failback of Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/8b74b9c7-3e64-6931-10f2-b4abf3e7c571",
+    "name": "8b74b9c7-3e64-6931-10f2-b4abf3e7c571",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with re-protecting or failing back my machine / Facing issues with failback of VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/40bbd844-6631-0283-77cd-abde063046ed",
+    "name": "40bbd844-6631-0283-77cd-abde063046ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with re-protecting or failing back my machine / Facing issues with re-protecting Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/78af45bb-f640-7eea-e598-1e7cd4b1b366",
+    "name": "78af45bb-f640-7eea-e598-1e7cd4b1b366",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with re-protecting or failing back my machine / Facing issues with re-protecting Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/fe9d2987-8e41-4090-b8c6-2fc4b63c4fd2",
+    "name": "fe9d2987-8e41-4090-b8c6-2fc4b63c4fd2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with re-protecting or failing back my machine / Facing issues with re-protecting VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/a7f61081-1cfa-c115-d4b5-c87f5f3eb434",
+    "name": "a7f61081-1cfa-c115-d4b5-c87f5f3eb434",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with re-protecting or failing back my machine / I can't find my issue",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/1e7538a5-5a33-7362-5ac7-e07edc5f1616",
+    "name": "1e7538a5-5a33-7362-5ac7-e07edc5f1616",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / App consistent recovery points are not being generated for Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/36f2b3d8-f56e-4f72-c523-342d8910d1ec",
+    "name": "36f2b3d8-f56e-4f72-c523-342d8910d1ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / App consistent recovery points are not being generated for Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/7e1336c6-235d-7535-5660-ffb3deed785f",
+    "name": "7e1336c6-235d-7535-5660-ffb3deed785f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / App consistent recovery points are not being generated for VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/4a063aca-cdf9-a743-62d4-f91063eb6397",
+    "name": "4a063aca-cdf9-a743-62d4-f91063eb6397",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / Crash consistent recovery points are not being generated for Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/0ffc9c61-966f-4960-8385-cdae97263c19",
+    "name": "0ffc9c61-966f-4960-8385-cdae97263c19",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / Crash consistent recovery points are not being generated for Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/99dbd86b-52d2-d31f-2dfe-36dc1f6434e0",
+    "name": "99dbd86b-52d2-d31f-2dfe-36dc1f6434e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / Crash consistent recovery points are not being generated for VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/0c5c8720-f204-8068-ef52-d92754d962a5",
+    "name": "0c5c8720-f204-8068-ef52-d92754d962a5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / Critical events generated even though latest replication points are getting created",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/fdececfc-613a-5955-a4f0-ac380f5ff07f",
+    "name": "fdececfc-613a-5955-a4f0-ac380f5ff07f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / I can't disable replication for Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/a12aca74-0cbc-3d05-ce67-a354e334067c",
+    "name": "a12aca74-0cbc-3d05-ce67-a354e334067c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / I can't disable replication for Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/ebcf4cfe-18b1-4c47-7405-473321cd725b",
+    "name": "ebcf4cfe-18b1-4c47-7405-473321cd725b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / I can't disable replication for VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/59f7d0c7-61ca-8b2b-ed62-dc91bea6eea0",
+    "name": "59f7d0c7-61ca-8b2b-ed62-dc91bea6eea0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / I can't enable replication for Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/31264f26-608f-c053-0abf-338ff20a1d95",
+    "name": "31264f26-608f-c053-0abf-338ff20a1d95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / I can't enable replication for Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/dfc3b5dd-4fb2-4728-452f-94ddb25067c6",
+    "name": "dfc3b5dd-4fb2-4728-452f-94ddb25067c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / I can't enable replication for VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/7292a518-2b34-7816-b4d1-1b9872221dd3",
+    "name": "7292a518-2b34-7816-b4d1-1b9872221dd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / I can't find my issue",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/5699d1cd-0fee-d0a5-5687-fe6afe4e35c9",
+    "name": "5699d1cd-0fee-d0a5-5687-fe6afe4e35c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / Initial replication or synchronization not progressing for Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/58a994ed-db6f-2818-6d71-96d5c1588d38",
+    "name": "58a994ed-db6f-2818-6d71-96d5c1588d38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / Initial replication or synchronization not progressing for Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/38e9cf73-5e54-8dda-4e3d-e88ad23c80d7",
+    "name": "38e9cf73-5e54-8dda-4e3d-e88ad23c80d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / Initial replication or synchronization not progressing for VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/9a5f3664-7c28-c9c9-5faf-858c10ffcc0e",
+    "name": "9a5f3664-7c28-c9c9-5faf-858c10ffcc0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I am facing an issue with replication / Issues with resynchronization",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/f9930f2b-db81-e1d0-e646-409fb98b8b38",
+    "name": "f9930f2b-db81-e1d0-e646-409fb98b8b38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help for monitoring ASR / Facing issue with built-in Azure monitor alerts",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/09c68676-0c8b-4fed-65dd-be7abc076689",
+    "name": "09c68676-0c8b-4fed-65dd-be7abc076689",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help for monitoring ASR / Facing issues with Protection Management",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/2710f411-1a1d-e8cb-d5d6-b4d42cbb63dc",
+    "name": "2710f411-1a1d-e8cb-d5d6-b4d42cbb63dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help for monitoring ASR / Facing issues with Security Posture",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/ae3e6eab-82e5-e46d-0cfb-527a556ed4e2",
+    "name": "ae3e6eab-82e5-e46d-0cfb-527a556ed4e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help for monitoring ASR / How to enable Azure Business Continuity Center",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/e42658f5-24f7-1be4-9416-48b76f69a837",
+    "name": "e42658f5-24f7-1be4-9416-48b76f69a837",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help for monitoring ASR / How to enable Security Posture",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/71c90fab-a0ca-54e5-67cd-c6072e7ed08c",
+    "name": "71c90fab-a0ca-54e5-67cd-c6072e7ed08c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help for monitoring ASR / I can't find my issue",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/248c8e13-5ab4-30ac-a616-ac02d85d3b1c",
+    "name": "248c8e13-5ab4-30ac-a616-ac02d85d3b1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / Best practices for ASR replication appliance",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/f35c18f5-a654-aeb6-5c32-40028b4ae12a",
+    "name": "f35c18f5-a654-aeb6-5c32-40028b4ae12a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / Best practices for Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/ee970ba8-9b64-acf8-c196-30303c4f09cd",
+    "name": "ee970ba8-9b64-acf8-c196-30303c4f09cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / Best practices for Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/1f11d2f3-096a-95f8-1e59-2408d0bb375b",
+    "name": "1f11d2f3-096a-95f8-1e59-2408d0bb375b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / Best practices for VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/46313b06-2bb5-765d-b0d4-431f3d1ba143",
+    "name": "46313b06-2bb5-765d-b0d4-431f3d1ba143",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I can't find my issue",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/27aab6a7-4693-f706-c1e8-6e9630234adf",
+    "name": "27aab6a7-4693-f706-c1e8-6e9630234adf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I need help for setting up replication for applications like SQL, SAP, AAD, etc.",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/8451dba5-576e-9632-b39d-8f75cb13e38d",
+    "name": "8451dba5-576e-9632-b39d-8f75cb13e38d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I need help with Azure Policy",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/15653f65-2265-23c2-9915-bf40391d3e34",
+    "name": "15653f65-2265-23c2-9915-bf40391d3e34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I need help with licensing details",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/86ad5dac-7bfa-9267-69d9-76ab60b6eb50",
+    "name": "86ad5dac-7bfa-9267-69d9-76ab60b6eb50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I need help with Powershell support",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/2cac8a86-a820-e0f9-9816-0eb046dd23af",
+    "name": "2cac8a86-a820-e0f9-9816-0eb046dd23af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I need help with pricing details",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/40da4a48-03b5-4da9-b453-b227a28e9ca9",
+    "name": "40da4a48-03b5-4da9-b453-b227a28e9ca9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I need help with RBAC policies",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/1873381f-70a3-4619-6e5a-f7585e9c56fa",
+    "name": "1873381f-70a3-4619-6e5a-f7585e9c56fa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I need help with replication policy",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/5b36f102-a485-f603-897d-78ebc5e9cd21",
+    "name": "5b36f102-a485-f603-897d-78ebc5e9cd21",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I need help with REST API support",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/20cf6226-abd0-ae42-6c9f-2b2d82f41431",
+    "name": "20cf6226-abd0-ae42-6c9f-2b2d82f41431",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help getting started with Site Recovery / I need help with SLA for RTO",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/9cbb9daf-1ef0-c009-feca-0aac8fe9fc4b",
+    "name": "9cbb9daf-1ef0-c009-feca-0aac8fe9fc4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with changing recovery point/commit / I am unable to change recovery point after failover of Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/aab300fc-1f79-0766-8188-f63549c1afe3",
+    "name": "aab300fc-1f79-0766-8188-f63549c1afe3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with changing recovery point/commit / I am unable to change recovery point after failover of Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/51010fbe-ddb7-f1d7-2d84-9d6187740fc8",
+    "name": "51010fbe-ddb7-f1d7-2d84-9d6187740fc8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with changing recovery point/commit / I am unable to change recovery point after failover of VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/bbb08577-458c-0bc3-262a-a3730c26a60c",
+    "name": "bbb08577-458c-0bc3-262a-a3730c26a60c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with changing recovery point/commit / I am unable to commit after failover of Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/4621dd59-424b-8689-d0a5-52153d879ff9",
+    "name": "4621dd59-424b-8689-d0a5-52153d879ff9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with changing recovery point/commit / I am unable to commit after failover of Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/2bad420b-379d-7316-72ca-66e01cbd3e90",
+    "name": "2bad420b-379d-7316-72ca-66e01cbd3e90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with changing recovery point/commit / I am unable to commit after failover of VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/8c38cbc2-0360-4ce0-b1f3-0c9ddf519f28",
+    "name": "8c38cbc2-0360-4ce0-b1f3-0c9ddf519f28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with changing recovery point/commit / I can't find my issue",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/af529c09-dfd6-8d21-a22c-3d52f403d378",
+    "name": "af529c09-dfd6-8d21-a22c-3d52f403d378",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with configuration of the mobility agent / I am unable to install the mobility service agent due to Azure extensions",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/c95efc4a-f92a-3b2e-bc77-2abe1b194bcc",
+    "name": "c95efc4a-f92a-3b2e-bc77-2abe1b194bcc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with configuration of the mobility agent / I am unable to install the mobility service agent due to connectivity issues",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/485dce43-c4ff-2efe-8809-63a536accb82",
+    "name": "485dce43-c4ff-2efe-8809-63a536accb82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with configuration of the mobility agent / I am unable to install the mobility service agent due to other errors",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/cb03c8f5-265f-d4a9-18ee-076c10d65315",
+    "name": "cb03c8f5-265f-d4a9-18ee-076c10d65315",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with configuration of the mobility agent / I am unable to install the mobility service agent due to unsupported configuration or OS",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/4eab858f-0ffe-061a-eae8-245feebb9d9b",
+    "name": "4eab858f-0ffe-061a-eae8-245feebb9d9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with configuration of the mobility agent / I am unable to update the mobility service agent",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/f9a3970d-d5ba-bd62-df1a-44925229da83",
+    "name": "f9a3970d-d5ba-bd62-df1a-44925229da83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I am having issues with secondary VM after successful failover",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/3903b89d-3d62-6e51-51ba-909fe0a2a6ca",
+    "name": "3903b89d-3d62-6e51-51ba-909fe0a2a6ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I am having issues with secondary VM after successful test failover",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/259c5a73-22e6-4db7-07bc-7881f9bd7072",
+    "name": "259c5a73-22e6-4db7-07bc-7881f9bd7072",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I am unable to perform Failover for Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/40fb2c0e-fb56-2150-efbb-ed584f384451",
+    "name": "40fb2c0e-fb56-2150-efbb-ed584f384451",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I am unable to perform Failover for Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/5b2be317-a4d8-c76d-c603-e4577580bb5e",
+    "name": "5b2be317-a4d8-c76d-c603-e4577580bb5e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I am unable to perform Failover for VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/76dc9058-5e59-38f6-d3b1-525b71132b11",
+    "name": "76dc9058-5e59-38f6-d3b1-525b71132b11",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I am unable to perform Test failover  for VMware/Physical machines",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/b2cb1210-5dde-3507-afcd-a418716c623c",
+    "name": "b2cb1210-5dde-3507-afcd-a418716c623c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I am unable to perform Test failover for Azure VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/024e749b-1066-34a9-5702-d323117af4a7",
+    "name": "024e749b-1066-34a9-5702-d323117af4a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I am unable to perform Test failover for Hyper-V VMs",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/825f6441-ce89-d974-5c68-57f43def2859",
+    "name": "825f6441-ce89-d974-5c68-57f43def2859",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I can't find my issue",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/464be914-088b-05c9-7759-865aeaaa2965",
+    "name": "464be914-088b-05c9-7759-865aeaaa2965",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with test failover/failover / I need help with my recovery plan",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/c5c50558-6a41-a881-53c1-b7dc01218f2b",
+    "name": "c5c50558-6a41-a881-53c1-b7dc01218f2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I can't find my issue",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/08c7d1c4-f6f7-bfad-2c25-f23ef2aeac30",
+    "name": "08c7d1c4-f6f7-bfad-2c25-f23ef2aeac30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with Automation account",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/aa1d135c-e832-a85c-ecdc-b9fb9336a624",
+    "name": "aa1d135c-e832-a85c-ecdc-b9fb9336a624",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with availability sets",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/3d83a310-c54a-cb3b-7e33-34a749d8bc5b",
+    "name": "3d83a310-c54a-cb3b-7e33-34a749d8bc5b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with availability zones",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/e8961b51-d475-6eac-47d2-4baef17c0ea5",
+    "name": "e8961b51-d475-6eac-47d2-4baef17c0ea5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with Azure Policy",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/17763f46-07c3-b0ea-15d6-7b9ac2e1db30",
+    "name": "17763f46-07c3-b0ea-15d6-7b9ac2e1db30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with capacity reservation",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/95ca853e-eb2b-1707-02a2-d2c39ae1bf1c",
+    "name": "95ca853e-eb2b-1707-02a2-d2c39ae1bf1c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with encryption (Azure disk encryption, customer managed keys, etc.)",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/de7872a1-59c4-802c-1346-57b596949705",
+    "name": "de7872a1-59c4-802c-1346-57b596949705",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with managing replica/target disks",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/c2c4d712-b217-73ef-293c-e8aabfada57e",
+    "name": "c2c4d712-b217-73ef-293c-e8aabfada57e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with networking",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/750222d8-2a78-9b4f-21a2-1a55e4abbfd1",
+    "name": "750222d8-2a78-9b4f-21a2-1a55e4abbfd1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with private endpoints",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/c1849164-1232-b562-148d-ed75980ed3e1",
+    "name": "c1849164-1232-b562-148d-ed75980ed3e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with proximity placement groups",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/3c97b5fb-d677-a12a-2977-a10009359d4e",
+    "name": "3c97b5fb-d677-a12a-2977-a10009359d4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with Recovery Services Vault",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/c6fc4a1e-ac33-08c4-8c1b-3952508d345a",
+    "name": "c6fc4a1e-ac33-08c4-8c1b-3952508d345a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with resource groups",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/a26ab2c5-f26e-1422-6c2b-985853be78b6",
+    "name": "a26ab2c5-f26e-1422-6c2b-985853be78b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with storage account configuration",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/77014c61-11d1-f460-edbe-05a2fe2c530f",
+    "name": "77014c61-11d1-f460-edbe-05a2fe2c530f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the Azure resources used as part of ASR / I need help with subscription (allow-listing for regions, etc.)",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/8cca5b96-2282-e4a4-b9f0-074c8b822677",
+    "name": "8cca5b96-2282-e4a4-b9f0-074c8b822677",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the on-premise resources used as part of Site Recovery / I can't find my issue",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/9e5fac0f-8c0b-1495-d082-45e86796f4a8",
+    "name": "9e5fac0f-8c0b-1495-d082-45e86796f4a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the on-premise resources used as part of Site Recovery / I need help with deployment planner",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/a3dfe400-68c4-265c-34fe-7a847708ba5f",
+    "name": "a3dfe400-68c4-265c-34fe-7a847708ba5f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the on-premise resources used as part of Site Recovery / I need help with one of the components of replication appliance",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/1a48d499-bd6f-0302-b3e8-1a5fcd16bab6",
+    "name": "1a48d499-bd6f-0302-b3e8-1a5fcd16bab6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the on-premise resources used as part of Site Recovery / I need help with process server",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/4abefaeb-6d95-a837-10dd-0e072d5bfbaf",
+    "name": "4abefaeb-6d95-a837-10dd-0e072d5bfbaf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the on-premise resources used as part of Site Recovery / I need help with re-protection server or master target server",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/bfe071b0-9c31-1eac-fb1e-f1363cdb545d",
+    "name": "bfe071b0-9c31-1eac-fb1e-f1363cdb545d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the on-premise resources used as part of Site Recovery / I need help with replication appliance or configuration server",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/1446ff96-1d87-be04-624a-56d57d1c0afb",
+    "name": "1446ff96-1d87-be04-624a-56d57d1c0afb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I need help with the on-premise resources used as part of Site Recovery / I need help with vCenter",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/59cd9436-8b59-b99c-9479-0829b505f0ed",
+    "name": "59cd9436-8b59-b99c-9479-0829b505f0ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm trying to migrate my VMs / Installing replication appliance (Configuration server) or Mobility service",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/04ff8166-30f5-d165-42cc-8f0307e635f1",
+    "name": "04ff8166-30f5-d165-42cc-8f0307e635f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm trying to migrate my VMs / Installing the Hyper-V replication provider",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/7c9bf1c6-b81d-d913-b5f6-118b7bc7103e",
+    "name": "7c9bf1c6-b81d-d913-b5f6-118b7bc7103e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm trying to migrate my VMs / Migrate operation failed",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/3df4a2bd-363f-acbe-e6de-8243b0692e44",
+    "name": "3df4a2bd-363f-acbe-e6de-8243b0692e44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm trying to migrate my VMs / Not able to connect to Azure VMs after migration",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/aac3f31e-8be2-10bd-0f94-025568cf4fd8",
+    "name": "aac3f31e-8be2-10bd-0f94-025568cf4fd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I'm trying to migrate my VMs / Replication failure",
+    "id": "/providers/Microsoft.Support/services/b1d432df-e9cc-ff08-d261-32586b843bc1/problemClassifications/3f49bdf7-cb90-b6db-5269-4bb05e978588",
+    "name": "3f49bdf7-cb90-b6db-5269-4bb05e978588",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

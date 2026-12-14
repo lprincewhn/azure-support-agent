@@ -1,0 +1,170 @@
+[
+  {
+    "displayName": "Configuration and Setup / CDN Interconnect",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/a309e336-2b93-8812-7741-1664531e9916",
+    "name": "a309e336-2b93-8812-7741-1664531e9916",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Delete peering service failed",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/1b0a43a6-3e2c-2900-d904-66431e3a18a6",
+    "name": "1b0a43a6-3e2c-2900-d904-66431e3a18a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Getting started with peering setup",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/91f14227-abc6-f271-d9db-4f5f8e71d6fc",
+    "name": "91f14227-abc6-f271-d9db-4f5f8e71d6fc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / No routes received on Peering connection",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/c80ae8fa-9924-cd04-d59c-ce26e068a8be",
+    "name": "c80ae8fa-9924-cd04-d59c-ce26e068a8be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / PeerASN registration not approved",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/7c26096f-8522-d93f-61e9-4ef946c62b80",
+    "name": "7c26096f-8522-d93f-61e9-4ef946c62b80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Peering connection is in provisioning failed state",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/abc5c21b-b544-11b3-5428-548d8d30c68b",
+    "name": "abc5c21b-b544-11b3-5428-548d8d30c68b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Peering connection not approved",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/5536ad98-db66-2549-3a49-a8f8d9660e44",
+    "name": "5536ad98-db66-2549-3a49-a8f8d9660e44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Peering creation failed",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/09f5e119-4eb2-0ba0-b47a-f6bdce7c3682",
+    "name": "09f5e119-4eb2-0ba0-b47a-f6bdce7c3682",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Peering location not listed",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/91735404-b63c-6440-d87d-cc9a2e8389ff",
+    "name": "91735404-b63c-6440-d87d-cc9a2e8389ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Peering registered prefix validation pending or failed",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/99d73785-e537-361e-3bd2-0cc023317cad",
+    "name": "99d73785-e537-361e-3bd2-0cc023317cad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Peering service prefix validation pending or failed",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/3094820f-a324-7bcd-00fd-69dcdf01eb28",
+    "name": "3094820f-a324-7bcd-00fd-69dcdf01eb28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Peering session not established",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/afea4cb5-2aa5-4d86-aabc-07a80c91994e",
+    "name": "afea4cb5-2aa5-4d86-aabc-07a80c91994e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / PeeringService location not listed",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/842ef899-6e34-4354-2b02-5c9a27c4394c",
+    "name": "842ef899-6e34-4354-2b02-5c9a27c4394c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / PeeringService Provider not listed",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/04750c8f-7ef2-fe6b-ea4a-617f2919ff7c",
+    "name": "04750c8f-7ef2-fe6b-ea4a-617f2919ff7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / PeeringService Provider not present at peering service location.",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/8bb4bde2-bb69-cce1-7344-f11d937cfc13",
+    "name": "8bb4bde2-bb69-cce1-7344-f11d937cfc13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Free Trial subscription is expired",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/b20db436-398c-85fb-5691-d5d869a15e67",
+    "name": "b20db436-398c-85fb-5691-d5d869a15e67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Move peering resource cross subscription",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/f267bdf7-06d9-f3dd-187f-de39c0b4253f",
+    "name": "f267bdf7-06d9-f3dd-187f-de39c0b4253f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Remove Peering",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/cd3a95a0-39f4-9001-a94c-ccf791e03548",
+    "name": "cd3a95a0-39f4-9001-a94c-ccf791e03548",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Remove PeeringService",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/890ab4ff-d193-64ed-f63f-b6f6fe837974",
+    "name": "890ab4ff-d193-64ed-f63f-b6f6fe837974",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Management / Remove PeeringServicePrefix",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/60c2a683-f126-027c-8303-3e8d28b652f9",
+    "name": "60c2a683-f126-027c-8303-3e8d28b652f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Increased latency or packet loss for peering connection",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/4926a98d-6b18-1592-dea2-7a9f1fd8d228",
+    "name": "4926a98d-6b18-1592-dea2-7a9f1fd8d228",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Increased latency or packet loss for peering service prefix",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/0ef8e91a-76a9-740f-381a-20c26f373cd7",
+    "name": "0ef8e91a-76a9-740f-381a-20c26f373cd7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Received Service Health notification for peering or peering service",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/6afb256e-7504-fd68-f7ba-c174d78e4156",
+    "name": "6afb256e-7504-fd68-f7ba-c174d78e4156",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Telemetry / Connection traffic telemetry data not available in metrics",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/4ed02a79-03be-c0b7-b168-a3d99f827dbc",
+    "name": "4ed02a79-03be-c0b7-b168-a3d99f827dbc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Telemetry / Prefix events data is not available",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/9fc9edfe-5ff2-0664-6952-9c098a5b9c1d",
+    "name": "9fc9edfe-5ff2-0664-6952-9c098a5b9c1d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Telemetry / Prefix events does not have all events",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/e25599f5-01b7-48ba-7e52-f82270c07f28",
+    "name": "e25599f5-01b7-48ba-7e52-f82270c07f28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Telemetry / Prefix Latency data not available in metrics",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/aa7aa56a-db98-7df9-954b-572274a4752c",
+    "name": "aa7aa56a-db98-7df9-954b-572274a4752c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Telemetry / Session State telemetry data not available in metrics",
+    "id": "/providers/Microsoft.Support/services/fae15df4-4549-8074-e6ab-11ca2b5a1645/problemClassifications/da3342ce-c2c3-604b-884d-92ca67de7c4c",
+    "name": "da3342ce-c2c3-604b-884d-92ca67de7c4c",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "displayName": "Errors and Exceptions / 400 Bad Request for Pricing Tier Update",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/a47ddfc6-45a6-dbb1-8eeb-19c779a91511",
+    "name": "a47ddfc6-45a6-dbb1-8eeb-19c779a91511",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / 403 Forbidden or Quota Exceeded",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/dee75665-bf25-4099-f568-9038a6c51d8e",
+    "name": "dee75665-bf25-4099-f568-9038a6c51d8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / 409 Conflict for Namespace Update",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/640bfaf0-2600-7617-5614-ec4e62491aec",
+    "name": "640bfaf0-2600-7617-5614-ec4e62491aec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / 500 Internal Server",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/af53cfbc-c7e8-fe02-a583-a3c6634c01f7",
+    "name": "af53cfbc-c7e8-fe02-a583-a3c6634c01f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / 503 Throttling",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/331ee113-ed50-f7d3-dce8-6ed64abba85f",
+    "name": "331ee113-ed50-f7d3-dce8-6ed64abba85f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Channel disconnected error",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/0ae3a8d3-21a2-fbab-e8a5-a6237122b0cf",
+    "name": "0ae3a8d3-21a2-fbab-e8a5-a6237122b0cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Invalid certificate or credentials",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/d766a2bb-068b-5bff-a8fe-fc4b8b9102d1",
+    "name": "d766a2bb-068b-5bff-a8fe-fc4b8b9102d1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Invalid token or PNS handle",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/a27b598f-b951-5410-389e-c46f994ed9f5",
+    "name": "a27b598f-b951-5410-389e-c46f994ed9f5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Other",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/17a6b502-f552-ecaf-c739-6d1392872884",
+    "name": "17a6b502-f552-ecaf-c739-6d1392872884",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Devices or Notifications / Other",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/81a2a3ed-2e6b-d433-75f3-e70de2167bff",
+    "name": "81a2a3ed-2e6b-d433-75f3-e70de2167bff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Devices or Notifications / Push notification not received",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/5e2936aa-20bd-7730-4fea-12288caaf427",
+    "name": "5e2936aa-20bd-7730-4fea-12288caaf427",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Devices or Notifications / Registration disappears",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/b2378055-5304-09fb-7167-56c891352b17",
+    "name": "b2378055-5304-09fb-7167-56c891352b17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Devices or Notifications / Telemetric",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/e64df6f5-0df8-95e9-92f8-167efc544a6b",
+    "name": "e64df6f5-0df8-95e9-92f8-167efc544a6b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage My Hub / How do I achieve disaster recovery",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/3b188d83-ad6d-2e5b-6e78-7e8d6b9897ad",
+    "name": "3b188d83-ad6d-2e5b-6e78-7e8d6b9897ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage My Hub / How to configure PNS credentials",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/cd8547f9-c091-c45c-b6e0-74a90efdc609",
+    "name": "cd8547f9-c091-c45c-b6e0-74a90efdc609",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Manage My Hub / Other",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/d7bfd246-d96d-2686-a0b7-e055c879ff26",
+    "name": "d7bfd246-d96d-2686-a0b7-e055c879ff26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal and PowerShell Commands",
+    "id": "/providers/Microsoft.Support/services/b9710604-e660-5d57-1b18-3aef73bd21d3/problemClassifications/3dcdd3f0-c55f-0cf1-6fdd-06b301691fe4",
+    "name": "3dcdd3f0-c55f-0cf1-6fdd-06b301691fe4",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

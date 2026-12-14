@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Auto-renewal",
+    "id": "/providers/Microsoft.Support/services/445c0905-55e2-4f42-d853-ec9e17a5180e/problemClassifications/ed72732f-9ee1-b650-c968-21af7c068e93",
+    "name": "ed72732f-9ee1-b650-c968-21af7c068e93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connection issues with SSL or TLS",
+    "id": "/providers/Microsoft.Support/services/445c0905-55e2-4f42-d853-ec9e17a5180e/problemClassifications/07de5e9e-3d08-3fcb-2a3c-1d4203b87213",
+    "name": "07de5e9e-3d08-3fcb-2a3c-1d4203b87213",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deleting",
+    "id": "/providers/Microsoft.Support/services/445c0905-55e2-4f42-d853-ec9e17a5180e/problemClassifications/37f708e2-f4c6-9bab-87bf-fd5887f10b30",
+    "name": "37f708e2-f4c6-9bab-87bf-fd5887f10b30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Domain Verification taking too long or not completing",
+    "id": "/providers/Microsoft.Support/services/445c0905-55e2-4f42-d853-ec9e17a5180e/problemClassifications/1dd339ed-df3b-a6e9-de87-7477dc84860e",
+    "name": "1dd339ed-df3b-a6e9-de87-7477dc84860e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Importing-Exporting App Service Certificates",
+    "id": "/providers/Microsoft.Support/services/445c0905-55e2-4f42-d853-ec9e17a5180e/problemClassifications/06d591e0-b8b9-692f-bda2-3a13637cde0f",
+    "name": "06d591e0-b8b9-692f-bda2-3a13637cde0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Purchasing",
+    "id": "/providers/Microsoft.Support/services/445c0905-55e2-4f42-d853-ec9e17a5180e/problemClassifications/3b434f91-9a0e-7ed5-ab54-e91dd7e319a4",
+    "name": "3b434f91-9a0e-7ed5-ab54-e91dd7e319a4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Renewing-Rekeying",
+    "id": "/providers/Microsoft.Support/services/445c0905-55e2-4f42-d853-ec9e17a5180e/problemClassifications/7155f117-d3e6-6b52-4109-8c6a3498880c",
+    "name": "7155f117-d3e6-6b52-4109-8c6a3498880c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SSL Certificate not updated after renew or rekey",
+    "id": "/providers/Microsoft.Support/services/445c0905-55e2-4f42-d853-ec9e17a5180e/problemClassifications/6047e5cc-e067-3b6b-058f-1cead0a85697",
+    "name": "6047e5cc-e067-3b6b-058f-1cead0a85697",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "displayName": "Azure Batch",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/b6438f07-09cb-aa95-c1d5-15f71b8b458d",
+    "name": "b6438f07-09cb-aa95-c1d5-15f71b8b458d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure CycleCloud",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/5ea46dac-48ef-cb60-504a-f9377f631b9c",
+    "name": "5ea46dac-48ef-cb60-504a-f9377f631b9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC Pack / Azure Burst to Azure Batch Service",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/c7c4fa6e-95bd-a293-f63a-af478dea64e2",
+    "name": "c7c4fa6e-95bd-a293-f63a-af478dea64e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC Pack / Azure Burst to IaaS VM",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/a34c7c25-e366-35b0-6353-6afcc283f56b",
+    "name": "a34c7c25-e366-35b0-6353-6afcc283f56b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC Pack / Azure Burst to PaaS Cloud Service",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/b0d0a49b-0eff-12cd-a955-7e9d6cd809d4",
+    "name": "b0d0a49b-0eff-12cd-a955-7e9d6cd809d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC Pack / High Availability",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/8ba84676-ccef-dd9a-511b-474596eb8297",
+    "name": "8ba84676-ccef-dd9a-511b-474596eb8297",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC Pack / Installation",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/c9e96cc7-d374-cc12-5022-604ba9983fe0",
+    "name": "c9e96cc7-d374-cc12-5022-604ba9983fe0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC Pack / Monitoring, Diagnostics and Reporting",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/09579ed4-6cdf-c6e2-ca24-cc8cd774b5c1",
+    "name": "09579ed4-6cdf-c6e2-ca24-cc8cd774b5c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC Pack / My Issue is not Listed Here",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/3e55978f-21f4-7032-bd00-3ef670243cf4",
+    "name": "3e55978f-21f4-7032-bd00-3ef670243cf4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC Pack / SDK, SOA Runtime and Excel Service",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/c67fe3e1-0719-4f14-3adb-41f3c800aa55",
+    "name": "c67fe3e1-0719-4f14-3adb-41f3c800aa55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / Deployment and Configuration",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/cf18aea5-fff5-86b9-ffb9-f9753285607d",
+    "name": "cf18aea5-fff5-86b9-ffb9-f9753285607d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / Diagnostics tools",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/a7db071a-190b-2d6e-955e-27c90bd6440d",
+    "name": "a7db071a-190b-2d6e-955e-27c90bd6440d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / Enable More Than 100 VMs in a Single VMSS",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/e468f11d-2246-b560-6d71-8f94af506fb3",
+    "name": "e468f11d-2246-b560-6d71-8f94af506fb3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / General Questions",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/8a4a7c0a-3dc2-c5ed-335a-f0cb07d7482f",
+    "name": "8a4a7c0a-3dc2-c5ed-335a-f0cb07d7482f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / GPU Configuration and Performance",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/927ae98d-cc54-722a-3664-b99b86de9abe",
+    "name": "927ae98d-cc54-722a-3664-b99b86de9abe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / HPC file system or Input or Output",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/572f2c9e-008a-2250-5980-a1bf31faa1b6",
+    "name": "572f2c9e-008a-2250-5980-a1bf31faa1b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / HPC Job performance issues",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/c4fcca41-192c-d48f-e399-eecaf957fcba",
+    "name": "c4fcca41-192c-d48f-e399-eecaf957fcba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / HPC Schedulers",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/051f6f42-a780-0aee-a375-8a305d624bba",
+    "name": "051f6f42-a780-0aee-a375-8a305d624bba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / HPC VM Extensions",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/27c3bc3d-e2eb-2144-7f93-88c1f26070cc",
+    "name": "27c3bc3d-e2eb-2144-7f93-88c1f26070cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / HPC VM Images",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/87d4d14e-6f0b-da4c-c12a-48f8a8fadffa",
+    "name": "87d4d14e-6f0b-da4c-c12a-48f8a8fadffa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / InfiniBand Configuration and Performance",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/f7d0a287-2187-b7e5-a781-58dc61188404",
+    "name": "f7d0a287-2187-b7e5-a781-58dc61188404",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / MPI Setup and Configuration",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/31940d37-aa9e-1d13-89fe-9ba82cca7c54",
+    "name": "31940d37-aa9e-1d13-89fe-9ba82cca7c54",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "HPC VM (N or H series) / Other issue not listed",
+    "id": "/providers/Microsoft.Support/services/e00b1ed8-fc24-fef4-6f4c-36d963708ae1/problemClassifications/9f697de5-11d5-bab6-3ad8-ef63b08fcd77",
+    "name": "9f697de5-11d5-bab6-3ad8-ef63b08fcd77",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "External Identity Providers / Configuring external identity provider",
+    "id": "/providers/Microsoft.Support/services/2f0b4593-ca4c-370c-e36c-b90be88a1597/problemClassifications/f0928422-b1b6-013c-c31d-d5e8a84b4313",
+    "name": "f0928422-b1b6-013c-c31d-d5e8a84b4313",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "External Identity Providers / Problems signing in via external identity provider",
+    "id": "/providers/Microsoft.Support/services/2f0b4593-ca4c-370c-e36c-b90be88a1597/problemClassifications/19bf51a2-0f52-abff-e4ff-abda51ecd00f",
+    "name": "19bf51a2-0f52-abff-e4ff-abda51ecd00f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with app or API integration / Native Authentication",
+    "id": "/providers/Microsoft.Support/services/2f0b4593-ca4c-370c-e36c-b90be88a1597/problemClassifications/2f1925c1-cc3c-44cd-e413-3e92634c591d",
+    "name": "2f1925c1-cc3c-44cd-e413-3e92634c591d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant Management / Creating a CIAM tenant",
+    "id": "/providers/Microsoft.Support/services/2f0b4593-ca4c-370c-e36c-b90be88a1597/problemClassifications/93a3c4e1-3970-ab11-aebd-01da17f45ef7",
+    "name": "93a3c4e1-3970-ab11-aebd-01da17f45ef7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant Management / Custom Branding",
+    "id": "/providers/Microsoft.Support/services/2f0b4593-ca4c-370c-e36c-b90be88a1597/problemClassifications/2073d5ec-4f94-6184-a014-7e611c281650",
+    "name": "2073d5ec-4f94-6184-a014-7e611c281650",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tenant Management / Deleting a CIAM tenant",
+    "id": "/providers/Microsoft.Support/services/2f0b4593-ca4c-370c-e36c-b90be88a1597/problemClassifications/ccdb8e1a-382c-5900-4906-02eb74638ea0",
+    "name": "ccdb8e1a-382c-5900-4906-02eb74638ea0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Flows / String customization",
+    "id": "/providers/Microsoft.Support/services/2f0b4593-ca4c-370c-e36c-b90be88a1597/problemClassifications/b862b6b1-1b40-1e95-62d4-a90c1df04406",
+    "name": "b862b6b1-1b40-1e95-62d4-a90c1df04406",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Flows / User attributes",
+    "id": "/providers/Microsoft.Support/services/2f0b4593-ca4c-370c-e36c-b90be88a1597/problemClassifications/0784fc0c-5e0c-ac7c-16ca-f011da109569",
+    "name": "0784fc0c-5e0c-ac7c-16ca-f011da109569",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Flows / User flow setup",
+    "id": "/providers/Microsoft.Support/services/2f0b4593-ca4c-370c-e36c-b90be88a1597/problemClassifications/a4d13947-5f03-b139-5a2a-5299f7a1a4a5",
+    "name": "a4d13947-5f03-b139-5a2a-5299f7a1a4a5",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

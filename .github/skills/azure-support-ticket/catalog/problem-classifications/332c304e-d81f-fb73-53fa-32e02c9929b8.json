@@ -1,0 +1,188 @@
+[
+  {
+    "displayName": "Backup and restore / How-to",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/59d45921-0626-bb0b-75a2-849e4b55c2b2",
+    "name": "59d45921-0626-bb0b-75a2-849e4b55c2b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and restore / Point in time restore",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/96bd9a33-c8fa-4d20-2e74-3bbd20f47317",
+    "name": "96bd9a33-c8fa-4d20-2e74-3bbd20f47317",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and restore / Restore a cluster",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/13aac849-c9a2-192e-1716-18b579ebbd48",
+    "name": "13aac849-c9a2-192e-1716-18b579ebbd48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity configuration / Client drivers",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/7332a140-060e-e469-f5b0-b4c8b75597de",
+    "name": "7332a140-060e-e469-f5b0-b4c8b75597de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity configuration / Connection timeouts",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/374619ee-a6e2-d9a7-dbcc-f86d2098672f",
+    "name": "374619ee-a6e2-d9a7-dbcc-f86d2098672f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity configuration / How-to",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/a4191b3d-6b57-75e0-ef7f-6bb060709af6",
+    "name": "a4191b3d-6b57-75e0-ef7f-6bb060709af6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity configuration / Private access (private endpoints)",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/d3d4898b-d556-7eaf-dcb3-4d4c565d60ef",
+    "name": "d3d4898b-d556-7eaf-dcb3-4d4c565d60ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity configuration / Public access (firewall configuration)",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/810aa5d0-82ed-1aaa-5d68-37174565ec83",
+    "name": "810aa5d0-82ed-1aaa-5d68-37174565ec83",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity configuration / Reset a password",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/04f744ba-b087-c274-e6f5-ab606923e19c",
+    "name": "04f744ba-b087-c274-e6f5-ab606923e19c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, update and drop resources / Bicep or ARM template",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/b94feb15-a146-956e-1fc2-257a3d8ea65f",
+    "name": "b94feb15-a146-956e-1fc2-257a3d8ea65f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, update and drop resources / Cluster creation",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/91f99989-9c6d-aee9-b97f-01020f645fe2",
+    "name": "91f99989-9c6d-aee9-b97f-01020f645fe2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, update and drop resources / How-to",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/bb839ec7-4a62-63e4-5d61-10d3b38e7f8c",
+    "name": "bb839ec7-4a62-63e4-5d61-10d3b38e7f8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, update and drop resources / In-region high availability (HA)",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/be50eb31-48c0-5132-e94f-c2e0961a0ae3",
+    "name": "be50eb31-48c0-5132-e94f-c2e0961a0ae3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, update and drop resources / Scaling operations",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/1b0b2fb4-1a41-2650-769d-aa8b12f24346",
+    "name": "1b0b2fb4-1a41-2650-769d-aa8b12f24346",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Engine / Change Stream",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/abed2dd5-2517-4aeb-d00c-0b5aede0d960",
+    "name": "abed2dd5-2517-4aeb-d00c-0b5aede0d960",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Entra ID and native authentication and RBAC / Add or remove Entra ID principals",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/8fe87ea6-be3a-d21e-67de-1dc17fd1d6d4",
+    "name": "8fe87ea6-be3a-d21e-67de-1dc17fd1d6d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Entra ID and native authentication and RBAC / Authentication method management (Entra ID, native)",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/003c6455-7154-ddb7-e18f-53b8c48fbf6f",
+    "name": "003c6455-7154-ddb7-e18f-53b8c48fbf6f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Entra ID and native authentication and RBAC / RBAC for Entra ID principals",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/4801a0c1-109f-2727-93bf-ccf766749a23",
+    "name": "4801a0c1-109f-2727-93bf-ccf766749a23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Entra ID and native authentication and RBAC / RBAC for native users",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/f500adea-1639-148e-bf79-28bdaeee1f3a",
+    "name": "f500adea-1639-148e-bf79-28bdaeee1f3a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration / Migrating to Azure Cosmos Db for MongoDB vCore",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/cee4089d-483b-c5e4-fdab-043946d16399",
+    "name": "cee4089d-483b-c5e4-fdab-043946d16399",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Missing features",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/abdde183-9bc6-c150-3d0b-1250e4ccbc0f",
+    "name": "abdde183-9bc6-c150-3d0b-1250e4ccbc0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Alerts and notifications",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/29cf1df1-15c4-9577-fb04-264db9be1b74",
+    "name": "29cf1df1-15c4-9577-fb04-264db9be1b74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Azure metrics",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/ea2bc50b-719b-1370-05dc-688cc69d6eaf",
+    "name": "ea2bc50b-719b-1370-05dc-688cc69d6eaf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and query execution / Slow query performance or timeouts",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/43a375b9-a5f5-2f7a-96e9-f9962467bddd",
+    "name": "43a375b9-a5f5-2f7a-96e9-f9962467bddd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and query execution / Unexpected behavior, errors or exceptions executing a query",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/0e4a978c-bf94-2cb5-2885-286616294005",
+    "name": "0e4a978c-bf94-2cb5-2885-286616294005",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Portal",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/14a21e62-e85b-c037-954c-af7b0eee1ee8",
+    "name": "14a21e62-e85b-c037-954c-af7b0eee1ee8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication / Replica cluster creation",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/34e2d539-17f0-ce5b-0216-e70d7c1a72c2",
+    "name": "34e2d539-17f0-ce5b-0216-e70d7c1a72c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication / Replica cluster promotion (cluster swap)",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/f631cec4-ee51-a97a-baae-b41b64b8e8e7",
+    "name": "f631cec4-ee51-a97a-baae-b41b64b8e8e7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Replication / Replication",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/0eefe579-0f77-3732-7169-54186318039d",
+    "name": "0eefe579-0f77-3732-7169-54186318039d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tools and Connectors / Data API",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/6c32b199-9ef8-07d4-77dd-2b1a16765276",
+    "name": "6c32b199-9ef8-07d4-77dd-2b1a16765276",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Tools and Connectors / VSCode extension",
+    "id": "/providers/Microsoft.Support/services/332c304e-d81f-fb73-53fa-32e02c9929b8/problemClassifications/ae70b327-36d5-a40b-24ef-8149a37409d7",
+    "name": "ae70b327-36d5-a40b-24ef-8149a37409d7",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

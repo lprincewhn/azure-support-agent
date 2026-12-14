@@ -1,0 +1,44 @@
+[
+  {
+    "displayName": "Cloud Shell/Bash",
+    "id": "/providers/Microsoft.Support/services/06d6dec8-469a-b652-f8e8-61e47c34efef/problemClassifications/8ebdb122-2e04-0803-0678-e017e85e44cc",
+    "name": "8ebdb122-2e04-0803-0678-e017e85e44cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors/Crashes",
+    "id": "/providers/Microsoft.Support/services/06d6dec8-469a-b652-f8e8-61e47c34efef/problemClassifications/da2f14a2-4724-51ce-b8e4-fe3e309adee8",
+    "name": "da2f14a2-4724-51ce-b8e4-fe3e309adee8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Notifications",
+    "id": "/providers/Microsoft.Support/services/06d6dec8-469a-b652-f8e8-61e47c34efef/problemClassifications/851302d3-7d65-35ba-b258-111bac583be2",
+    "name": "851302d3-7d65-35ba-b258-111bac583be2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other",
+    "id": "/providers/Microsoft.Support/services/06d6dec8-469a-b652-f8e8-61e47c34efef/problemClassifications/dff944ed-225f-ce39-70f7-b5cfecd1abb8",
+    "name": "dff944ed-225f-ce39-70f7-b5cfecd1abb8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance",
+    "id": "/providers/Microsoft.Support/services/06d6dec8-469a-b652-f8e8-61e47c34efef/problemClassifications/9ae75bf8-6a1e-749d-048d-8a0da56c4635",
+    "name": "9ae75bf8-6a1e-749d-048d-8a0da56c4635",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service or Resource Issues",
+    "id": "/providers/Microsoft.Support/services/06d6dec8-469a-b652-f8e8-61e47c34efef/problemClassifications/bf06e601-93b0-df29-3432-e9a96367d37e",
+    "name": "bf06e601-93b0-df29-3432-e9a96367d37e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Sign-in/Authentication",
+    "id": "/providers/Microsoft.Support/services/06d6dec8-469a-b652-f8e8-61e47c34efef/problemClassifications/189d58ac-c648-6272-9a43-a34c98149c43",
+    "name": "189d58ac-c648-6272-9a43-a34c98149c43",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,374 @@
+[
+  {
+    "displayName": "Connectivity / Connection timeouts",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/a0abb9b7-3b89-0d69-9eb9-2f4227f2e5f1",
+    "name": "a0abb9b7-3b89-0d69-9eb9-2f4227f2e5f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Performance or throttling",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/b276b84c-a772-103c-c414-1a666081ac0f",
+    "name": "b276b84c-a772-103c-c414-1a666081ac0f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Unable to connect",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/4e8c7f0a-5bb1-d225-b621-bccc52a8d160",
+    "name": "4e8c7f0a-5bb1-d225-b621-bccc52a8d160",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Documentation Is Incorrect or Missing / Device Provisioning Service",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/355b0011-7337-537d-2997-694a1efd4b31",
+    "name": "355b0011-7337-537d-2997-694a1efd4b31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Documentation Is Incorrect or Missing / Device SDKs",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/1e89e542-686e-345c-4439-88480fe03e8b",
+    "name": "1e89e542-686e-345c-4439-88480fe03e8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Documentation Is Incorrect or Missing / IoT Edge",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/835b94b8-11ae-14d4-16f9-9ac37ce5f240",
+    "name": "835b94b8-11ae-14d4-16f9-9ac37ce5f240",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Documentation Is Incorrect or Missing / Other",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/ba2aeea4-d45f-5ce4-0c62-4f110e76faab",
+    "name": "ba2aeea4-d45f-5ce4-0c62-4f110e76faab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Documentation Is Incorrect or Missing / Overviews and tutorials",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/9433f9b4-5c8e-88a8-a44a-ab83c84b133e",
+    "name": "9433f9b4-5c8e-88a8-a44a-ab83c84b133e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Documentation Is Incorrect or Missing / REST APIs",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/4526760a-d1b8-eaae-4a0f-d91750c959c6",
+    "name": "4526760a-d1b8-eaae-4a0f-d91750c959c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Documentation Is Incorrect or Missing / Service SDKs",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/9d35c96d-7248-2150-1a80-1bb27e383f6d",
+    "name": "9d35c96d-7248-2150-1a80-1bb27e383f6d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Authentication failures",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/ebeeba28-ae1f-4298-c900-da74fe68df39",
+    "name": "ebeeba28-ae1f-4298-c900-da74fe68df39",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Connection error",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/79c9cda8-9005-c00d-2eb2-e5dd98e106b2",
+    "name": "79c9cda8-9005-c00d-2eb2-e5dd98e106b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Connection refused",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/2c894727-0c9b-bacf-6982-b59f354c45cd",
+    "name": "2c894727-0c9b-bacf-6982-b59f354c45cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Deployment failures",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/68d6411f-86a2-69e2-4010-63f52a6a30a7",
+    "name": "68d6411f-86a2-69e2-4010-63f52a6a30a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Error message is not provided, or it isn’t useful or actionable",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/e0df71ce-4316-a01d-d18e-625a80ecda67",
+    "name": "e0df71ce-4316-a01d-d18e-625a80ecda67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Other",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/3402061f-29b8-ad7d-c544-9d83657809c4",
+    "name": "3402061f-29b8-ad7d-c544-9d83657809c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Poor performance",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/7d63017e-0d50-2b5c-6ea7-65f53e553ad4",
+    "name": "7d63017e-0d50-2b5c-6ea7-65f53e553ad4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Timeouts",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/16811cd8-65cc-9054-11b1-18124fc48a79",
+    "name": "16811cd8-65cc-9054-11b1-18124fc48a79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Exceptions / Unhandled exceptions",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/01a1b0f1-c980-51a2-39ca-5f8e3daed6f6",
+    "name": "01a1b0f1-c980-51a2-39ca-5f8e3daed6f6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Azure IoT Device Agent",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/381f35d8-d3d3-6dcc-79ff-cb85e17babc5",
+    "name": "381f35d8-d3d3-6dcc-79ff-cb85e17babc5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Build issues",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/7350d63b-7cc0-1924-4277-ac7d4f34a055",
+    "name": "7350d63b-7cc0-1924-4277-ac7d4f34a055",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / C",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/d08aeb20-6ec5-9911-1176-ca1fc38e8a55",
+    "name": "d08aeb20-6ec5-9911-1176-ca1fc38e8a55",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Certificates",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/bf5624b7-64c9-1a90-5d96-7d565ed7351c",
+    "name": "bf5624b7-64c9-1a90-5d96-7d565ed7351c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Connectivity",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/a01e238d-80dd-6790-7212-b0267fd9862c",
+    "name": "a01e238d-80dd-6790-7212-b0267fd9862c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / CSharp",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/94cb6cc0-eea9-a87b-60dc-08b144f00d1a",
+    "name": "94cb6cc0-eea9-a87b-60dc-08b144f00d1a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Device issues",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/bdf6b6a2-6061-58e6-bffb-7e3287f1ac31",
+    "name": "bdf6b6a2-6061-58e6-bffb-7e3287f1ac31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Device management",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/dcb0c815-18fc-602c-dc0d-186cd57d4994",
+    "name": "dcb0c815-18fc-602c-dc0d-186cd57d4994",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Device Provisioning Service",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/a3aebe05-f58c-adb1-deaa-f3a83bfaa1ba",
+    "name": "a3aebe05-f58c-adb1-deaa-f3a83bfaa1ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / File upload",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/d2410769-10a6-0aa8-9726-7cbb09ef2bb1",
+    "name": "d2410769-10a6-0aa8-9726-7cbb09ef2bb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / IoT Edge modules",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/3a7e1e8d-40e6-875c-1439-153973ab1d39",
+    "name": "3a7e1e8d-40e6-875c-1439-153973ab1d39",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Java",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/0e88f4ef-60c4-6c1f-a9e9-068149a7aec0",
+    "name": "0e88f4ef-60c4-6c1f-a9e9-068149a7aec0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Node.js",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/60018a68-e5d5-7b02-d8b6-5da89c6224dc",
+    "name": "60018a68-e5d5-7b02-d8b6-5da89c6224dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Other",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/d69ba675-0c68-fc81-725a-cd926f85e213",
+    "name": "d69ba675-0c68-fc81-725a-cd926f85e213",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Porting issues",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/ba02f86a-467f-c237-48a7-699efc4d1a60",
+    "name": "ba02f86a-467f-c237-48a7-699efc4d1a60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Python",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/2b5b595d-4680-41a2-9257-dfeca9ff54ab",
+    "name": "2b5b595d-4680-41a2-9257-dfeca9ff54ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Using a device SDK",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/8c553fcd-f358-78c6-db4d-27ef5b9df46b",
+    "name": "8c553fcd-f358-78c6-db4d-27ef5b9df46b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Using a service SDK",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/9e59e467-8a63-79b9-07fd-a9c42abee107",
+    "name": "9e59e467-8a63-79b9-07fd-a9c42abee107",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How-To Development Questions / Using REST APIs directly",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/afb83b01-8658-d056-89b9-385f3119a07f",
+    "name": "afb83b01-8658-d056-89b9-385f3119a07f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/d7570a0d-3156-0891-ffe0-b60810d4f470",
+    "name": "d7570a0d-3156-0891-ffe0-b60810d4f470",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Certification",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/ca630542-536b-ce4b-efa8-e9c367fc80df",
+    "name": "ca630542-536b-ce4b-efa8-e9c367fc80df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - IoT Hub / Device Provisioning Services",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/bd7a91c3-2d55-b443-93ef-40bc97bb1c0b",
+    "name": "bd7a91c3-2d55-b443-93ef-40bc97bb1c0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - IoT Hub / Digital Twins APIs",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/62a3a2a5-e667-127a-cd5f-f23fb5ace6ab",
+    "name": "62a3a2a5-e667-127a-cd5f-f23fb5ace6ab",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - IoT Hub / My question is not listed here",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/533ab412-3969-255d-9960-c03da42f1667",
+    "name": "533ab412-3969-255d-9960-c03da42f1667",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - IoT Hub / Notifications",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/e3aa22b1-01e4-0362-a8b7-daf5b5d02754",
+    "name": "e3aa22b1-01e4-0362-a8b7-daf5b5d02754",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Model Services / Create a model",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/3c7f83da-61d3-6982-f36a-2c7150aea886",
+    "name": "3c7f83da-61d3-6982-f36a-2c7150aea886",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Model Services / My question is not listed here",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/55070934-5c6a-b4da-2a46-1539bf69cf5c",
+    "name": "55070934-5c6a-b4da-2a46-1539bf69cf5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Model Services / Publish a model",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/ff0b9d0e-8e3e-5ce4-eb37-d48e5deb4f7a",
+    "name": "ff0b9d0e-8e3e-5ce4-eb37-d48e5deb4f7a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Model Services / Service unavailable or unresponsive",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/34707167-03c0-3fc0-95f9-c418bbca5b72",
+    "name": "34707167-03c0-3fc0-95f9-c418bbca5b72",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Model Services / Share a model",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/a73da84b-3e0c-eda8-cf1a-f4e5e23c2b9c",
+    "name": "a73da84b-3e0c-eda8-cf1a-f4e5e23c2b9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Model Services / User role assignment",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/de3a2395-3a10-8c6e-11b4-c840ad413cd1",
+    "name": "de3a2395-3a10-8c6e-11b4-c840ad413cd1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Models / Digital Twin Definition Language",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/7fbff074-d8c7-9126-a662-c543c3754d41",
+    "name": "7fbff074-d8c7-9126-a662-c543c3754d41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Models / My question is not listed here",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/f203876e-8c4c-e796-f98c-b34b5bb58fe7",
+    "name": "f203876e-8c4c-e796-f98c-b34b5bb58fe7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Plug and Play - Models / Parser libraries",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/8934253d-ae60-4694-22da-1a6b8b029a79",
+    "name": "8934253d-ae60-4694-22da-1a6b8b029a79",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/36948e7c-26a5-aeac-4aef-0fcde85f3840",
+    "name": "36948e7c-26a5-aeac-4aef-0fcde85f3840",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protocol / AMQP",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/504e8e1e-53bb-6a6b-6717-8195c419e9b2",
+    "name": "504e8e1e-53bb-6a6b-6717-8195c419e9b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protocol / AMQP over WebSockets",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/ff66cf06-0cf7-6b3b-1b2a-e5c23dbe0aa6",
+    "name": "ff66cf06-0cf7-6b3b-1b2a-e5c23dbe0aa6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protocol / HTTPS",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/73c66af6-5549-4142-f623-7c1c9aeb9c88",
+    "name": "73c66af6-5549-4142-f623-7c1c9aeb9c88",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protocol / MQTT",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/44399bb0-d089-0827-64cd-ed271435c35a",
+    "name": "44399bb0-d089-0827-64cd-ed271435c35a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protocol / MQTT over WebSockets",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/dc0bf405-201a-9f33-a879-e1976bc64aa7",
+    "name": "dc0bf405-201a-9f33-a879-e1976bc64aa7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Protocol / Proxy",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/cdb03aee-f68d-fd55-3db5-e406aa4e9eb9",
+    "name": "cdb03aee-f68d-fd55-3db5-e406aa4e9eb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / SAS tokens",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/8217f882-9cb8-625b-0d84-7478aaf83784",
+    "name": "8217f882-9cb8-625b-0d84-7478aaf83784",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / X.509",
+    "id": "/providers/Microsoft.Support/services/4ba83714-c274-28d6-af7f-43c12863bf2f/problemClassifications/e52ede6c-1de8-3f3f-0175-da75191da2c9",
+    "name": "e52ede6c-1de8-3f3f-0175-da75191da2c9",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

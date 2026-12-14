@@ -1,0 +1,104 @@
+[
+  {
+    "displayName": "Issue with authoring workbooks",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/fae87361-b407-44e3-8a2a-a9b8c8e649e5",
+    "name": "fae87361-b407-44e3-8a2a-a9b8c8e649e5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with managing workbooks / I need help deploying my workbook.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/d8e68a89-f43d-a1d2-f6ca-96b0888a4ab6",
+    "name": "d8e68a89-f43d-a1d2-f6ca-96b0888a4ab6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with managing workbooks / I need help finding my workbook.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/49063f05-3838-442f-4290-b5e73cf657b0",
+    "name": "49063f05-3838-442f-4290-b5e73cf657b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with managing workbooks / I need help importing or exporting my workbook.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/9ed0caf7-8539-37d6-379e-31c2128b6097",
+    "name": "9ed0caf7-8539-37d6-379e-31c2128b6097",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with managing workbooks / I need help moving my workbook.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/7b585cdf-39c5-f0d9-937b-5c0730bab62e",
+    "name": "7b585cdf-39c5-f0d9-937b-5c0730bab62e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with managing workbooks / I need help printing my workbook.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/30954edd-245c-d89e-00e8-f31acb5e52c3",
+    "name": "30954edd-245c-d89e-00e8-f31acb5e52c3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with managing workbooks / I need help saving my workbook.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/3805888b-8a66-3050-c665-902390fca20c",
+    "name": "3805888b-8a66-3050-c665-902390fca20c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with managing workbooks / I need help sharing my workbook.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/46286bfd-a0e9-1ca7-8683-c0171688046f",
+    "name": "46286bfd-a0e9-1ca7-8683-c0171688046f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with specific workbook or customizing insights / Azure Virtual Desktop Insights",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/05f487d1-fe70-be4b-3613-c3ea8d9de527",
+    "name": "05f487d1-fe70-be4b-3613-c3ea8d9de527",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with specific workbook or customizing insights / Backup Reports",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/e008aec1-4c6c-0a15-eb9f-f6f472f7a6be",
+    "name": "e008aec1-4c6c-0a15-eb9f-f6f472f7a6be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with specific workbook or customizing insights / Microsoft Entra Workbooks  (Example: Signin Reports)",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/68936cd9-ee7d-96e6-d258-e655c255666d",
+    "name": "68936cd9-ee7d-96e6-d258-e655c255666d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with specific workbook or customizing insights / Sentinel Workbooks",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/33dab296-7acc-a6ed-7823-ab631928f062",
+    "name": "33dab296-7acc-a6ed-7823-ab631928f062",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with specific workbook or customizing insights / Workbooks in Application Insights",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/d27256e5-e8f8-2d3d-51ce-04759c86c1c7",
+    "name": "d27256e5-e8f8-2d3d-51ce-04759c86c1c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with specific workbook or customizing insights / Workbooks in Network Insights",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/136092ee-1986-5125-f2f4-05bb11f6e226",
+    "name": "136092ee-1986-5125-f2f4-05bb11f6e226",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with using workbooks / My workbook is not loading / opening.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/1e88d967-2b93-de90-b864-6e79073e6f82",
+    "name": "1e88d967-2b93-de90-b864-6e79073e6f82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with using workbooks / My workbook is not refreshing.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/afaa786e-e8f2-943e-7278-167feef49783",
+    "name": "afaa786e-e8f2-943e-7278-167feef49783",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue with using workbooks / My workbook only shows 200 resources.",
+    "id": "/providers/Microsoft.Support/services/ec9fcee4-7ede-9ba9-7edb-0e6b95428ea5/problemClassifications/34092f78-e24f-49bb-5195-386fa301e541",
+    "name": "34092f78-e24f-49bb-5195-386fa301e541",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

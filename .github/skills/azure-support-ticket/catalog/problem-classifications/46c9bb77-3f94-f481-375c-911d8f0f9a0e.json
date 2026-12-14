@@ -1,0 +1,26 @@
+[
+  {
+    "displayName": "Getting access denied errors (Authorization) / Password Reset Issue",
+    "id": "/providers/Microsoft.Support/services/46c9bb77-3f94-f481-375c-911d8f0f9a0e/problemClassifications/bbccbd7c-3eb3-25f0-59aa-28c3483c77c6",
+    "name": "bbccbd7c-3eb3-25f0-59aa-28c3483c77c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with querying or provisioning resources",
+    "id": "/providers/Microsoft.Support/services/46c9bb77-3f94-f481-375c-911d8f0f9a0e/problemClassifications/f51b1482-e38e-7414-1869-e718c877ba85",
+    "name": "f51b1482-e38e-7414-1869-e718c877ba85",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with using the Graph samples and getting started",
+    "id": "/providers/Microsoft.Support/services/46c9bb77-3f94-f481-375c-911d8f0f9a0e/problemClassifications/e57f5ab2-c942-0644-2173-08ec3a8e4af5",
+    "name": "e57f5ab2-c942-0644-2173-08ec3a8e4af5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with using the Graph SDK - libraries",
+    "id": "/providers/Microsoft.Support/services/46c9bb77-3f94-f481-375c-911d8f0f9a0e/problemClassifications/09ed99bb-181e-6f11-ef59-c88fe576c703",
+    "name": "09ed99bb-181e-6f11-ef59-c88fe576c703",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

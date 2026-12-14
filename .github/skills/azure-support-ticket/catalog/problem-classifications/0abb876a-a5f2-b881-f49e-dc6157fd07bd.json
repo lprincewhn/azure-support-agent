@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "Malicious Azure Activity Detected / AzBillEsc",
+    "id": "/providers/Microsoft.Support/services/0abb876a-a5f2-b881-f49e-dc6157fd07bd/problemClassifications/b7bab92b-c7ad-3572-fdd9-b6abd0bf5d73",
+    "name": "b7bab92b-c7ad-3572-fdd9-b6abd0bf5d73",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious Azure Activity Detected / Confirmed Azure AD Account compromised",
+    "id": "/providers/Microsoft.Support/services/0abb876a-a5f2-b881-f49e-dc6157fd07bd/problemClassifications/74304824-dff7-4ba8-4979-d09782214b34",
+    "name": "74304824-dff7-4ba8-4979-d09782214b34",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious Azure Activity Detected / Confirmed Malicious Risk Sign-in",
+    "id": "/providers/Microsoft.Support/services/0abb876a-a5f2-b881-f49e-dc6157fd07bd/problemClassifications/a93e0b4b-6583-ad7a-ba85-0f297cf9fc76",
+    "name": "a93e0b4b-6583-ad7a-ba85-0f297cf9fc76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious Azure Activity Detected / Confirmed Malicious User Risk Dismissal",
+    "id": "/providers/Microsoft.Support/services/0abb876a-a5f2-b881-f49e-dc6157fd07bd/problemClassifications/c34ca754-66b7-cc56-e263-df70027e708e",
+    "name": "c34ca754-66b7-cc56-e263-df70027e708e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious Azure Activity Detected / Malicious Application or Service Principal created on Azure AD",
+    "id": "/providers/Microsoft.Support/services/0abb876a-a5f2-b881-f49e-dc6157fd07bd/problemClassifications/f1c7570f-3a8b-88f6-ceee-71307e9df387",
+    "name": "f1c7570f-3a8b-88f6-ceee-71307e9df387",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Malicious Azure Activity Detected / Malicious User or Directory Management Azure AD actions",
+    "id": "/providers/Microsoft.Support/services/0abb876a-a5f2-b881-f49e-dc6157fd07bd/problemClassifications/f560f03e-a338-c78c-3c03-3980444c19d7",
+    "name": "f560f03e-a338-c78c-3c03-3980444c19d7",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

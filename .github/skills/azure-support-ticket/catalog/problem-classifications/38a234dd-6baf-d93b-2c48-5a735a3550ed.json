@@ -1,0 +1,410 @@
+[
+  {
+    "displayName": "Cross-tenant synchronization",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/0cbdcbdf-05cc-46b6-9fc2-cfb697587d18",
+    "name": "0cbdcbdf-05cc-46b6-9fc2-cfb697587d18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Entra Connect Upgrade Related Issues",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/d5e56ba0-d2fe-2222-5879-8aad60a39e91",
+    "name": "d5e56ba0-d2fe-2222-5879-8aad60a39e91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Group Writeback V2 Preview deprecation",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/c016ae65-51ff-9bd8-bef9-0e0070097d4a",
+    "name": "c016ae65-51ff-9bd8-bef9-0e0070097d4a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Issue Group Writeback",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/e408b13d-75bc-4866-7206-3aca4e7844c1",
+    "name": "e408b13d-75bc-4866-7206-3aca4e7844c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Object Quota Increase",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/6f50b04c-f68a-f75b-a84e-5124d3e32e23",
+    "name": "6f50b04c-f68a-f75b-a84e-5124d3e32e23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Problem affecting a single Contact",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/3c69ead2-435b-436e-fdfb-b66b299d4c31",
+    "name": "3c69ead2-435b-436e-fdfb-b66b299d4c31",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Problem affecting a single Device",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/0a65c2b1-956f-40d8-2f8a-cb3b4a274171",
+    "name": "0a65c2b1-956f-40d8-2f8a-cb3b4a274171",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Problem affecting a single Group",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/88650459-ca60-4ccb-5761-9474506d146a",
+    "name": "88650459-ca60-4ccb-5761-9474506d146a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Problem affecting a single user.",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/5da3591c-eba3-3a2b-e760-a0763a16f061",
+    "name": "5da3591c-eba3-3a2b-e760-a0763a16f061",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Problem configuring AADConnect",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/4dbd854c-0f9c-fd8a-8d3e-e7c93e13c237",
+    "name": "4dbd854c-0f9c-fd8a-8d3e-e7c93e13c237",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Problem installing or uninstalling AADConnect",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/59579b83-00a5-022a-d6ee-1b1f826a6c6a",
+    "name": "59579b83-00a5-022a-d6ee-1b1f826a6c6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Problems Soft or Hard Matching a User",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/50216f02-552c-f111-88b4-000d3a1f0cba",
+    "name": "50216f02-552c-f111-88b4-000d3a1f0cba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Questions regarding Migrating to Entra Cloud Sync",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/a6a88ddc-7421-f111-8341-000d3a55fb3b",
+    "name": "a6a88ddc-7421-f111-8341-000d3a55fb3b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Synchronization does not work at all",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/5acbc1c4-3b34-9459-4afd-f8ee89b2291a",
+    "name": "5acbc1c4-3b34-9459-4afd-f8ee89b2291a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Connect Sync / Synchronization is running but I see incorrect or unexpected results",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/98b288b4-2a60-7eac-6882-cfc64b9bbd89",
+    "name": "98b288b4-2a60-7eac-6882-cfc64b9bbd89",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra ID SCIM 2.0 APIs",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/611a163c-622c-f111-88b4-000d3a189482",
+    "name": "611a163c-622c-f111-88b4-000d3a189482",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Identity Manager (On-Premises) / MIM Clients, Add-ins, and Extensions",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/a94558b4-9a73-acac-d043-9957165b38f2",
+    "name": "a94558b4-9a73-acac-d043-9957165b38f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Identity Manager (On-Premises) / MIM Connectors",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/be7539f0-c7eb-d128-6d68-d540faf50142",
+    "name": "be7539f0-c7eb-d128-6d68-d540faf50142",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Identity Manager (On-Premises) / MIM Service and Portal",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/6a3b4523-5ffd-8cc4-244e-bf509386f3ea",
+    "name": "6a3b4523-5ffd-8cc4-244e-bf509386f3ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Identity Manager (On-Premises) / MIM Service Management Agent (MIM MA)",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/c617a75d-02e6-d3c8-5af6-f62663d0ec9a",
+    "name": "c617a75d-02e6-d3c8-5af6-f62663d0ec9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Identity Manager (On-Premises) / MIM Synchronization Service",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/013bf5eb-0229-eedf-ada0-d9d1fc46093a",
+    "name": "013bf5eb-0229-eedf-ada0-d9d1fc46093a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Identity Manager (On-Premises) / Password Management",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/b55a6a7b-d33d-3395-43a1-40099a1714ff",
+    "name": "b55a6a7b-d33d-3395-43a1-40099a1714ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Identity Manager (On-Premises) / Performance",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/d9ea6340-5545-457a-5c0b-be2582cfbaa0",
+    "name": "d9ea6340-5545-457a-5c0b-be2582cfbaa0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Identity Manager (On-Premises) / Synchronization Service Reset",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/a2f73c55-e9f1-3e6f-8b28-f8a367538823",
+    "name": "a2f73c55-e9f1-3e6f-8b28-f8a367538823",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Identity Manager (On-Premises) / Upgrade from earlier versions of MIM 2016",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/5695e2d5-18be-1331-f518-a110c35b1740",
+    "name": "5695e2d5-18be-1331-f518-a110c35b1740",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating to Entra from SAP IDM / Synchronizing identities from Entra ID into SAP apps",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/9d5596da-fba8-2dee-2ff8-bbe6bdf32591",
+    "name": "9d5596da-fba8-2dee-2ff8-bbe6bdf32591",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrating to Entra from SAP IDM / Synchronizing identities with HR",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/ef0b0f6d-7c12-2904-3333-3240929f9f62",
+    "name": "ef0b0f6d-7c12-2904-3333-3240929f9f62",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with Microsoft Entra Connect Health / Cannot download the sync error report",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/bf9ebb9f-3b4e-9d70-0cd0-c11b33fe9936",
+    "name": "bf9ebb9f-3b4e-9d70-0cd0-c11b33fe9936",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with Microsoft Entra Connect Health / Not getting alert emails",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/f0da3043-b729-32b6-f604-9000d9be6d2f",
+    "name": "f0da3043-b729-32b6-f604-9000d9be6d2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with Microsoft Entra Connect Health / Problem with Agent Registration",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/b3cbaf0b-5e23-3aca-081c-0edec4b32274",
+    "name": "b3cbaf0b-5e23-3aca-081c-0edec4b32274",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Problem with Microsoft Entra Connect Health / Problem with Health data freshness",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/c7d5bd4c-b548-4262-bf4f-6c8026d8a096",
+    "name": "c7d5bd4c-b548-4262-bf4f-6c8026d8a096",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from AD to Entra ID (Microsoft Entra Cloud Sync) / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/f877e5b6-fceb-52a0-22b4-f514063b80ca",
+    "name": "f877e5b6-fceb-52a0-22b4-f514063b80ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from AD to Entra ID (Microsoft Entra Cloud Sync) / Plan your AD to Entra ID or Entra ID to AD deployment using Cloud Sync",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/8cf04d76-8466-88b5-626c-77b6d375698e",
+    "name": "8cf04d76-8466-88b5-626c-77b6d375698e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from AD to Entra ID (Microsoft Entra Cloud Sync) / Troubleshoot Entra ID to AD sync issues using MS Graph API",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/d91a96b5-b9cc-53a8-b030-9adca88dded2",
+    "name": "d91a96b5-b9cc-53a8-b030-9adca88dded2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from AD to Entra ID (Microsoft Entra Cloud Sync) / Troubleshoot Entra ID to AD sync issues using portal",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/16330a13-a22c-8912-2378-81cbc740d1d4",
+    "name": "16330a13-a22c-8912-2378-81cbc740d1d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from AD to Entra ID (Microsoft Entra Cloud Sync) / Troubleshoot Microsoft Entra Provisioning agent",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/0549418b-4923-4665-75f8-7d3fe463ee16",
+    "name": "0549418b-4923-4665-75f8-7d3fe463ee16",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from AD to Entra ID (Microsoft Entra Cloud Sync) / Troubleshoot sync issues from AD to Entra ID using MS Graph API",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/878fa48b-8d5d-2785-0d7d-bd818b9291c7",
+    "name": "878fa48b-8d5d-2785-0d7d-bd818b9291c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from AD to Entra ID (Microsoft Entra Cloud Sync) / Troubleshoot sync issues from AD to Entra ID using portal",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/dc20226c-d321-2d11-f5b7-6dc4d21ab9ec",
+    "name": "dc20226c-d321-2d11-f5b7-6dc4d21ab9ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Cloud HR to AD or Microsoft Entra ID / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/eff3521a-fe2d-8f05-3580-a2ac963f9987",
+    "name": "eff3521a-fe2d-8f05-3580-a2ac963f9987",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Cloud HR to AD or Microsoft Entra ID / My sync cycle is in quarantined state",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/aaa70274-b164-9b3f-8161-c5eac103a3ac",
+    "name": "aaa70274-b164-9b3f-8161-c5eac103a3ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Cloud HR to AD or Microsoft Entra ID / Problem affecting a single user.",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/10822ce8-dc39-9471-a1ef-33b51744dd5a",
+    "name": "10822ce8-dc39-9471-a1ef-33b51744dd5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Cloud HR to AD or Microsoft Entra ID / Problem configuring the provisioning service",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/4a92d5f5-02cc-d436-a449-c4d43282d470",
+    "name": "4a92d5f5-02cc-d436-a449-c4d43282d470",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Cloud HR to AD or Microsoft Entra ID / Problem provisioning Custom Security Attributes (CSA)",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/0d959904-0725-844e-de4f-e3ce27a9ecda",
+    "name": "0d959904-0725-844e-de4f-e3ce27a9ecda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Cloud HR to AD or Microsoft Entra ID / Problem with attribute mapping or scoping filters",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/5a57de7d-fec5-06c0-8031-6fad9d7b27de",
+    "name": "5a57de7d-fec5-06c0-8031-6fad9d7b27de",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Cloud HR to AD or Microsoft Entra ID / The provisioning service does not work",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/51f5b1da-a214-2ba1-51df-a8437548c382",
+    "name": "51f5b1da-a214-2ba1-51df-a8437548c382",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Entra ID to AD (Microsoft Entra Cloud Sync) / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/a55e0e53-9215-1756-4ed8-8d08aa720ac1",
+    "name": "a55e0e53-9215-1756-4ed8-8d08aa720ac1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Entra ID to AD (Microsoft Entra Cloud Sync) / Plan your AD to Entra ID or Entra ID to AD deployment using Cloud Sync",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/bbd529a9-231f-5b7d-2425-35259fde832b",
+    "name": "bbd529a9-231f-5b7d-2425-35259fde832b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Entra ID to AD (Microsoft Entra Cloud Sync) / Troubleshoot Entra ID to AD sync issues using MS Graph API",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/c6a4ec65-2427-69f8-4dac-1ac740b9a4e0",
+    "name": "c6a4ec65-2427-69f8-4dac-1ac740b9a4e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Entra ID to AD (Microsoft Entra Cloud Sync) / Troubleshoot Entra ID to AD sync issues using portal",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/ad953cc8-79fc-20a2-ca16-a3b23ea1ed2a",
+    "name": "ad953cc8-79fc-20a2-ca16-a3b23ea1ed2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Entra ID to AD (Microsoft Entra Cloud Sync) / Troubleshoot Microsoft Entra Provisioning agent",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/9c93b476-1320-3ae8-3a11-03d49047d245",
+    "name": "9c93b476-1320-3ae8-3a11-03d49047d245",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Entra ID to AD (Microsoft Entra Cloud Sync) / Troubleshoot sync issues from AD to Entra ID using MS Graph API",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/00ab8557-33c6-098b-f4ae-cbd2253cb453",
+    "name": "00ab8557-33c6-098b-f4ae-cbd2253cb453",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Entra ID to AD (Microsoft Entra Cloud Sync) / Troubleshoot sync issues from AD to Entra ID using portal",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/4bf78717-63fc-ad34-9baa-94d89e1a9f17",
+    "name": "4bf78717-63fc-ad34-9baa-94d89e1a9f17",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Microsoft Entra ID to On-premises applications / Problem configuring the ECMA host",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/ecd624c4-f0f1-de43-0ebf-98bb948454b3",
+    "name": "ecd624c4-f0f1-de43-0ebf-98bb948454b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Microsoft Entra ID to On-premises applications / Problem with configuring in the azure portal, installing the provisioning agent, quarantine, etc.",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/cf6bee49-15d1-72d5-c7a0-330e79f2d381",
+    "name": "cf6bee49-15d1-72d5-c7a0-330e79f2d381",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Microsoft Entra ID to SaaS (Including SCIM) Apps / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/4788fa18-3a52-7da7-66f1-d2cdc84ddf95",
+    "name": "4788fa18-3a52-7da7-66f1-d2cdc84ddf95",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Microsoft Entra ID to SaaS (Including SCIM) Apps / Problem affecting a single user.",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/bfb4ef13-3815-6480-a158-302b76ac5fad",
+    "name": "bfb4ef13-3815-6480-a158-302b76ac5fad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Microsoft Entra ID to SaaS (Including SCIM) Apps / Problem configuring the provisioning service",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/2d74d361-5669-9a69-89e3-5c04da5190cf",
+    "name": "2d74d361-5669-9a69-89e3-5c04da5190cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Microsoft Entra ID to SaaS (Including SCIM) Apps / Problem with scoping filters",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/ba96d43a-fc76-7b75-fdc0-38e8152ff48c",
+    "name": "ba96d43a-fc76-7b75-fdc0-38e8152ff48c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Microsoft Entra ID to SaaS (Including SCIM) Apps / Problem with the attribute mappings",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/9fa9244c-77b2-d36f-6f72-e7d478866d41",
+    "name": "9fa9244c-77b2-d36f-6f72-e7d478866d41",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Microsoft Entra ID to SaaS (Including SCIM) Apps / Problems using the Azure AD SCIM Validator",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/103a081d-38c0-5ac1-8959-1b058d6c47bb",
+    "name": "103a081d-38c0-5ac1-8959-1b058d6c47bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning from Microsoft Entra ID to SaaS (Including SCIM) Apps / The provisioning service is slow or in a quarantined state",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/241143b4-599d-c38d-bcc2-356a62b39477",
+    "name": "241143b4-599d-c38d-bcc2-356a62b39477",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Source of Authority (SOA) / Exchange Online Attribute SOA",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/323c5efe-ca0f-0349-e794-9ff7b4b08078",
+    "name": "323c5efe-ca0f-0349-e794-9ff7b4b08078",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Source of Authority (SOA) / Group Object SOA",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/bccea68c-4726-30e6-9023-29d3759e7385",
+    "name": "bccea68c-4726-30e6-9023-29d3759e7385",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Sign-in or password Problems / Problem with configuring ADFS in AADConnect",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/0610c7f2-38a0-4514-ee0a-adc146934bf2",
+    "name": "0610c7f2-38a0-4514-ee0a-adc146934bf2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Sign-in or password Problems / Problem with Passthrough Authentication",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/518d2523-8a7b-e012-ea70-e4f9b6745e04",
+    "name": "518d2523-8a7b-e012-ea70-e4f9b6745e04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Sign-in or password Problems / Problem with Password Hash Synchronization",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/716e3152-bfe2-0433-ee75-a20101b4a426",
+    "name": "716e3152-bfe2-0433-ee75-a20101b4a426",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Sign-in or password Problems / Problem with Password Writeback",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/db97ace7-fd08-ede4-591a-a0e35160bbfa",
+    "name": "db97ace7-fd08-ede4-591a-a0e35160bbfa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "User Sign-in or password Problems / Problem with Seamless SSO",
+    "id": "/providers/Microsoft.Support/services/38a234dd-6baf-d93b-2c48-5a735a3550ed/problemClassifications/eed84b7f-6511-297a-334c-22d0a0335153",
+    "name": "eed84b7f-6511-297a-334c-22d0a0335153",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

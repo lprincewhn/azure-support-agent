@@ -1,0 +1,116 @@
+[
+  {
+    "displayName": "Configuration and Setup / Installing/Uninstalling container storage on AKS cluster",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/3533c83d-1e41-aab4-57be-bc7d8233acc2",
+    "name": "3533c83d-1e41-aab4-57be-bc7d8233acc2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/73a49e05-80bc-40da-9a6d-a7c098873b2a",
+    "name": "73a49e05-80bc-40da-9a6d-a7c098873b2a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Prerequisites and permissions",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/9e6cf8d9-85ef-79c8-c879-5be5fe9a4ed7",
+    "name": "9e6cf8d9-85ef-79c8-c879-5be5fe9a4ed7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Version upgrades",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/5df71c6b-3e09-f111-8406-00224824733e",
+    "name": "5df71c6b-3e09-f111-8406-00224824733e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/4f6137b0-1de9-b6c0-9c25-61d5612f3e2f",
+    "name": "4f6137b0-1de9-b6c0-9c25-61d5612f3e2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations / Creation and Deletion of storage pool (v1.x.x)",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/a6fc69e1-9878-d9a7-1590-33c061349e62",
+    "name": "a6fc69e1-9878-d9a7-1590-33c061349e62",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/27095d39-ca75-9622-e2f3-c5f5f860c2f7",
+    "name": "27095d39-ca75-9622-e2f3-c5f5f860c2f7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations / PVC/PV Creation/Deletion",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/32fa1b11-59f0-621d-8cd0-0bcff16de872",
+    "name": "32fa1b11-59f0-621d-8cd0-0bcff16de872",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations / Resizing and Updating of storage pool (v1.x.x)",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/d2b3089f-0981-b848-0705-6633f26a0336",
+    "name": "d2b3089f-0981-b848-0705-6633f26a0336",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations / Storage Class Creation and Deletion",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/31361a71-3e09-f111-8406-00224824733e",
+    "name": "31361a71-3e09-f111-8406-00224824733e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations / Volume resizes issues",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/35361a71-3e09-f111-8406-00224824733e",
+    "name": "35361a71-3e09-f111-8406-00224824733e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations / Volume snapshots",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/76e5968b-ee7f-2270-6ce2-627fcfe335f3",
+    "name": "76e5968b-ee7f-2270-6ce2-627fcfe335f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Data Protection",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/22c66e9d-346f-5e5a-0f84-8ef534aa6a33",
+    "name": "22c66e9d-346f-5e5a-0f84-8ef534aa6a33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Montoring / Grafana dashboard issues",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/3b361a71-3e09-f111-8406-00224824733e",
+    "name": "3b361a71-3e09-f111-8406-00224824733e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Montoring / My problem is not listed ",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/3e361a71-3e09-f111-8406-00224824733e",
+    "name": "3e361a71-3e09-f111-8406-00224824733e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Montoring / Prometheus metrics issues",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/38361a71-3e09-f111-8406-00224824733e",
+    "name": "38361a71-3e09-f111-8406-00224824733e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / IOPS/Throughput",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/c99fc1b2-9715-913b-26c5-c024c5f2770b",
+    "name": "c99fc1b2-9715-913b-26c5-c024c5f2770b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/ed9fd137-24da-a897-dffd-578feb42c6ee",
+    "name": "ed9fd137-24da-a897-dffd-578feb42c6ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Volume attach/detach latency",
+    "id": "/providers/Microsoft.Support/services/5a2a4812-d5f3-18a2-f6d6-5f847a5a96a1/problemClassifications/624b69c7-3410-bc78-7c4e-eb8e21c4b774",
+    "name": "624b69c7-3410-bc78-7c4e-eb8e21c4b774",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

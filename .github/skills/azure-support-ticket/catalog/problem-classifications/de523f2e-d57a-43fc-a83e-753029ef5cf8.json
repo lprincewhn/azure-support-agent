@@ -1,0 +1,26 @@
+[
+  {
+    "displayName": "Issue with Conditional Access Policies",
+    "id": "/providers/Microsoft.Support/services/de523f2e-d57a-43fc-a83e-753029ef5cf8/problemClassifications/4ca4c790-f7e5-3383-dc15-74e90273f741",
+    "name": "4ca4c790-f7e5-3383-dc15-74e90273f741",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with a Trial License",
+    "id": "/providers/Microsoft.Support/services/de523f2e-d57a-43fc-a83e-753029ef5cf8/problemClassifications/683875f7-763b-19ca-cd47-b268fd901317",
+    "name": "683875f7-763b-19ca-cd47-b268fd901317",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Access Reviews",
+    "id": "/providers/Microsoft.Support/services/de523f2e-d57a-43fc-a83e-753029ef5cf8/problemClassifications/f075c105-20a6-619c-8dda-d1be31cc8187",
+    "name": "f075c105-20a6-619c-8dda-d1be31cc8187",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Identity Protection / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/de523f2e-d57a-43fc-a83e-753029ef5cf8/problemClassifications/81ef981b-b392-9b9b-f9ee-a292293a6158",
+    "name": "81ef981b-b392-9b9b-f9ee-a292293a6158",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "displayName": "Automated Deployments",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/8f352dc9-aea8-2d25-ecfc-9be4a0697f8f",
+    "name": "8f352dc9-aea8-2d25-ecfc-9be4a0697f8f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fleet Operations / Adding a hub cluster to Fleet Manager",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/d98712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "d98712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fleet Operations / Adding/Removing AKS clusters",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/d18712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "d18712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fleet Operations / Adding/Removing non-AKS clusters",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/d48712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "d48712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fleet Operations / Create/Update/Delete Fleet Manager issues",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/ce8712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "ce8712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Fleet Operations / Hub cluster access and configuration issues",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/dc8712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "dc8712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kubernetes resource placement / Create/Update/Delete Resource Placement issues",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/ff8712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "ff8712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kubernetes resource placement / Create/Update/Delete Staged Update Run issues",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/0b8812a0-4c34-f111-88b4-000d3a54b243",
+    "name": "0b8812a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kubernetes resource placement / Create/Update/Delete Staged Update Strategy issues",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/068812a0-4c34-f111-88b4-000d3a54b243",
+    "name": "068812a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kubernetes resource placement / Execution issues from a Resource Placement",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/038812a0-4c34-f111-88b4-000d3a54b243",
+    "name": "038812a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Kubernetes resource placement / Execution issues from a Staged Update Run",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/0f8812a0-4c34-f111-88b4-000d3a54b243",
+    "name": "0f8812a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed Fleet Namespaces / Access issues for Managed Fleet Namespace",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/e58712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "e58712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed Fleet Namespaces / Create/Update/Delete Managed Fleet Namespace issues",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/e28712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "e28712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed Fleet Namespaces / Rollout issues for Managed Fleet Namespace",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/ea8712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "ea8712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cluster updates / Create/Update/Delete an Update Run",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/ee8712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "ee8712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cluster updates / Create/Update/Delete Auto-upgrade profile",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/f48712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "f48712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cluster updates / Execution issues from an Auto-upgrade profile",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/f88712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "f88712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cluster updates / Execution issues from an Update Run",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/f18712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "f18712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Multi-cluster updates / Issues related to Update Run Approval Gates",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/fb8712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "fb8712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Adding/Removing members from a Cross-cluster network",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/1a8812a0-4c34-f111-88b4-000d3a54b243",
+    "name": "1a8812a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Create/Update/Delete Cross-cluster networking profiles",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/178812a0-4c34-f111-88b4-000d3a54b243",
+    "name": "178812a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / DNS load balancing",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/268812a0-4c34-f111-88b4-000d3a54b243",
+    "name": "268812a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Global services on a cross-cluster network",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/1d8812a0-4c34-f111-88b4-000d3a54b243",
+    "name": "1d8812a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking / Layer 4 load balancing",
+    "id": "/providers/Microsoft.Support/services/70d82de6-3222-8f21-71f8-1912ba5ad0ae/problemClassifications/208812a0-4c34-f111-88b4-000d3a54b243",
+    "name": "208812a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

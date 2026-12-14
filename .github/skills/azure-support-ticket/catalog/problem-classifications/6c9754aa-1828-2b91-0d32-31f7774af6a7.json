@@ -1,0 +1,92 @@
+[
+  {
+    "displayName": "Content Safety Studio / Moderate image content",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/9326bcea-7f03-dac1-d436-c1bb0584c5be",
+    "name": "9326bcea-7f03-dac1-d436-c1bb0584c5be",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Content Safety Studio / Moderate text content",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/73c5b896-1ca5-1007-7dd1-3d0a742c2dbe",
+    "name": "73c5b896-1ca5-1007-7dd1-3d0a742c2dbe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Content Safety Studio / Monitor online activity",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/ec801503-0f6c-9723-9d37-33cd12e4e7f1",
+    "name": "ec801503-0f6c-9723-9d37-33cd12e4e7f1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Content Safety Studio / Unable to login",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/899397e2-2f05-aa24-5950-aab5b743b72e",
+    "name": "899397e2-2f05-aa24-5950-aab5b743b72e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dissatisfied analysis result / Image",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/484f3550-6839-3996-bcd9-a44431a20b15",
+    "name": "484f3550-6839-3996-bcd9-a44431a20b15",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Dissatisfied analysis result / Text",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/06c801bb-2068-c87d-be5b-7c5ecb54cd26",
+    "name": "06c801bb-2068-c87d-be5b-7c5ecb54cd26",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pricing and Billing",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/db3b579e-12b8-750b-5329-58dcc8f10d30",
+    "name": "db3b579e-12b8-750b-5329-58dcc8f10d30",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Privacy and Security",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/99a96ec2-40dd-4759-00d6-b117e1f10fdc",
+    "name": "99a96ec2-40dd-4759-00d6-b117e1f10fdc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or RPS limitation",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/d15f4007-7e79-40d2-c46f-fc73fd318fe7",
+    "name": "d15f4007-7e79-40d2-c46f-fc73fd318fe7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / HTTP 400 Invalid Request or 404 Not Found",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/43c67bc4-5b8e-f037-298c-d2b8df2d6c4a",
+    "name": "43c67bc4-5b8e-f037-298c-d2b8df2d6c4a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / HTTP 429 Rate Limit Exceeded",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/760715f7-34cd-f8b3-93b8-28356b68a8bf",
+    "name": "760715f7-34cd-f8b3-93b8-28356b68a8bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "REST API / HTTP 500 or 503 Service Errors",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/7018250f-39d7-0232-4a7a-1b8aa0ca01ed",
+    "name": "7018250f-39d7-0232-4a7a-1b8aa0ca01ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Slow response",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/ee424c34-aeeb-3fe7-ba56-622e389bb4e0",
+    "name": "ee424c34-aeeb-3fe7-ba56-622e389bb4e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create a resource / Region unavailable",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/f71ea90d-4282-668c-c4f8-1372bee7420a",
+    "name": "f71ea90d-4282-668c-c4f8-1372bee7420a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Unable to create a resource / SKU unavailable",
+    "id": "/providers/Microsoft.Support/services/6c9754aa-1828-2b91-0d32-31f7774af6a7/problemClassifications/d62f4c50-8062-24eb-9161-f5477409d44c",
+    "name": "d62f4c50-8062-24eb-9161-f5477409d44c",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

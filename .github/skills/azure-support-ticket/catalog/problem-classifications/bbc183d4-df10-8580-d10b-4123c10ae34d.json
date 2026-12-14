@@ -1,0 +1,200 @@
+[
+  {
+    "displayName": "3rd party Application Performance Monitoring (APM)",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/f9b258e0-f307-a6d4-cae1-caf257350bd1",
+    "name": "f9b258e0-f307-a6d4-cae1-caf257350bd1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Application cannot be discovered",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/17a482e6-4ee3-0a9d-0710-ba3ad6387217",
+    "name": "17a482e6-4ee3-0a9d-0710-ba3ad6387217",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Application doesn't work after initial deployment",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/33a2e69b-50c8-2ac1-b107-dfba9908c1ec",
+    "name": "33a2e69b-50c8-2ac1-b107-dfba9908c1ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Blue Green Deployment",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/ef4c3aad-ec27-7e97-dd94-612a5a7063ec",
+    "name": "ef4c3aad-ec27-7e97-dd94-612a5a7063ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Environment variables",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/c9c4912f-81a0-c676-37e6-3ad5911f1b22",
+    "name": "c9c4912f-81a0-c676-37e6-3ad5911f1b22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Failed to access LogStreaming",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/4438dc1d-6599-9023-1998-3cfb95aeb261",
+    "name": "4438dc1d-6599-9023-1998-3cfb95aeb261",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Managed Identity",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/f4222154-9aa6-451c-781a-e1afb7ef575e",
+    "name": "f4222154-9aa6-451c-781a-e1afb7ef575e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Performance",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/350bfea0-ccce-681d-b6d6-a76cae414e4c",
+    "name": "350bfea0-ccce-681d-b6d6-a76cae414e4c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Scaling",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/08b86b60-3bd4-8143-8039-c5b412a39275",
+    "name": "08b86b60-3bd4-8143-8039-c5b412a39275",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Unable to add persistent volume",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/9e5638bb-36de-4eab-1ffa-cd32209b53f4",
+    "name": "9e5638bb-36de-4eab-1ffa-cd32209b53f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Unable to Create/Deploy App",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/864dfded-a667-7244-aac3-99d2beab2f0a",
+    "name": "864dfded-a667-7244-aac3-99d2beab2f0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application / Unable to remove App",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/7729ffec-4a0d-1c34-ae73-40e1feb05a91",
+    "name": "7729ffec-4a0d-1c34-ae73-40e1feb05a91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Application Insights",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/3de017fd-a257-d268-9423-71af5fc72ee4",
+    "name": "3de017fd-a257-d268-9423-71af5fc72ee4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Increase my subscription quota limitation",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/734c7b80-53ea-b96f-3d65-a317f55a62b0",
+    "name": "734c7b80-53ea-b96f-3d65-a317f55a62b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Metrics and Logs",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/33ae035a-8b28-9c1b-551f-5c89bdee02b6",
+    "name": "33ae035a-8b28-9c1b-551f-5c89bdee02b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migrate off Azure Spring Apps",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/24837315-6f30-2cb6-361e-4621b35c0af4",
+    "name": "24837315-6f30-2cb6-361e-4621b35c0af4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My issue is not listed",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/1e8c58fb-b5ba-b6a3-c18c-46ee9c0937bc",
+    "name": "1e8c58fb-b5ba-b6a3-c18c-46ee9c0937bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Network issues (Virtual Network, Route Table, DNS, IP, Firewall, etc.)",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/3a0c754f-792b-21a3-bcd9-212a8a00f805",
+    "name": "3a0c754f-792b-21a3-bcd9-212a8a00f805",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other problems for Basic and Standard tier / App - .NET environment",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/c1c8965e-76a5-da77-1753-ddbaeeb36c4e",
+    "name": "c1c8965e-76a5-da77-1753-ddbaeeb36c4e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other problems for Basic and Standard tier / App - Java environment",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/21be81cc-60c8-1c29-f187-3f3d5c43f19f",
+    "name": "21be81cc-60c8-1c29-f187-3f3d5c43f19f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other problems for Basic and Standard tier / Config Server",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/0cf4027f-e501-f719-41e6-daddd490b512",
+    "name": "0cf4027f-e501-f719-41e6-daddd490b512",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other problems for Basic and Standard tier / Eureka Server",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/8c531987-03cb-615c-7360-f12f3fb17d01",
+    "name": "8c531987-03cb-615c-7360-f12f3fb17d01",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other problems for Enterprise tier / API portal",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/d695dbb7-4b98-82af-8fe0-2adec29712c9",
+    "name": "d695dbb7-4b98-82af-8fe0-2adec29712c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other problems for Enterprise tier / Application Configuration Service",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/4b967c03-016f-64e4-9787-44df240893ec",
+    "name": "4b967c03-016f-64e4-9787-44df240893ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other problems for Enterprise tier / Build Service",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/6d993524-04f5-6f7c-6464-f9cbbeea71cf",
+    "name": "6d993524-04f5-6f7c-6464-f9cbbeea71cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other problems for Enterprise tier / Service Registry",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/262b03b7-3e13-0464-5535-e8407b277ebe",
+    "name": "262b03b7-3e13-0464-5535-e8407b277ebe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Other problems for Enterprise tier / Spring Cloud Gateway",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/0da5cc65-abd4-a367-b11f-9b9862d748b5",
+    "name": "0da5cc65-abd4-a367-b11f-9b9862d748b5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service / Failed to create service",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/f12f879f-8b15-c563-7118-a6d67a729667",
+    "name": "f12f879f-8b15-c563-7118-a6d67a729667",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service / Failed to delete service",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/21848409-96c5-e711-3cf4-508b4603dc60",
+    "name": "21848409-96c5-e711-3cf4-508b4603dc60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service / Failed to move service",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/ada2821f-fac3-add5-64d1-d8df8000fc44",
+    "name": "ada2821f-fac3-add5-64d1-d8df8000fc44",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service / Failed to start/stop service",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/4a0190d2-593e-c9b7-d16a-f231517658d2",
+    "name": "4a0190d2-593e-c9b7-d16a-f231517658d2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service / Failed to upgrade pricing tier",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/3c660823-61a3-9a36-74aa-b143e10178f2",
+    "name": "3c660823-61a3-9a36-74aa-b143e10178f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Connector",
+    "id": "/providers/Microsoft.Support/services/bbc183d4-df10-8580-d10b-4123c10ae34d/problemClassifications/4efdd1be-2949-6266-631d-75201142c639",
+    "name": "4efdd1be-2949-6266-631d-75201142c639",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

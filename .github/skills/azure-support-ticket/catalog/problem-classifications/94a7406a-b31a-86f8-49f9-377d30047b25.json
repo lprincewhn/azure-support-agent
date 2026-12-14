@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Authentication and Authorization",
+    "id": "/providers/Microsoft.Support/services/94a7406a-b31a-86f8-49f9-377d30047b25/problemClassifications/ae93d5ab-5cb4-8fe8-f3f9-39fa120d641e",
+    "name": "ae93d5ab-5cb4-8fe8-f3f9-39fa120d641e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom domains",
+    "id": "/providers/Microsoft.Support/services/94a7406a-b31a-86f8-49f9-377d30047b25/problemClassifications/805719db-c5a7-836a-3617-e6e0191c72c7",
+    "name": "805719db-c5a7-836a-3617-e6e0191c72c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deployment",
+    "id": "/providers/Microsoft.Support/services/94a7406a-b31a-86f8-49f9-377d30047b25/problemClassifications/df8dc90a-e66f-d6fc-5e71-910febdb5d9c",
+    "name": "df8dc90a-e66f-d6fc-5e71-910febdb5d9c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring",
+    "id": "/providers/Microsoft.Support/services/94a7406a-b31a-86f8-49f9-377d30047b25/problemClassifications/4dfc5acc-0cc4-d016-7ae2-ba63ab6a156b",
+    "name": "4dfc5acc-0cc4-d016-7ae2-ba63ab6a156b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pre-production environments",
+    "id": "/providers/Microsoft.Support/services/94a7406a-b31a-86f8-49f9-377d30047b25/problemClassifications/a045fa58-67f8-7729-e508-3eda91887048",
+    "name": "a045fa58-67f8-7729-e508-3eda91887048",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Endpoints",
+    "id": "/providers/Microsoft.Support/services/94a7406a-b31a-86f8-49f9-377d30047b25/problemClassifications/cb11d920-9e25-fc61-9688-b9ffaef0a6da",
+    "name": "cb11d920-9e25-fc61-9688-b9ffaef0a6da",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Serverless API hosting",
+    "id": "/providers/Microsoft.Support/services/94a7406a-b31a-86f8-49f9-377d30047b25/problemClassifications/e90eb5fa-706a-d94e-4a71-3acb79c4b0d7",
+    "name": "e90eb5fa-706a-d94e-4a71-3acb79c4b0d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Static content hosting",
+    "id": "/providers/Microsoft.Support/services/94a7406a-b31a-86f8-49f9-377d30047b25/problemClassifications/c060fbd8-4335-b8a0-846d-702aedb2f08e",
+    "name": "c060fbd8-4335-b8a0-846d-702aedb2f08e",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

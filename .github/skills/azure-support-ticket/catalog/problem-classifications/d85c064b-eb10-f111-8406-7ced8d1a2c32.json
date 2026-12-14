@@ -1,0 +1,86 @@
+[
+  {
+    "displayName": "Connectivity / Connections or Requests Failing",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/34c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "34c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Data plane not ready",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/37c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "37c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / HTTP Policy not applying",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/5bc13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "5bc13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Multi-cluster traffic Failing",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/3dc13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "3dc13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Controls / Egress Controls",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/58c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "58c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Controls / Gateway Upgrades and Rollback",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/52c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "52c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Controls / Opting workloads out of mTLS",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/55c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "55c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Observability / Access Logs not working",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/4ac13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "4ac13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Observability / Metrics collection failing",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/42c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "42c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Observability / Trace collection failing",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/45c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "45c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning / Cannot Add Member",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/2dc13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "2dc13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning / Cannot Create Application Network",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/26c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "26c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning / Cannot Delete Application Network",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/29c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "29c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Provisioning / Cannot Remove Member",
+    "id": "/providers/Microsoft.Support/services/d85c064b-eb10-f111-8406-7ced8d1a2c32/problemClassifications/31c13e1f-7d3f-f111-88b4-0022482a9710",
+    "name": "31c13e1f-7d3f-f111-88b4-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

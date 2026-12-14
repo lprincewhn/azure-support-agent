@@ -1,0 +1,20 @@
+[
+  {
+    "displayName": "Get Recording API",
+    "id": "/providers/Microsoft.Support/services/7a37b2ec-b31a-5ca4-944c-84c916847ba1/problemClassifications/d93834e6-9332-8e75-45c8-d7e5322fd38a",
+    "name": "d93834e6-9332-8e75-45c8-d7e5322fd38a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Get Transcript API",
+    "id": "/providers/Microsoft.Support/services/7a37b2ec-b31a-5ca4-944c-84c916847ba1/problemClassifications/99520453-3230-2702-caa8-67b2753e4dd4",
+    "name": "99520453-3230-2702-caa8-67b2753e4dd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Set Sensitivity Label API",
+    "id": "/providers/Microsoft.Support/services/7a37b2ec-b31a-5ca4-944c-84c916847ba1/problemClassifications/5fccd8b5-7e29-358c-7cd8-61df2dd632a3",
+    "name": "5fccd8b5-7e29-358c-7cd8-61df2dd632a3",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

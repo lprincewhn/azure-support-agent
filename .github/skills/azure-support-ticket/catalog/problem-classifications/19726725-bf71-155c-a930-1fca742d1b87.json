@@ -1,0 +1,122 @@
+[
+  {
+    "displayName": "Client Tools and Portal / Azure Data Studio (ADS)",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/b7ab8c87-81ab-6160-d27e-bafa4011fa8e",
+    "name": "b7ab8c87-81ab-6160-d27e-bafa4011fa8e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Tools and Portal / Other client tools and APIs (ODBC, OLE DB, .NET, JDBC)",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/0c23bbea-9726-198c-20c0-35722a4ee299",
+    "name": "0c23bbea-9726-198c-20c0-35722a4ee299",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Client Tools and Portal / SQL Server Management Studio (SSMS)",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/c45cb3de-2430-be73-dbaa-819d89668064",
+    "name": "c45cb3de-2430-be73-dbaa-819d89668064",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / Client drivers and APIs",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/ae8019b2-e817-440b-22ae-f1a4ff3f267b",
+    "name": "ae8019b2-e817-440b-22ae-f1a4ff3f267b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / Logins and Users",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/f50ceace-8502-4ded-0a9c-df7a60945ca8",
+    "name": "f50ceace-8502-4ded-0a9c-df7a60945ca8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / Network settings, TCP ports and firewalls",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/caf4865a-c060-de2f-7412-83b7e3ea8fca",
+    "name": "caf4865a-c060-de2f-7412-83b7e3ea8fca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / Private links",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/3cfe4613-1e96-e670-8d4a-d0faccda3bb9",
+    "name": "3cfe4613-1e96-e670-8d4a-d0faccda3bb9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Configuration and How-to / VNET Service Endpoints",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/74afee08-7346-8795-8515-f674d9755272",
+    "name": "74afee08-7346-8795-8515-f674d9755272",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Connection timeouts",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/b94678f4-3d1f-8631-75b2-d7f552d95372",
+    "name": "b94678f4-3d1f-8631-75b2-d7f552d95372",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Dropped connections",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/2a87f70d-f29c-fe2a-3a14-51985d6321d0",
+    "name": "2a87f70d-f29c-fe2a-3a14-51985d6321d0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Login failed (Error 18456)",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/09cb3c75-a2a5-e434-f9e2-7e505ac0726f",
+    "name": "09cb3c75-a2a5-e434-f9e2-7e505ac0726f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Troubleshoot Availability and Connection Errors / Other error not listed",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/2cbe0e70-b6e6-7013-3a05-cc67689f1a04",
+    "name": "2cbe0e70-b6e6-7013-3a05-cc67689f1a04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Accessing storage",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/ba087469-8bf2-ac99-d040-0816a52c54dc",
+    "name": "ba087469-8bf2-ac99-d040-0816a52c54dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Other errors and exceptions",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/d052deb0-e16e-e360-a484-8ba7dc21035c",
+    "name": "d052deb0-e16e-e360-a484-8ba7dc21035c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Queries reading data from Azure Synapse Link for Cosmos DB",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/ff1427bf-1b5a-4feb-40d7-8eb148e834d6",
+    "name": "ff1427bf-1b5a-4feb-40d7-8eb148e834d6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Query optimization and performance tuning guidance",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/4f56bff1-c496-2174-17ef-6ce3e11d8c90",
+    "name": "4f56bff1-c496-2174-17ef-6ce3e11d8c90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Query timeouts",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/4fb815d9-7f29-ba39-daba-c62e75840f60",
+    "name": "4fb815d9-7f29-ba39-daba-c62e75840f60",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Query Execution and Performance / Slow or hung query",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/54fe0371-7215-45cf-5504-63861e1ed553",
+    "name": "54fe0371-7215-45cf-5504-63861e1ed553",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Access control to SQL endpoints and objects",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/1203e6c7-a276-407c-b2fb-bc0421e7b0b9",
+    "name": "1203e6c7-a276-407c-b2fb-bc0421e7b0b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security / Access control to storage",
+    "id": "/providers/Microsoft.Support/services/19726725-bf71-155c-a930-1fca742d1b87/problemClassifications/191833ce-8b52-03d7-7206-bd8eb9734fd8",
+    "name": "191833ce-8b52-03d7-7206-bd8eb9734fd8",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

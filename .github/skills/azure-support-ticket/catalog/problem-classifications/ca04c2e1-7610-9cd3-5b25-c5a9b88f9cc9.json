@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Command won't run",
+    "id": "/providers/Microsoft.Support/services/ca04c2e1-7610-9cd3-5b25-c5a9b88f9cc9/problemClassifications/418806ff-5efe-be60-c9bc-722730801016",
+    "name": "418806ff-5efe-be60-c9bc-722730801016",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration",
+    "id": "/providers/Microsoft.Support/services/ca04c2e1-7610-9cd3-5b25-c5a9b88f9cc9/problemClassifications/e2800894-f7ee-fd35-94a5-2b17fdeef57f",
+    "name": "e2800894-f7ee-fd35-94a5-2b17fdeef57f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Failed test",
+    "id": "/providers/Microsoft.Support/services/ca04c2e1-7610-9cd3-5b25-c5a9b88f9cc9/problemClassifications/7f551e88-c57d-f93c-9feb-65bcbecfef27",
+    "name": "7f551e88-c57d-f93c-9feb-65bcbecfef27",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation",
+    "id": "/providers/Microsoft.Support/services/ca04c2e1-7610-9cd3-5b25-c5a9b88f9cc9/problemClassifications/aecc622a-fd9e-f1be-425c-3c40c82a5b71",
+    "name": "aecc622a-fd9e-f1be-425c-3c40c82a5b71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Insufficient privilege error",
+    "id": "/providers/Microsoft.Support/services/ca04c2e1-7610-9cd3-5b25-c5a9b88f9cc9/problemClassifications/9547f4b1-ba51-11c9-3590-31f280e043dc",
+    "name": "9547f4b1-ba51-11c9-3590-31f280e043dc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issue Specific to a Service (e.g. ANF, Oracle Database, etc.)",
+    "id": "/providers/Microsoft.Support/services/ca04c2e1-7610-9cd3-5b25-c5a9b88f9cc9/problemClassifications/922e72c0-fbce-1380-6ba3-49c27b724ef6",
+    "name": "922e72c0-fbce-1380-6ba3-49c27b724ef6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Log file Issues",
+    "id": "/providers/Microsoft.Support/services/ca04c2e1-7610-9cd3-5b25-c5a9b88f9cc9/problemClassifications/d224da57-23a1-8ada-6fec-89d8489d4dfb",
+    "name": "d224da57-23a1-8ada-6fec-89d8489d4dfb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring data replication",
+    "id": "/providers/Microsoft.Support/services/ca04c2e1-7610-9cd3-5b25-c5a9b88f9cc9/problemClassifications/fd311240-97cb-6bf7-99c9-73db2f203f7c",
+    "name": "fd311240-97cb-6bf7-99c9-73db2f203f7c",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

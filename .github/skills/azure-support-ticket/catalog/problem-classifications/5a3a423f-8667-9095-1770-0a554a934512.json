@@ -1,0 +1,698 @@
+[
+  {
+    "displayName": "Connectivity / Azure CNI powered by Cilium",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/57607e1f-062f-488a-a7fd-c2b84df39534",
+    "name": "57607e1f-062f-488a-a7fd-c2b84df39534",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Cannot connect to AKS API Server",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/1b37a94e-cb83-8871-2d11-ac35be29e3ae",
+    "name": "1b37a94e-cb83-8871-2d11-ac35be29e3ae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Cannot connect to application hosted on AKS cluster (Ingress)",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/9391c080-ea3c-f776-0f1e-d13371f6c089",
+    "name": "9391c080-ea3c-f776-0f1e-d13371f6c089",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Cloud shell and bastion access to clusters",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/8523462a-fdcf-f011-bbd3-7c1e5257b3c2",
+    "name": "8523462a-fdcf-f011-bbd3-7c1e5257b3c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connecting to external services from AKS cluster",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/d142eb20-fdf9-707d-63e8-d50cd5203c75",
+    "name": "d142eb20-fdf9-707d-63e8-d50cd5203c75",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connecting to Private AKS cluster",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/52b6b46d-b428-791e-eb7c-60b9526dce46",
+    "name": "52b6b46d-b428-791e-eb7c-60b9526dce46",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Connectivity issues within the AKS cluster",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/1e4a29b0-5164-b111-0ea7-64079162652a",
+    "name": "1e4a29b0-5164-b111-0ea7-64079162652a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Network Latency/Performance issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/06bd320f-ac24-d851-44af-1be097e7477e",
+    "name": "06bd320f-ac24-d851-44af-1be097e7477e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Network security group and Policies",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/c52e4357-77fa-7491-96a2-62aa160e87cc",
+    "name": "c52e4357-77fa-7491-96a2-62aa160e87cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity / Unable to pull images from Container Registry(ACR)",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/75b842d4-e926-c1f5-28db-c33c151797f4",
+    "name": "75b842d4-e926-c1f5-28db-c33c151797f4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Adding/creating a new nodepool",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/2e977e8e-98ba-ee1a-586b-fd479c971b6c",
+    "name": "2e977e8e-98ba-ee1a-586b-fd479c971b6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Cluster and nodepool snapshot",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/be85c07c-ce14-d1c2-1b2b-811c8e07ffd1",
+    "name": "be85c07c-ce14-d1c2-1b2b-811c8e07ffd1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Cluster or NodePool shows in Failed State",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/613dcf97-1971-7359-80b5-ba5b367d04d4",
+    "name": "613dcf97-1971-7359-80b5-ba5b367d04d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Cluster stop and start",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/4f3573b1-8c08-77cb-33be-56e9a7384b2f",
+    "name": "4f3573b1-8c08-77cb-33be-56e9a7384b2f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Creating or deploying a new AKS cluster",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/f797c333-ee4c-af65-fe55-1a788e15e099",
+    "name": "f797c333-ee4c-af65-fe55-1a788e15e099",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Deleting the cluster or nodepool",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/03f08c95-7609-fad2-e190-36fb3d2e2ca3",
+    "name": "03f08c95-7609-fad2-e190-36fb3d2e2ca3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / GPU-enabled nodepools",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/95fe1fb9-6f30-359d-2a42-58fd72204593",
+    "name": "95fe1fb9-6f30-359d-2a42-58fd72204593",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Migrating Linux Ossku",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/2ca13f54-5e15-e5ea-2dbd-dae36cde608c",
+    "name": "2ca13f54-5e15-e5ea-2dbd-dae36cde608c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Network Isolated AKS Clusters",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/b4ffb8c8-d83c-b4ce-4f78-acff098a91a0",
+    "name": "b4ffb8c8-d83c-b4ce-4f78-acff098a91a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Node image upgrade",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/6de82e3f-e3ca-864b-f558-4e0f77faec42",
+    "name": "6de82e3f-e3ca-864b-f558-4e0f77faec42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Scaling a nodepool",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/ea36976c-0616-1d12-4272-5a9863838538",
+    "name": "ea36976c-0616-1d12-4272-5a9863838538",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Unable to create Private AKS cluster",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/e58e8e9e-1e0f-fa89-36b2-2aefef01c780",
+    "name": "e58e8e9e-1e0f-fa89-36b2-2aefef01c780",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create, Upgrade, Scale and Delete operations (cluster or nodepool) / Upgrading the cluster or nodepool",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/4c7705a4-8d8d-f87f-cdcc-792fa4632f81",
+    "name": "4c7705a4-8d8d-f87f-cdcc-792fa4632f81",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecation and Retirement / Guidance on the Retirement of Azure Network Policy Manager(NPM)",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/013115b4-a187-4f55-8503-73c180094e7c",
+    "name": "013115b4-a187-4f55-8503-73c180094e7c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecation and Retirement / Guidance on the Retirement of Linux or Windows Server",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/b83a6605-eb07-2d72-0497-f25632a9c263",
+    "name": "b83a6605-eb07-2d72-0497-f25632a9c263",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecation and Retirement / Guidance regarding Kubenet retirement",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/308a2ebd-f1f5-daf7-b183-f12bb30aaaa5",
+    "name": "308a2ebd-f1f5-daf7-b183-f12bb30aaaa5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecation and Retirement / Guidance regarding Nginx Ingress retirement",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/b6f2ebfa-ebcf-f011-bbd2-7c1e525bda50",
+    "name": "b6f2ebfa-ebcf-f011-bbd2-7c1e525bda50",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Deprecation and Retirement / Retirement of acs-mirror.azureedge.net",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/4e1635d9-09b2-e79c-5208-c536aae3518f",
+    "name": "4e1635d9-09b2-e79c-5208-c536aae3518f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS, Subnet and IP config / DNS Configuration Settings",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/107075ca-b6d6-ca28-ff74-82df356f7323",
+    "name": "107075ca-b6d6-ca28-ff74-82df356f7323",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS, Subnet and IP config / Insufficient subnet",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/1becf576-ac2d-4123-3b66-124df8a46bb3",
+    "name": "1becf576-ac2d-4123-3b66-124df8a46bb3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS, Subnet and IP config / IP Configuration (Static, Public and Private)",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/af3cb15e-34f3-1133-6e81-1c1043532a0c",
+    "name": "af3cb15e-34f3-1133-6e81-1c1043532a0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS, Subnet and IP config / Subnet configuration changes",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/9daf81a7-d9d0-c995-ca33-a680351651d3",
+    "name": "9daf81a7-d9d0-c995-ca33-a680351651d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS, Subnet and IP config / Unable to resolve DNS",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/e0acec04-8c78-d792-fe4c-7aa780eccfd8",
+    "name": "e0acec04-8c78-d792-fe4c-7aa780eccfd8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / AI toolchain Operator add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/c40c1bbe-7ac9-9c00-34c9-9eb2ceacbadf",
+    "name": "c40c1bbe-7ac9-9c00-34c9-9eb2ceacbadf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / App routing add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/2a8c04ff-92de-4163-3a31-f7e8e681957a",
+    "name": "2a8c04ff-92de-4163-3a31-f7e8e681957a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Application Gateway add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/3fd95f1c-26c0-6fc1-86c0-44705c48a819",
+    "name": "3fd95f1c-26c0-6fc1-86c0-44705c48a819",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Azure ML extension",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/ae3d66f2-ddcf-e92a-308a-fcd441e2fd8c",
+    "name": "ae3d66f2-ddcf-e92a-308a-fcd441e2fd8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Azure policy add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/79c09f5d-2d02-3b70-6c94-41e70aadec06",
+    "name": "79c09f5d-2d02-3b70-6c94-41e70aadec06",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / CLI Agent for AKS or Container Network Insights Agent",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/f6c9ed8d-6ac1-f011-bbd3-6045bdd4833d",
+    "name": "f6c9ed8d-6ac1-f011-bbd3-6045bdd4833d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Cluster Extensions",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/34a8baba-505a-4815-8a26-915b6e2b5315",
+    "name": "34a8baba-505a-4815-8a26-915b6e2b5315",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Container Insight add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/4c98005e-5edd-f197-ef43-1e55f4ed7502",
+    "name": "4c98005e-5edd-f197-ef43-1e55f4ed7502",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Customer script extension",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/5eb38259-6adf-67bb-e02a-b32770a6b7cd",
+    "name": "5eb38259-6adf-67bb-e02a-b32770a6b7cd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Dapr extension",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/8ef7b759-1b7b-4b64-4818-bdb536b447cf",
+    "name": "8ef7b759-1b7b-4b64-4818-bdb536b447cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Deployment Safeguards",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/b0b8d68c-ba09-cebb-6dd3-c425f9b67c28",
+    "name": "b0b8d68c-ba09-cebb-6dd3-c425f9b67c28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Flux(GitOps) extension",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/77df1769-f9ef-b452-2880-8852835fe0e6",
+    "name": "77df1769-f9ef-b452-2880-8852835fe0e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / HTTP application routing add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/0dbe482e-d6f1-dbf8-5141-cff90bbe7bae",
+    "name": "0dbe482e-d6f1-dbf8-5141-cff90bbe7bae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Istio add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/13e27403-9906-d772-fc58-78b454b5dc18",
+    "name": "13e27403-9906-d772-fc58-78b454b5dc18",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Keda (Event driven auto-scaling) add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/ea6a15cb-d884-fcff-1a4c-9513d9e75ee3",
+    "name": "ea6a15cb-d884-fcff-1a4c-9513d9e75ee3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / KeyVault secret provider add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/83d81cd1-e1ba-1290-f2a9-168b0d0a7d96",
+    "name": "83d81cd1-e1ba-1290-f2a9-168b0d0a7d96",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Open Service Mesh add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/6199849a-0049-4373-abd0-30b2bd6ca67d",
+    "name": "6199849a-0049-4373-abd0-30b2bd6ca67d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Other",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/bade6a97-ba7b-4350-fb5f-7381a30fed3e",
+    "name": "bade6a97-ba7b-4350-fb5f-7381a30fed3e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Extensions, Policies and Add-Ons / Virtual node add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/17917b29-06bd-e3b3-06be-3f276f42989a",
+    "name": "17917b29-06bd-e3b3-06be-3f276f42989a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Authentication issue with ACR",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/a13e1a9f-f971-d0f2-4c3f-f62fd71bcc19",
+    "name": "a13e1a9f-f971-d0f2-4c3f-f62fd71bcc19",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Certificate related issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/e4bccbc9-6808-f415-3e9d-f6558dc91973",
+    "name": "e4bccbc9-6808-f415-3e9d-f6558dc91973",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Confidentiality",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/734722a1-0cb5-d70f-a074-c0149939313a",
+    "name": "734722a1-0cb5-d70f-a074-c0149939313a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / CSI secret store add-on",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/e4b3dd29-5ff5-a19b-6f6e-bab357b2849f",
+    "name": "e4b3dd29-5ff5-a19b-6f6e-bab357b2849f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / CVE (vulnerability)/Security Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/837fa688-abe9-d2da-320a-4601fd65f6e3",
+    "name": "837fa688-abe9-d2da-320a-4601fd65f6e3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Encryption at rest for Kubernetes API server data using KMS provider",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/d26e7707-f9cf-f011-bbd3-7c1e5259c590",
+    "name": "d26e7707-f9cf-f011-bbd3-7c1e5259c590",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / External identity provider authentication to control plane",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/cc6e7707-f9cf-f011-bbd3-7c1e5259c590",
+    "name": "cc6e7707-f9cf-f011-bbd3-7c1e5259c590",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Image Integrity",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/f38b5674-6214-8dbf-d9b7-be7e0e097717",
+    "name": "f38b5674-6214-8dbf-d9b7-be7e0e097717",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Issues with Microsoft Entra Workload Identity and Identity Bindings",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/9a293637-ec2b-256d-ff3f-8ac6a3fe177d",
+    "name": "9a293637-ec2b-256d-ff3f-8ac6a3fe177d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Login/Access Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/0c42e2f8-504e-4c7c-bdcf-40ebb37afa35",
+    "name": "0c42e2f8-504e-4c7c-bdcf-40ebb37afa35",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Managed namespaces",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/774ff026-9f56-9396-4060-75accb86815a",
+    "name": "774ff026-9f56-9396-4060-75accb86815a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Microsoft Defender for Cloud",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/f579cfd3-8701-d332-0ba1-00fd6d5b1ec9",
+    "name": "f579cfd3-8701-d332-0ba1-00fd6d5b1ec9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / RBAC and Active Directory",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/7c0a5f0d-d2b4-b334-07ef-29d868ba839d",
+    "name": "7c0a5f0d-d2b4-b334-07ef-29d868ba839d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Service Principal related issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/d6131bf4-fed3-5d9c-d7c9-7610b02fa6d7",
+    "name": "d6131bf4-fed3-5d9c-d7c9-7610b02fa6d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / SSH access to nodes",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/cf6e7707-f9cf-f011-bbd3-7c1e5259c590",
+    "name": "cf6e7707-f9cf-f011-bbd3-7c1e5259c590",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Identity and Security Management / Trusted Access",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/fbaae6f1-da77-0d7a-f9dc-6b434a74ad8c",
+    "name": "fbaae6f1-da77-0d7a-f9dc-6b434a74ad8c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load balancer and Ingress controller / Ingress Controller Configuration",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/c18de34f-0546-ac44-a4ee-8efd64d14254",
+    "name": "c18de34f-0546-ac44-a4ee-8efd64d14254",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load balancer and Ingress controller / Ingress Controller Deployment/Update",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/7a512d7a-c0b4-3dff-81a6-ad1769f962bf",
+    "name": "7a512d7a-c0b4-3dff-81a6-ad1769f962bf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load balancer and Ingress controller / Ingress controller not working as expected",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/6a76ea2f-abff-ea74-5a77-ef07cba3264e",
+    "name": "6a76ea2f-abff-ea74-5a77-ef07cba3264e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load balancer and Ingress controller / Load Balance Creation and Deletion",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/a96b4811-c944-a0c9-a803-4a4581d5faae",
+    "name": "a96b4811-c944-a0c9-a803-4a4581d5faae",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load balancer and Ingress controller / Load Balancer Configuration",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/40cf467f-002d-687b-95fa-18071bf67a23",
+    "name": "40cf467f-002d-687b-95fa-18071bf67a23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Load balancer and Ingress controller / Load balancer not working as expected",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/4fee1764-8a0d-45c2-78e4-c3984688dd37",
+    "name": "4fee1764-8a0d-45c2-78e4-c3984688dd37",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace Applications or Development Issues / Azure DevOps related issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/91597a60-b2c2-1b54-36ae-a03d97b6ca93",
+    "name": "91597a60-b2c2-1b54-36ae-a03d97b6ca93",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace Applications or Development Issues / CI or CD related issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/b2f249b2-8234-0f72-1c45-e24d4469992a",
+    "name": "b2f249b2-8234-0f72-1c45-e24d4469992a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace Applications or Development Issues / Marketplace Apps",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/7a45a15a-c33c-875b-41ed-846a2a057aa9",
+    "name": "7a45a15a-c33c-875b-41ed-846a2a057aa9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Marketplace Applications or Development Issues / My problem isn't listed",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/d811f4e5-64ff-1215-5002-81caff788514",
+    "name": "d811f4e5-64ff-1215-5002-81caff788514",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / Advanced Container Networking Services",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/ea7c57d1-f94d-57e0-ae4e-cb56cf7ea1e6",
+    "name": "ea7c57d1-f94d-57e0-ae4e-cb56cf7ea1e6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / Azure Monitor managed service for Prometheus",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/a3d5a229-6e5a-2f10-fc10-111795f6288d",
+    "name": "a3d5a229-6e5a-2f10-fc10-111795f6288d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / Cluster Health and Remediation",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/798712a0-4c34-f111-88b4-000d3a54b243",
+    "name": "798712a0-4c34-f111-88b4-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / Container Insights Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/c78c9928-49b6-b502-f37a-898d5872573c",
+    "name": "c78c9928-49b6-b502-f37a-898d5872573c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / I can’t access the logs (kubectl, Pod logs,etc)",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/ed1a1d9b-2655-bc38-7c8f-e151731bbd67",
+    "name": "ed1a1d9b-2655-bc38-7c8f-e151731bbd67",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / I have a problem with 3rd party monitoring (Self -managed)",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/dfdb4dea-c317-1a24-7802-a2cb1313f1b4",
+    "name": "dfdb4dea-c317-1a24-7802-a2cb1313f1b4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / Managed Grafana Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/0f8cd371-6a1d-ed3b-50fd-304c25f0339e",
+    "name": "0f8cd371-6a1d-ed3b-50fd-304c25f0339e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / Metrics Server related issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/ba0f0a69-db2e-ff93-6883-21111fc55199",
+    "name": "ba0f0a69-db2e-ff93-6883-21111fc55199",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / Monitor and Prometheus Alerts Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/26076fb9-cbd8-475b-0dda-ba156d34f4db",
+    "name": "26076fb9-cbd8-475b-0dda-ba156d34f4db",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Logging / Security Alerts Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/9edc8cdb-9543-c797-a515-e4fd2150650e",
+    "name": "9edc8cdb-9543-c797-a515-e4fd2150650e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Node/node pool availability and performance / Connect to a node",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/4fb77a64-cb0b-076b-ec29-8aa81070c6c7",
+    "name": "4fb77a64-cb0b-076b-ec29-8aa81070c6c7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Node/node pool availability and performance / High memory/CPU on node",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/f37570c7-f242-0729-7ca6-4c2a8ef0d07c",
+    "name": "f37570c7-f242-0729-7ca6-4c2a8ef0d07c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Node/node pool availability and performance / Node crashed/rebooted",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/606ceab0-4fb2-9f49-9eab-bc60db28d3af",
+    "name": "606ceab0-4fb2-9f49-9eab-bc60db28d3af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Node/node pool availability and performance / Node shows in NotReady State",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/167672fd-29e9-943b-526d-b6a0c1c57195",
+    "name": "167672fd-29e9-943b-526d-b6a0c1c57195",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Node/node pool availability and performance / Node/ node pool level configuration",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/cf91e14a-fa47-5a47-2c97-db82544fce6c",
+    "name": "cf91e14a-fa47-5a47-2c97-db82544fce6c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Node/node pool availability and performance / Stop/Start node pools",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/f37a1594-8743-b848-7a80-e7c2cfe97043",
+    "name": "f37a1594-8743-b848-7a80-e7c2cfe97043",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Node/node pool availability and performance / Unresponsive/Stuck Node or NodePools",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/9af86343-7ddd-101e-5d74-4c6515b279a0",
+    "name": "9af86343-7ddd-101e-5d74-4c6515b279a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (AKS) / Auto-Upgrade Channel",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/0b832ced-a9c9-221f-0b6e-223a0d4491c4",
+    "name": "0b832ced-a9c9-221f-0b6e-223a0d4491c4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (AKS) / Configuring planned maintenance",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/032e8b48-c9e4-ffec-a3d5-e9b1ebf1234b",
+    "name": "032e8b48-c9e4-ffec-a3d5-e9b1ebf1234b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Planned Maintenance (AKS) / Planned maintenance not working as expected",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/62810a1d-ac6a-425d-005f-1144dbe098b6",
+    "name": "62810a1d-ac6a-425d-005f-1144dbe098b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pod creation and scheduling / Authentication/Cert Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/421ae22e-ebe9-352b-4355-f4f6e38eaf28",
+    "name": "421ae22e-ebe9-352b-4355-f4f6e38eaf28",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pod creation and scheduling / High Memory/CPU Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/93d8d099-83a7-2fd5-b839-d3ba35a758e0",
+    "name": "93d8d099-83a7-2fd5-b839-d3ba35a758e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pod creation and scheduling / Namespace management",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/2049509c-fc7c-369b-679d-6d599ab0c243",
+    "name": "2049509c-fc7c-369b-679d-6d599ab0c243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pod creation and scheduling / Pods restarting/not in Running state",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/fb659389-7a76-5ac8-3705-2688e31302d4",
+    "name": "fb659389-7a76-5ac8-3705-2688e31302d4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pod creation and scheduling / Pods Scheduling/Creation/Deployment",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/bfb43657-9c35-6ddf-3ddb-43c6f82c87ca",
+    "name": "bfb43657-9c35-6ddf-3ddb-43c6f82c87ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pod creation and scheduling / Removing/deleting a Pod",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/7b7bfb22-f670-79a2-9bc1-a30bec5e0b49",
+    "name": "7b7bfb22-f670-79a2-9bc1-a30bec5e0b49",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Pod creation and scheduling / Vertical Pod autoscaler",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/98d3f38e-ba92-452a-9fae-0687d4676df9",
+    "name": "98d3f38e-ba92-452a-9fae-0687d4676df9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Delete/detach volumes",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/591f5d85-01df-91ab-1661-1ed743115897",
+    "name": "591f5d85-01df-91ab-1661-1ed743115897",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Existing volumes not usable",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/608632cc-61dd-505f-3131-3f0a9e2cce9a",
+    "name": "608632cc-61dd-505f-3131-3f0a9e2cce9a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Low disk space",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/9c95b4c8-1231-b0fc-160e-13325c4a4f0b",
+    "name": "9c95b4c8-1231-b0fc-160e-13325c4a4f0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Migration related issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/2c8b27dd-be4e-c11f-a251-42756a972a74",
+    "name": "2c8b27dd-be4e-c11f-a251-42756a972a74",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Mount/attach new volumes",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/8a2f0181-2691-eb2f-92c3-1e0410746a40",
+    "name": "8a2f0181-2691-eb2f-92c3-1e0410746a40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Performance/Latency issue with volumes",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/007b2e2d-1be1-fde9-8ae2-651adf779ba3",
+    "name": "007b2e2d-1be1-fde9-8ae2-651adf779ba3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Resize existing volumes",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/226e5269-d936-d4f4-b4c3-ebd8c3255728",
+    "name": "226e5269-d936-d4f4-b4c3-ebd8c3255728",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Restore or backup issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/6c5387cc-2751-6209-e1a8-7c8dade46a45",
+    "name": "6c5387cc-2751-6209-e1a8-7c8dade46a45",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Storage Account Related Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/b5555201-6704-854c-907d-0a8e832d5466",
+    "name": "b5555201-6704-854c-907d-0a8e832d5466",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Storage Class Related Issues",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/5ced77d9-1d5b-e242-f1a2-2f18adfd6c9b",
+    "name": "5ced77d9-1d5b-e242-f1a2-2f18adfd6c9b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Storage / Trident for NetApp Files",
+    "id": "/providers/Microsoft.Support/services/5a3a423f-8667-9095-1770-0a554a934512/problemClassifications/525c37c6-7fef-13ca-6058-b635c981ade4",
+    "name": "525c37c6-7fef-13ca-6058-b635c981ade4",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "displayName": "I can't configure autoscale / Configure autoscale using ARM template",
+    "id": "/providers/Microsoft.Support/services/82881226-e06c-2b57-3365-38437e84059e/problemClassifications/64add3a0-3989-3d10-2a61-3a01c3202455",
+    "name": "64add3a0-3989-3d10-2a61-3a01c3202455",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't configure autoscale / Configure autoscale using CLI",
+    "id": "/providers/Microsoft.Support/services/82881226-e06c-2b57-3365-38437e84059e/problemClassifications/c025d52b-fd35-f810-f08f-e404657192bb",
+    "name": "c025d52b-fd35-f810-f08f-e404657192bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't configure autoscale / Configure autoscale using Portal",
+    "id": "/providers/Microsoft.Support/services/82881226-e06c-2b57-3365-38437e84059e/problemClassifications/88f38cef-ffc7-677e-f7b0-0bd1e51e35df",
+    "name": "88f38cef-ffc7-677e-f7b0-0bd1e51e35df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't configure autoscale / Configure autoscale using PowerShell",
+    "id": "/providers/Microsoft.Support/services/82881226-e06c-2b57-3365-38437e84059e/problemClassifications/9b871b26-4fae-3909-0e8b-c871769789a7",
+    "name": "9b871b26-4fae-3909-0e8b-c871769789a7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't configure autoscale / Configure autoscale using REST API",
+    "id": "/providers/Microsoft.Support/services/82881226-e06c-2b57-3365-38437e84059e/problemClassifications/14237b04-cce8-267e-4a82-05bfe27f410b",
+    "name": "14237b04-cce8-267e-4a82-05bfe27f410b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "I can't configure autoscale / Configure autoscale using SDK",
+    "id": "/providers/Microsoft.Support/services/82881226-e06c-2b57-3365-38437e84059e/problemClassifications/5505f2e2-ecf4-bcbe-1e7a-8a9bc0f43eec",
+    "name": "5505f2e2-ecf4-bcbe-1e7a-8a9bc0f43eec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scale actions didn't perform as expected / Autoscale didn’t scale as expected",
+    "id": "/providers/Microsoft.Support/services/82881226-e06c-2b57-3365-38437e84059e/problemClassifications/967f4542-cf44-6228-72c0-c5c98da00a0c",
+    "name": "967f4542-cf44-6228-72c0-c5c98da00a0c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scale actions didn't perform as expected / Autoscale performed scale actions when it shouldn’t",
+    "id": "/providers/Microsoft.Support/services/82881226-e06c-2b57-3365-38437e84059e/problemClassifications/b9f43ae5-0556-e4f8-589f-bf5464c79a8b",
+    "name": "b9f43ae5-0556-e4f8-589f-bf5464c79a8b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Scale actions didn't perform as expected / I don’t receive autoscale notifications",
+    "id": "/providers/Microsoft.Support/services/82881226-e06c-2b57-3365-38437e84059e/problemClassifications/6e0b798b-b9ea-e49c-928c-4ff1dcdc39d6",
+    "name": "6e0b798b-b9ea-e49c-928c-4ff1dcdc39d6",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

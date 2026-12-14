@@ -1,0 +1,128 @@
+[
+  {
+    "displayName": "Configure and Manage / Automate DNS operations",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/8a489f90-e021-1df6-2347-b048a00fb7d8",
+    "name": "8a489f90-e021-1df6-2347-b048a00fb7d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Configure Custom DNS for VNET-integrated Web Apps & ASE",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/8f2ae896-bde3-d511-db07-ae830b7473ad",
+    "name": "8f2ae896-bde3-d511-db07-ae830b7473ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Configure custom DNS for web apps",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/f5ee6513-91aa-6efb-f81a-2ed02ba5ea52",
+    "name": "f5ee6513-91aa-6efb-f81a-2ed02ba5ea52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Configure DNS Private Resolver - Endpoints",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/6d1392a8-7818-b85c-64c4-f4d51d4082c9",
+    "name": "6d1392a8-7818-b85c-64c4-f4d51d4082c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Configure DNS Private Resolver - Rulesets",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/0d2f3a23-9724-c6ff-a190-9854c5a4de1b",
+    "name": "0d2f3a23-9724-c6ff-a190-9854c5a4de1b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Configure DNSSEC for Azure DNS zone",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/f161cea1-3ac0-f393-ce36-8bea3e949ca8",
+    "name": "f161cea1-3ac0-f393-ce36-8bea3e949ca8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Configure Private DNS zones and records",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/e658cc04-45e1-b4fc-e522-80542c318f0b",
+    "name": "e658cc04-45e1-b4fc-e522-80542c318f0b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Configure Public DNS zones and records",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/a8e66fd7-3697-578a-85e8-f1c84291a56b",
+    "name": "a8e66fd7-3697-578a-85e8-f1c84291a56b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Delegate zone to Azure DNS",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/d71b0976-d6ff-2148-1c9b-688d38fb808b",
+    "name": "d71b0976-d6ff-2148-1c9b-688d38fb808b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Import and export DNS zones",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/94ad589c-7a0c-1ab8-2e0a-ebebc3637273",
+    "name": "94ad589c-7a0c-1ab8-2e0a-ebebc3637273",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configure and Manage / Protect DNS zones and records",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/aa63792f-920b-9d4c-e949-43148c039ca3",
+    "name": "aa63792f-920b-9d4c-e949-43148c039ca3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS Resolution Issues / Issues related to Azure Firewall DNS Proxy",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/153a8e4c-344b-34c6-ffc7-edc727ed9027",
+    "name": "153a8e4c-344b-34c6-ffc7-edc727ed9027",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS Resolution Issues / Issues related to DNS Resolution performance (latency)",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/e305821a-c606-4383-c295-2d3e13c503b0",
+    "name": "e305821a-c606-4383-c295-2d3e13c503b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS Resolution Issues / Issues resolving Private DNS records",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/140ab32e-9569-6c6c-36d2-71c402e2ea0e",
+    "name": "140ab32e-9569-6c6c-36d2-71c402e2ea0e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS Resolution Issues / Issues resolving Public DNS records",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/42fbdb05-6964-04dd-d9b7-5cd2cd806e2e",
+    "name": "42fbdb05-6964-04dd-d9b7-5cd2cd806e2e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS Resolution Issues / Issues resolving with Azure-provided DNS",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/7acf8545-09cb-7a0e-f5b5-d8dd73497ae7",
+    "name": "7acf8545-09cb-7a0e-f5b5-d8dd73497ae7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS Resolution Issues / Issues resolving with Custom DNS server",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/98d19fd9-a4ba-f133-58ca-b5116bec1481",
+    "name": "98d19fd9-a4ba-f133-58ca-b5116bec1481",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS Resolution Issues / Issues resolving with DNSSEC enabled DNS zone",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/c92894c6-436d-6083-508a-0042d8244e52",
+    "name": "c92894c6-436d-6083-508a-0042d8244e52",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS Resolution Issues / Issues resolving with Private Resolver",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/db98e6c0-f7af-0e64-dd38-f17400d8ebfa",
+    "name": "db98e6c0-f7af-0e64-dd38-f17400d8ebfa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DNS Resolution Issues / Other DNS Resolution Issue",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/c6372f0f-bee5-6ea9-8448-1a4fa406a0f0",
+    "name": "c6372f0f-bee5-6ea9-8448-1a4fa406a0f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Security question regarding subdomain takeover",
+    "id": "/providers/Microsoft.Support/services/f0269138-eb6e-a81a-10e9-17965b5683d4/problemClassifications/a34e33c6-4aa3-e2f5-967c-0c0201e9eb64",
+    "name": "a34e33c6-4aa3-e2f5-967c-0c0201e9eb64",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

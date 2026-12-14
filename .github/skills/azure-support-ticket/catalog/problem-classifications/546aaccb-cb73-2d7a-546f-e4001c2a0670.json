@@ -1,0 +1,38 @@
+[
+  {
+    "displayName": "Issues around ADU deployment / Can't deploy update",
+    "id": "/providers/Microsoft.Support/services/546aaccb-cb73-2d7a-546f-e4001c2a0670/problemClassifications/1090a4f6-cee7-ce52-bc3c-32685f32d0df",
+    "name": "1090a4f6-cee7-ce52-bc3c-32685f32d0df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues around ADU deployment / Health of device during update",
+    "id": "/providers/Microsoft.Support/services/546aaccb-cb73-2d7a-546f-e4001c2a0670/problemClassifications/22375017-c14b-5382-4231-07dd66a7091b",
+    "name": "22375017-c14b-5382-4231-07dd66a7091b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues around grouping of devices or dependencies / Incorrect targeting",
+    "id": "/providers/Microsoft.Support/services/546aaccb-cb73-2d7a-546f-e4001c2a0670/problemClassifications/71743b3b-fe75-623e-5a79-92553bb4fba5",
+    "name": "71743b3b-fe75-623e-5a79-92553bb4fba5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues around importing content or updates / Incorrect authoring manifest",
+    "id": "/providers/Microsoft.Support/services/546aaccb-cb73-2d7a-546f-e4001c2a0670/problemClassifications/0b351ed7-24e9-2142-97a7-670e9d37b569",
+    "name": "0b351ed7-24e9-2142-97a7-670e9d37b569",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues creating ADU resources",
+    "id": "/providers/Microsoft.Support/services/546aaccb-cb73-2d7a-546f-e4001c2a0670/problemClassifications/3233ba5a-2dff-afad-424b-ded7c016a56c",
+    "name": "3233ba5a-2dff-afad-424b-ded7c016a56c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Device Client or Agent",
+    "id": "/providers/Microsoft.Support/services/546aaccb-cb73-2d7a-546f-e4001c2a0670/problemClassifications/e2159cb9-e2b5-1a6b-971a-ae069f0272da",
+    "name": "e2159cb9-e2b5-1a6b-971a-ae069f0272da",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

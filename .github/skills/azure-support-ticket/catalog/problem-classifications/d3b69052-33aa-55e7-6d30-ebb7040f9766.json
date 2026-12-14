@@ -1,0 +1,554 @@
+[
+  {
+    "displayName": "Branch-to-branch Connectivity / ExpressRoute to ExpressRoute",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/f6c9f1e6-05ae-eaa6-4866-b0dc30894491",
+    "name": "f6c9f1e6-05ae-eaa6-4866-b0dc30894491",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-branch Connectivity / ExpressRoute to Network Virtual Appliance",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/d181978c-ee7f-3ac0-2e34-067d74978cee",
+    "name": "d181978c-ee7f-3ac0-2e34-067d74978cee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-branch Connectivity / ExpressRoute to Point-to-Site/User VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/db308161-b41a-c627-aeda-f5a7a813b251",
+    "name": "db308161-b41a-c627-aeda-f5a7a813b251",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-branch Connectivity / ExpressRoute to Site-to-Site VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/e30ee255-bc07-97be-011c-c3fd47cb5d59",
+    "name": "e30ee255-bc07-97be-011c-c3fd47cb5d59",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-branch Connectivity / Point-to-Site VPN to Point-to-Site VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/8e703a02-75b3-56b8-c170-0123bab23a90",
+    "name": "8e703a02-75b3-56b8-c170-0123bab23a90",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-branch Connectivity / Site-to-Site VPN to Network Virtual Appliance",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/ed31da1a-eea4-2ca7-4688-01c1a1f8546c",
+    "name": "ed31da1a-eea4-2ca7-4688-01c1a1f8546c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-branch Connectivity / Site-to-Site VPN to Point-to-Site/User VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/3730d9f5-d047-76cb-3abe-87f5f2be16bb",
+    "name": "3730d9f5-d047-76cb-3abe-87f5f2be16bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-branch Connectivity / Site-to-Site VPN to Site-to-Site VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/da461b18-bfaf-7b63-4680-00698ad117ad",
+    "name": "da461b18-bfaf-7b63-4680-00698ad117ad",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-Internet Connectivity / ExpressRoute to Internet",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/7aa141b5-ed16-a909-7120-a289cbf0ddee",
+    "name": "7aa141b5-ed16-a909-7120-a289cbf0ddee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-Internet Connectivity / Point-to-Site VPN/User VPN to Internet",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/24c5d8fa-15c2-0aae-ab6b-89ad03da40ee",
+    "name": "24c5d8fa-15c2-0aae-ab6b-89ad03da40ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-Internet Connectivity / Site-to-Site VPN to Internet",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/f4c004e8-6e69-412a-b952-64b85c9a88a8",
+    "name": "f4c004e8-6e69-412a-b952-64b85c9a88a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-Virtual Network Connectivity / ExpressRoute to Virtual Network",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/2bdb0882-dd0a-464e-6476-9d433381db71",
+    "name": "2bdb0882-dd0a-464e-6476-9d433381db71",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-Virtual Network Connectivity / Network Virtual Appliance to Virtual Network",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/fa906cda-e74a-d0fc-0544-478fcf104064",
+    "name": "fa906cda-e74a-d0fc-0544-478fcf104064",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-Virtual Network Connectivity / Point-to-Site/User VPN to Virtual Network",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/565df9c8-02b3-66d5-198d-ee40ef8c7541",
+    "name": "565df9c8-02b3-66d5-198d-ee40ef8c7541",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Branch-to-Virtual Network Connectivity / Site-to-Site VPN to Virtual Network",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/ccd50dcc-97d0-1513-5257-fb157df147e9",
+    "name": "ccd50dcc-97d0-1513-5257-fb157df147e9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Access issues to Virtual WAN resources",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/3b4e411e-543d-c472-5609-ad99f2013651",
+    "name": "3b4e411e-543d-c472-5609-ad99f2013651",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Connection Policy - AVNM",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/c4b58634-e752-f111-bec6-70a8a541f152",
+    "name": "c4b58634-e752-f111-bec6-70a8a541f152",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / ExpressRoute Circuit",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/d9ef7a4b-70f9-1d66-e724-611f6bf727b2",
+    "name": "d9ef7a4b-70f9-1d66-e724-611f6bf727b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / ExpressRoute Connection",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/a2001036-6f7e-feca-eb8d-9544c53bf055",
+    "name": "a2001036-6f7e-feca-eb8d-9544c53bf055",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / ExpressRoute Gateway",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/bef02147-46b1-a6c7-1b24-cc4a8c5c617d",
+    "name": "bef02147-46b1-a6c7-1b24-cc4a8c5c617d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Get Effective Routes",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/9107c8c4-8667-9ca5-b5e9-f3f8ebcb2b33",
+    "name": "9107c8c4-8667-9ca5-b5e9-f3f8ebcb2b33",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Getting started",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/f8309527-c003-04f1-b2e0-49e5e7717a42",
+    "name": "f8309527-c003-04f1-b2e0-49e5e7717a42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Route Maps",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/c88b8e42-b693-742c-8dab-0f6140ceb234",
+    "name": "c88b8e42-b693-742c-8dab-0f6140ceb234",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Routing Intent",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/2eaffaa8-9d9b-fb6e-b69a-29324e6b5e5a",
+    "name": "2eaffaa8-9d9b-fb6e-b69a-29324e6b5e5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Site-to-Site VPN Gateway",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/7da1e24c-c73f-5f94-fe1d-fee9704d78b7",
+    "name": "7da1e24c-c73f-5f94-fe1d-fee9704d78b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / User VPN/Point-to-Site VPN Client",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/c5f8cdc1-8d0a-7aab-4f4f-6c7ff97285a8",
+    "name": "c5f8cdc1-8d0a-7aab-4f4f-6c7ff97285a8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / User VPN/Point-to-Site VPN Configuration",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/162cc2ee-ff8c-8db8-88a3-6bd63712296a",
+    "name": "162cc2ee-ff8c-8db8-88a3-6bd63712296a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / User VPN/Point-to-Site VPN Gateway",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/72119508-e7a5-9a2a-f37f-b33dd462ffba",
+    "name": "72119508-e7a5-9a2a-f37f-b33dd462ffba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Virtual Hub Route Table",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/02078f76-fd19-8927-0078-8e1dcd27a689",
+    "name": "02078f76-fd19-8927-0078-8e1dcd27a689",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Virtual Network Connections",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/7b9df5a8-40c5-98bd-31a8-01e836b9100d",
+    "name": "7b9df5a8-40c5-98bd-31a8-01e836b9100d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Virtual WAN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/b0cdc0fd-4bfc-b8dd-0a7e-d6c5b5a2f2b2",
+    "name": "b0cdc0fd-4bfc-b8dd-0a7e-d6c5b5a2f2b2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / Virtual WAN Hub",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/03460bd5-f38e-d015-6b94-2a5998ec08b9",
+    "name": "03460bd5-f38e-d015-6b94-2a5998ec08b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and setup / VPN Site",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/9073bebb-8817-ead1-1e23-3f98e332b6cf",
+    "name": "9073bebb-8817-ead1-1e23-3f98e332b6cf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Migration for Azure Virtual WAN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/9fce0565-284f-2521-c1ac-6c80f954b323",
+    "name": "9fce0565-284f-2521-c1ac-6c80f954b323",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Azure Firewall",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/51d6c7b5-2360-361b-55de-2fa727a5e6fb",
+    "name": "51d6c7b5-2360-361b-55de-2fa727a5e6fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / ExpressRoute",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/a8e0847d-c208-1af5-1da4-c97d0a36da78",
+    "name": "a8e0847d-c208-1af5-1da4-c97d0a36da78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / NVA",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/adbf8a96-4037-0299-4336-8660e1a46763",
+    "name": "adbf8a96-4037-0299-4336-8660e1a46763",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Point-to-Site VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/07321d05-2316-de43-9f89-b02b000288aa",
+    "name": "07321d05-2316-de43-9f89-b02b000288aa",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Site-to-Site VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/be08bbd8-ecac-0d23-30a4-9d64c8c2d115",
+    "name": "be08bbd8-ecac-0d23-30a4-9d64c8c2d115",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring / Virtual Hub",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/31833ee4-c403-ad9f-5650-6458fe8b03eb",
+    "name": "31833ee4-c403-ad9f-5650-6458fe8b03eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / ExpressRoute",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/798d75b4-ed2c-73d7-0077-ee0e3dea893e",
+    "name": "798d75b4-ed2c-73d7-0077-ee0e3dea893e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Firewall",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/cfcd7365-5810-b56d-8ef5-dee50f2d015b",
+    "name": "cfcd7365-5810-b56d-8ef5-dee50f2d015b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Managed NVA",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/2bd80312-7b13-471c-691c-19b69c640d3b",
+    "name": "2bd80312-7b13-471c-691c-19b69c640d3b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Point-to-Site/User VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/15261917-ddd5-6821-3ef6-4fb474cc4b42",
+    "name": "15261917-ddd5-6821-3ef6-4fb474cc4b42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Site-to-Site VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/95a477bb-1df3-b15b-6a83-b4043d701278",
+    "name": "95a477bb-1df3-b15b-6a83-b4043d701278",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance / Virtual Hub",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/757dd407-0c98-c317-136a-bfb476ab7582",
+    "name": "757dd407-0c98-c317-136a-bfb476ab7582",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secured Virtual WAN Hub / Firewall Rules",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/1fe5661a-b634-dda4-f4fc-7111d13482ff",
+    "name": "1fe5661a-b634-dda4-f4fc-7111d13482ff",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secured Virtual WAN Hub / Other",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/cc04d0a6-ecd7-ad68-690f-afebc273e092",
+    "name": "cc04d0a6-ecd7-ad68-690f-afebc273e092",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secured Virtual WAN Hub / Point-to-Site Configuration",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/1e374c36-c233-0235-4e6d-49a959bdc2a6",
+    "name": "1e374c36-c233-0235-4e6d-49a959bdc2a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secured Virtual WAN Hub / Securing Internet Traffic",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/446e8b52-c169-c584-d9aa-b58f7f9d0e5d",
+    "name": "446e8b52-c169-c584-d9aa-b58f7f9d0e5d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Secured Virtual WAN Hub / Securing Virtual Network Traffic",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/f31b7e5f-36e6-13eb-134b-0ab71d3049b7",
+    "name": "f31b7e5f-36e6-13eb-134b-0ab71d3049b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network-to-Internet Connectivity / Virtual Network-to-Internet Connectivity with Azure Firewall",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/1d150d9a-3f5d-4f2a-3a98-f6694d4ecb1a",
+    "name": "1d150d9a-3f5d-4f2a-3a98-f6694d4ecb1a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network-to-Internet Connectivity / Virtual Network-to-Internet Connectivity with Third Party NVA",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/8da71cb8-2419-2565-f442-7468dee56c3c",
+    "name": "8da71cb8-2419-2565-f442-7468dee56c3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network-to-Internet Connectivity / Virtual Network-to-Internet with different configuration",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/c947175e-e6c2-7a82-b70d-da80a469b9e1",
+    "name": "c947175e-e6c2-7a82-b70d-da80a469b9e1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network-to-Internet Connectivity / Virtual Network-to-Internet with Firewall",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/210692e7-4a39-12aa-d0c3-2622228d0480",
+    "name": "210692e7-4a39-12aa-d0c3-2622228d0480",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network-to-Internet Connectivity / Virtual Network-to-Internet with NVA",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/c57a396b-6053-0570-1966-854f9b2640f3",
+    "name": "c57a396b-6053-0570-1966-854f9b2640f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network-to-Internet Connectivity / Virtual Network-to-Internet with SaaS Solution",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/2b19871f-9219-00f8-15fa-ff56eb3becd6",
+    "name": "2b19871f-9219-00f8-15fa-ff56eb3becd6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network-to-Virtual Network Connectivity / Virtual Network-to-Virtual Network Connectivity",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/b66834f1-2e10-d36c-e11d-12a2e682145c",
+    "name": "b66834f1-2e10-d36c-e11d-12a2e682145c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network-to-Virtual Network Connectivity / Virtual Network-to-Virtual Network Connectivity with 3rd Party NVA",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/96416724-c97f-6aab-dece-5c6b45723170",
+    "name": "96416724-c97f-6aab-dece-5c6b45723170",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual Network-to-Virtual Network Connectivity / Virtual Network-to-Virtual Network Connectivity with Azure Firewall",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/973faab9-1e09-da9f-fc85-c34c6cc78338",
+    "name": "973faab9-1e09-da9f-fc85-c34c6cc78338",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN ExpressRoute / Associate ExpressRoute circuit",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/6c495def-76f0-1789-b9f8-6e559b829020",
+    "name": "6c495def-76f0-1789-b9f8-6e559b829020",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN ExpressRoute / Configure Maintenance Window",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/d648d8cb-5ae0-c2c6-6bf6-a914bf23683e",
+    "name": "d648d8cb-5ae0-c2c6-6bf6-a914bf23683e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN ExpressRoute / Other",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/65b33ff3-6417-c47f-2c2c-d172454497e2",
+    "name": "65b33ff3-6417-c47f-2c2c-d172454497e2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Access issues to Virtual WAN resources",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/602ee582-7156-a571-54dc-c1ab83cb973e",
+    "name": "602ee582-7156-a571-54dc-c1ab83cb973e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / BGP",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/4fa32193-86a0-2763-cb8a-70931afb75fd",
+    "name": "4fa32193-86a0-2763-cb8a-70931afb75fd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Configure my on-premises VPN Device",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/a6e2032d-51d9-56bb-35db-b47379b1ea3d",
+    "name": "a6e2032d-51d9-56bb-35db-b47379b1ea3d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Connectivity issues on-premises VPN Device",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/0794f8c3-0be5-641d-1ac3-520afdf4d471",
+    "name": "0794f8c3-0be5-641d-1ac3-520afdf4d471",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Connectivity issues with NVA Internet Inbound",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/0c068d9e-2c78-8f3f-2bb3-d04364f994cb",
+    "name": "0c068d9e-2c78-8f3f-2bb3-d04364f994cb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Create or associate connections from site to hub",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/66131e5f-d634-1dd1-49aa-b02774e67bf2",
+    "name": "66131e5f-d634-1dd1-49aa-b02774e67bf2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Hub NVA Deployment or Creation",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/c5e97817-bbf1-d281-0363-a789f05f9031",
+    "name": "c5e97817-bbf1-d281-0363-a789f05f9031",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Hub NVA Restart",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/72859f62-db44-c1eb-1dd9-c42d76805ada",
+    "name": "72859f62-db44-c1eb-1dd9-c42d76805ada",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / IP configurations on external-public interface",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/7ef422a1-f5e8-0441-b8e2-57e7b81e9356",
+    "name": "7ef422a1-f5e8-0441-b8e2-57e7b81e9356",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / IP configurations on internal-private interface",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/54bbfe02-ed2c-b013-e270-84deae93a6d8",
+    "name": "54bbfe02-ed2c-b013-e270-84deae93a6d8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / NVA is not routing traffic correctly",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/c7fa771d-87e0-1258-c318-7dc5c7ff36b6",
+    "name": "c7fa771d-87e0-1258-c318-7dc5c7ff36b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / NVA Reimage",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/661f4355-ffe7-fc1e-5084-41359aeb3f3c",
+    "name": "661f4355-ffe7-fc1e-5084-41359aeb3f3c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Performance",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/0100ed79-456f-b264-4a05-985ac85ed946",
+    "name": "0100ed79-456f-b264-4a05-985ac85ed946",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Problem associating Public IP to NVA",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/3471faad-4b9e-201b-da70-bca45981a19d",
+    "name": "3471faad-4b9e-201b-da70-bca45981a19d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN Hub with NVA / Problem creating new Inbound Rules for NVA",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/c148d896-4b17-df29-d9db-94c2e6795bde",
+    "name": "c148d896-4b17-df29-d9db-94c2e6795bde",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN User VPN (Point-to-site) / Azure VPN Client for Linux Retirement",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/ceb58634-e752-f111-bec6-70a8a541f152",
+    "name": "ceb58634-e752-f111-bec6-70a8a541f152",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN User VPN (Point-to-site) / Create, edit or delete point-to-site config issues",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/33562e4d-87a5-eac8-49ff-7e1ecc8c1645",
+    "name": "33562e4d-87a5-eac8-49ff-7e1ecc8c1645",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN User VPN (Point-to-site) / Gateway Certificate Rotation",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/d9609abe-f843-f111-88b3-0022482d225f",
+    "name": "d9609abe-f843-f111-88b3-0022482d225f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN User VPN (Point-to-site) / Generate and download profile",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/6efd2d1d-5ac6-c363-f8b4-96c61bf8da38",
+    "name": "6efd2d1d-5ac6-c363-f8b4-96c61bf8da38",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN User VPN (Point-to-site) / Other",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/9a5c8356-1dcf-4e7f-3c77-cee559fae17c",
+    "name": "9a5c8356-1dcf-4e7f-3c77-cee559fae17c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN User VPN (Point-to-site) / Point-to-site client side issues",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/edaa8541-a271-6499-c95e-0c39ce990a80",
+    "name": "edaa8541-a271-6499-c95e-0c39ce990a80",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN VPN / BGP to On Prem for Site-To-Site VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/4a24bcf2-d3ad-4c3f-34e0-71ff05fefa23",
+    "name": "4a24bcf2-d3ad-4c3f-34e0-71ff05fefa23",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN VPN / Configure Maintenance Window",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/45f1c2ba-96bd-f60a-a52a-317b4bddf65f",
+    "name": "45f1c2ba-96bd-f60a-a52a-317b4bddf65f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN VPN / Configure VPN Sites, Connection, and On Prem Devices",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/ce91ad28-c502-542d-f6d0-01a2a4e1d3cc",
+    "name": "ce91ad28-c502-542d-f6d0-01a2a4e1d3cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN VPN / Issues with Download VPN Configuration",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/f6899267-9adb-273a-4caf-74f3cf995f13",
+    "name": "f6899267-9adb-273a-4caf-74f3cf995f13",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN VPN / NAT for Site-to-Site VPN",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/aad03f4a-4127-c486-0757-1799d56bb41e",
+    "name": "aad03f4a-4127-c486-0757-1799d56bb41e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN VPN / Site-to-Site VPN Performance",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/4da74b1d-9d99-1bef-8d0d-6dfbb70a0753",
+    "name": "4da74b1d-9d99-1bef-8d0d-6dfbb70a0753",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN VPN / Site-to-Site VPN Scale Unit Issues",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/5ac306d2-20d3-004c-33e7-e8a65a74b14b",
+    "name": "5ac306d2-20d3-004c-33e7-e8a65a74b14b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Virtual WAN VPN / Site-to-Site VPN to Virtual Network Connectivity",
+    "id": "/providers/Microsoft.Support/services/d3b69052-33aa-55e7-6d30-ebb7040f9766/problemClassifications/5db6cbe4-a281-f599-8706-7315cfef3d83",
+    "name": "5db6cbe4-a281-f599-8706-7315cfef3d83",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

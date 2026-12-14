@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Cosmos DB / Accessing Cosmos DB Analytical Store from Synapse Spark",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/0b8c4e1a-ef42-d764-16d4-575c1b27cf6a",
+    "name": "0b8c4e1a-ef42-d764-16d4-575c1b27cf6a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cosmos DB / Accessing Cosmos DB Analytical Store from Synapse SQL Serverless",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/7e632256-640c-69af-1c54-de66bccea7fb",
+    "name": "7e632256-640c-69af-1c54-de66bccea7fb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cosmos DB / Configuration of Azure Cosmos DB Synapse link",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/269a70b0-c6f1-1c41-ed38-42421fc0c257",
+    "name": "269a70b0-c6f1-1c41-ed38-42421fc0c257",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Cosmos DB / Connectivity to Azure Cosmos DB using Synapse link",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/5a8fecc3-472c-39da-4bf6-7730fbae1eee",
+    "name": "5a8fecc3-472c-39da-4bf6-7730fbae1eee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DataVerse / Reading data exported by DataVerse",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/5357e94a-8c9f-f75d-4bff-b218d34f5126",
+    "name": "5357e94a-8c9f-f75d-4bff-b218d34f5126",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "DataVerse / Setup, Configuration and Exporting data from DataVerse",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/ab758fbc-f5c8-aa1e-fb17-c151fbeee0b7",
+    "name": "ab758fbc-f5c8-aa1e-fb17-c151fbeee0b7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server and Database / Configuration",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/5695d461-820c-c535-dccf-be16f7ac4dd3",
+    "name": "5695d461-820c-c535-dccf-be16f7ac4dd3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server and Database / Connectivity to SQL Database",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/02cf5663-7c19-5116-8188-dd26fc99609b",
+    "name": "02cf5663-7c19-5116-8188-dd26fc99609b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server and Database / Issue not listed",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/6d70a65f-0fd2-47b0-2a20-3d05a6fd55df",
+    "name": "6d70a65f-0fd2-47b0-2a20-3d05a6fd55df",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "SQL Server and Database / Link connection monitoring",
+    "id": "/providers/Microsoft.Support/services/b5fc3c5d-ce14-ef83-5816-89984205d0e5/problemClassifications/d8c1042e-7f64-c1c1-bcd5-6b014fd08995",
+    "name": "d8c1042e-7f64-c1c1-bcd5-6b014fd08995",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

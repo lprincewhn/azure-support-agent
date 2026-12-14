@@ -1,0 +1,50 @@
+[
+  {
+    "displayName": "Client Access Issues",
+    "id": "/providers/Microsoft.Support/services/6b415938-2927-0d9d-6c3c-fbacea64e42d/problemClassifications/745eb9df-78e6-4969-f58e-48af0d9883ed",
+    "name": "745eb9df-78e6-4969-f58e-48af0d9883ed",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration",
+    "id": "/providers/Microsoft.Support/services/6b415938-2927-0d9d-6c3c-fbacea64e42d/problemClassifications/0d42807b-640e-2746-f9d6-bfab436de8ac",
+    "name": "0d42807b-640e-2746-f9d6-bfab436de8ac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Documentation Request",
+    "id": "/providers/Microsoft.Support/services/6b415938-2927-0d9d-6c3c-fbacea64e42d/problemClassifications/152cd7e3-b06a-7d23-63b7-014c7688cec0",
+    "name": "152cd7e3-b06a-7d23-63b7-014c7688cec0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Installation and Setup",
+    "id": "/providers/Microsoft.Support/services/6b415938-2927-0d9d-6c3c-fbacea64e42d/problemClassifications/89a706d2-ce29-3faa-4b4e-698bfdc9350d",
+    "name": "89a706d2-ce29-3faa-4b4e-698bfdc9350d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Maintenance Activity",
+    "id": "/providers/Microsoft.Support/services/6b415938-2927-0d9d-6c3c-fbacea64e42d/problemClassifications/2e087370-29bd-897a-1f6c-cc2874c5960c",
+    "name": "2e087370-29bd-897a-1f6c-cc2874c5960c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My problem is not listed",
+    "id": "/providers/Microsoft.Support/services/6b415938-2927-0d9d-6c3c-fbacea64e42d/problemClassifications/9ea0f279-7be0-e780-f698-8a202475486c",
+    "name": "9ea0f279-7be0-e780-f698-8a202475486c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Networking",
+    "id": "/providers/Microsoft.Support/services/6b415938-2927-0d9d-6c3c-fbacea64e42d/problemClassifications/235dae37-7344-c847-fe34-c371decf9284",
+    "name": "235dae37-7344-c847-fe34-c371decf9284",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance",
+    "id": "/providers/Microsoft.Support/services/6b415938-2927-0d9d-6c3c-fbacea64e42d/problemClassifications/a4de29ba-bb13-3a68-41a6-1629e71e5efd",
+    "name": "a4de29ba-bb13-3a68-41a6-1629e71e5efd",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

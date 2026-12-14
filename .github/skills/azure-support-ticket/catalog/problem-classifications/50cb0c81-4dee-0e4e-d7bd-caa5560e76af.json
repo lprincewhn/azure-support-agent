@@ -1,0 +1,98 @@
+[
+  {
+    "displayName": "General guidance and best practices",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/fee5f1a6-43dd-bd38-cce1-dd735404c80f",
+    "name": "fee5f1a6-43dd-bd38-cce1-dd735404c80f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Azure Monitor Private Link Scope / Issues connecting Application Insights to Private Link Scope",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/4e923c00-cbfb-a2cb-49ad-cf2ab3d248eb",
+    "name": "4e923c00-cbfb-a2cb-49ad-cf2ab3d248eb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with Azure Monitor Private Link Scope / Issues connecting Log Analytics workspace to Private Link Scope",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/66056684-9d8b-4dbc-e230-4406b1318e94",
+    "name": "66056684-9d8b-4dbc-e230-4406b1318e94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with connectivity and DNS configuration",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/6503bf00-bff1-7033-d821-4de5105daa20",
+    "name": "6503bf00-bff1-7033-d821-4de5105daa20",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Issues with deleting Private Link",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/53c9538c-bbff-427a-a7ae-c50dcc75af77",
+    "name": "53c9538c-bbff-427a-a7ae-c50dcc75af77",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Endpoints / Configure, Set up, or Manage",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/478d9450-82b7-c71a-5ca1-623ba28a5550",
+    "name": "478d9450-82b7-c71a-5ca1-623ba28a5550",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Endpoints / Limits",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/f7140a35-8c06-ebc5-d283-18786aa2bd53",
+    "name": "f7140a35-8c06-ebc5-d283-18786aa2bd53",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Endpoints / Security Configuration (NSGs, ASGs)",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/d44c1c68-c5dd-93d3-f3ed-80de7de84dda",
+    "name": "d44c1c68-c5dd-93d3-f3ed-80de7de84dda",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link Service / Configure Direct Connect",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/f34e7055-f939-90a4-610b-55cc2fdc0017",
+    "name": "f34e7055-f939-90a4-610b-55cc2fdc0017",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link Service / Configure, Set up, or Manage",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/a28bc3fa-289c-52af-c572-a6d3fadde3b6",
+    "name": "a28bc3fa-289c-52af-c572-a6d3fadde3b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link Service / Limits",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/3dacdc16-8656-35c2-8314-5cd85f4a5db7",
+    "name": "3dacdc16-8656-35c2-8314-5cd85f4a5db7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Private Link Service / Performance or Latency",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/98c7ad8d-6b9e-3236-05f1-339f75ea8ba9",
+    "name": "98c7ad8d-6b9e-3236-05f1-339f75ea8ba9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Endpoint / Configure or Manage",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/6b121adf-bf52-f111-bec6-000d3a54b243",
+    "name": "6b121adf-bf52-f111-bec6-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Endpoint / Connectivity",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/6e121adf-bf52-f111-bec6-000d3a54b243",
+    "name": "6e121adf-bf52-f111-bec6-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Endpoint / Issues with Network Identifier",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/74121adf-bf52-f111-bec6-000d3a54b243",
+    "name": "74121adf-bf52-f111-bec6-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Service Endpoint / Limits",
+    "id": "/providers/Microsoft.Support/services/50cb0c81-4dee-0e4e-d7bd-caa5560e76af/problemClassifications/71121adf-bf52-f111-bec6-000d3a54b243",
+    "name": "71121adf-bf52-f111-bec6-000d3a54b243",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

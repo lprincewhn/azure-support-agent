@@ -1,0 +1,440 @@
+[
+  {
+    "displayName": "Administrative units / Administrative unit role assignment",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/1b601c88-e402-7e36-f206-1369fe6f7116",
+    "name": "1b601c88-e402-7e36-f206-1369fe6f7116",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administrative units / Dynamic administrative unit memberships",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/64e9ccfb-e155-3e7c-2bf4-231caaf21d22",
+    "name": "64e9ccfb-e155-3e7c-2bf4-231caaf21d22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Administrative units / Other administrative unit membership problems",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/3b90e6ee-2398-2f68-6e39-94c24b4e4694",
+    "name": "3b90e6ee-2398-2f68-6e39-94c24b4e4694",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure AD rebrand advisory",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/ee158dcf-4192-90f1-b89e-22913cda2477",
+    "name": "ee158dcf-4192-90f1-b89e-22913cda2477",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Recovery / Backups",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/c34b2471-6521-f111-8341-0022482d225f",
+    "name": "c34b2471-6521-f111-8341-0022482d225f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Recovery / Difference Reports",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/c64b2471-6521-f111-8341-0022482d225f",
+    "name": "c64b2471-6521-f111-8341-0022482d225f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Backup and Recovery / Recovery",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/c94b2471-6521-f111-8341-0022482d225f",
+    "name": "c94b2471-6521-f111-8341-0022482d225f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business to Business (B2B) Guest Users / Can't invite an external user",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/cc084aa5-57bb-1def-943a-ca12f47db4d3",
+    "name": "cc084aa5-57bb-1def-943a-ca12f47db4d3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business to Business (B2B) Guest Users / Cross Tenant Access Settings",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/b69b9d81-5b21-70a4-cf32-8649695d64bb",
+    "name": "b69b9d81-5b21-70a4-cf32-8649695d64bb",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business to Business (B2B) Guest Users / Guest attributes and groups",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/03ec3d5b-eebb-1fe1-1e3a-55640e7738b9",
+    "name": "03ec3d5b-eebb-1fe1-1e3a-55640e7738b9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business to Business (B2B) Guest Users / Guest collaboration and access settings",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/816e0613-b54b-e699-236a-2baf77abde98",
+    "name": "816e0613-b54b-e699-236a-2baf77abde98",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business to Business (B2B) Guest Users / Guest redemption, sign in or Identity Provider",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/ada639af-564c-4caf-c009-c08132b35074",
+    "name": "ada639af-564c-4caf-c009-c08132b35074",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business to Business (B2B) Guest Users / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/1af34bd1-2783-e991-092e-1c0e990ee273",
+    "name": "1af34bd1-2783-e991-092e-1c0e990ee273",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Business to Business (B2B) Guest Users / User flow setup",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/00486022-779c-6d91-ee21-95fe6eec1a69",
+    "name": "00486022-779c-6d91-ee21-95fe6eec1a69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Access Issues on Joined or Registered devices",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/c10b51f6-f850-0c86-05fa-c2b1ae36c358",
+    "name": "c10b51f6-f850-0c86-05fa-c2b1ae36c358",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Apple Devices - SSO Extension (iOS/macOS)",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/477cae34-4fbc-a2b9-12d6-d38431cf0c94",
+    "name": "477cae34-4fbc-a2b9-12d6-d38431cf0c94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Configuring Azure AD registered devices",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/c50158a3-081b-3223-ddfa-d63f5984996a",
+    "name": "c50158a3-081b-3223-ddfa-d63f5984996a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Configuring Windows Azure AD join",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/3bfc5e03-e3ed-0bd1-b9d4-b891eca183a6",
+    "name": "3bfc5e03-e3ed-0bd1-b9d4-b891eca183a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Configuring Windows Hybrid Azure AD join",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/7c36395c-6f01-6765-c617-6d27cc902044",
+    "name": "7c36395c-6f01-6765-c617-6d27cc902044",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Devices in pending state",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/cab93cd0-0a12-04a3-25db-e2256ae96c2c",
+    "name": "cab93cd0-0a12-04a3-25db-e2256ae96c2c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/e32ce829-3eff-167b-16dc-001fb111cce0",
+    "name": "e32ce829-3eff-167b-16dc-001fb111cce0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Managing device identities",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/fc897a1c-c7d3-11d8-f69c-0ab4f1dc69ca",
+    "name": "fc897a1c-c7d3-11d8-f69c-0ab4f1dc69ca",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Devices / Windows Local Administrator Policy in Azure AD",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/d63cb825-3793-1600-b5d4-62213a1994b0",
+    "name": "d63cb825-3793-1600-b5d4-62213a1994b0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Directory Management / Blocked Tenant (AADSTS5000224)",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/3fe6e977-8b28-f111-8341-000d3a1f0cba",
+    "name": "3fe6e977-8b28-f111-8341-000d3a1f0cba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Directory Management / Company Branding",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/cbe2e7ad-2694-56bb-16f7-b921907f1cfc",
+    "name": "cbe2e7ad-2694-56bb-16f7-b921907f1cfc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Directory Management / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/a19d9745-4ec4-1ded-ad52-9dbd51832108",
+    "name": "a19d9745-4ec4-1ded-ad52-9dbd51832108",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Directory Management / Lifecycle Tenant (AADSTS5000225)",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/5ea8d13b-a24d-7e2a-e4c8-9297d0fcbe8d",
+    "name": "5ea8d13b-a24d-7e2a-e4c8-9297d0fcbe8d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Directory Management / Microsoft Entra ID Free Subscription",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/34496044-9c07-a71c-c3ce-6450dc57f5ea",
+    "name": "34496044-9c07-a71c-c3ce-6450dc57f5ea",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Directory Management / Problem removing applications",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/b193abda-3c53-d80b-590c-1874cfe4c9f3",
+    "name": "b193abda-3c53-d80b-590c-1874cfe4c9f3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Directory Management / Problem removing subscriptions",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/3805c1db-1838-344b-df74-9ed8b1341771",
+    "name": "3805c1db-1838-344b-df74-9ed8b1341771",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Directory Management / Problems deleting a directory",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/0a16dfec-35c9-9738-73a6-86748bb0a25f",
+    "name": "0a16dfec-35c9-9738-73a6-86748bb0a25f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Directory Management / Quota Increase",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/9823cdf2-fb59-c3a3-3ae6-8524f7d0a5bc",
+    "name": "9823cdf2-fb59-c3a3-3ae6-8524f7d0a5bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Domain Names / Deleting a domain name",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/44c65d86-503c-2592-4a01-d8a04e7fe812",
+    "name": "44c65d86-503c-2592-4a01-d8a04e7fe812",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Domain Names / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/04e59edc-d385-34b9-14bf-026ab613e2cc",
+    "name": "04e59edc-d385-34b9-14bf-026ab613e2cc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Domain Names / Problem with an email-verified domain name",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/89561a5b-e1d6-f4d1-f93d-d288b77d0515",
+    "name": "89561a5b-e1d6-f4d1-f93d-d288b77d0515",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Domain Names / Verifying a domain name",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/7e473adf-17e6-3d40-8950-84108dfbf1b6",
+    "name": "7e473adf-17e6-3d40-8950-84108dfbf1b6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Groups / Creating a group",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/f08a935d-2747-e63b-c4c8-600ca5d21208",
+    "name": "f08a935d-2747-e63b-c4c8-600ca5d21208",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Groups / Deleting a group",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/7ec4b54c-39fd-81ab-854c-a9a8ceb1192e",
+    "name": "7ec4b54c-39fd-81ab-854c-a9a8ceb1192e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Groups / Dynamic group memberships",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/c5e48ef4-fb35-c254-7ef3-d0e1ac34992c",
+    "name": "c5e48ef4-fb35-c254-7ef3-d0e1ac34992c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Groups / Group expiration",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/345ed23d-a616-9375-cedd-b3ed6fa1ac48",
+    "name": "345ed23d-a616-9375-cedd-b3ed6fa1ac48",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Groups / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/bf5696c0-ce93-bb5b-e519-23c7931eeaf0",
+    "name": "bf5696c0-ce93-bb5b-e519-23c7931eeaf0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Groups / Other group membership problems",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/a57f8fec-3e5c-5b5f-370d-df3fe45b482c",
+    "name": "a57f8fec-3e5c-5b5f-370d-df3fe45b482c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Groups / Self-service group management",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/8ab73704-5653-586f-b652-39fd4da7a18d",
+    "name": "8ab73704-5653-586f-b652-39fd4da7a18d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Groups / Synchronizing a group between on-premises and the cloud",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/8315793d-17ec-6244-38e8-50e5359c7f7d",
+    "name": "8315793d-17ec-6244-38e8-50e5359c7f7d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Licensing / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/30f6c8c4-2f51-f64c-0a62-9039c79a6ef0",
+    "name": "30f6c8c4-2f51-f64c-0a62-9039c79a6ef0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Roles and Administrators / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/43693a4b-1106-500b-088f-368b06f0070e",
+    "name": "43693a4b-1106-500b-088f-368b06f0070e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Roles and Administrators / Previous global administrator left the organization",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/20e398de-3b94-b633-2156-06d68258d3b1",
+    "name": "20e398de-3b94-b633-2156-06d68258d3b1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Roles and Administrators / Problem deciding which Azure AD role to assign",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/4210b857-6df8-5b15-1067-3d9d434b8102",
+    "name": "4210b857-6df8-5b15-1067-3d9d434b8102",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Roles and Administrators / Problem identifying global administrator",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/43b6d495-7c03-1126-3a60-73412eba87bc",
+    "name": "43b6d495-7c03-1126-3a60-73412eba87bc",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Roles and Administrators / Problem with assigning group to an Azure AD Role",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/87812e3a-33a4-56c7-ae6d-452d283696c9",
+    "name": "87812e3a-33a4-56c7-ae6d-452d283696c9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Microsoft Entra Roles and Administrators / Problems with custom roles",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/40e8a6ce-cbbc-d507-c05f-a59cee3173d7",
+    "name": "40e8a6ce-cbbc-d507-c05f-a59cee3173d7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "MSOnline and AzureAD PowerShell Deprecation",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/1cf20c37-b36a-b2d2-14e2-d34b676d8724",
+    "name": "1cf20c37-b36a-b2d2-14e2-d34b676d8724",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Staff / Other questions",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/dbd9dd8d-1ae2-cfe4-bda7-4bbe57a8ac2d",
+    "name": "dbd9dd8d-1ae2-cfe4-bda7-4bbe57a8ac2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Staff / Problems accessing",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/3156d194-4a7f-62a4-0ede-163335cae5a6",
+    "name": "3156d194-4a7f-62a4-0ede-163335cae5a6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Staff / Problems applying conditional access",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/dfe1cb4a-8342-42fe-8516-337a141de661",
+    "name": "dfe1cb4a-8342-42fe-8516-337a141de661",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Staff / Problems enabling",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/aa96a59c-5cfd-8c85-607e-a7763b5222c6",
+    "name": "aa96a59c-5cfd-8c85-607e-a7763b5222c6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Staff / Problems managing a phone number",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/a6ad3665-226c-6f7e-f988-78ff30107e36",
+    "name": "a6ad3665-226c-6f7e-f988-78ff30107e36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Staff / Problems managing a user's password",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/11304534-8fd6-77b4-dc9b-8868a53226f9",
+    "name": "11304534-8fd6-77b4-dc9b-8868a53226f9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Staff / Problems using search",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/46898d6c-1ee5-da44-960e-83f75320b345",
+    "name": "46898d6c-1ee5-da44-960e-83f75320b345",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "My Staff / Problems with locations",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/c3a3d6e9-9ee6-7a79-7dc3-ec9d84fae981",
+    "name": "c3a3d6e9-9ee6-7a79-7dc3-ec9d84fae981",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "PRISM (track only)",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/da96b4db-ed4a-f111-bec6-0022482a9710",
+    "name": "da96b4db-ed4a-f111-bec6-0022482a9710",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role Based Access Control (RBAC) for Azure Resources (IAM) / Issues with Azure Copilot",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/6627356a-28de-451f-b80c-82d43f636d42",
+    "name": "6627356a-28de-451f-b80c-82d43f636d42",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role Based Access Control (RBAC) for Azure Resources (IAM) / Issues with service admins or co-admins",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/7d97452f-6b8d-0c11-a7d8-d6c6e8d5057f",
+    "name": "7d97452f-6b8d-0c11-a7d8-d6c6e8d5057f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role Based Access Control (RBAC) for Azure Resources (IAM) / Problems with custom roles",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/1c90040a-90b2-3e96-3028-b0d24d9f4fd4",
+    "name": "1c90040a-90b2-3e96-3028-b0d24d9f4fd4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role Based Access Control (RBAC) for Azure Resources (IAM) / Problems with Privileged Identity Management (PIM)",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/64a259ea-c943-ced8-a57f-4d8266ac8a99",
+    "name": "64a259ea-c943-ced8-a57f-4d8266ac8a99",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role Based Access Control (RBAC) for Azure Resources (IAM) / Problems with RBAC role assignments",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/773c57a1-085a-b5a8-b43f-ffc3c7bcffb3",
+    "name": "773c57a1-085a-b5a8-b43f-ffc3c7bcffb3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Role Based Access Control (RBAC) for Azure Resources (IAM) / Recover RBAC when subscriptions are moved across tenants",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/de02e621-d0d8-b6f8-af2e-2c74cef02e78",
+    "name": "de02e621-d0d8-b6f8-af2e-2c74cef02e78",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Users / Creating a new user",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/8f5aa2d5-f30e-a00e-6cb2-e8ee2f9d23f2",
+    "name": "8f5aa2d5-f30e-a00e-6cb2-e8ee2f9d23f2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Users / Deleting a user or restoring a deleted user",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/b21087e1-a877-779d-8af6-049f5113325d",
+    "name": "b21087e1-a877-779d-8af6-049f5113325d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Users / Entra ID Account Recovery",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/507bb299-e4b8-f011-bbd3-6045bdef3e02",
+    "name": "507bb299-e4b8-f011-bbd3-6045bdef3e02",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Users / Issues with Copilot",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/c48f6035-a0ab-1982-cf9b-386af9499386",
+    "name": "c48f6035-a0ab-1982-cf9b-386af9499386",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Users / Other issues related with user management",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/44c9507c-f7f7-48d9-c1c8-38cba9ca683c",
+    "name": "44c9507c-f7f7-48d9-c1c8-38cba9ca683c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Users / Update an existing user",
+    "id": "/providers/Microsoft.Support/services/3a36c1ba-f910-91c3-9f17-075d63c9488a/problemClassifications/d8e9293b-8554-7615-dcdf-ccbbb19eaf8f",
+    "name": "d8e9293b-8554-7615-dcdf-ccbbb19eaf8f",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

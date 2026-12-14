@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Configuration and Setup / Deleting a Cloud HSM",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/6a5ac6f0-8ce4-cb09-d769-b3367d6f6588",
+    "name": "6a5ac6f0-8ce4-cb09-d769-b3367d6f6588",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Issues provisioning a Cloud HSM",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/797f1bc5-0dbd-9a6d-a768-799501a84d9d",
+    "name": "797f1bc5-0dbd-9a6d-a768-799501a84d9d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Creating and Managing a Cloud HSM / Issues Managing a Cloud HSM",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/1d4ac477-d825-1107-e92e-5f45206102b8",
+    "name": "1d4ac477-d825-1107-e92e-5f45206102b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Frequently Asked Questions",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/ef23dbea-cda5-a6d8-4f5d-8d910a293da4",
+    "name": "ef23dbea-cda5-a6d8-4f5d-8d910a293da4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Cloud HSM with Applications / Configuring ADCS Integration",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/1eac2a6f-db3f-bf47-5e9b-7e56e13fa90e",
+    "name": "1eac2a6f-db3f-bf47-5e9b-7e56e13fa90e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Cloud HSM with Applications / Configuring MSSQL TDE Integration",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/9ed6c147-b038-4173-f316-fa09c84952b3",
+    "name": "9ed6c147-b038-4173-f316-fa09c84952b3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Cloud HSM with Applications / Configuring Oracle TDE Integration",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/9b848a6c-cdec-e511-2f0c-4d984b1b367e",
+    "name": "9b848a6c-cdec-e511-2f0c-4d984b1b367e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Cloud HSM with Applications / JCE",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/99b276ce-6e68-51d4-4b12-6b83aa21d526",
+    "name": "99b276ce-6e68-51d4-4b12-6b83aa21d526",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Cloud HSM with Applications / OpenSSL",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/829521cd-4fa2-429c-1c3d-1f753e4ff196",
+    "name": "829521cd-4fa2-429c-1c3d-1f753e4ff196",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Using Cloud HSM with Applications / PKCS 11",
+    "id": "/providers/Microsoft.Support/services/9025e46c-8ba1-d6c7-9895-a93a820a3e9f/problemClassifications/f027fcd7-f460-3c96-2f36-df2976ac071c",
+    "name": "f027fcd7-f460-3c96-2f36-df2976ac071c",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

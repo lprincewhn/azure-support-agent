@@ -1,0 +1,254 @@
+[
+  {
+    "displayName": "Azure Services Integration / Integration with App Services (Web Apps, Function Apps)",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/c5f943fc-f76d-f588-4c0e-c7e40c10a77b",
+    "name": "c5f943fc-f76d-f588-4c0e-c7e40c10a77b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Services Integration / Integration with ARM Templates",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/e837ae8d-73fe-afdb-66cc-8b485af9cc91",
+    "name": "e837ae8d-73fe-afdb-66cc-8b485af9cc91",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Services Integration / Integration with Azure DevOps",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/f6c7bab1-cffc-9d53-d082-edd6e7713602",
+    "name": "f6c7bab1-cffc-9d53-d082-edd6e7713602",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Services Integration / Integration with Azure Kubernetes Service (AKS)",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/5e1eff4f-d6bf-dcdf-39fb-992d04eac676",
+    "name": "5e1eff4f-d6bf-dcdf-39fb-992d04eac676",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Services Integration / Integration with Azure SQL DB",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/d2eae441-2938-3691-8af0-d2a4aee6a8c1",
+    "name": "d2eae441-2938-3691-8af0-d2a4aee6a8c1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Services Integration / Integration with Data Factory",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/5ebdb448-3d5a-3d73-259a-c0b310a3447c",
+    "name": "5ebdb448-3d5a-3d73-259a-c0b310a3447c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Services Integration / Integration with SQL Server on Azure VM",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/eadbc728-a432-31f2-fb07-eb8b55fb061d",
+    "name": "eadbc728-a432-31f2-fb07-eb8b55fb061d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Azure Services Integration / Integration with Visual Studio",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/3d1ec42b-a8b4-1ee9-0426-c556a4341df5",
+    "name": "3d1ec42b-a8b4-1ee9-0426-c556a4341df5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Applications Integration / Application cannot obtain or use key, secret or certificate",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/20151f2b-54e2-9064-c15a-52f7370edfb1",
+    "name": "20151f2b-54e2-9064-c15a-52f7370edfb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Applications Integration / Azure KeyVault SDKs",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/01a2a265-c50a-b665-a065-c4afc3df4a5a",
+    "name": "01a2a265-c50a-b665-a065-c4afc3df4a5a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Custom Applications Integration / Configuring applications to use secrets",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/9e26a269-4a5a-5a9d-ed9a-70d172b0d43d",
+    "name": "9e26a269-4a5a-5a9d-ed9a-70d172b0d43d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Key Vault Administration / Azure Policy for key vault",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/6eb2834d-24b6-b275-ac68-685d5cf2962b",
+    "name": "6eb2834d-24b6-b275-ac68-685d5cf2962b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Key Vault Administration / Creating and Managing Key Vault",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/a02ffa44-f2f2-ef97-cfc9-223eadd83698",
+    "name": "a02ffa44-f2f2-ef97-cfc9-223eadd83698",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Key Vault Administration / Key Vault Disaster Recovery (Availability and Redundancy)",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/df73f4f2-8720-ffb8-6c2d-9703363d4a4b",
+    "name": "df73f4f2-8720-ffb8-6c2d-9703363d4a4b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Key Vault Administration / Key vault Monitoring (Logging, Metrics , alerts, Event Grid notifications )",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/45228519-63b6-aefe-c781-80ba93665093",
+    "name": "45228519-63b6-aefe-c781-80ba93665093",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Key Vault Administration / Key Vault Recovery (Soft Delete & Purge Protection)",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/c58cea10-157b-3ef7-e26f-ab8c641b7b65",
+    "name": "c58cea10-157b-3ef7-e26f-ab8c641b7b65",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Key Vault Administration / Moving a Key Vault",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/73189f02-5882-337a-e08a-302d711d9e0a",
+    "name": "73189f02-5882-337a-e08a-302d711d9e0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Key Vault Administration / Service Limits and Latency (Throttling, SLAs)",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/9f847f79-c702-fdc8-3588-27bc228028b8",
+    "name": "9f847f79-c702-fdc8-3588-27bc228028b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managed HSM",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/5b26675b-36c0-ec3f-c21e-e0462f5f28ec",
+    "name": "5b26675b-36c0-ec3f-c21e-e0462f5f28ec",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Access and Networking configuration / Authenticating to Azure Key Vault",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/7e6aa0ed-0ce8-988d-bf16-317ff5bb30af",
+    "name": "7e6aa0ed-0ce8-988d-bf16-317ff5bb30af",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Access and Networking configuration / Configure Network Security Perimeter",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/3a329e6a-70bf-6d42-b829-728105063fb1",
+    "name": "3a329e6a-70bf-6d42-b829-728105063fb1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Access and Networking configuration / Configure Private Link Connection",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/71fbae25-f818-0ad0-9dff-4267aab35031",
+    "name": "71fbae25-f818-0ad0-9dff-4267aab35031",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Access and Networking configuration / Key Vault Access Policies, Security Groups and RBAC",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/6bd4c475-4a4d-bad4-9523-f16c6f9feda6",
+    "name": "6bd4c475-4a4d-bad4-9523-f16c6f9feda6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Access and Networking configuration / Key Vault Firewall",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/c41a63c0-96b0-679d-7ba6-0fcd6de40839",
+    "name": "c41a63c0-96b0-679d-7ba6-0fcd6de40839",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Access and Networking configuration / Troubleshoot Access to Key Vault",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/e67b72ab-c6f9-bed4-b57e-2ef1033516e0",
+    "name": "e67b72ab-c6f9-bed4-b57e-2ef1033516e0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Access and Networking configuration / Unusual activity related Azure alert",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/d4cd7634-af53-a159-394c-3c0ce28bae07",
+    "name": "d4cd7634-af53-a159-394c-3c0ce28bae07",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Certificates / App Service Certificate",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/305708fc-6f45-65da-3ece-3f8b33fe05dd",
+    "name": "305708fc-6f45-65da-3ece-3f8b33fe05dd",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Certificates / Azure Key Vault Certificate Notification",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/ca7383f8-576d-9394-56ad-6e2e88ad664a",
+    "name": "ca7383f8-576d-9394-56ad-6e2e88ad664a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Certificates / Azure Key Vault VM Extension",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/f06eea61-9862-e45e-dd27-ac20f101176b",
+    "name": "f06eea61-9862-e45e-dd27-ac20f101176b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Certificates / Creating a certificate",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/a4a4a251-e238-7f62-0f64-b8542fae12f0",
+    "name": "a4a4a251-e238-7f62-0f64-b8542fae12f0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Certificates / Downloading a certificate",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/5149d3e9-6097-bc64-3746-8495ccee7a76",
+    "name": "5149d3e9-6097-bc64-3746-8495ccee7a76",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Certificates / Importing a certificate",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/b477811e-451e-5943-b225-0af18b1c18fe",
+    "name": "b477811e-451e-5943-b225-0af18b1c18fe",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Certificates / Integrating with Partner Certificate Authorities",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/2e7b054d-d4c6-2a14-bac9-919ffb19a6c5",
+    "name": "2e7b054d-d4c6-2a14-bac9-919ffb19a6c5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Certificates / Renew Certificate",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/c7bf8b26-c208-2d9c-439e-d88a0fec7516",
+    "name": "c7bf8b26-c208-2d9c-439e-d88a0fec7516",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Keys / Azure Disk Encryption with Key Vault",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/befd90e1-f46f-0410-0ae2-48fbbd1c6b5c",
+    "name": "befd90e1-f46f-0410-0ae2-48fbbd1c6b5c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Keys / Azure storage encryption (CMK)",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/e14d73d4-8783-99bd-ec31-e5b3d7191ca7",
+    "name": "e14d73d4-8783-99bd-ec31-e5b3d7191ca7",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Keys / Generate and transfer HSM-protected keys (BYOK)",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/883a8b09-4255-4bc2-421d-c89bb0129de3",
+    "name": "883a8b09-4255-4bc2-421d-c89bb0129de3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Keys / Importing existing keys to Key Vault from supported file",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/4e68e03a-e983-cd28-7840-e2dc5c710235",
+    "name": "4e68e03a-e983-cd28-7840-e2dc5c710235",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Secrets / Creating a secret",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/8dd4e55c-7217-d718-dd9e-8dff146dedd9",
+    "name": "8dd4e55c-7217-d718-dd9e-8dff146dedd9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Secrets / Managed storage account keys",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/2abb7bf8-e50d-f4d3-a810-8eeb05231f82",
+    "name": "2abb7bf8-e50d-f4d3-a810-8eeb05231f82",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Secrets / Unable to delete a secret",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/715c9793-b31c-14a0-1a1c-0ef014944a2b",
+    "name": "715c9793-b31c-14a0-1a1c-0ef014944a2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Managing Secrets / Unable to retrieve a secret",
+    "id": "/providers/Microsoft.Support/services/0283d26b-bad8-f0e2-37f4-86dc0328c710/problemClassifications/21b85356-5cbf-5204-c2e1-dea650a3e613",
+    "name": "21b85356-5cbf-5204-c2e1-dea650a3e613",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

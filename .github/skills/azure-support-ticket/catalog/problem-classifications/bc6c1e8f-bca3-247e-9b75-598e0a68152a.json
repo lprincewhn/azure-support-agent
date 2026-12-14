@@ -1,0 +1,128 @@
+[
+  {
+    "displayName": "Configuration and Setup / Create Network Security Perimeter Access Rules",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/4f5f757c-4e1f-ef35-fc85-21a16558bb40",
+    "name": "4f5f757c-4e1f-ef35-fc85-21a16558bb40",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Create Network Security Perimeter or Network Security Perimeter Profile",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/6ba9ddb3-e09f-2453-b81b-56b8539ce03d",
+    "name": "6ba9ddb3-e09f-2453-b81b-56b8539ce03d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Creating Network Security Perimeter with Azure PaaS Resource",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/99bbabe9-b98c-b3cf-6963-54cbabf0e696",
+    "name": "99bbabe9-b98c-b3cf-6963-54cbabf0e696",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Deleting Network Security Perimeter",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/263280af-2c3a-45d2-83a7-29d6926b6b92",
+    "name": "263280af-2c3a-45d2-83a7-29d6926b6b92",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Deleting Network Security Perimeter Association",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/bd2ba3fe-6a6f-d053-d3ab-c6d458600ce6",
+    "name": "bd2ba3fe-6a6f-d053-d3ab-c6d458600ce6",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Provisioning State of Network Security Perimeter Association stuck in non-Succeeded State",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/a83ca7df-1de9-9abd-d0da-0fa26808e52d",
+    "name": "a83ca7df-1de9-9abd-d0da-0fa26808e52d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Configuration and Setup / Unable to see list of resources to associate",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/0366f969-4a5d-7f60-f842-3b94cf41ba19",
+    "name": "0366f969-4a5d-7f60-f842-3b94cf41ba19",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Azure PaaS Communication / Intra-Perimeter",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/7c6af211-0503-046e-5d63-20e76cea1da5",
+    "name": "7c6af211-0503-046e-5d63-20e76cea1da5",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Azure PaaS Communication / Private Link",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/a24e428e-ddcf-eed1-2d94-d5635afe9878",
+    "name": "a24e428e-ddcf-eed1-2d94-d5635afe9878",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Azure PaaS Communication / Public Traffic Inbound",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/e5f0d035-6eef-ea8b-8a0b-e58c925ea173",
+    "name": "e5f0d035-6eef-ea8b-8a0b-e58c925ea173",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Azure PaaS Communication / Public Traffic Outbound",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/8f5b8311-04cf-9477-4993-45b032619a19",
+    "name": "8f5b8311-04cf-9477-4993-45b032619a19",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connectivity: Azure PaaS Communication / Vnet Service Endpoints",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/908ce675-9d44-f8bf-30a0-82d0e6371bd2",
+    "name": "908ce675-9d44-f8bf-30a0-82d0e6371bd2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic Logs / Unable to Associate Log Analytics Workspace",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/d721d5c3-2665-2f64-6a9e-e47a5ad60074",
+    "name": "d721d5c3-2665-2f64-6a9e-e47a5ad60074",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic Logs / Unable to create diagnostic settings",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/235fdd6a-fb4a-7f15-dd2f-a198b376dfe4",
+    "name": "235fdd6a-fb4a-7f15-dd2f-a198b376dfe4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic Logs / Unable to see diagnostic logs",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/bcfda6ca-b2a9-9b3a-8760-cd207286a6a9",
+    "name": "bcfda6ca-b2a9-9b3a-8760-cd207286a6a9",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Diagnostic Logs / Unable to see PaaS resource diagnostic logs",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/999ac87b-94fd-5ea2-5ad0-fee07e0a2386",
+    "name": "999ac87b-94fd-5ea2-5ad0-fee07e0a2386",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Effective Configuration / Latest changes not visible in Effective Configuration",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/64c2c7f4-66a2-37bb-a399-eeb3c04e61ee",
+    "name": "64c2c7f4-66a2-37bb-a399-eeb3c04e61ee",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Effective Configuration / Stale Azure PaaS Resource seen for Deleted Network Security Perimeter Association",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/27d37ebb-1a11-7102-43b5-6a533f4c274d",
+    "name": "27d37ebb-1a11-7102-43b5-6a533f4c274d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Network Security Perimeter present in both subscriptions (or resource groups) after Move Operation",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/7047f120-e2f9-11f9-8fe0-6187713aba9f",
+    "name": "7047f120-e2f9-11f9-8fe0-6187713aba9f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Quota limit of 200 for Network Security Perimeter Access Rules",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/3091ef9a-1692-f1d7-62bf-7755816187c2",
+    "name": "3091ef9a-1692-f1d7-62bf-7755816187c2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Others / Unable to move network security perimeter resource",
+    "id": "/providers/Microsoft.Support/services/bc6c1e8f-bca3-247e-9b75-598e0a68152a/problemClassifications/c30f3651-44d1-fa00-751e-6f82541e5cbb",
+    "name": "c30f3651-44d1-fa00-751e-6f82541e5cbb",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

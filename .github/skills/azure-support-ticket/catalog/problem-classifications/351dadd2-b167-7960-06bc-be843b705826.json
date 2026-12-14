@@ -1,0 +1,62 @@
+[
+  {
+    "displayName": "Errors and Issues / ARM API or Template",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/0db2fd74-5eaa-79ef-48b2-02a15f263c04",
+    "name": "0db2fd74-5eaa-79ef-48b2-02a15f263c04",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / Authorization and Authentication",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/813f5abb-d64b-b5f9-f717-c120f4ce6771",
+    "name": "813f5abb-d64b-b5f9-f717-c120f4ce6771",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / Connectivity",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/e5e76ee6-6234-1654-14bd-b406aba98c8f",
+    "name": "e5e76ee6-6234-1654-14bd-b406aba98c8f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / Endpoint not found",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/7d52cbb8-de67-6f7a-cb21-37efde3d5e22",
+    "name": "7d52cbb8-de67-6f7a-cb21-37efde3d5e22",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / Internal Server Error",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/f8721425-ef11-2b8a-f559-0e137fd0fc2b",
+    "name": "f8721425-ef11-2b8a-f559-0e137fd0fc2b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / Not listed above",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/07ad4677-96ec-126e-130f-cf6c1867c943",
+    "name": "07ad4677-96ec-126e-130f-cf6c1867c943",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Errors and Issues / Timeouts",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/fc012295-2848-6f83-1ee3-dd1fd9a4806f",
+    "name": "fc012295-2848-6f83-1ee3-dd1fd9a4806f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I / Monitor and Alrert",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/dadc0a3c-0f65-f575-4817-c86b15610819",
+    "name": "dadc0a3c-0f65-f575-4817-c86b15610819",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "How do I / Questions with Relay client libraries and APIs",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/a2888f25-602a-72ef-a3f1-bc0cf8a0aaac",
+    "name": "a2888f25-602a-72ef-a3f1-bc0cf8a0aaac",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Performance and Latency",
+    "id": "/providers/Microsoft.Support/services/351dadd2-b167-7960-06bc-be843b705826/problemClassifications/e86eb916-190c-bd3b-c21b-2fe639b73e90",
+    "name": "e86eb916-190c-bd3b-c21b-2fe639b73e90",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]

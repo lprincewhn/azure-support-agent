@@ -1,0 +1,266 @@
+[
+  {
+    "displayName": "Connect to Event Hubs / Authorization issue while connecting",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/c6ef948d-b275-0128-73d6-ab96db880504",
+    "name": "c6ef948d-b275-0128-73d6-ab96db880504",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to Event Hubs / Connecting to Splunk, QRadar, or Spark",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/a332be62-5748-5364-20d6-c92de66fecaf",
+    "name": "a332be62-5748-5364-20d6-c92de66fecaf",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to Event Hubs / Getting timeouts while trying to connect",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/796c0976-0800-142c-caa9-952670547bc0",
+    "name": "796c0976-0800-142c-caa9-952670547bc0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to Event Hubs / Intermittent connection loss",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/d52dc530-56c8-55a7-70b8-fe5e4365b11a",
+    "name": "d52dc530-56c8-55a7-70b8-fe5e4365b11a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Connect to Event Hubs / Unable to connect to the Event Hubs",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/391185bc-3730-de7d-967f-17e12dcc9548",
+    "name": "391185bc-3730-de7d-967f-17e12dcc9548",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Delete Operations / Advisory questions on create and delete operations",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/2056b185-8adf-9e1c-2373-b2f05ce8076b",
+    "name": "2056b185-8adf-9e1c-2373-b2f05ce8076b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Delete Operations / Creating an event hub or namespace",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/03233358-7034-83c7-3662-2d6ef322aa36",
+    "name": "03233358-7034-83c7-3662-2d6ef322aa36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Delete Operations / Creating or deleting a Dedicated Cluster",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/2ec1932d-e5eb-2e6a-382b-4640eb0e5c94",
+    "name": "2ec1932d-e5eb-2e6a-382b-4640eb0e5c94",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Delete Operations / Creating or deleting an Azure Schema Registry",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/b5560fff-b0b8-b69f-340d-f7dab4e6e74e",
+    "name": "b5560fff-b0b8-b69f-340d-f7dab4e6e74e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Delete Operations / Creating or deleting Consumer Groups",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/0cf6960c-0d27-d979-e653-a1701bdb141d",
+    "name": "0cf6960c-0d27-d979-e653-a1701bdb141d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Create or Delete Operations / Deleting an event hub or namespace",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/04fef7d6-d249-d375-2fa8-a9dbeee4010c",
+    "name": "04fef7d6-d249-d375-2fa8-a9dbeee4010c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Event Hub Client SDK and library / .Net SDK",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/ee0db04c-21da-6634-0b0a-27b171843fa3",
+    "name": "ee0db04c-21da-6634-0b0a-27b171843fa3",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Event Hub Client SDK and library / Go SDK",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/a51b157c-21c7-0ebd-85ec-4a2b82728565",
+    "name": "a51b157c-21c7-0ebd-85ec-4a2b82728565",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Event Hub Client SDK and library / Java SDK",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/92fb88de-5fed-24ad-ae5c-ebfc8e411395",
+    "name": "92fb88de-5fed-24ad-ae5c-ebfc8e411395",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Event Hub Client SDK and library / JavaScript SDK",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/dfbf0d10-36c3-55e7-908d-a720c682c635",
+    "name": "dfbf0d10-36c3-55e7-908d-a720c682c635",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Event Hub Client SDK and library / Python SDK",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/13c8e4a0-0355-8fc0-8a91-a4bfeb781bf1",
+    "name": "13c8e4a0-0355-8fc0-8a91-a4bfeb781bf1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Event Hub Client SDK and library / Schema Registry Avro client library",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/4fec55d8-3828-1630-7e4f-40b6f21ed396",
+    "name": "4fec55d8-3828-1630-7e4f-40b6f21ed396",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Geo-disaster Recovery with Metadata Issues",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/6a36746e-987d-5e0f-cd18-2a8c79209f69",
+    "name": "6a36746e-987d-5e0f-cd18-2a8c79209f69",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Geo-Replication Issues",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/364dba90-4b23-f528-2acb-4b0e40e1e911",
+    "name": "364dba90-4b23-f528-2acb-4b0e40e1e911",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration with Apache Kafka / Integrating Kafka Avro with Schema Registry",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/5dfa8f3a-f0c7-6929-a009-6dc6c8fac6b8",
+    "name": "5dfa8f3a-f0c7-6929-a009-6dc6c8fac6b8",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration with Apache Kafka / Migrating to Azure Event Hubs from Kafka",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/3ce1431b-5cf9-b4f3-3830-642cfc0928ba",
+    "name": "3ce1431b-5cf9-b4f3-3830-642cfc0928ba",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration with Apache Kafka / Performance issues while integrating with Kafka",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/cbf6fab5-e252-ca22-9cdf-6d2f9c8ab0ef",
+    "name": "cbf6fab5-e252-ca22-9cdf-6d2f9c8ab0ef",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration with Apache Kafka / Questions on Kafka configurations",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/9362e7d3-3915-ccae-2db5-307211f59a0a",
+    "name": "9362e7d3-3915-ccae-2db5-307211f59a0a",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Integration with Apache Kafka / Sending or receiving with Kafka",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/ad1d1173-1f29-5619-17d2-fd3723164fa2",
+    "name": "ad1d1173-1f29-5619-17d2-fd3723164fa2",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Activity and Diagnostic Logs",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/cb160cbe-de85-45ae-4f9f-3d719bc4fbf4",
+    "name": "cb160cbe-de85-45ae-4f9f-3d719bc4fbf4",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Alerts",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/0bae0c77-eafc-c5c0-4a1e-2e97e49f3610",
+    "name": "0bae0c77-eafc-c5c0-4a1e-2e97e49f3610",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Kafka monitoring",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/11de4657-0226-da46-bb79-fe2639948ac0",
+    "name": "11de4657-0226-da46-bb79-fe2639948ac0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Log analytics",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/22649433-0de9-a4ee-d7c0-aa4be6956b36",
+    "name": "22649433-0de9-a4ee-d7c0-aa4be6956b36",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Monitoring and Diagnostics / Metrics",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/92be48c6-1c3f-7be2-18d4-44ea9cf2663c",
+    "name": "92be48c6-1c3f-7be2-18d4-44ea9cf2663c",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Configuration changes / Configure network related settings",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/bf78fe09-378f-8ff3-d323-4e50d0e9ded1",
+    "name": "bf78fe09-378f-8ff3-d323-4e50d0e9ded1",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Configuration changes / Dedicated Cluster SKU requests",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/7bb1b127-89c3-ea1c-b2d0-9cc63dff5d3b",
+    "name": "7bb1b127-89c3-ea1c-b2d0-9cc63dff5d3b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Configuration changes / Migrating between standard and dedicated clusters",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/1bbd4acf-69ec-3ff6-19d6-6201e6ec3532",
+    "name": "1bbd4acf-69ec-3ff6-19d6-6201e6ec3532",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Configuration changes / Modifying an existing resource",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/00eb8acf-69ac-e4aa-1f6d-661427e584a0",
+    "name": "00eb8acf-69ac-e4aa-1f6d-661427e584a0",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Configuration changes / Partition change requests",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/56f5935a-ffbb-e0e9-ad2c-33a1fd2bbd24",
+    "name": "56f5935a-ffbb-e0e9-ad2c-33a1fd2bbd24",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Configuration changes / Scaling up or down a dedicated cluster",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/2ccbaf19-dcdc-e6ec-ecd9-e4e60cc59730",
+    "name": "2ccbaf19-dcdc-e6ec-ecd9-e4e60cc59730",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Configuration changes / Schema Registry or Schema Group changes",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/bf10508f-2f7f-c9c3-06ab-db29651bb199",
+    "name": "bf10508f-2f7f-c9c3-06ab-db29651bb199",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Quota or Configuration changes / Throughput unit increase or decrease",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/b8ac844f-ec14-731b-5102-ee6b0ea9735e",
+    "name": "b8ac844f-ec14-731b-5102-ee6b0ea9735e",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Send, Receive, or Capture events / Capturing events",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/78e8a5ec-f1de-0a29-5058-30a7fed7d243",
+    "name": "78e8a5ec-f1de-0a29-5058-30a7fed7d243",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Send, Receive, or Capture events / Consumer groups problems",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/eb7c21ac-140d-8f0f-8165-570055f71165",
+    "name": "eb7c21ac-140d-8f0f-8165-570055f71165",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Send, Receive, or Capture events / Performance issues during send or receive",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/548c6a1b-0e61-1ae0-102e-383b13adf08f",
+    "name": "548c6a1b-0e61-1ae0-102e-383b13adf08f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Send, Receive, or Capture events / Receiving events or messages",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/d38c8710-2004-fecb-82c8-049ad335225b",
+    "name": "d38c8710-2004-fecb-82c8-049ad335225b",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Send, Receive, or Capture events / Sending events or messages",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/ab5acd45-f009-a955-4e4a-86f0d6585d2d",
+    "name": "ab5acd45-f009-a955-4e4a-86f0d6585d2d",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Send, Receive, or Capture events / Timeouts during send or receive",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/e9012d72-374e-52f1-3001-560705b5575f",
+    "name": "e9012d72-374e-52f1-3001-560705b5575f",
+    "type": "Microsoft.Support/problemClassifications"
+  },
+  {
+    "displayName": "Send, Receive, or Capture events / User Errors during send or receive",
+    "id": "/providers/Microsoft.Support/services/4fa35c58-016c-a25b-4105-bd667c24ab1f/problemClassifications/1416fd51-a856-85c0-b7c0-40f82f400237",
+    "name": "1416fd51-a856-85c0-b7c0-40f82f400237",
+    "type": "Microsoft.Support/problemClassifications"
+  }
+]
