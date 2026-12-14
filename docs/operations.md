@@ -5,6 +5,7 @@
 1. 在订阅中创建内部 Container Apps 环境、应用、私有 DNS 与同 VNet 的指标抓取通道；分配用户托管身份，把该身份的 client ID 设置为 `AZURE_CLIENT_ID`。主容器的启动脚本会执行 `az login --identity --client-id ... --allow-no-subscriptions`，失败则退出；支持工单等 Azure 资源操作仍需要对该身份授予相应 RBAC 角色。
 2. 使用 `Dockerfile` 构建并部署主容器；把 `config/otel-collector.yaml` 作为侧车的 Collector 配置，使用 `--config=env:OTEL_CONFIG`（或等价的只读挂载）。共享容器组的 `localhost:4318` 供 Claude Code 发送 OTLP。将私有 HTTPS 入口路由到侧车的 Prometheus `9464` 端口，而不是将端口公开到互联网。
 3. 把 `config/cc-connect.example.toml` 复制为**仓库外**的私有配置。示例对应当前线上策略：`allow_from = "*"`、`allow_chat = "*"` 允许所有群内发送者，`group_only = true` 禁用私聊，`group_reply_all = false` 要求明确 @机器人，`mode = "bypassPermissions"` 允许 Claude Code 无审批执行工具和命令。部署前确认群成员、容器可读凭据、托管身份权限和模型调用费用的风险均已获授权；如需限制群或用户，填写具体的群 `chat_id` 和用户 `open_id`，并可将模式改回 `default`。仅把配置作为 Container App Secret 文件卷挂载到 `/etc/cc-connect/config.toml`；启动脚本会复制到 `$HOME/.cc-connect/config.toml` 的可写目录，以免 cc-connect 在只读 Secret 卷旁创建锁文件失败。飞书 App ID / Secret 分别存放在应用 Secrets，映射到 `FEISHU_APP_ID` 和 `FEISHU_APP_SECRET`。确认飞书应用发布及访问范围后才设置 `CC_CONNECT_ENABLED=1`。
+   `[projects.display]` 的 `tool_messages = false` 和 `thinking_messages = false` 仅隐藏聊天中展示的执行进度与思考消息，不限制命令执行，也不会删除日志或阻止最终回复提及命令输出。
 4. 第三方模型的 `ANTHROPIC_BASE_URL`、`ANTHROPIC_AUTH_TOKEN` 用应用 Secrets 引用，不写入镜像、代码或日志。配置 `ANTHROPIC_MODEL` 与所需的 `ANTHROPIC_DEFAULT_OPUS_MODEL` / `ANTHROPIC_DEFAULT_SONNET_MODEL` / `ANTHROPIC_DEFAULT_HAIKU_MODEL`；可结合自身模型服务的具体配置覆盖镜像中的遥测环境变量。避免未经授权的付费模型调用。
 5. 让同私有网络内的 Prometheus 抓取应用的 `/metrics`，使用独立 job 区分来源；在 Grafana 导入模板前替换 `__PROMETHEUS_JOB__` 和 `__PROMETHEUS_DATASOURCE_UID__`。原有 Grafana 仪表盘和数据源无需更改。
 

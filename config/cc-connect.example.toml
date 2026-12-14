@@ -4,6 +4,10 @@ level = "info"
 [[projects]]
 name = "azure-support"
 
+[projects.display]
+tool_messages = false
+thinking_messages = false
+
 [projects.agent]
 type = "claudecode"
 
