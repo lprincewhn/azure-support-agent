@@ -15,7 +15,7 @@ RUN apt-get update \
 
 COPY --chown=node:node start-cc-connect /usr/local/bin/start-cc-connect
 COPY claude-policy.md /etc/claude-code/CLAUDE.md
-COPY --chown=node:node .github/skills/azure-support-ticket /workspace/.github/skills/azure-support-ticket
+COPY --chown=node:node skills/azure-support-ticket /workspace/skills/azure-support-ticket
 RUN chmod 755 /usr/local/bin/start-cc-connect \
     && mkdir -p /workspace \
     && chown node:node /workspace

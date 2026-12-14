@@ -8,6 +8,7 @@
    `[projects.display]` 的 `tool_messages = false` 和 `thinking_messages = false` 仅隐藏聊天中展示的执行进度与思考消息，不限制命令执行，也不会删除日志或阻止最终回复提及命令输出。
    项目级 `disabled_commands` 列出 cc-connect 1.5.2 除 `/new` 外的内置指令及其别名（通过规范指令名匹配）；版本升级后需复核新增指令。它不禁止普通聊天触发 Claude Code 工具调用，也不自动覆盖另行注册的自定义或技能斜杠指令。
    `[projects.agent.options]` 的 `cmd = ["claude", "--disable-slash-commands"]` 为 Claude Code 启动附加参数，禁用 Claude 自身的技能和指令，不影响 cc-connect 的 `/new`；仍不限制普通消息触发工具调用。
+   镜像中的工单参考资料位于 `/workspace/skills/azure-support-ticket/`，不会注册新的斜杠指令。部署者须在容器环境中设置 `AZURE_SUPPORT_CONTACT_EMAIL`、`AZURE_SUPPORT_CONTACT_FIRST_NAME` 和 `AZURE_SUPPORT_CONTACT_LAST_NAME` 为真实联系人信息；未配置时不得提交工单。
 4. 第三方模型的 `ANTHROPIC_BASE_URL`、`ANTHROPIC_AUTH_TOKEN` 用应用 Secrets 引用，不写入镜像、代码或日志。配置 `ANTHROPIC_MODEL` 与所需的 `ANTHROPIC_DEFAULT_OPUS_MODEL` / `ANTHROPIC_DEFAULT_SONNET_MODEL` / `ANTHROPIC_DEFAULT_HAIKU_MODEL`；可结合自身模型服务的具体配置覆盖镜像中的遥测环境变量。避免未经授权的付费模型调用。
 5. 让同私有网络内的 Prometheus 抓取应用的 `/metrics`，使用独立 job 区分来源；在 Grafana 导入模板前替换 `__PROMETHEUS_JOB__` 和 `__PROMETHEUS_DATASOURCE_UID__`。原有 Grafana 仪表盘和数据源无需更改。
 
