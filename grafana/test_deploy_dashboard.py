@@ -28,7 +28,10 @@ class DashboardDeploymentTests(unittest.TestCase):
                         for panel_id in (5, 6))
         self.assertEqual(len([panel for panel in panels if panel["id"] in (5, 6)]), 2)
         self.assertNotIn("interval", tokens["targets"][0])
-        self.assertNotIn("maxDataPoints", tokens)
+        self.assertTrue(all(
+            next(panel for panel in panels if panel["id"] == panel_id)["maxDataPoints"] == 60
+            for panel_id in (4, 5, 6)
+        ))
         self.assertIn('job="job\\"unexpected"', tokens["targets"][0]["expr"])
         self.assertIn("[$__rate_interval]", tokens["targets"][0]["expr"])
         self.assertEqual(
