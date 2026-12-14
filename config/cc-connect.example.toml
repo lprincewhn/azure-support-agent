@@ -9,7 +9,7 @@ type = "claudecode"
 
 [projects.agent.options]
 work_dir = "/workspace"
-mode = "default"
+mode = "bypassPermissions"
 
 [[projects.platforms]]
 type = "feishu"
@@ -17,5 +17,8 @@ type = "feishu"
 [projects.platforms.options]
 app_id = "${FEISHU_APP_ID}"
 app_secret = "${FEISHU_APP_SECRET}"
-allow_from = "REPLACE_WITH_APPROVED_FEISHU_OPEN_ID"
+allow_from = "*"
+allow_chat = "*"
+group_only = true
+group_reply_all = false
 enable_feishu_card = false
