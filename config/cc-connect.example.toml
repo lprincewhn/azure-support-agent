@@ -22,6 +22,7 @@ type = "claudecode"
 [projects.agent.options]
 work_dir = "/workspace"
 mode = "bypassPermissions"
+cmd = ["claude", "--disable-slash-commands"]
 
 [[projects.platforms]]
 type = "feishu"
