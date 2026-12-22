@@ -50,13 +50,13 @@ az role assignment list --assignee "$PRINCIPAL_ID" --scope "$SUPPORT_SCOPE" \
 
 ## 2. 创建私有 Container Apps 环境与私有 DNS
 
-使用 Consumption 环境、专用 `/27` 子网和内部负载均衡器。`external` 应用入口指的是**环境内可达**，在 `--internal-only true` 的环境中不暴露公网。创建时 Azure CLI 可自动创建 Log Analytics 工作区；如有合规要求，先建立工作区并以 `--logs-workspace-id`、`--logs-workspace-key` 明确指定，密钥不得写入仓库。
+使用 Consumption 环境、专用 `/27` 子网和内部负载均衡器。`external` 应用入口指的是**环境内可达**，在 `--internal-only true` 的环境中不暴露公网。此示例指定 `--logs-destination none`，不创建 Log Analytics 工作区，也不持久保存 Container Apps 的容器控制台及系统日志（仍可查看实时日志流）；Claude Code 指标由 Collector 导出给 Prometheus，不依赖该工作区。如需持久化日志，应按需求配置 Log Analytics 或 Azure Monitor 及诊断设置，而不是沿用此选项。此处的 `-o none` 仅关闭 Azure CLI 命令输出，与日志目的地无关。
 
 ```bash
 az containerapp env create -g "$RG" -n "$ENV_NAME" -l "$REGION" \
   --infrastructure-subnet-resource-id "$SUBNET_ID" \
   --internal-only true --enable-workload-profiles false \
-  --logs-destination log-analytics -o none
+  --logs-destination none -o none
 export ENV_ID="$(az containerapp env show -g "$RG" -n "$ENV_NAME" --query id -o tsv)"
 export ENV_DOMAIN="$(az containerapp env show -g "$RG" -n "$ENV_NAME" \
   --query properties.defaultDomain -o tsv)"
