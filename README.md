@@ -11,6 +11,7 @@
 - `config/otel-collector.yaml`：同一 Container App 的 `otel/opentelemetry-collector-contrib:0.137.0` 侧车配置，在本机 `4318` 接收 OTLP，通过 `9464` 提供 Prometheus 指标。入口应仅在私有网络开放。
 - `docs/operations.md`：安全配置、接线、指标及验证步骤。
 - `grafana/dashboard.template.json`：六个面板的通用 Grafana 仪表盘模板。
+- `desktop-app/`：规划中的本地 Electron 桌面 Support Agent；包含功能需求与技术架构，尚无可运行的应用。与当前 Container Apps / 飞书部署相互独立。
 
 ## 本地构建
 
