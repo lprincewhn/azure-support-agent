@@ -1,0 +1,20 @@
+{
+  "name": "azure-support-agent-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Electron desktop Azure Support Agent (MVP)",
+  "license": "MIT",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "build": "npm run clean && tsc -p tsconfig.json && tsc -p tsconfig.renderer.json && node scripts/copy-static.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.renderer.json --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "start": "npm run build && electron ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "electron": "^45.7.0",
+    "typescript": "^5.9.3"
+  }
+}
