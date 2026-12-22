@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Azure 技术支持助手</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <section class="panel">
+          <header class="panel-header">
+            <h2 data-i18n="environment"></h2>
+            <button id="env-refresh" type="button" data-i18n="recheck"></button>
+          </header>
+          <ul id="env-list" class="env-list"></ul>
+          <label class="field">
+            <span data-i18n="subscription"></span>
+            <select id="subscription-select"></select>
+          </label>
+        </section>
+        <section class="panel grow">
+          <header class="panel-header">
+            <h2 data-i18n="sessions"></h2>
+            <button id="session-new" type="button" data-i18n="newSession"></button>
+          </header>
+          <ul id="session-list" class="session-list"></ul>
+        </section>
+        <section class="panel">
+          <details>
+            <summary data-i18n="settings"></summary>
+            <label class="field">
+              <span data-i18n="language"></span>
+              <select id="setting-language">
+                <option value="zh-hans">简体中文</option>
+                <option value="en">English</option>
+              </select>
+            </label>
+            <label class="field">
+              <span data-i18n="modelProvider"></span>
+              <select id="setting-model">
+                <option value="claude-code">Claude Code</option>
+                <option value="none" data-i18n="modelNone"></option>
+              </select>
+            </label>
+            <label class="check">
+              <input id="setting-remember" type="checkbox" />
+              <span data-i18n="rememberContact"></span>
+            </label>
+            <p class="muted small" data-i18n="retentionNote"></p>
+          </details>
+        </section>
+      </aside>
+
+      <main class="chat">
+        <header class="chat-header">
+          <div>
+            <h1 id="session-title"></h1>
+            <div id="session-resource" class="muted small"></div>
+          </div>
+          <div class="status">
+            <span id="session-step" class="step"></span>
+            <button id="cancel" type="button" class="danger" data-i18n="cancel" hidden></button>
+          </div>
+        </header>
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <div class="tools">
+          <input id="resource-name" type="text" maxlength="260" data-i18n-placeholder="resourcePlaceholder" />
+          <label class="check small"><input id="resource-all" type="checkbox" /><span data-i18n="allSubscriptions"></span></label>
+          <button id="resource-search" type="button" data-i18n="searchResource"></button>
+          <button id="activity-log" type="button" data-i18n="activityLog"></button>
+          <button id="draft-generate" type="button" class="primary" data-i18n="generateDraft"></button>
+        </div>
+        <form id="composer" class="composer">
+          <textarea id="message-input" rows="3" maxlength="8000" data-i18n-placeholder="messagePlaceholder"></textarea>
+          <button id="send" type="submit" class="primary" data-i18n="send"></button>
+        </form>
+        <div id="banner" class="banner" hidden></div>
+      </main>
+
+      <aside class="draft">
+        <header class="panel-header">
+          <h2 data-i18n="draft"></h2>
+          <span id="draft-status" class="badge"></span>
+        </header>
+        <div id="draft-empty" class="muted" data-i18n="draftEmpty"></div>
+        <form id="draft-form" class="draft-form" hidden>
+          <label class="field"><span data-i18n="title"></span><input id="d-title" maxlength="200" /></label>
+          <label class="field"><span data-i18n="description"></span><textarea id="d-description" rows="9" maxlength="5000"></textarea></label>
+          <label class="field"><span data-i18n="subscriptionId"></span><input id="d-subscription" /></label>
+          <label class="field"><span data-i18n="service"></span><select id="d-service"></select></label>
+          <label class="field"><span data-i18n="classification"></span><select id="d-classification"></select></label>
+          <label class="field">
+            <span data-i18n="severity"></span>
+            <select id="d-severity">
+              <option value="minimal">minimal</option>
+              <option value="moderate">moderate</option>
+              <option value="critical">critical</option>
+            </select>
+          </label>
+          <label class="field">
+            <span data-i18n="consent"></span>
+            <select id="d-consent">
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+            </select>
+          </label>
+          <label class="field"><span data-i18n="resourceId"></span><input id="d-resource" /></label>
+          <fieldset>
+            <legend data-i18n="contact"></legend>
+            <label class="field"><span data-i18n="email"></span><input id="c-email" type="email" /></label>
+            <div class="row">
+              <label class="field"><span data-i18n="firstName"></span><input id="c-first" /></label>
+              <label class="field"><span data-i18n="lastName"></span><input id="c-last" /></label>
+            </div>
+            <div class="row">
+              <label class="field"><span data-i18n="country"></span><input id="c-country" maxlength="3" /></label>
+              <label class="field"><span data-i18n="contactLanguage"></span><input id="c-language" /></label>
+            </div>
+            <label class="field"><span data-i18n="timezone"></span><input id="c-timezone" /></label>
+          </fieldset>
+          <ul id="draft-problems" class="problems"></ul>
+          <div class="actions">
+            <button id="draft-save" type="submit" data-i18n="save"></button>
+            <button id="draft-preview" type="button" data-i18n="preview"></button>
+            <button id="draft-submit" type="button" class="primary" data-i18n="submit"></button>
+            <button id="draft-check" type="button" data-i18n="checkStatus"></button>
+          </div>
+          <pre id="draft-preview-output" class="preview" hidden></pre>
+          <div id="draft-result" class="result"></div>
+        </form>
+      </aside>
+    </div>
+  </body>
+</html>
