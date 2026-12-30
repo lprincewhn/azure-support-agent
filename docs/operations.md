@@ -92,7 +92,7 @@ az acr repository show-tags -n "$ACR" --repository claude-connect -o table
 
 ## 4. 安全准备应用配置及凭据
 
-先确认飞书应用已发布，具备群内 @机器人的消息权限，且群成员范围、托管身份权限和模型调用费用的风险已获授权。`config/cc-connect.example.toml` 默认 `allow_from = "*"`、`allow_chat = "*"`，仅在群内明确 @ 时响应，私聊关闭，Claude 以 `bypassPermissions` **无审批**运行工具；部署前可将 `allow_chat`/`allow_from` 收紧为指定 ID，并把 `mode` 改回 `default`。`reply_footer = false` 隐藏模型/Token/上下文与工作目录的回复尾注；`tool_messages = false` 和 `thinking_messages = false` 隐藏中间消息，但不会删除日志、阻止工具调用或停用指标。cc-connect 1.5.2 的 `/new` 保留，其余内置指令按 `disabled_commands` 禁用；升级后必须重审列表。Claude 的 `--disable-slash-commands` 同时禁用其指令和技能调用，技能文件仅作按路径读取的参考资料。
+先确认飞书应用已发布，具备群内 @机器人的消息权限，且群成员范围、托管身份权限和模型调用费用的风险已获授权。`config/cc-connect.example.toml` 默认 `allow_from = "*"`、`allow_chat = "*"`，仅在群内明确 @ 时响应，私聊关闭，Claude 以 `bypassPermissions` **无审批**运行工具；部署前可将 `allow_chat`/`allow_from` 收紧为指定 ID，并把 `mode` 改回 `default`。`reply_footer = false` 隐藏模型/Token/上下文与工作目录的回复尾注；`tool_messages = false` 和 `thinking_messages = false` 隐藏中间消息，但不会删除日志、阻止工具调用或停用指标。cc-connect 1.5.2 的 `/new` 保留，其余内置指令按 `disabled_commands` 禁用；升级后必须重审列表。Claude 的 `--disable-slash-commands` 同时禁用其指令和技能调用，受管指令不再要求主动读取技能文件。
 
 在私有目录准备配置，保留文件中的 `${FEISHU_APP_ID}`、`${FEISHU_APP_SECRET}` 占位符供 cc-connect 在运行时解析。以下交互输入不进入 shell 历史；真实值仍会短暂存放于当前进程环境和权限为 600 的临时应用定义文件中。不要开启 shell 跟踪（`set -x`），不要打印 JSON、提交临时文件或在共享终端操作。完成后移除文件并清除环境变量。
 
